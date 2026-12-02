@@ -1,3 +1,7 @@
+const AZ_ICON_EXT={"10045":"jpg","10047":"jpg","1015":"jpg","1017":"jpg","10421":"jpg","1080":"jpg","1081":"jpg","1082":"jpg","10841":"jpg","10938":"jpg","10939":"jpg","10940":"jpg","10978":"jpg","10998":"jpg","11083":"jpg","11128":"jpg","11287":"jpg","11288":"jpg","118":"jpg","1205":"jpg","1210":"jpg","12184":"jpg","12202":"jpg","12206":"jpg","12210":"jpg","12212":"jpg","1251":"jpg","1468":"jpg","1475":"jpg","15869":"jpg","15870":"jpg","159":"jpg","17034":"jpg","1710":"jpg","20744":"jpg","21071":"jpg","21072":"jpg","21153":"jpg","21217":"jpg","2251":"jpg","2318":"jpg","2319":"jpg","2320":"jpg","2321":"jpg","2325":"jpg","2447":"jpg","2449":"jpg","2450":"jpg","2452":"jpg","2453":"jpg","2454":"jpg","2455":"jpg","2456":"jpg","2458":"jpg","247754":"jpg","247755":"jpg","247786":"jpg","247789":"jpg","249391":"jpg","249399":"jpg","249409":"jpg","249410":"jpg","249424":"jpg","249430":"jpg","249865":"jpg","249867":"jpg","250079":"jpg","250080":"jpg","253664":"jpg","253667":"jpg","255716":"jpg","255718":"jpg","255720":"jpg","2570":"jpg","2572":"jpg","2580":"jpg","2581":"jpg","2584":"jpg","2589":"jpg","2592":"jpg","2596":"jpg","2604":"jpg","2605":"jpg","263509":"jpg","263512":"jpg","2672":"jpg","2673":"jpg","2674":"jpg","2675":"jpg","2677":"jpg","2678":"jpg","2679":"jpg","2680":"jpg","2681":"jpg","2682":"jpg","2683":"jpg","2684":"jpg","2685":"jpg","2687":"jpg","2692":"jpg","2723":"jpg","274971":"jpg","2770":"jpg","2771":"jpg","2772":"jpg","2775":"jpg","2776":"jpg","279944":"jpg","279956":"jpg","279960":"jpg","279962":"jpg","279967":"jpg","279968":"jpg","279973":"jpg","279976":"jpg","279981":"jpg","279988":"jpg","2835":"jpg","2836":"jpg","2838":"jpg","2840":"jpg","2841":"jpg","2842":"jpg","2845":"jpg","2851":"jpg","2852":"jpg","2853":"jpg","2854":"jpg","2857":"jpg","2862":"jpg","2863":"jpg","2865":"jpg","2866":"jpg","2868":"jpg","2871":"jpg","2880":"jpg","2886":"jpg","2888":"jpg","2894":"jpg","2996":"jpg","2997":"jpg","3172":"jpg","3173":"jpg","3174":"jpg","3182":"jpg","3220":"jpg","3239":"jpg","3240":"jpg","3241":"jpg","3355":"jpg","3356":"jpg","3357":"jpg","3369":"jpg","3371":"jpg","3372":"jpg","3382":"jpg","3383":"jpg","3385":"jpg","3388":"jpg","3389":"jpg","3391":"jpg","3469":"jpg","3470":"jpg","3472":"jpg","3478":"jpg","3480":"jpg","3483":"jpg","3486":"jpg","3487":"jpg","3530":"jpg","3531":"jpg","3575":"jpg","3576":"jpg","3577":"jpg","3663":"jpg","3664":"jpg","3665":"jpg","3666":"jpg","3667":"jpg","3685":"jpg","3712":"jpg","3713":"jpg","3726":"jpg","3728":"jpg","3729":"jpg","3730":"jpg","3731":"jpg","3818":"jpg","3819":"jpg","3820":"jpg","3821":"jpg","3824":"jpg","3842":"jpg","3857":"jpg","3858":"jpg","3859":"jpg","3860":"jpg","4234":"jpg","4238":"jpg","4240":"jpg","4245":"jpg","4291":"jpg","4305":"jpg","4306":"jpg","4312":"jpg","4313":"jpg","4314":"jpg","4318":"jpg","4320":"jpg","4321":"jpg","4338":"jpg","4339":"jpg","4340":"jpg","4344":"jpg","4470":"jpg","4536":"jpg","4592":"jpg","4593":"jpg","4594":"jpg","4655":"jpg","5095":"jpg","5469":"jpg","5477":"jpg","5500":"jpg","5503":"jpg","5504":"jpg","5525":"jpg","5527":"jpg","5631":"jpg","5634":"jpg","5635":"jpg","5762":"jpg","5763":"jpg","5764":"jpg","5765":"jpg","5766":"jpg","5996":"jpg","5997":"jpg","6038":"jpg","6048":"jpg","6050":"jpg","6051":"jpg","6052":"jpg","6217":"jpg","6260":"jpg","6263":"jpg","6289":"jpg","6290":"jpg","6291":"jpg","6303":"jpg","6308":"jpg","6338":"jpg","6350":"jpg","6358":"jpg","6359":"jpg","6361":"jpg","6362":"jpg","6370":"jpg","6371":"jpg","6372":"jpg","6373":"jpg","6384":"jpg","6450":"jpg","6451":"jpg","6452":"jpg","6888":"jpg","6889":"jpg","7057":"jpg","7058":"jpg","7070":"jpg","7071":"jpg","723":"jpg","724":"jpg","729":"jpg","730":"jpg","731":"jpg","733":"jpg","765":"jpg","769":"jpg","785":"jpg","787":"jpg","7955":"jpg","818":"jpg","8364":"jpg","8365":"jpg","8544":"jpg","858":"jpg","929":"jpg"};
+const AZ_PROF_EXT={"129":"jpg","164":"jpg","171":"jpg","182":"jpg","185":"jpg","186":"jpg","197":"jpg","333":"jpg","356":"jpg"};
+const AZ_ICON_FALLBACK='jpg';
+const AZ_PROF_FALLBACK='jpg';
 /* WoW Classic/Forever 3-Person Dashboard & AI Copilot Client */
 (() => {
   const $ = (sel) => document.querySelector(sel);
@@ -164,10 +168,10 @@
       item_id: id,
       name_ko: patch.name_ko || `아이템 #${id}`,
       quality: 'COMMON',
-      icon_url: `api/icon/${id}.svg`,
+      icon_url: `api/icon/${id}.${AZ_ICON_EXT[id]||AZ_ICON_FALLBACK}`,
     };
     const merged = { ...prev, ...patch, item_id: id };
-    if (!merged.icon_url) merged.icon_url = `api/icon/${id}.svg`;
+    if (!merged.icon_url) merged.icon_url = `api/icon/${id}.${AZ_ICON_EXT[id]||AZ_ICON_FALLBACK}`;
     state.itemsById.set(id, merged);
     if (merged.name_ko) {
       state.itemsByName.set(merged.name_ko, id);
@@ -254,7 +258,7 @@
   function renderIconBox(itemId, quality, size = 36, alt = '', extraCls = '', iconUrl = null, withItemAttr = false) {
     const q = quality || 'COMMON';
     const cls = `wow-icon-box sz-${size} q-border-${q} ${extraCls}`.trim();
-    const src = iconUrl || `api/icon/${itemId}.svg`;
+    const src = iconUrl || `api/icon/${itemId}.${AZ_ICON_EXT[itemId]||AZ_ICON_FALLBACK}`;
     const attr = withItemAttr ? ` data-item-id="${itemId}"` : '';
     return `<span class="${cls}"${attr}><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" /></span>`;
   }
@@ -313,7 +317,7 @@
       item_id: id,
       name_ko: `아이템 #${id}`,
       quality: 'COMMON',
-      icon_url: `api/icon/${id}.svg`,
+      icon_url: `api/icon/${id}.${AZ_ICON_EXT[id]||AZ_ICON_FALLBACK}`,
     };
     const q = item.quality || 'COMMON';
     const priceC = item.cur_price_c ?? item.sell_price_c ?? item.unit_cost_c;
@@ -351,7 +355,7 @@
     tt.innerHTML = `
       <div class="tt-head">
         <span class="wow-icon-box tt-icon sz-32 q-border-${q}">
-          <img src="${esc(item.icon_url || `api/icon/${id}.svg`)}" alt="" />
+          <img src="${esc(item.icon_url || `api/icon/${id}.${AZ_ICON_EXT[id]||AZ_ICON_FALLBACK}`)}" alt="" />
         </span>
         <div>
           <div class="tt-name q-txt-${q}">${esc(item.name_ko)}</div>
@@ -468,7 +472,7 @@
               : '';
             const label = PROF_KO[p.name_en] || p.name_en;
             const capTitle = isEnchCap ? '마부 150 상한 임박 — 숙련 재료 보호 활성' : `${label} ${p.skill}/${p.max}`;
-            const profIconUrl = p.icon_url || (p.id ? `api/prof-icon/${p.id}.svg` : '');
+            const profIconUrl = p.icon_url || (p.id ? `api/prof-icon/${p.id}.${AZ_PROF_EXT[p.id]||AZ_PROF_FALLBACK}` : '');
             const profIconHtml = profIconUrl
               ? `<span class="prof-icon-frame" aria-hidden="true"><img class="prof-icon-img" src="${esc(profIconUrl)}" alt="" loading="lazy" /></span>`
               : '';
@@ -758,7 +762,7 @@
     const q = r.quality || 'COMMON';
     const iconBox = $('#m-icon-box');
     const icon = $('#m-icon');
-    icon.src = r.icon_url || `api/icon/${r.item_id}.svg`;
+    icon.src = r.icon_url || `api/icon/${r.item_id}.${AZ_ICON_EXT[r.item_id]||AZ_ICON_FALLBACK}`;
     if (iconBox) iconBox.className = `wow-icon-box sz-36 q-border-${q}`;
     $('#m-subtitle').textContent = `${r.crafter_owner}(${r.crafter_name}) · ${r.name_ko} 공방 추천값 자동 입력`;
     $('#m-item-id').value = String(r.item_id);
