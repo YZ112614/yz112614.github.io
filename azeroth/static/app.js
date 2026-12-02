@@ -1,0 +1,1170 @@
+/* WoW Classic/Forever 3-Person Dashboard & AI Copilot Client */
+(() => {
+  const $ = (sel) => document.querySelector(sel);
+  const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+  const PROF_KO = {
+    Tailoring: '재봉',
+    Enchanting: '마부',
+    Alchemy: '연금',
+    Herbalism: '약초',
+    Mining: '채광',
+    Blacksmithing: '대장',
+    Cooking: '요리',
+    'First Aid': '응급',
+    Fishing: '낚시',
+  };
+
+  const CLASS_COLORS = {
+    '사제': '#FFFFFF',
+    '드루이드': '#FF7C0A',
+    '전사': '#C69B6D',
+    '성기사': '#F48CBA',
+  };
+
+  const QUALITY_KO = {
+    POOR: '하급',
+    COMMON: '일반',
+    UNCOMMON: '고급',
+    RARE: '희귀',
+    EPIC: '영웅',
+  };
+
+  const state = {
+    activeTab: 'panel-workshop',
+    selectedRecipeKey: null,
+    batchSize: 5,
+    charFilter: '',
+    itemsById: new Map(),
+    itemsByName: new Map(),
+    party: [],
+    workshopData: null,
+    trendsData: null,
+    ledgerData: null,
+    sfxEnabled: false,
+    prevInteractionId: null,
+  };
+
+  let audioCtx = null;
+  let toastTimer = null;
+  let activeTooltipId = null;
+
+  function esc(str) {
+    return String(str ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function recipeKey(r) {
+    return `${r.crafter_slug}:${r.item_id}`;
+  }
+
+  function copperLabel(copper) {
+    if (copper == null || Number.isNaN(Number(copper))) return '—';
+    const sign = copper < 0 ? '-' : '';
+    const v = Math.abs(Math.round(Number(copper)));
+    const g = Math.floor(v / 10000);
+    const s = Math.floor((v % 10000) / 100);
+    const c = v % 100;
+    const parts = [];
+    if (g) parts.push(`${g.toLocaleString()}골`);
+    if (s || g) parts.push(`${s}실`);
+    parts.push(`${c}코`);
+    return sign + parts.join(' ');
+  }
+
+  function renderCoins(copper, extraCls = '') {
+    if (copper == null || Number.isNaN(Number(copper))) {
+      return '<span class="muted">—</span>';
+    }
+    const num = Math.round(Number(copper));
+    const neg = num < 0;
+    const v = Math.abs(num);
+    const g = Math.floor(v / 10000);
+    const s = Math.floor((v % 10000) / 100);
+    const c = v % 100;
+    const parts = [];
+    if (g) {
+      parts.push(`<span class="coin-part">${g.toLocaleString()}<i class="coin-pip g" aria-hidden="true"></i></span>`);
+    }
+    if (s || g) {
+      parts.push(`<span class="coin-part">${s}<i class="coin-pip s" aria-hidden="true"></i></span>`);
+    }
+    parts.push(`<span class="coin-part">${c}<i class="coin-pip c" aria-hidden="true"></i></span>`);
+    const signHtml = neg ? '<span>-</span>' : '';
+    const cls = `coins ${extraCls}`.trim();
+    return `<span class="${cls}" aria-label="${esc(copperLabel(num))}">${signHtml}${parts.join('')}</span>`;
+  }
+
+  function playSfx(kind) {
+    if (!state.sfxEnabled) return;
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const now = audioCtx.currentTime;
+
+      if (kind === 'coin') {
+        [1567.98, 2093.0].forEach((freq, i) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(freq, now + i * 0.055);
+          gain.gain.setValueAtTime(0.06, now + i * 0.055);
+          gain.gain.exponentialRampToValueAtTime(0.0008, now + i * 0.055 + 0.22);
+          osc.connect(gain).connect(audioCtx.destination);
+          osc.start(now + i * 0.055);
+          osc.stop(now + i * 0.055 + 0.24);
+        });
+      } else if (kind === 'parchment') {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(240, now);
+        osc.frequency.exponentialRampToValueAtTime(140, now + 0.09);
+        gain.gain.setValueAtTime(0.035, now);
+        gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.1);
+        osc.connect(gain).connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.11);
+      } else {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(520, now);
+        osc.frequency.exponentialRampToValueAtTime(340, now + 0.045);
+        gain.gain.setValueAtTime(0.04, now);
+        gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.055);
+        osc.connect(gain).connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.06);
+      }
+    } catch {
+      // Ignore blocked audio contexts cleanly
+    }
+  }
+
+  function showToast(msg) {
+    const el = $('#wow-toast');
+    el.textContent = msg;
+    el.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      el.hidden = true;
+    }, 3000);
+  }
+
+  function upsertItemMeta(patch) {
+    const id = Number(patch.item_id || 0);
+    if (!id) return;
+    const prev = state.itemsById.get(id) || {
+      item_id: id,
+      name_ko: patch.name_ko || `아이템 #${id}`,
+      quality: 'COMMON',
+      icon_url: `api/icon/${id}.svg`,
+    };
+    const merged = { ...prev, ...patch, item_id: id };
+    if (!merged.icon_url) merged.icon_url = `api/icon/${id}.svg`;
+    state.itemsById.set(id, merged);
+    if (merged.name_ko) {
+      state.itemsByName.set(merged.name_ko, id);
+    }
+  }
+
+  function indexAllItems() {
+    const tr = state.trendsData;
+    if (tr && Array.isArray(tr.market_pulse)) {
+      for (const p of tr.market_pulse) {
+        upsertItemMeta({
+          item_id: p.item_id,
+          name_ko: p.name_ko,
+          quality: p.quality || 'COMMON',
+          icon_url: p.icon_url,
+          group: p.group,
+          cur_price_c: p.cur_price_c,
+          median_c: p.median_c,
+          pct_window: p.pct_window,
+          pct_vs_baseline: p.pct_vs_baseline,
+          cur_qty: p.cur_qty,
+          listings: p.listings,
+          protected: p.protected,
+          protection_note: p.protection_note,
+          verdict: p.verdict,
+        });
+      }
+    }
+    const ws = state.workshopData;
+    if (ws && Array.isArray(ws.recommendations)) {
+      for (const r of ws.recommendations) {
+        const synNote = (r.synergy_helpers || [])
+          .map((h) => `${h.helper_owner}님이 ${h.item_name} 협업 제작 시 개당 +${copperLabel(h.saving_per_unit_c)} 절감`)
+          .join(' · ');
+        upsertItemMeta({
+          item_id: r.item_id,
+          name_ko: r.name_ko,
+          quality: r.quality || 'COMMON',
+          icon_url: r.icon_url,
+          group: `${r.profession_ko} 제작`,
+          sell_price_c: r.sell_price_c,
+          unit_cost_c: r.unit_cost_synergy_c,
+          cur_qty: r.cur_qty,
+          listings: r.cur_listings,
+          crafter_note: `${r.crafter_owner}(${r.crafter_name}) · ${r.recipe_status}`,
+          synergy_note: synNote || null,
+        });
+        for (const m of r.materials || []) {
+          upsertItemMeta({
+            item_id: m.item_id,
+            name_ko: m.name_ko,
+            quality: m.quality || 'COMMON',
+            icon_url: m.icon_url,
+            unit_cost_c: m.unit_cost_c,
+            source_hint: m.source,
+          });
+        }
+        for (const h of r.synergy_helpers || []) {
+          upsertItemMeta({
+            item_id: h.item_id,
+            name_ko: h.item_name,
+            quality: h.quality || 'UNCOMMON',
+            icon_url: h.icon_url,
+            synergy_note: `${h.helper_owner}(${h.helper_name}) ${h.prof_ko} 협업 제작 (+${copperLabel(h.saving_per_unit_c)}/개 절감)`,
+          });
+        }
+      }
+    }
+    const ld = state.ledgerData;
+    if (ld && Array.isArray(ld.trades)) {
+      for (const t of ld.trades) {
+        if (t.item_id) {
+          upsertItemMeta({
+            item_id: t.item_id,
+            name_ko: t.item_name,
+            quality: t.quality || 'COMMON',
+            icon_url: t.icon_url,
+          });
+        }
+      }
+    }
+  }
+
+  function renderIconButton(itemId, quality, size = 36, alt = '') {
+    const q = quality || 'COMMON';
+    return `<button type="button" class="icon-trigger" data-item-id="${itemId}" aria-label="${esc(alt || '아이템 정보 보기')}">
+      <img class="item-icon sz-${size} q-border-${q}" src="api/icon/${itemId}.svg" alt="${esc(alt)}" loading="lazy" />
+    </button>`;
+  }
+
+  function renderSparkline(points) {
+    if (!points || points.length < 2) return '<span class="muted">—</span>';
+    const vals = points.map((p) => p.buy20_c || 0);
+    const min = Math.min(...vals);
+    const max = Math.max(...vals);
+    const span = max - min || 1;
+    const w = 96, h = 24, pad = 2;
+    const coords = vals.map((v, i) => {
+      const x = pad + (i / (vals.length - 1)) * (w - pad * 2);
+      const y = h - pad - ((v - min) / span) * (h - pad * 2);
+      return `${x.toFixed(1)},${y.toFixed(1)}`;
+    });
+    const color = vals[vals.length - 1] >= vals[0] ? '#45e38c' : '#ff6b6b';
+    return `<svg class="spark-svg" viewBox="0 0 ${w} ${h}" aria-hidden="true"><polyline fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${coords.join(' ')}"/></svg>`;
+  }
+
+  // ── Floating Authentic WoW GameTooltip ──
+  function positionTooltip(clientX, clientY, anchorEl) {
+    const tt = $('#wow-tooltip');
+    const margin = 10;
+    let x = clientX != null ? clientX + 14 : 0;
+    let y = clientY != null ? clientY + 14 : 0;
+    if (clientX == null && anchorEl) {
+      const rect = anchorEl.getBoundingClientRect();
+      x = rect.left;
+      y = rect.bottom + 8;
+    }
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const tw = tt.offsetWidth || 280;
+    const th = tt.offsetHeight || 120;
+    if (x + tw + margin > vw) x = Math.max(margin, vw - tw - margin);
+    if (x < margin) x = margin;
+    if (y + th + margin > vh) {
+      y = clientY != null ? Math.max(margin, clientY - th - 14) : Math.max(margin, vh - th - margin);
+    }
+    if (y < margin) y = margin;
+    tt.style.left = `${Math.round(x)}px`;
+    tt.style.top = `${Math.round(y)}px`;
+  }
+
+  function showTooltip(itemId, anchorEl, mouseEvent = null) {
+    const id = Number(itemId || 0);
+    if (!id) return;
+    const item = state.itemsById.get(id) || {
+      item_id: id,
+      name_ko: `아이템 #${id}`,
+      quality: 'COMMON',
+      icon_url: `api/icon/${id}.svg`,
+    };
+    const q = item.quality || 'COMMON';
+    const priceC = item.cur_price_c ?? item.sell_price_c ?? item.unit_cost_c;
+    const priceLabel = item.cur_price_c != null ? '현재가 (buy20)' : item.sell_price_c != null ? '경매장 판매가' : '재료 기준가';
+
+    const rows = [];
+    if (priceC != null) {
+      rows.push(`<div class="tt-row"><span class="muted">${priceLabel}</span>${renderCoins(priceC, 'gold')}</div>`);
+    }
+    if (item.median_c != null) {
+      rows.push(`<div class="tt-row"><span class="muted">중앙값</span>${renderCoins(item.median_c)}</div>`);
+    }
+    if (item.pct_window != null) {
+      const cls = item.pct_window > 0 ? 'pos' : item.pct_window < 0 ? 'neg' : '';
+      rows.push(`<div class="tt-row"><span class="muted">14일 변동</span><span class="${cls}">${item.pct_window > 0 ? '+' : ''}${item.pct_window}%</span></div>`);
+    }
+    if (item.cur_qty != null) {
+      rows.push(`<div class="tt-row"><span class="muted">경매장 재고</span><span>${Number(item.cur_qty).toLocaleString()}개 (${item.listings ?? '—'}건)</span></div>`);
+    }
+    if (item.source_hint) {
+      rows.push(`<div class="tt-row"><span class="muted">최저 조달</span><span>${esc(item.source_hint)}</span></div>`);
+    }
+
+    const extras = [];
+    if (item.protected) {
+      extras.push(`<div class="tt-divider"></div><div class="tt-warn">🛡️ 마부 147→175 숙련 보호: ${esc(item.protection_note || '임의 전량 매도 금지')}</div>`);
+    }
+    if (item.synergy_note) {
+      extras.push(`<div class="tt-divider"></div><div class="tt-synergy">🤝 ${esc(item.synergy_note)}</div>`);
+    } else if (item.crafter_note) {
+      extras.push(`<div class="tt-divider"></div><div class="tt-synergy">⚒ ${esc(item.crafter_note)}</div>`);
+    }
+
+    const tt = $('#wow-tooltip');
+    tt.innerHTML = `
+      <div class="tt-head">
+        <img class="item-icon sz-32 q-border-${q}" src="${esc(item.icon_url || `api/icon/${id}.svg`)}" alt="" />
+        <div>
+          <div class="tt-name q-txt-${q}">${esc(item.name_ko)}</div>
+          <div class="tt-sub">${esc(QUALITY_KO[q] || '일반')}${item.group ? ` · ${esc(item.group)}` : ''} · #${id}</div>
+        </div>
+      </div>
+      ${rows.join('')}
+      ${extras.join('')}
+    `;
+    tt.hidden = false;
+    activeTooltipId = id;
+    positionTooltip(mouseEvent?.clientX, mouseEvent?.clientY, anchorEl);
+  }
+
+  function hideTooltip() {
+    $('#wow-tooltip').hidden = true;
+    activeTooltipId = null;
+  }
+
+  // Global delegated hover / focus / tap tooltip handlers
+  document.addEventListener('mouseover', (e) => {
+    const trg = e.target.closest('[data-item-id]');
+    if (trg) showTooltip(trg.dataset.itemId, trg, e);
+  });
+  document.addEventListener('mousemove', (e) => {
+    if (!activeTooltipId) return;
+    const trg = e.target.closest('[data-item-id]');
+    if (trg) positionTooltip(e.clientX, e.clientY, trg);
+  });
+  document.addEventListener('mouseout', (e) => {
+    const trg = e.target.closest('[data-item-id]');
+    if (trg && !trg.contains(e.relatedTarget)) hideTooltip();
+  });
+  document.addEventListener('focusin', (e) => {
+    const trg = e.target.closest('[data-item-id]');
+    if (trg) showTooltip(trg.dataset.itemId, trg, null);
+  });
+  document.addEventListener('focusout', (e) => {
+    if (e.target.closest('[data-item-id]')) hideTooltip();
+  });
+  document.addEventListener('click', (e) => {
+    const trg = e.target.closest('.icon-trigger[data-item-id], .wow-item-link[data-item-id]');
+    if (trg) {
+      e.stopPropagation();
+      const id = Number(trg.dataset.itemId);
+      if (activeTooltipId === id && !$('#wow-tooltip').hidden) {
+        hideTooltip();
+      } else {
+        showTooltip(id, trg, null);
+        playSfx('click');
+      }
+      return;
+    }
+    if (!$('#wow-tooltip').hidden) hideTooltip();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') hideTooltip();
+  });
+
+  // ── Accessible Tabs ──
+  const tabs = $$('[role="tab"]:not(#tab-chat)');
+  function selectTab(tab, silent = false) {
+    for (const t of tabs) {
+      const active = t === tab;
+      t.setAttribute('aria-selected', String(active));
+      t.tabIndex = active ? 0 : -1;
+      const panel = document.getElementById(t.dataset.panel);
+      if (panel) panel.hidden = !active;
+    }
+    state.activeTab = tab.dataset.panel;
+    tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    hideTooltip();
+    if (!silent) playSfx('parchment');
+  }
+
+  tabs.forEach((t, idx) => {
+    t.addEventListener('click', () => selectTab(t));
+    t.addEventListener('keydown', (e) => {
+      let next = null;
+      if (e.key === 'ArrowRight') next = tabs[(idx + 1) % tabs.length];
+      else if (e.key === 'ArrowLeft') next = tabs[(idx - 1 + tabs.length) % tabs.length];
+      else if (e.key === 'Home') next = tabs[0];
+      else if (e.key === 'End') next = tabs[tabs.length - 1];
+      if (next) {
+        e.preventDefault();
+        next.focus();
+        selectTab(next);
+      }
+    });
+  });
+
+  // ── Party Unit Frames ──
+  function renderPartyFrames() {
+    const wrap = $('#party-frames');
+    const mains = (state.party || []).filter((c) => !c.is_alt);
+    wrap.innerHTML = mains
+      .map((c) => {
+        const clsColor = c.class_color || CLASS_COLORS[c.class_ko] || '#ffd100';
+        const filtered = state.charFilter === c.slug;
+        const primaryProfs = (c.professions || [])
+          .filter((p) => !['Cooking', 'First Aid', 'Fishing'].includes(p.name_en))
+          .slice(0, 2);
+
+        const barsHtml = primaryProfs
+          .map((p) => {
+            const pct = p.max > 0 ? Math.min(100, Math.round((p.skill / p.max) * 100)) : 0;
+            const isEnchCap = p.name_en === 'Enchanting' && p.skill >= 145 && p.max <= 150;
+            const fillCls = p.skill >= p.max || isEnchCap
+              ? 'cap'
+              : pct >= 88
+              ? 'near'
+              : p.name_en === 'Herbalism' || p.name_en === 'Alchemy'
+              ? 'green'
+              : '';
+            const label = PROF_KO[p.name_en] || p.name_en;
+            const capTitle = isEnchCap ? '마부 150 상한 임박 — 숙련 재료 보호 활성' : `${label} ${p.skill}/${p.max}`;
+            return `<div class="wow-bar" title="${esc(capTitle)}">
+              <div class="wow-bar-fill ${fillCls}" style="width:${pct}%"></div>
+              <div class="wow-bar-text"><span>${esc(label)}${isEnchCap ? ' !' : ''}</span><span>${p.skill}/${p.max}</span></div>
+            </div>`;
+          })
+          .join('');
+
+        return `<button type="button" class="unit-frame ${filtered ? 'is-filtered' : ''}" data-party-slug="${esc(c.slug)}" title="클릭하여 ${esc(c.owner)} (${esc(c.name)}) 제작 도안 필터">
+          <div class="unit-portrait">
+            <img class="unit-avatar" src="${esc(c.avatar_url)}" data-fallback="${esc(c.avatar_fallback_url || `api/avatar/${c.slug}.svg`)}" alt="${esc(c.name)}" style="border-color:${esc(clsColor)}" />
+            <span class="unit-level">${c.level}</span>
+          </div>
+          <div class="unit-body">
+            <div class="unit-top">
+              <span class="unit-name" style="color:${esc(clsColor)}">${esc(c.name)}</span>
+              <span class="unit-owner">${esc(c.owner)} · ${esc(c.class_ko)}</span>
+            </div>
+            <div class="unit-bars">${barsHtml}</div>
+          </div>
+        </button>`;
+      })
+      .join('');
+
+    // Wire offline avatar fallback safely without inline onerror
+    wrap.querySelectorAll('img.unit-avatar').forEach((img) => {
+      img.addEventListener('error', () => {
+        if (img.dataset.fbApplied) return;
+        img.dataset.fbApplied = '1';
+        img.src = img.dataset.fallback;
+      });
+    });
+
+    wrap.querySelectorAll('[data-party-slug]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const slug = btn.dataset.partySlug;
+        state.charFilter = state.charFilter === slug ? '' : slug;
+        $('#f-char').value = state.charFilter;
+        renderPartyFrames();
+        if (state.activeTab !== 'panel-workshop') {
+          selectTab($('#tab-workshop'), true);
+        }
+        playSfx('click');
+        loadWorkshop();
+      });
+    });
+  }
+
+  // ── TAB 1: TradeSkillFrame Split Workbench ──
+  function renderWorkshop() {
+    const data = state.workshopData;
+    if (!data) return;
+
+    const banner = $('#workshop-alert');
+    if (data.collector_stale) {
+      banner.hidden = false;
+      banner.textContent = `기준 스냅샷: ${data.snapshot_kst || '없음'} (${data.snapshot_source}) — 라이브 수집기 2.5시간 이상 미갱신 상태라 얇은 시장은 보수적 시험 수량 상한이 적용됩니다.`;
+    } else {
+      banner.hidden = true;
+    }
+
+    const recs = data.recommendations || [];
+    $('#workshop-count').textContent = `검증 도안 ${recs.length}건 · 배치 상한 ${data.filters?.batch_size || state.batchSize}개`;
+
+    const listEl = $('#recipe-list');
+    if (!recs.length) {
+      listEl.innerHTML = '<div class="empty-state">조건에 맞는 검증 도안이 없습니다. 예산이나 캐릭터 필터를 넓혀 보세요.</div>';
+      $('#recipe-detail').innerHTML = '<div class="empty-state">표시할 도안이 없습니다.</div>';
+      state.selectedRecipeKey = null;
+      return;
+    }
+
+    // Preserve selection if still present, otherwise select top recommendation
+    if (!recs.some((r) => recipeKey(r) === state.selectedRecipeKey)) {
+      state.selectedRecipeKey = recipeKey(recs[0]);
+    }
+
+    listEl.innerHTML = recs
+      .map((r) => {
+        const key = recipeKey(r);
+        const sel = key === state.selectedRecipeKey;
+        const q = r.quality || 'COMMON';
+        const badgeCls = r.verdict === '추천' ? 'badge-ok' : r.verdict.startsWith('소량') ? 'badge-warn' : 'badge-bad';
+        const profitCls = r.unit_profit_c > 0 ? 'pos' : 'neg';
+        const partyMember = state.party.find((p) => p.slug === r.crafter_slug);
+        const dotColor = partyMember?.class_color || '#ffd100';
+        const hasSyn = (r.synergy_helpers || []).length > 0;
+
+        return `<button type="button" class="recipe-row ${sel ? 'is-selected' : ''}" role="option" aria-selected="${sel}" data-recipe-key="${esc(key)}">
+          <img class="item-icon sz-36 q-border-${q}" src="${esc(r.icon_url || `api/icon/${r.item_id}.svg`)}" alt="" data-item-id="${r.item_id}" />
+          <span class="recipe-row-mid">
+            <span class="recipe-row-title q-txt-${q}">${esc(r.name_ko)}</span>
+            <span class="recipe-row-meta">
+              <i class="crafter-dot" style="background:${esc(dotColor)}"></i>
+              <span>${esc(r.crafter_owner)} · ${esc(r.profession_ko)}</span>
+              ${hasSyn ? '<span class="badge badge-gold">🤝 협업</span>' : ''}
+            </span>
+          </span>
+          <span class="recipe-row-right">
+            <span class="badge ${badgeCls}">${esc(r.verdict.split('(')[0])}</span>
+            ${renderCoins(r.unit_profit_c, profitCls)}
+          </span>
+        </button>`;
+      })
+      .join('');
+
+    listEl.querySelectorAll('[data-recipe-key]').forEach((row, idx, rows) => {
+      row.addEventListener('click', () => {
+        state.selectedRecipeKey = row.dataset.recipeKey;
+        playSfx('click');
+        renderWorkshop();
+        if (window.innerWidth <= 760) {
+          $('#recipe-detail').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      });
+      row.addEventListener('keydown', (e) => {
+        let targetIdx = null;
+        if (e.key === 'ArrowDown') targetIdx = Math.min(rows.length - 1, idx + 1);
+        else if (e.key === 'ArrowUp') targetIdx = Math.max(0, idx - 1);
+        if (targetIdx != null && targetIdx !== idx) {
+          e.preventDefault();
+          const nextKey = rows[targetIdx].dataset.recipeKey;
+          state.selectedRecipeKey = nextKey;
+          playSfx('click');
+          renderWorkshop();
+          const nextEl = listEl.querySelector(`[data-recipe-key="${CSS.escape(nextKey)}"]`);
+          if (nextEl) nextEl.focus();
+        }
+      });
+    });
+
+    const selected = recs.find((r) => recipeKey(r) === state.selectedRecipeKey) || recs[0];
+    renderRecipeDetail(selected);
+  }
+
+  function renderRecipeDetail(r) {
+    const pane = $('#recipe-detail');
+    if (!r) {
+      pane.innerHTML = '<div class="empty-state">도안을 선택하세요.</div>';
+      return;
+    }
+    const q = r.quality || 'COMMON';
+    const badgeCls = r.verdict === '추천' ? 'badge-ok' : r.verdict.startsWith('소량') ? 'badge-warn' : 'badge-bad';
+    const profitCls = r.unit_profit_c > 0 ? 'pos' : 'neg';
+    const soloDiff = (r.unit_cost_solo_c || 0) - (r.unit_cost_synergy_c || 0);
+
+    const synHtml = (r.synergy_helpers || [])
+      .map(
+        (h) => `<div class="synergy-banner">
+          ${renderIconButton(h.item_id, h.quality || 'UNCOMMON', 32, h.item_name)}
+          <div>
+            <strong>🤝 3인 협업 절감</strong> · ${esc(h.helper_owner)}님이 <strong>${esc(h.item_name)}</strong> 직접 제작 시 개당
+            ${renderCoins(h.saving_per_unit_c, 'gold')} 절감
+          </div>
+        </div>`
+      )
+      .join('');
+
+    const protHtml = (r.protected_warnings || []).length
+      ? `<div class="protect-banner">🛡️ ${esc(r.protected_warnings[0])}</div>`
+      : '';
+
+    const reagentsHtml = (r.materials || [])
+      .map((m) => {
+        const mq = m.quality || 'COMMON';
+        return `<div class="reagent-slot">
+          <div class="reagent-icon-box">
+            ${renderIconButton(m.item_id, mq, 40, m.name_ko)}
+            <span class="reagent-qty">×${m.qty_total}</span>
+          </div>
+          <div class="reagent-info">
+            <span class="reagent-name q-txt-${mq}">${esc(m.name_ko)}</span>
+            <span class="reagent-src">${esc(m.source)}</span>
+            <div>${renderCoins(m.total_cost_c)}</div>
+          </div>
+        </div>`;
+      })
+      .join('');
+
+    pane.innerHTML = `
+      <div class="wb-hero">
+        <div class="wb-hero-left">
+          ${renderIconButton(r.item_id, q, 48, r.name_ko)}
+          <div>
+            <h3 class="wb-title q-txt-${q}">${esc(r.name_ko)}</h3>
+            <div class="wb-sub">
+              <span>${esc(r.crafter_owner)} · ${esc(r.crafter_name)} (${esc(r.profession_ko)})</span>
+              <span class="badge badge-neutral">${esc(r.recipe_status)}</span>
+              <span class="badge ${badgeCls}">${esc(r.verdict)}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="batch-stepper" aria-label="배치 수량 조절">
+          <span class="batch-stepper-label">배치</span>
+          <button type="button" class="step-btn" id="wb-step-minus" aria-label="배치 수량 감소">−</button>
+          <span class="step-val" title="요청 상한 ${state.batchSize}개 / 시장 권장 ${r.recommended_batch}개">${state.batchSize}개</span>
+          <button type="button" class="step-btn" id="wb-step-plus" aria-label="배치 수량 증가">+</button>
+          ${r.recommended_batch < state.batchSize ? `<span class="badge badge-warn" title="얇은 시장·예산 안전 상한 적용">권장 ${r.recommended_batch}개</span>` : ''}
+        </div>
+      </div>
+
+      ${synHtml}
+      ${protHtml}
+
+      <div>
+        <h4 class="wb-section-title">필요 재료 슬롯 (${r.recommended_batch}개 배치 기준 · 총 자본 ${copperLabel(r.total_capital_c)})</h4>
+        <div class="reagent-grid">${reagentsHtml}</div>
+      </div>
+
+      <div>
+        <h4 class="wb-section-title">호가창 수익성 · 보증금 잠식 · V2 판매 속도</h4>
+        <div class="econ-grid">
+          <div class="econ-box">
+            <span class="econ-label">개당 DAG 원가${soloDiff > 0 ? ` (솔로 대비 -${copperLabel(soloDiff)})` : ''}</span>
+            <div class="econ-val">${renderCoins(r.unit_cost_synergy_c)}</div>
+          </div>
+          <div class="econ-box">
+            <span class="econ-label">판매가 · 유찰 보증금 (${r.expected_relists}회 예상)</span>
+            <div class="econ-val">${renderCoins(r.sell_price_c)} <span class="muted">(-${copperLabel(r.deposit_burn_c)})</span></div>
+          </div>
+          <div class="econ-box">
+            <span class="econ-label">개당 순이익 (5% 수수료 + 보증금 차감)</span>
+            <div class="econ-val">${renderCoins(r.unit_profit_c, profitCls)} <span class="muted">(${r.margin_pct}%)</span></div>
+          </div>
+          <div class="econ-box">
+            <span class="econ-label">24h 소진 (하한 ~ 중간 ~ 상한) · 일 기대이익</span>
+            <div class="econ-val">
+              ${r.velocity_24h.low} ~ <strong>${r.velocity_24h.mid}</strong> ~ ${r.velocity_24h.high}개
+              <span class="muted">·</span> ${renderCoins(r.daily_expected_profit_c, 'gold')}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wb-actions">
+        <div class="wb-note">
+          매물 ${r.cur_listings}건 · 재고 ${r.cur_qty}개 · ${esc(r.velocity_24h.confidence)}${r.price_note ? ` — ${esc(r.price_note)}` : ''}
+        </div>
+        <button type="button" id="wb-open-modal" class="wow-btn wow-btn-gold">
+          경매장 등록 기록
+        </button>
+      </div>
+    `;
+
+    $('#wb-step-minus').addEventListener('click', () => {
+      if (state.batchSize <= 1) return;
+      state.batchSize = Math.max(1, state.batchSize - 1);
+      $('#f-batch').value = String(state.batchSize);
+      playSfx('click');
+      loadWorkshop();
+    });
+    $('#wb-step-plus').addEventListener('click', () => {
+      if (state.batchSize >= 30) return;
+      state.batchSize = Math.min(30, state.batchSize + 1);
+      $('#f-batch').value = String(state.batchSize);
+      playSfx('click');
+      loadWorkshop();
+    });
+    $('#wb-open-modal').addEventListener('click', () => {
+      playSfx('click');
+      openTradeModal(r);
+    });
+  }
+
+  // ── 1-Click Prefilled Trade Modal (<dialog>) ──
+  function updateModalPreview() {
+    const sold = Number($('#m-qty-sold').value || 0);
+    const listed = Number($('#m-qty-listed').value || 0);
+    const expired = Math.max(0, listed - sold);
+    const priceC = Math.round(Number($('#m-price-s').value || 0) * 100);
+    const costC = Math.round(Number($('#m-cost-s').value || 0) * 100);
+    const net = Math.round(sold * priceC * 0.95) - sold * costC - expired * 100;
+    $('#m-preview').innerHTML = `
+      <span class="muted">예상 실현 순손익 (수수료 5% · 유찰 ${expired}개 보증 차감)</span>
+      ${renderCoins(net, net >= 0 ? 'pos' : 'neg')}
+    `;
+  }
+
+  function openTradeModal(r) {
+    const dlg = $('#trade-modal');
+    const q = r.quality || 'COMMON';
+    const icon = $('#m-icon');
+    icon.src = r.icon_url || `api/icon/${r.item_id}.svg`;
+    icon.className = `item-icon sz-36 q-border-${q}`;
+    $('#m-subtitle').textContent = `${r.crafter_owner}(${r.crafter_name}) · ${r.name_ko} 공방 추천값 자동 입력`;
+    $('#m-item-id').value = String(r.item_id);
+    $('#m-pred-profit').value = String(r.unit_profit_c ?? '');
+    $('#m-pred-vel').value = String(r.velocity_24h?.mid ?? '');
+    $('#m-actor').value = r.crafter_slug;
+    $('#m-item-name').value = r.name_ko;
+    $('#m-qty-listed').value = String(r.recommended_batch);
+    $('#m-qty-sold').value = String(r.recommended_batch);
+    $('#m-price-s').value = (r.sell_price_c / 100).toFixed(2);
+    $('#m-cost-s').value = (r.unit_cost_synergy_c / 100).toFixed(2);
+    $('#m-note').value = `공방 추천 (${r.verdict.split('(')[0]})`;
+    updateModalPreview();
+    dlg.showModal();
+  }
+
+  ['#m-qty-listed', '#m-qty-sold', '#m-price-s', '#m-cost-s'].forEach((sel) => {
+    $(sel).addEventListener('input', updateModalPreview);
+  });
+
+  $('#m-close').addEventListener('click', () => $('#trade-modal').close());
+  $('#m-cancel').addEventListener('click', () => $('#trade-modal').close());
+  $('#trade-modal').addEventListener('click', (e) => {
+    if (e.target === $('#trade-modal')) $('#trade-modal').close();
+  });
+
+  $('#modal-ledger-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const payload = {
+      actor_slug: fd.get('actor_slug'),
+      item_id: Number(fd.get('item_id')) || null,
+      item_name: fd.get('item_name'),
+      qty_listed: Number(fd.get('qty_listed')),
+      qty_sold: Number(fd.get('qty_sold')),
+      unit_price_c: Math.round(Number(fd.get('unit_price_s')) * 100),
+      unit_cost_c: Math.round(Number(fd.get('unit_cost_s') || 0) * 100),
+      predicted_unit_profit_c: fd.get('predicted_unit_profit_c') ? Number(fd.get('predicted_unit_profit_c')) : null,
+      predicted_24h_sales: fd.get('predicted_24h_sales') ? Number(fd.get('predicted_24h_sales')) : null,
+      note: fd.get('note') || '',
+    };
+    const res = await fetch('/api/ledger', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok) {
+      $('#trade-modal').close();
+      playSfx('coin');
+      showToast(`${payload.item_name} 거래 기록이 장부에 저장되었습니다.`);
+      await loadLedger();
+    } else {
+      showToast('저장에 실패했습니다. 입력 값을 확인해 주세요.');
+    }
+  });
+
+  // ── TAB 2: AuctionFrame Trend Board ──
+  function renderTrends() {
+    const data = state.trendsData;
+    if (!data) return;
+
+    const grid = $('#trend-alerts-grid');
+    const alerts = data.alerts || [];
+    if (!alerts.length) {
+      grid.innerHTML = '<article class="qalert-card"><strong>활성 이상치 경보 없음</strong><span class="muted">현재 KST 동일시간대 기준 |Z| ≥ 2.5 이상 급변 품목이 없습니다.</span></article>';
+    } else {
+      grid.innerHTML = alerts
+        .map((a) => {
+          const cls = a.protected_guard ? 'protected' : a.direction === 'surge' ? 'surge' : 'drop';
+          const sevCls = a.severity === 'strong' ? 'badge-bad' : 'badge-warn';
+          const q = a.quality || 'COMMON';
+          return `<article class="qalert-card ${cls}">
+            <div class="qalert-top">
+              <div class="qalert-item">
+                ${renderIconButton(a.item_id, q, 32, a.item_name)}
+                <span class="q-txt-${q}">${esc(a.item_name)}</span>
+                ${a.protected_guard ? '<span class="badge badge-bad">🛡️ 마부보호</span>' : ''}
+              </div>
+              <span class="badge ${sevCls}">Z ${a.z_score > 0 ? '+' : ''}${a.z_score}</span>
+            </div>
+            <div class="qalert-msg">${esc(a.message)}</div>
+            <div class="muted">${esc(a.driver_tag)} · 판정: <strong>${esc(a.verdict)}</strong></div>
+          </article>`;
+        })
+        .join('');
+    }
+
+    const tbody = $('#pulse-tbody');
+    tbody.innerHTML = (data.market_pulse || [])
+      .map((p) => {
+        const q = p.quality || 'COMMON';
+        const pctCls = p.pct_vs_baseline > 0 ? 'pos' : p.pct_vs_baseline < 0 ? 'neg' : '';
+        const zCls = Math.abs(p.z_score) >= 3 ? 'badge-bad' : Math.abs(p.z_score) >= 2.5 ? 'badge-warn' : 'badge-neutral';
+        const prot = p.protected ? ' <span class="badge badge-bad">마부보호</span>' : '';
+        return `<tr>
+          <th>
+            <div class="item-cell">
+              ${renderIconButton(p.item_id, q, 32, p.name_ko)}
+              <div class="item-cell-txt">
+                <span class="q-txt-${q}">${esc(p.name_ko)}${prot}</span>
+                <span class="muted">${esc(p.group)} · ${esc(p.baseline_mode)}</span>
+              </div>
+            </div>
+          </th>
+          <td data-label="현재가 (buy20)">${renderCoins(p.cur_price_c, 'gold')}</td>
+          <td data-label="기준 대비" class="${pctCls}">
+            <div>${p.pct_vs_baseline > 0 ? '+' : ''}${p.pct_vs_baseline}%</div>
+            <div class="muted">14일 ${p.pct_window > 0 ? '+' : ''}${p.pct_window}%</div>
+          </td>
+          <td data-label="Z-score"><span class="badge ${zCls}">${p.z_score > 0 ? '+' : ''}${p.z_score}</span></td>
+          <td data-label="재고 · 매물">
+            <div>${Number(p.cur_qty).toLocaleString()}개</div>
+            <div class="muted">${p.listings}건</div>
+          </td>
+          <td data-label="14일 추이">${renderSparkline(p.sparkline)}</td>
+          <td data-label="판정"><span class="badge ${p.protected ? 'badge-warn' : 'badge-neutral'}">${esc(p.verdict)}</span></td>
+        </tr>`;
+      })
+      .join('');
+  }
+
+  // ── TAB 3: Trade Ledger & Scorecard ──
+  function renderScorecard(sc) {
+    if (!sc) return;
+    $('#scorecard-grid').innerHTML = `
+      <div class="kpi-plaque">
+        <div class="kpi-label">누적 실현 순손익</div>
+        <div class="kpi-val">${renderCoins(sc.total_realized_profit_c, 'gold')}</div>
+      </div>
+      <div class="kpi-plaque">
+        <div class="kpi-label">실판매율 (판매/등록)</div>
+        <div class="kpi-val">${sc.overall_sell_through_pct ?? '—'}% <span class="muted">(${sc.total_sold}/${sc.total_listed})</span></div>
+      </div>
+      <div class="kpi-plaque">
+        <div class="kpi-label">예측 수익 중앙 오차</div>
+        <div class="kpi-val">${sc.median_profit_error_pct != null ? sc.median_profit_error_pct + '%' : '수집 중'}</div>
+      </div>
+      <div class="kpi-plaque">
+        <div class="kpi-label">수익 실현 배치 비율</div>
+        <div class="kpi-val">${sc.profitable_batch_rate_pct != null ? sc.profitable_batch_rate_pct + '%' : '—'} <span class="muted">(${sc.total_trades}건)</span></div>
+      </div>
+    `;
+  }
+
+  function renderLedger() {
+    const data = state.ledgerData;
+    if (!data) return;
+    renderScorecard(data.scorecard);
+    const tbody = $('#ledger-tbody');
+    if (!data.trades.length) {
+      tbody.innerHTML = '<tr><td colspan="5" class="empty-cell">기록된 거래가 없습니다.</td></tr>';
+      return;
+    }
+    tbody.innerHTML = data.trades
+      .map((t) => {
+        const q = t.quality || 'COMMON';
+        const pCls = (t.realized_net_profit_c || 0) >= 0 ? 'pos' : 'neg';
+        const iconHtml = t.item_id ? renderIconButton(t.item_id, q, 32, t.item_name) : '';
+        return `<tr>
+          <th>
+            <div class="item-cell">
+              ${iconHtml}
+              <div class="item-cell-txt">
+                <span class="q-txt-${q}">${esc(t.item_name)}</span>
+                <span class="muted">${esc(t.actor_slug)} · ${esc(t.created_kst.slice(0, 16).replace('T', ' '))}</span>
+              </div>
+            </div>
+          </th>
+          <td data-label="등록/판매/유찰">${t.qty_listed} / <strong>${t.qty_sold}</strong> / ${t.qty_expired}</td>
+          <td data-label="판매가">${renderCoins(t.unit_price_c)}</td>
+          <td data-label="실현 순손익">${renderCoins(t.realized_net_profit_c, pCls)}</td>
+          <td data-label="메모">${esc(t.note || '—')}</td>
+        </tr>`;
+      })
+      .join('');
+  }
+
+  // ── TAB 4: Quest-Parchment AI Copilot with Interactive WoW Item Links ──
+  function linkifyItemHtml(safeHtml) {
+    // 1. Replace explicit [아이템명] brackets first
+    let out = safeHtml.replace(/\[([^\[\]<>]{2,28})\]/g, (full, rawName) => {
+      const id = state.itemsByName.get(rawName.trim());
+      if (!id) return full;
+      const item = state.itemsById.get(id);
+      const q = item?.quality || 'COMMON';
+      return `<button type="button" class="wow-item-link q-txt-${q}" data-item-id="${id}">[${esc(rawName.trim())}]</button>`;
+    });
+
+    // 2. Auto-link bare known item names not already inside tags/buttons
+    const names = Array.from(state.itemsByName.keys())
+      .filter((n) => n.length >= 2)
+      .sort((a, b) => b.length - a.length);
+    if (!names.length) return out;
+
+    const escapedPattern = names.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+    const regex = new RegExp(`(<[^>]+>|\\[[^\\]]+\\])|(${escapedPattern})`, 'g');
+    out = out.replace(regex, (match, tagOrBracket, itemName) => {
+      if (tagOrBracket) return tagOrBracket;
+      const id = state.itemsByName.get(itemName);
+      if (!id) return match;
+      const item = state.itemsById.get(id);
+      const q = item?.quality || 'COMMON';
+      return `<button type="button" class="wow-item-link q-txt-${q}" data-item-id="${id}">[${esc(itemName)}]</button>`;
+    });
+    return out;
+  }
+
+  function formatCopilotReply(text) {
+    const base = esc(text)
+      .replace(/^### (.+)$/gm, '<strong>$1</strong>')
+      .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+      .replace(/`([^`]+)`/g, '<code>$1</code>');
+    return linkifyItemHtml(base);
+  }
+
+  function appendChatEntry(role, htmlText, toolTrace = []) {
+    const log = $('#chat-log');
+    const article = document.createElement('article');
+    article.className = `scroll-entry ${role}`;
+    const speaker = role === 'user' ? '모험가 파티' : '아제로스 서기관';
+    let inner = `<div class="scroll-speaker">${speaker}</div><div class="scroll-body">${htmlText}</div>`;
+    if (toolTrace && toolTrace.length) {
+      const tags = toolTrace
+        .map((t) => `<span class="quest-obj-tag">✓ ${esc(t.tool)}</span>`)
+        .join('');
+      inner += `<div class="quest-objectives">${tags}</div>`;
+    }
+    article.innerHTML = inner;
+    log.appendChild(article);
+    log.scrollTop = log.scrollHeight;
+  }
+
+  async function sendChat(text) {
+    appendChatEntry('user', esc(text));
+    const btn = $('#chat-send');
+    btn.disabled = true;
+    btn.textContent = '기록 중…';
+    playSfx('parchment');
+    try {
+      const res = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          message: text,
+          previous_interaction_id: state.prevInteractionId,
+          deep: $('#chat-deep').checked,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        appendChatEntry('assistant', `오류: ${esc(data.detail || '요청 실패')}`);
+      } else {
+        if (data.interaction_id) state.prevInteractionId = data.interaction_id;
+        appendChatEntry('assistant', formatCopilotReply(data.reply), data.tool_trace);
+        if ((data.tool_trace || []).some((t) => t.tool === 'log_trade_ledger')) {
+          playSfx('coin');
+          loadLedger();
+        }
+      }
+    } catch (err) {
+      appendChatEntry('assistant', `연결 오류: ${esc(err.message)}`);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = '전령 발송';
+    }
+  }
+
+  // ── Data Loaders ──
+  async function loadOverview() {
+    const res = await fetch('/api/overview');
+    const data = await res.json();
+    state.party = data.party || [];
+
+    const h = data.health;
+    const env = data.env_status;
+    const pill = $('#health-pill');
+    if (!h.collector_stale) {
+      pill.className = 'status-pill ok';
+      pill.textContent = `라이브 #110 · ${h.live_age_hours}h 전 (${h.total_snapshots}건)`;
+    } else {
+      pill.className = 'status-pill warn';
+      const ts = (h.latest_snapshot_kst || '').slice(0, 16).replace('T', ' ');
+      pill.textContent = env.blizzard_api_ready
+        ? `시세 대기 · 최신 ${ts}`
+        : `시드 14일 · 최신 ${ts}`;
+    }
+
+    $('#chat-mode-note').textContent = env.gemini_ai_ready
+      ? 'Gemini 4 Tool-Calling 활성 · 모든 시세·마진은 결정적 엔진 도구에만 근거합니다'
+      : '로컬 결정적 엔진 활성 (읽기 전용 스냅샷)';
+
+    state.trendsData = { alerts: data.trend_alerts, market_pulse: data.market_pulse };
+    indexAllItems();
+    renderPartyFrames();
+    renderTrends();
+    renderScorecard(data.scorecard);
+
+    // Linkify initial greeting once item index is populated
+    const greeting = $('#chat-log .scroll-entry.assistant .scroll-body');
+    if (greeting && !greeting.dataset.linked) {
+      greeting.dataset.linked = '1';
+      greeting.innerHTML = linkifyItemHtml(greeting.innerHTML);
+    }
+  }
+
+  async function loadWorkshop() {
+    const params = new URLSearchParams();
+    const charSlug = $('#f-char').value;
+    const budget = $('#f-budget').value;
+    const minutes = $('#f-minutes').value;
+    const batch = Math.max(1, Math.min(30, Number($('#f-batch').value || state.batchSize || 5)));
+    state.batchSize = batch;
+    state.charFilter = charSlug;
+    if (charSlug) params.set('char_slug', charSlug);
+    if (budget) params.set('budget_gold', budget);
+    if (minutes) params.set('session_minutes', minutes);
+    params.set('batch_size', String(batch));
+
+    const res = await fetch(`/api/workshop?${params.toString()}`);
+    state.workshopData = await res.json();
+    indexAllItems();
+    renderPartyFrames();
+    renderWorkshop();
+  }
+
+  async function loadTrends() {
+    const days = $('#t-days').value || '14';
+    const res = await fetch(`/api/trends?lookback_days=${days}`);
+    state.trendsData = await res.json();
+    indexAllItems();
+    renderTrends();
+  }
+
+  async function loadLedger() {
+    const res = await fetch('/api/ledger');
+    state.ledgerData = await res.json();
+    indexAllItems();
+    renderLedger();
+  }
+
+  // ── Event Wiring ──
+  $('#workshop-filters').addEventListener('submit', (e) => {
+    e.preventDefault();
+    playSfx('click');
+    loadWorkshop();
+  });
+
+  $('#t-days').addEventListener('change', () => {
+    playSfx('click');
+    loadTrends();
+  });
+
+  $('#ledger-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const payload = {
+      actor_slug: fd.get('actor_slug'),
+      item_name: fd.get('item_name'),
+      qty_listed: Number(fd.get('qty_listed')),
+      qty_sold: Number(fd.get('qty_sold')),
+      unit_price_c: Math.round(Number(fd.get('unit_price_s')) * 100),
+      unit_cost_c: Math.round(Number(fd.get('unit_cost_s') || 0) * 100),
+      note: fd.get('note') || '',
+    };
+    const msg = $('#ledger-msg');
+    msg.textContent = '저장 중…';
+    const res = await fetch('/api/ledger', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok) {
+      msg.textContent = '기록 완료 (캘리브레이션 반영됨)';
+      e.target.reset();
+      playSfx('coin');
+      showToast(`${payload.item_name} 거래 기록이 장부에 저장되었습니다.`);
+      await loadLedger();
+    } else {
+      msg.textContent = '저장 실패';
+    }
+  });
+
+  $('#chat-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const input = $('#chat-input');
+    const text = input.value.trim();
+    if (!text) return;
+    input.value = '';
+    await sendChat(text);
+  });
+
+  $$('.quest-chip').forEach((chip) => {
+    chip.addEventListener('click', () => sendChat(chip.dataset.q));
+  });
+
+  $('#btn-sfx').addEventListener('click', () => {
+    state.sfxEnabled = !state.sfxEnabled;
+    const btn = $('#btn-sfx');
+    btn.setAttribute('aria-pressed', String(state.sfxEnabled));
+    btn.querySelector('.sfx-icon').textContent = state.sfxEnabled ? '🔊' : '🔇';
+    btn.querySelector('.sfx-label').textContent = state.sfxEnabled ? '효과음 켬' : '효과음 끔';
+    if (state.sfxEnabled) playSfx('coin');
+  });
+
+  $('#btn-refresh').addEventListener('click', async () => {
+    const btn = $('#btn-refresh');
+    btn.disabled = true;
+    btn.textContent = '갱신 중…';
+    try {
+      const res = await fetch('/api/collect?force=false&sync_party=true', { method: 'POST' });
+      const data = await res.json();
+      if (!res.ok) {
+        showToast(data.detail || '읽기 전용 스냅샷입니다.');
+      } else {
+        playSfx('coin');
+        showToast('경매장 #110 및 3인 아머리 시세가 갱신되었습니다.');
+        await Promise.all([loadOverview(), loadWorkshop(), loadTrends()]);
+      }
+    } finally {
+      btn.disabled = false;
+      btn.textContent = '시세 갱신';
+    }
+  });
+
+  Promise.all([loadOverview(), loadWorkshop(), loadLedger()]);
+})();

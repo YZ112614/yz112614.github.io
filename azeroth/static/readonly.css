@@ -1,0 +1,18 @@
+/* 읽기 전용 스냅샷: 쓰기 기능은 숨긴다 */
+#btn-refresh,
+#tab-chat,
+#panel-chat,
+#ledger-form,
+#wb-open-modal,
+#trade-modal,
+.batch-stepper,
+.wow-field:has(#f-budget),
+.wow-field:has(#f-minutes),
+.wow-field:has(#f-batch) { display: none !important; }
+.ledger-grid { grid-template-columns: 1fr !important; }
+.snapshot-stamp { white-space: nowrap; }
+.ro-banner {
+  max-width: 1200px; margin: 10px auto 0; padding: 8px 14px;
+  font-size: 13px; line-height: 1.5; color: #d8c8a0;
+  background: rgba(20, 16, 10, .72); border: 1px solid #5a4a2a; border-radius: 6px;
+}

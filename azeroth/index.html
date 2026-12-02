@@ -1,147 +1,376 @@
 <!doctype html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex">
-<meta property="og:url" content="https://yz112614.github.io/azeroth/">
-<link rel="canonical" href="https://yz112614.github.io/azeroth/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&family=Noto+Serif+KR:wght@400;700;900&display=swap" rel="stylesheet">
-<title>17일차 · 천장에 박힌 응급치료 — 아제로스 일일 보고서</title>
-<meta name="description" content="오늘의 MVP 돌아온 여니누. 응급치료 225/225에서 계속 두들기는 건 수련이 아니라 그냥 노동이에요. 전문기술 선생님한테 당장 가요.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="17일차 · 천장에 박힌 응급치료 — 아제로스 일일 보고서">
-<meta property="og:description" content="오늘의 MVP 돌아온 여니누. 응급치료 225/225에서 계속 두들기는 건 수련이 아니라 그냥 노동이에요. 전문기술 선생님한테 당장 가요.">
-<meta property="og:image" content="https://yz112614.github.io/azeroth/og.png">
-<meta property="og:image:width" content="800">
-<meta property="og:image:height" content="400">
-<meta property="og:locale" content="ko_KR">
-<!-- 카카오톡 미리보기: og:image는 https 절대 주소, 800×400(2:1). -->
-<style>
-
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#0b1020;color:#e9e2cc;font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif;font-size:15px;line-height:1.55;-webkit-text-size-adjust:100%}
-.wrap{max-width:540px;margin:0 auto;padding:12px 12px 18px}
-.hero{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:10px 4px 8px;border-bottom:1px solid #3a3320}
-.hero h1{font-family:'Noto Serif CJK KR','Noto Serif KR',serif;font-size:21px;color:#f3c64a;letter-spacing:.5px}
-.hero .d{font-size:12.5px;color:#a99f86;text-align:right}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 2px}
-.chip{display:flex;align-items:center;gap:5px;background:#141a2e;border:1px solid #2b3352;border-radius:16px;padding:2px 9px 2px 3px;font-size:12.5px}
-.chip img{width:22px;height:22px;border-radius:50%;border:1.5px solid}
-.chip b{font-size:14px}
-.goal{font-size:12px;color:#8ee08e;margin:4px 2px 0}
-.panel{background:#121831;border:1px solid #2c3557;border-radius:12px;padding:12px 13px;margin-top:12px}
-.panel h2{font-family:'Noto Serif CJK KR','Noto Serif KR',serif;font-size:16px;color:#f3c64a;margin-bottom:8px;display:flex;justify-content:space-between;align-items:baseline}
-.panel h2 small{font-family:'Noto Sans CJK KR','Noto Sans KR',sans-serif;font-size:11.5px;color:#8a8370;font-weight:400}
-.first{background:linear-gradient(180deg,#2a2210,#171329);border:1.5px solid #c9a227}
-.first ol{list-style:none;counter-reset:n}
-.first li{counter-increment:n;position:relative;padding-left:30px;margin:7px 0;font-size:15.5px}
-.first li:before{content:counter(n);position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:#f3c64a;color:#1a1408;font-weight:900;font-size:13px;text-align:center;line-height:22px}
-.first b{color:#ffe08a}
-.row{display:flex;gap:9px;align-items:flex-start;padding:7px 0;border-top:1px solid #222a47}
-.row:first-of-type{border-top:none}
-.row img.av{width:34px;height:34px;border-radius:8px;border:2px solid;flex:none}
-.row .nm{font-weight:700}
-.row .tx{font-size:14px}
-.row.alt{opacity:.72}
-.tag{display:inline-block;font-size:10.5px;font-weight:800;border-radius:4px;padding:0 5px;margin-left:4px;vertical-align:1px}
-.party li:last-child:before{content:'＋';background:#8ee08e}
-.tag.party{background:#8ee08e;color:#062000}
-.tag.mvp{background:#f3c64a;color:#201800}.tag.loot{background:#1eff00;color:#062000}.tag.alt{background:#3a3550;color:#cfc6ff}
-.muted{color:#8a8370;font-size:13px}
-.say{margin-top:3px;background:#2a2314;border-left:3px solid #c9a227;border-radius:4px;padding:4px 8px;font-size:13.5px;color:#f1e3bd}
-.say b{color:#ffd76a}
-details{margin-top:4px}
-details summary{cursor:pointer;color:#9fb4ff;font-size:12.5px;list-style:none}
-details summary::-webkit-details-marker{display:none}
-details summary:before{content:'▸ '}
-details[open] summary:before{content:'▾ '}
-.gear{display:flex;flex-wrap:wrap;gap:3px;margin-top:6px}
-.gear img{width:26px;height:26px;border:1.5px solid;border-radius:4px}
-.gear .e{width:26px;height:26px;border:1.5px dashed #a33;border-radius:4px}
-.tr{padding:6px 0;border-top:1px solid #222a47;font-size:14px}
-.tr:first-of-type{border-top:none}
-.tr .who{font-weight:700;margin-right:4px}
-.tr .g{color:#ffd76a;font-weight:700}
-.tr .sub{display:block;font-size:12.5px;color:#a99f86}
-.more summary{font-size:14px;color:#c9d3ff}
-.more .in{margin-top:8px;font-size:13.5px}
-.more .in p{margin:5px 0}
-@media (max-width:440px){.hero{flex-direction:column;align-items:flex-start;gap:2px}.hero .d{text-align:left}.hero .d br{display:none}.hero .d .g:before{content:" · "}}
-.foot{font-size:11px;color:#6f6a5c;text-align:center;margin-top:12px;line-height:1.5}
-.scene{margin-top:12px;padding:13px 13px 11px;border-radius:12px;background:linear-gradient(135deg,#2a1f0b,#16213f);border:1.5px solid #d7a64a;position:relative}
-.scene .k{font-size:11.5px;letter-spacing:.06em;color:#f3c76a;font-weight:700;padding-right:44px}
-.scene .big{font-size:17.5px;line-height:1.45;font-weight:800;margin:5px 0 8px;color:#fff;padding-right:4px}
-.scene .ev{display:flex;flex-wrap:wrap;gap:5px}.scene .ev span{font-size:11px;background:#0b1020aa;border:1px solid #d7a64a66;border-radius:99px;padding:1px 8px;color:#e9d9b0}
-.scene img.av{position:absolute;right:11px;top:9px;width:34px;height:34px;border-radius:50%;border:2px solid #d7a64a}
-.race svg{width:100%;display:block}
-.race.heroish{background:linear-gradient(135deg,#2a1f0b,#16213f);border:1.5px solid #d7a64a}
-.race .cap{font-size:15px;font-weight:700;color:#fff;margin:2px 0 6px}
-.cc{display:flex;gap:10px;padding:10px 0;border-top:1px solid #222a47}.cc:first-of-type{border-top:none}
-.cc img.av{width:36px;height:36px;border-radius:50%;border:2px solid;flex:none}.cc .nm{font-weight:800}
-.cc .y{font-size:12.5px;color:#c9d2ea;margin:2px 0}.cc .y:before{content:"어제 → ";color:#8a8370}
-.cc .q{margin-top:5px;background:#2a2314;border-left:3px solid #c9a227;padding:6px 9px;border-radius:5px;font-size:13.5px;line-height:1.5;color:#f1e3bd}
-.cc .q b{color:#ffd76a;display:block;font-size:12px;margin-bottom:1px}
-.cc .todo{font-size:13px;margin-top:5px;color:#dfe6f7}.cc .todo:before{content:"오늘 → ";color:#8ee08e;font-weight:700}
-.cc.alt{opacity:.72;padding:7px 0}.cc.alt img.av{width:28px;height:28px}
-.pline{font-size:13px;margin-top:8px;padding-top:8px;border-top:1px solid #222a47}
-.lineup{position:relative;margin:10px 0 0;text-align:center;background:radial-gradient(ellipse at 50% 95%,#2a3560 0,#0b102000 70%) center top/366px 186px no-repeat;padding-bottom:8px}
-.lineup .alive{position:relative}.lineup .alive video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}.lineup .alive.on video{opacity:1}
-.lineup .st{position:relative;display:inline-block}.lineup img{display:block;margin:0 auto;max-width:100%;height:170px}
-.lineup .nm{position:absolute;bottom:-2px;transform:translateX(-50%);font-size:11.5px;font-weight:800;background:#0b1020cc;border-radius:99px;padding:0 7px;white-space:nowrap;text-align:center;line-height:1.35}
-.lineup .lnote{font-size:10.5px;color:#ffb36b;margin-top:6px}
-.scene2{display:flex;gap:8px;align-items:stretch}.scene2 .tx{flex:1;min-width:0}
-.zoom{flex:none;width:92px;display:flex;flex-direction:column;gap:4px;align-items:center}
-.zoom .mini{height:96px}.zoom .box{width:92px;border:2px solid #ff5a4a;border-radius:8px;overflow:hidden;background:#0b1020}
-.zoom .box img{width:100%;display:block}.zoom .lb{font-size:10.5px;color:#ff8a7a;font-weight:800;text-align:center}
-
-.vt{display:inline-block;font-size:11px;font-weight:800;border-radius:4px;padding:0 6px;margin-right:5px;vertical-align:1px;white-space:nowrap}
-.vt.sell{background:#f3c64a;color:#201800}.vt.keep{background:#8ee08e;color:#062000}.vt.watch{background:#2b3352;color:#c9d2ea}
-.tmup{color:#ff8a7a;font-weight:800}.tmdn{color:#7fc8ff;font-weight:800}.tmflat{color:#8a8370;font-weight:700}
-.warn{color:#ffb36b}
-.score{margin-top:10px;font-size:12.5px;color:#a99f86;background:#0e1428;border:1px dashed #2c3557;border-radius:8px;padding:6px 9px}
-.score b{color:#e9e2cc}
-.tmnote{font-size:11px;color:#6f6a5c;margin-top:6px;line-height:1.5}
-.hl{list-style:none;counter-reset:n}
-.hl>li{counter-increment:n;position:relative;padding:6px 0 6px 30px;border-top:1px solid #222a47}.hl>li:first-child{border-top:none}
-.hl>li:before{content:counter(n);position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;background:#f3c64a;color:#1a1408;font-weight:900;font-size:13px;text-align:center;line-height:22px}
-.hl summary{color:#e9e2cc;font-size:14.5px;line-height:1.5}.hl details summary:before{content:''}
-.hl summary .more{color:#9fb4ff;font-size:12px;white-space:nowrap}.hl details[open] .more{display:none}
-.hl .dt{font-size:12.5px;color:#c9d2ea;margin-top:4px;padding:6px 8px;background:#0e1428;border-radius:6px}
-.hl .dt p{margin:2px 0}
-.hl table.cost{width:100%;border-collapse:collapse;margin:5px 0 2px;font-size:12px;color:#c9d2ea;background:#0e1428;border-radius:6px}
-.hl table.cost td{padding:2px 7px;border-top:1px solid #1c2440}.hl table.cost tr:first-child td{border-top:none}
-.hl table.cost td.src{color:#8a93ad;font-size:11px}.hl table.cost td.c{text-align:right;white-space:nowrap}
-.hl table.cost tr.sum td{color:#e9e2cc;border-top:1px solid #3a4468}.hl table.cost tr.pf td{color:#f3c64a;font-weight:800}
-.hl .syn{font-size:12.5px;color:#8ee08e;margin-top:3px;line-height:1.45}.hl .syn b{color:#bff2bf}
-
-.cm-party p,.cm p{margin:0;line-height:1.5}
-.cm-party p + p,.cm p + p{margin-top:4px}
-.cm .who{font-weight:800}
-.cm .tag{display:inline-block;font-size:11px;font-weight:800;border-radius:4px;padding:0 6px;margin-right:5px;vertical-align:1px;white-space:nowrap}
-.cm .tag.known{background:#8ee08e;color:#062000}
-.cm .tag.learn{background:#f3c64a;color:#201800}
-.cm .tmnote{font-size:11px;color:#6f6a5c;margin-top:6px;line-height:1.5}
-.cm .dt{font-size:12.5px;color:#c9d2ea;margin-top:4px;padding:6px 8px;background:#0e1428;border-radius:6px}
-.cm .dt p{margin:2px 0}
-.cm ol.hl{list-style:none;counter-reset:n;margin:0;padding:0}
-.cm ol.hl>li{counter-increment:n;position:relative;padding:6px 0 6px 30px;border-top:1px solid #222a47}
-.cm ol.hl>li:first-child{border-top:none}
-.cm ol.hl>li:before{content:counter(n);position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;background:#f3c64a;color:#1a1408;font-weight:900;font-size:13px;text-align:center;line-height:22px}
-.cm summary{color:#e9e2cc;font-size:14.5px;line-height:1.5}
-.cm summary .more{color:#9fb4ff;font-size:12px;white-space:nowrap}
-.cm details[open] .more{display:none}
-
-.fullink{display:block;text-align:center;margin:14px 0 4px;padding:10px;border:1px solid #2c3557;border-radius:10px;color:#c9d3ff;text-decoration:none;font-size:14px}
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>아제로스 3인 공방 · WoW Forever AI 코파일럿</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="static/styles.css" />
+  <link rel="stylesheet" href="static/readonly.css" />
+  <script src="static/shim.js"></script>
 </head>
 <body>
-<div class="wrap">
-<div class="hero"><h1>아제로스 일일 보고서</h1><div class="d">2026년 12월 2일 (수) · 17일차<br><span class="g">생성 12/02 04:50 KST</span></div></div><div class="chips"><div class="chip"><img src="https://render.worldofwarcraft.com/forever-kr/character/202/1063370-avatar.jpg" style="border-color:#C69B6D"><span style="color:#C69B6D">용 구리</span><b>45</b></div><div class="chip"><img src="https://render.worldofwarcraft.com/forever-kr/character/249/1282809-avatar.jpg" style="border-color:#FF7C0A"><span style="color:#FF7C0A">돌아온 여니누</span><b>42</b></div><div class="chip"><img src="https://render.worldofwarcraft.com/forever-kr/character/210/1283026-avatar.jpg" style="border-color:#FFFFFF"><span style="color:#FFFFFF">한뼘 곁</span><b>42</b></div></div><div class="lineup"><div class="st"><div class="alive" id="alive"><img src="img/lineup.webp?v=4ff0e4877a" alt="파티 단체 사진 · 아머리 렌더 2026-12-02"><video autoplay muted loop playsinline preload="none" poster="img/lineup.webp?v=4ff0e4877a" data-mp4="img/loop.mp4?v=f0792fb184" data-webm="img/loop.webm?v=0f10b7d3e6" aria-hidden="true"></video></div><script>(function(){var b=document.getElementById("alive"),v=b&&b.querySelector("video");if(!v||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;v.innerHTML='<source src="'+v.dataset.mp4+'" type="video/mp4"><source src="'+v.dataset.webm+'" type="video/webm">';v.autoplay=true;v.preload="auto";v.addEventListener("playing",function(){b.classList.add("on")});v.load();var p=v.play();p&&p.catch&&p.catch(function(){})})()</script><span class="nm" style="left:20.9%;color:#C69B6D">용 구리</span><span class="nm" style="left:56.8%;color:#FF7C0A">돌아온 여니누</span><span class="nm" style="left:85.9%;color:#FFFFFF">한뼘 곁</span></div></div><div class="panel race heroish"><h2>오늘의 장면 · 레벨 경주<small>11/26~12/2 아침 기록</small></h2><div class="cap">용 구리 독주 7일째예요. 나머지 둘은 3레벨 뒤에서 먼지만 먹고 있어요.</div><svg viewBox="0 0 360 170" role="img" aria-label="레벨 경주"><text x="0" y="167" font-size="10" fill="#7d89a8" text-anchor="start">11/26</text><text x="55" y="167" font-size="10" fill="#7d89a8" text-anchor="middle">11/27</text><text x="102" y="167" font-size="10" fill="#7d89a8" text-anchor="middle">11/28</text><text x="149" y="167" font-size="10" fill="#7d89a8" text-anchor="middle">11/29</text><text x="196" y="167" font-size="10" fill="#7d89a8" text-anchor="middle">11/30</text><text x="243" y="167" font-size="10" fill="#7d89a8" text-anchor="middle">12/1</text><text x="290" y="167" font-size="10" fill="#7d89a8" text-anchor="middle">12/2</text><line x1="8" x2="290" y1="138.0" y2="138.0" stroke="#ffffff12"/><line x1="8" x2="290" y1="106.0" y2="106.0" stroke="#ffffff12"/><line x1="8" x2="290" y1="74.0" y2="74.0" stroke="#ffffff12"/><line x1="8" x2="290" y1="42.0" y2="42.0" stroke="#ffffff12"/><polyline points="8.0,122.0 55.0,106.0 102.0,74.0 149.0,74.0 196.0,42.0 243.0,42.0 290.0,26.0" fill="none" stroke="#C69B6D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8.0" cy="122.0" r="3" fill="#C69B6D"/><circle cx="55.0" cy="106.0" r="3" fill="#C69B6D"/><circle cx="102.0" cy="74.0" r="3" fill="#C69B6D"/><circle cx="149.0" cy="74.0" r="3" fill="#C69B6D"/><circle cx="196.0" cy="42.0" r="3" fill="#C69B6D"/><circle cx="243.0" cy="42.0" r="3" fill="#C69B6D"/><circle cx="290.0" cy="26.0" r="3" fill="#C69B6D"/><polyline points="8.0,138.0 55.0,138.0 102.0,122.0 149.0,106.0 196.0,90.0 243.0,90.0 290.0,74.0" fill="none" stroke="#FF7C0A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8.0" cy="138.0" r="3" fill="#FF7C0A"/><circle cx="55.0" cy="138.0" r="3" fill="#FF7C0A"/><circle cx="102.0" cy="122.0" r="3" fill="#FF7C0A"/><circle cx="149.0" cy="106.0" r="3" fill="#FF7C0A"/><circle cx="196.0" cy="90.0" r="3" fill="#FF7C0A"/><circle cx="243.0" cy="90.0" r="3" fill="#FF7C0A"/><circle cx="290.0" cy="74.0" r="3" fill="#FF7C0A"/><polyline points="8.0,138.0 55.0,138.0 102.0,122.0 149.0,106.0 196.0,90.0 243.0,90.0 290.0,74.0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8.0" cy="138.0" r="3" fill="#FFFFFF"/><circle cx="55.0" cy="138.0" r="3" fill="#FFFFFF"/><circle cx="102.0" cy="122.0" r="3" fill="#FFFFFF"/><circle cx="149.0" cy="106.0" r="3" fill="#FFFFFF"/><circle cx="196.0" cy="90.0" r="3" fill="#FFFFFF"/><circle cx="243.0" cy="90.0" r="3" fill="#FFFFFF"/><circle cx="290.0" cy="74.0" r="3" fill="#FFFFFF"/><text x="296" y="30.0" font-size="11" font-weight="700" fill="#C69B6D">구리 45</text><text x="296" y="78.0" font-size="11" font-weight="700" fill="#FF7C0A">여니누 42</text><text x="296" y="90.0" font-size="11" font-weight="700" fill="#FFFFFF">곁 42</text></svg></div><div class="panel"><h2>고인물의 한마디<small>본캐 셋 · 어제와 오늘</small></h2><div class="cc"><img class="av" src="https://render.worldofwarcraft.com/forever-kr/character/210/1283026-avatar.jpg" style="border-color:#FFFFFF"><div style="flex:1"><span class="nm" style="color:#FFFFFF">한뼘 곁</span> <span class="muted">유집 · 42레벨 · 템렙 None</span><div class="y">42레벨(+1) · 응급치료 +7 · 재봉술 +4 · 새 템 1개</div><div class="q"><b>미리 배우는 마법부여</b>마법부여 147/150, 상한까지 3점이에요. 벽에 박고 나서 선생님 찾아 뛰면 늦어요.</div><div class="todo"><b>가시덤불 골짜기</b> 퀘 10개부터 끝내고, 아이언포지(75.0, 12.5) 「티탄 신화」 퀘로 목에 <b>「Explorers&#x27; League Commendation」</b>(템렙 40)를 채워요.</div><details><summary>장비·전문기술</summary><div class="gear"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133135.jpg" style="border-color:#1eff00" title="스트롬가드 두건"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133276.jpg" style="border-color:#0070dd" title="삼위일체의 아뮬렛"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/135049.jpg" style="border-color:#1eff00" title="녹색 비단 어깨보호구"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133767.jpg" style="border-color:#0070dd" title="여사제 망토"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/135008.jpg" style="border-color:#1eff00" title="심홍색 비단 조끼"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132606.jpg" style="border-color:#1eff00" title="반란의 소매장식"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132955.jpg" style="border-color:#1eff00" title="장로의 황혼 장갑"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132497.jpg" style="border-color:#1eff00" title="지능의 제왕 장식띠"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/134587.jpg" style="border-color:#1eff00" title="스트롬가드 사서 다리보호구"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132541.jpg" style="border-color:#1eff00" title="깃털날개 장화"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133347.jpg" style="border-color:#0070dd" title="린의 인장"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133370.jpg" style="border-color:#0070dd" title="룬치유사의 인장"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133633.jpg" style="border-color:#1eff00" title="물약 가방"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132852.jpg" style="border-color:#0070dd" title="태고의 심장"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133039.jpg" style="border-color:#0070dd" title="정의의 망치"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/134333.jpg" style="border-color:#0070dd" title="로리카의 보주"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/135463.jpg" style="border-color:#1eff00" title="더드가 2번째로 아끼는 마법봉"></div><div class="muted" style="margin-top:4px">재봉술 163/225 · 마법부여 147/150 · 요리 153/225 · 응급치료 166/225</div></details></div></div><div class="cc"><img class="av" src="https://render.worldofwarcraft.com/forever-kr/character/202/1063370-avatar.jpg" style="border-color:#C69B6D"><div style="flex:1"><span class="nm" style="color:#C69B6D">용 구리</span> <span class="muted">진규 · 45레벨 · 템렙 None</span><div class="y">45레벨(+1)</div><div class="q"><b>기다리는 「화염 경화 갑옷」</b>가슴 칸이 「화염 경화 갑옷」(템렙 30)을 기다리다 목이 빠졌어요. 「푸렌의 갑옷」 아직이면 오늘 꼭 받아 와요. 받는 곳은 스톰윈드(64.6, 37.2) 푸렌 롱비어드예요.</div><div class="todo"><b>가시덤불 골짜기</b> 퀘 2개부터 끝내요.</div><details><summary>장비·전문기술</summary><div class="gear"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133127.jpg" style="border-color:#0070dd" title="분노의 광전사 투구"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133434.jpg" style="border-color:#0070dd" title="탐험가 연맹 증표"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/135060.jpg" style="border-color:#1eff00" title="핏빛 어깨갑옷"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133772.jpg" style="border-color:#0070dd" title="골렘 전쟁 망토"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132629.jpg" style="border-color:#0070dd" title="붉은십자군 흉갑"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132614.jpg" style="border-color:#0070dd" title="광전사의 족쇄"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132956.jpg" style="border-color:#1eff00" title="지휘관의 건틀릿"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132495.jpg" style="border-color:#0070dd" title="붉은십자군 허리띠"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/134583.jpg" style="border-color:#0070dd" title="이중 강화 다리보호구"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132545.jpg" style="border-color:#0070dd" title="더러운 사슬 장화"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133343.jpg" style="border-color:#0070dd" title="손마디 골무"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133345.jpg" style="border-color:#0070dd" title="탈바쉬의 금반지"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132161.jpg" style="border-color:#0070dd" title="사냥개 호각"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133633.jpg" style="border-color:#1eff00" title="물약 가방"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/135345.jpg" style="border-color:#0070dd" title="정복자의 검"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/134951.jpg" style="border-color:#0070dd" title="붉은십자군 사령관의 아이기스"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/135612.jpg" style="border-color:#0070dd" title="서리 나팔총"></div><div class="muted" style="margin-top:4px">채광 197/225 · 대장기술 140/225 · 요리 214/225 · 낚시 102/150 · 응급치료 210/225</div></details></div></div><div class="cc"><img class="av" src="https://render.worldofwarcraft.com/forever-kr/character/249/1282809-avatar.jpg" style="border-color:#FF7C0A"><div style="flex:1"><span class="nm" style="color:#FF7C0A">돌아온 여니누</span> <span class="muted">주연 · 42레벨 · 템렙 None</span><div class="y">42레벨(+1) · 연금술 +18 · 약초채집 +15 · 새 템 2개</div><div class="q"><b>천장에 박힌 응급치료</b>응급치료 225/225에서 계속 두들기는 건 수련이 아니라 그냥 노동이에요. 전문기술 선생님한테 당장 가요.</div><div class="todo"><b>가시덤불 골짜기</b> 퀘 11개부터 끝내고, 아이언포지(75.0, 12.5) 「티탄 신화」 퀘로 목에 <b>「Explorers&#x27; League Commendation」</b>(템렙 40)를 채워요.</div><details><summary>장비·전문기술</summary><div class="gear"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133117.jpg" style="border-color:#1eff00" title="산적의 파수꾼 모자"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133288.jpg" style="border-color:#1eff00" title="산적의 수목 펜던트"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/135039.jpg" style="border-color:#1eff00" title="다크샤이어 어깨보호대"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133756.jpg" style="border-color:#1eff00" title="설인 모피 망토"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/135012.jpg" style="border-color:#1eff00" title="낡은 가죽 재킷"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132610.jpg" style="border-color:#0070dd" title="낙인 찍힌 가죽 팔보호구"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132957.jpg" style="border-color:#1eff00" title="해적 장갑"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132494.jpg" style="border-color:#0070dd" title="지지의 허리띠"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/134582.jpg" style="border-color:#1eff00" title="퓨마 사냥꾼 다리보호구"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/132541.jpg" style="border-color:#1eff00" title="대형 장화"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133722.jpg" style="border-color:#0070dd" title="손마디뼈 반지"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133347.jpg" style="border-color:#0070dd" title="린의 인장"><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133633.jpg" style="border-color:#1eff00" title="물약 가방"><span class="e"></span><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/133488.jpg" style="border-color:#0070dd" title="모그레인의 철퇴"><span class="e"></span><img src="https://render.worldofwarcraft.com/forever-kr/icons/56/134914.jpg" style="border-color:#1eff00" title="변덕스러운 조류의 우상"></div><div class="muted" style="margin-top:4px">연금술 185/225 · 약초채집 243/300 · 요리 183/225 · 낚시 127/225 · 응급치료 225/225</div></details></div></div><div class="cc alt"><img class="av" src="https://render.worldofwarcraft.com/forever-kr/character/72/1283144-avatar.jpg" style="border-color:#F48CBA"><div><span class="nm" style="color:#F48CBA">망치든 여니누</span><span class="tag alt">부캐</span> <span class="muted">주연 · 33레벨</span><div class="y">대장기술 +2</div></div></div><div class="pline"><span class="tag party">파티</span> 한뼘 곁, 용 구리, 돌아온 여니누는 가시덤불 골짜기가 겹치니 같이 돌아요.</div></div><div class="panel tm"><h2>오늘의 장사와 시세<small>경매장 #110 · 예비 · 관측 0시간</small></h2><div class="say" style="margin-bottom:6px"><b>오늘의 경매장</b> 오늘 경매장 소식은 두 가지예요. 「희미하게 빛나는 작은 결정」은 어제의 반값이 됐고, 「영혼 가루」는 97% 올랐어요. 유집님, 결정은 팔지 말고 쟁여 두시고, 영혼 가루는 마부에 쓸 50개쯤은 두고 넘치는 것만 파세요.</div><ol class="hl"><li><details><summary><span class="vt keep">쟁이기</span>「희미하게 빛나는 작은 결정」이 어제의 반값이에요. 가진 건 팔지 마세요. <span class="more">근거 ▸</span></summary><div class="dt"><p>최저가 8실 35코 → 3실, 중앙값 8실 89코 → 5실 60코, 물량 254개 → 384개예요.</p><p>물량이 어제의 1.5배로 늘면서 어제보다 53% 싸졌어요. 가진 건 지금 팔면 손해예요. 한뼘 곁 마부 도안 2개에 들어가요.</p></div></details></li><li><details><summary><span class="vt keep">쟁이기</span>「영혼 가루」가 97% 올랐어요. 마부에 쓸 50개쯤은 두고 넘치는 것만 파세요. <span class="more">근거 ▸</span></summary><div class="dt"><p>최저가 6실 50코 → 12실 79코, 중앙값 7실 34코 → 12실 79코, 물량 743개 → 1,496개예요.</p><p>어제보다 97% 올랐지만 한뼘 곁 마부 175까지 50개쯤 필요해요. 그만큼은 두고, 넘치는 것만 파세요.</p></div></details></li><li><details><summary><span class="vt keep">쟁이기</span>마부 재료 3가지는 팔지 말고 모아 두세요. <span class="more">근거 ▸</span></summary><div class="dt"><p><b>이상한 가루</b> <span class="tmdn">▼13%</span> 한뼘 곁 마부 175까지 100개쯤 필요해요. 분해로 모은 건 팔지 말고 두세요.</p><p><b>하급 마법의 정수</b> <span class="tmdn">▼23%</span> 어제보다 23% 싸졌어요. 한뼘 곁 마부 175까지 50개쯤 필요하니 모자라면 오늘 사 두세요.</p><p><b>하급 별의 정수</b> <span class="tmdn">▼25%</span> 어제보다 25% 싸졌어요. 한뼘 곁 마부 175까지 20개쯤 필요하니 모자라면 오늘 사 두세요.</p></div></details></li><li><details><summary><span class="vt keep">쟁이기</span>은 광석도 싸졌어요. 가진 건 팔지 마세요. <span class="more">근거 ▸</span></summary><div class="dt"><p><b>은 광석</b> <span class="tmdn">▼32%</span> 어제보다 32% 싸졌어요. 가진 건 지금 팔면 손해예요.</p></div></details></li><li><details><summary><span class="vt watch">지켜보기</span>나머지 6가지는 급하게 사고팔 이유가 없어요. <span class="more">근거 ▸</span></summary><div class="dt"><p><b>리넨 옷감</b> <span class="tmdn">▼28%</span> 어제보다 28% 내렸어요. 파는 건 하루 미뤄도 돼요.</p><p><b>양모 옷감</b> <span class="tmup">▲14%</span> 값이 어제와 비슷해요.</p><p><b>비단 옷감</b> <span class="tmup">▲6%</span> 값이 어제와 비슷해요.</p><p><b>마법 옷감</b> <span class="tmup">▲9%</span> 값이 어제와 비슷해요.</p><p><b>상급 마법의 정수</b> <span class="tmdn">▼15%</span> 어제보다 15% 내렸어요. 파는 건 하루 미뤄도 돼요.</p><p><b>은괴</b> <span class="tmdn">▼23%</span> 값은 그대로인데 물량이 어제의 53%로 줄었어요. 값이 오르기 시작하면 그때 파세요.</p></div></details></li></ol><div class="score"><b>어제 판정 채점</b> · 12/01 판정 12개 중 8개를 맞혔어요(67%). 빗나간 건 「리넨 옷감」, 「이상한 가루」, 「하급 마법의 정수」 등이에요.</div><div class="tmnote">시세는 얼라이언스 경매장 #110, 12/02 04:40 KST 기준이에요. 어제 대비 %는 최저가와 중앙값 중 덜 움직인 쪽이고, 한두 매물만 튄 값은 「비슷」으로 봐요. 마부 175까지 필요한 양은 11/14 정리한 재료 규칙을 따랐어요.</div></div><div class="panel cm-party"><h2>계약서 수요</h2><p>용 구리는 「무거운 청동 철퇴」를 훈련사에서 배우면 만들어 볼 만해요(개당 약 66실 90코), 한뼘 곁은 「파란색 작업복」을 만들어 볼 만해요(개당 약 50실 57코), 돌아온 여니누는 「자유 의지의 물약」을 만들어 볼 만해요(개당 약 9실 12코). 자세한 재료와 시세는 전체판에 있어요.</p></div><div class="panel more"><details><summary>더 보기 · 파티 공방, 템렙, 공통 퀘</summary><div class="in"><p><b>파티 공방</b> 주연님 「지혜의 비약」이 있으면 유집님이 「명상의 장갑」을 만들 수 있어요.</p><p><b>템렙 최약점</b> 돌아온 여니누는 원거리(템렙 16)예요. 용 구리는 장신구1(템렙 30)예요. 한뼘 곁는 반지1(템렙 31)예요.</p><p><b>본캐 공통 퀘</b> 「신전을 찾아서」(스톰윈드), 「&quot;꽃미남&quot; 던컨」(가시덤불 골짜기), 「명가의 복수」(크롤도크 보루), 「마젠의 부탁」(스톰윈드)</p><p class="muted">진영 저울·직업 희소성·시즌 기록은 전체판에 있어요.</p></div></details></div>
-<a class="fullink" href="full.html">전체판 보기 · 장비, 공방, 시즌 기록, 진영·시세</a>
-<footer class="foot">매일 아침 아머리 공개 정보·블리자드 공식 API·로컬 퀘 DB로 만듭니다.<br>
-업그레이드 퀘 완료 여부는 아머리에 없어 미확인</footer>
-</div>
-</body></html>
+  <header class="wow-header">
+    <div class="wow-header-inner">
+      <div class="brand">
+        <div class="brand-crest" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="28" height="28">
+            <defs>
+              <linearGradient id="crestGold" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffe77a"/>
+                <stop offset="100%" stop-color="#b87c1e"/>
+              </linearGradient>
+            </defs>
+            <path d="M18 3l12 5v9c0 8-5 13-12 16C11 30 6 25 6 17V8z" fill="#17233d" stroke="url(#crestGold)" stroke-width="2.2"/>
+            <path d="M18 8v19M12 15h12" stroke="url(#crestGold)" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">아제로스 3인 공방</h1>
+          <p class="brand-sub">WoW Forever · KR PvP 얼라이언스 경매장 #110</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div id="health-pill" class="status-pill" aria-live="polite">시세 불러오는 중…</div>
+        <button id="btn-sfx" type="button" class="wow-btn wow-btn-icon" aria-pressed="false" title="효과음 켜기/끄기 (기본 음소거)">
+          <span class="sfx-icon" aria-hidden="true">🔇</span>
+          <span class="sfx-label">효과음 끔</span>
+        </button>
+        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 20:40 KST (12/02)</div>
+        <button id="btn-refresh" type="button" class="wow-btn wow-btn-iron" title="Blizzard API로 최신 경매장·아머리 갱신">
+          시세 갱신
+        </button>
+      </div>
+    </div>
+
+    <div class="party-strip-wrap">
+      <div id="party-frames" class="party-frames" aria-label="3인 파티 유닛 프레임"></div>
+    </div>
+
+    <nav class="wow-tabs-wrap" aria-label="공방 메뉴">
+      <div class="wow-tablist" role="tablist" aria-label="대시보드 메뉴">
+        <button type="button" role="tab" id="tab-workshop" aria-selected="true" tabindex="0" data-panel="panel-workshop">
+          전문기술 공방
+        </button>
+        <button type="button" role="tab" id="tab-trends" aria-selected="false" tabindex="-1" data-panel="panel-trends">
+          경매장 시세판
+        </button>
+        <button type="button" role="tab" id="tab-ledger" aria-selected="false" tabindex="-1" data-panel="panel-ledger">
+          거래 장부 · 성적표
+        </button>
+        <button type="button" role="tab" id="tab-chat" aria-selected="false" tabindex="-1" data-panel="panel-chat">
+          아제로스 서기관
+        </button>
+      </div>
+    </nav>
+  </header>
+  <div class="ro-banner" role="note">읽기 전용 스냅샷입니다. 시세는 약 1시간마다 새로 올라와요. 시세 갱신 · 경매장 등록 기록 · 거래 장부 쓰기 · 아제로스 서기관 채팅은 맥미니 앱에서만 쓸 수 있어요.</div>
+
+  <main class="main-shell">
+    <!-- TAB 1: TradeSkillFrame Split Workbench -->
+    <section id="panel-workshop" role="tabpanel" aria-labelledby="tab-workshop">
+      <div class="wow-frame">
+        <div class="frame-head">
+          <div>
+            <h2>전문기술 공방 <small>호가창 buyN · 3인 협업 DAG · 보증금 잠식 반영</small></h2>
+          </div>
+          <div id="workshop-count" class="frame-meta">도안 계산 중…</div>
+        </div>
+
+        <form id="workshop-filters" class="filter-strip" aria-label="제작 조건 필터">
+          <label class="wow-field">
+            <span>제작 캐릭터</span>
+            <select id="f-char" name="char_slug">
+              <option value="">3인 파티 전체</option>
+              <option value="한뼘-곁">유집 · 한뼘 곁 (재봉/마부)</option>
+              <option value="돌아온-여니누">주연 · 돌아온 여니누 (연금/약초)</option>
+              <option value="용-구리">진규 · 용 구리 (채광/대장)</option>
+            </select>
+          </label>
+          <label class="wow-field">
+            <span>예산 상한 (골드)</span>
+            <input id="f-budget" name="budget_gold" type="number" min="0" step="0.5" placeholder="제한 없음" />
+          </label>
+          <label class="wow-field">
+            <span>플레이 시간 (분)</span>
+            <input id="f-minutes" name="session_minutes" type="number" min="5" max="240" step="5" placeholder="예: 30" />
+          </label>
+          <label class="wow-field compact">
+            <span>배치 상한</span>
+            <input id="f-batch" name="batch_size" type="number" min="1" max="30" value="5" />
+          </label>
+          <button type="submit" class="wow-btn wow-btn-gold">재계산</button>
+        </form>
+
+        <div id="workshop-alert" class="wow-notice" hidden></div>
+
+        <div class="tradeskill-split">
+          <div class="recipe-list-pane" aria-label="제작 가능 도안 목록">
+            <div class="pane-label">
+              <span>검증 도안 목록</span>
+              <span class="pane-hint">항목 선택 시 우측 공방 상세 표시</span>
+            </div>
+            <div id="recipe-list" class="recipe-list" role="listbox" aria-label="제작 도안 선택">
+              <div class="empty-state">도안을 불러오는 중…</div>
+            </div>
+          </div>
+
+          <aside id="recipe-detail" class="workbench-pane" aria-live="polite" aria-label="선택 도안 제작 공방">
+            <div class="empty-state">좌측 목록에서 제작 도안을 선택하세요.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: AuctionFrame Trend Board -->
+    <section id="panel-trends" role="tabpanel" aria-labelledby="tab-trends" hidden>
+      <div class="wow-frame">
+        <div class="frame-head">
+          <div>
+            <h2>경매장 시세판 <small>KST 동일시간대 buy20 Robust Z-score · 마부 147→175 보호 가드</small></h2>
+          </div>
+          <label class="wow-field inline-field">
+            <span>기준 기간</span>
+            <select id="t-days">
+              <option value="14" selected>최근 14일</option>
+              <option value="7">최근 7일</option>
+              <option value="30">최근 30일</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="trend-alerts-grid" class="quest-alerts-grid" aria-label="활성 경매장 경보"></div>
+
+        <div class="sub-banner">
+          <h3>추적 재료 시세 펄스</h3>
+          <span class="muted">아이콘에 마우스를 올리거나 탭하면 실시간 게임 툴팁이 열립니다</span>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="pulse-cap" class="table-wrapper">
+          <table class="wow-table pulse-table">
+            <caption id="pulse-cap" class="sr-only">경매장 110 추적 재료 시세 및 Z-score</caption>
+            <thead>
+              <tr>
+                <th>아이템</th>
+                <th>현재가 (buy20)</th>
+                <th>기준 대비</th>
+                <th>Z-score</th>
+                <th>재고 · 매물</th>
+                <th>14일 추이</th>
+                <th>판정</th>
+              </tr>
+            </thead>
+            <tbody id="pulse-tbody">
+              <tr><td colspan="7" class="empty-cell">시세를 불러오는 중…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: Trade Ledger & Calibration Scorecard -->
+    <section id="panel-ledger" role="tabpanel" aria-labelledby="tab-ledger" hidden>
+      <div class="wow-frame">
+        <div class="frame-head">
+          <div>
+            <h2>거래 장부 · 예측 성적표 <small>실판매·유찰 기록으로 24시간 판매 속도 모델 자동 보정</small></h2>
+          </div>
+        </div>
+
+        <div id="scorecard-grid" class="kpi-plaques"></div>
+
+        <div class="ledger-grid">
+          <form id="ledger-form" class="iron-card ledger-form-card">
+            <h3>10초 실거래 수동 기록</h3>
+            <div class="form-2col">
+              <label class="wow-field">
+                <span>캐릭터</span>
+                <select name="actor_slug" required>
+                  <option value="한뼘-곁">유집 · 한뼘 곁</option>
+                  <option value="돌아온-여니누">주연 · 돌아온 여니누</option>
+                  <option value="용-구리">진규 · 용 구리</option>
+                </select>
+              </label>
+              <label class="wow-field">
+                <span>품목명</span>
+                <input name="item_name" type="text" required placeholder="예: 상급 마술봉, 양모 재료 가방" />
+              </label>
+              <label class="wow-field">
+                <span>등록 수량</span>
+                <input name="qty_listed" type="number" min="1" value="5" required />
+              </label>
+              <label class="wow-field">
+                <span>실제 판매 수량</span>
+                <input name="qty_sold" type="number" min="0" value="4" required />
+              </label>
+              <label class="wow-field">
+                <span>개당 판매가 (실버)</span>
+                <input name="unit_price_s" type="number" min="0" step="0.01" required placeholder="예: 27.5" />
+              </label>
+              <label class="wow-field">
+                <span>개당 원가 (실버)</span>
+                <input name="unit_cost_s" type="number" min="0" step="0.01" value="0" placeholder="예: 12.0" />
+              </label>
+            </div>
+            <label class="wow-field">
+              <span>메모</span>
+              <input name="note" type="text" placeholder="예: 저녁 피크 2시간 만에 완판 / 언더컷 심함" />
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="wow-btn wow-btn-gold">장부에 기록</button>
+              <span id="ledger-msg" class="form-status" aria-live="polite"></span>
+            </div>
+          </form>
+
+          <div class="iron-card ledger-history-card">
+            <h3>최근 거래 이력</h3>
+            <div tabindex="0" role="region" aria-labelledby="ledger-cap" class="table-wrapper">
+              <table class="wow-table ledger-table">
+                <caption id="ledger-cap" class="sr-only">3인 파티 실거래 이력</caption>
+                <thead>
+                  <tr>
+                    <th>품목 · 시각</th>
+                    <th>등록/판매/유찰</th>
+                    <th>판매가</th>
+                    <th>실현 순손익</th>
+                    <th>메모</th>
+                  </tr>
+                </thead>
+                <tbody id="ledger-tbody">
+                  <tr><td colspan="5" class="empty-cell">불러오는 중…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Quest-Parchment AI Copilot -->
+    <section id="panel-chat" role="tabpanel" aria-labelledby="tab-chat" hidden>
+      <div class="qframe">
+        <div class="qhead">
+          <svg class="qbang" viewBox="0 0 32 48" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="qBangGold" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffe77a"/>
+                <stop offset="45%" stop-color="#ffd100"/>
+                <stop offset="100%" stop-color="#b87a00"/>
+              </linearGradient>
+            </defs>
+            <path fill="#4a2e00" d="M16 1.1c5.1 0 8.6 3.3 8.6 8.6 0 5.3-2 17.6-3.3 24.2-.5 2.5-2.4 3.9-5.3 3.9s-4.8-1.4-5.3-3.9C9.4 27.3 7.4 15 7.4 9.7 7.4 4.4 10.9 1.1 16 1.1z"/>
+            <path fill="url(#qBangGold)" d="M16 2.3c4.3 0 7.3 2.7 7.3 7.4 0 5.1-1.9 17.2-3.1 23.2-.4 1.9-1.8 2.9-4.2 2.9s-3.8-1-4.2-2.9C10.6 26.9 8.7 14.8 8.7 9.7c0-4.7 3-7.4 7.3-7.4z"/>
+            <circle cx="16" cy="42.2" r="5.6" fill="#4a2e00"/>
+            <circle cx="16" cy="42.2" r="4.4" fill="url(#qBangGold)"/>
+          </svg>
+          <div class="qhead-text">
+            <h2>아제로스 서기관 · 고인물 AI 코파일럿</h2>
+            <p id="chat-mode-note">모든 시세·마진·퀘스트 답변은 결정적 엔진 도구 호출 결과에만 근거합니다</p>
+          </div>
+          <label class="deep-toggle">
+            <input type="checkbox" id="chat-deep" />
+            <span>심화 추론 (gemini-4-argon)</span>
+          </label>
+        </div>
+
+        <div class="qparch">
+          <div class="quest-chips" aria-label="빠른 퀘스트 질문">
+            <button type="button" class="quest-chip" data-q="오늘 30분, 5골 예산으로 우리 셋이 같이 만들어 팔 만한 것 추천해 줘">30분 · 5골 3인 제작 추천</button>
+            <button type="button" class="quest-chip" data-q="지금 경매장 110 트렌드 급등락 요약해 줘. 영혼 가루 팔아도 돼?">경매장 트렌드 · 영혼 가루</button>
+            <button type="button" class="quest-chip" data-q="붉은십자군 수도원 던전 정보랑 선행 퀘스트 알려줘">수도원 던전 · 선행 퀘스트</button>
+            <button type="button" class="quest-chip" data-q="상급 마술봉 5개 올려서 4개 팔림 27실 50코">채팅으로 장부 기록</button>
+          </div>
+
+          <div id="chat-log" class="parch-chat-log" aria-live="polite">
+            <article class="scroll-entry assistant">
+              <div class="scroll-speaker">아제로스 서기관</div>
+              <div class="scroll-body">
+                어서 오십시오, 유집·주연·진규 모험가님. 아제로스 경매장 #110의 최신 호가창과 3인 전문기술 원장을 펼쳐 두었습니다.<br />
+                예산·플레이 시간별 제작 추천, KST 시간대 보정 트렌드, [영혼 가루] 같은 마부 숙련 보호 품목 점검, Forever 던전·퀘스트 조회까지 무엇이든 물어보십시오.
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <form id="chat-form" class="chat-composer">
+          <input id="chat-input" type="text" autocomplete="off" placeholder="서기관에게 묻기: 예) 오늘 주연이랑 40분 할 건데 3골로 안전한 제작 뭐야?" required />
+          <button id="chat-send" type="submit" class="wow-btn wow-btn-gold">전령 발송</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 1-Click Prefilled Trade Ledger Modal -->
+  <dialog id="trade-modal" class="wow-dialog" aria-labelledby="trade-modal-title">
+    <form id="modal-ledger-form" class="wow-dialog-inner">
+      <div class="dialog-head">
+        <div class="dialog-title-wrap">
+          <img id="m-icon" class="item-icon sz-36" src="api/icon/11288.svg" alt="" />
+          <div>
+            <h3 id="trade-modal-title">경매장 등록 · 판매 기록</h3>
+            <p id="m-subtitle" class="muted">공방 계산값이 자동으로 채워졌습니다</p>
+          </div>
+        </div>
+        <button type="button" id="m-close" class="dialog-close" aria-label="닫기">✕</button>
+      </div>
+
+      <input type="hidden" name="item_id" id="m-item-id" />
+      <input type="hidden" name="predicted_unit_profit_c" id="m-pred-profit" />
+      <input type="hidden" name="predicted_24h_sales" id="m-pred-vel" />
+
+      <div class="form-2col">
+        <label class="wow-field">
+          <span>등록 캐릭터</span>
+          <select name="actor_slug" id="m-actor" required>
+            <option value="한뼘-곁">유집 · 한뼘 곁</option>
+            <option value="돌아온-여니누">주연 · 돌아온 여니누</option>
+            <option value="용-구리">진규 · 용 구리</option>
+          </select>
+        </label>
+        <label class="wow-field">
+          <span>품목명</span>
+          <input name="item_name" id="m-item-name" type="text" required />
+        </label>
+        <label class="wow-field">
+          <span>등록 수량</span>
+          <input name="qty_listed" id="m-qty-listed" type="number" min="1" required />
+        </label>
+        <label class="wow-field">
+          <span>실제 판매 수량</span>
+          <input name="qty_sold" id="m-qty-sold" type="number" min="0" required />
+        </label>
+        <label class="wow-field">
+          <span>개당 판매가 (실버)</span>
+          <input name="unit_price_s" id="m-price-s" type="number" min="0" step="0.01" required />
+        </label>
+        <label class="wow-field">
+          <span>개당 DAG 원가 (실버)</span>
+          <input name="unit_cost_s" id="m-cost-s" type="number" min="0" step="0.01" required />
+        </label>
+      </div>
+
+      <label class="wow-field">
+        <span>메모</span>
+        <input name="note" id="m-note" type="text" placeholder="예: 공방 추천 배치 등록" />
+      </label>
+
+      <div id="m-preview" class="modal-preview"></div>
+
+      <div class="dialog-actions">
+        <button type="button" id="m-cancel" class="wow-btn wow-btn-iron">취소</button>
+        <button type="submit" class="wow-btn wow-btn-gold">장부에 저장</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Floating Authentic WoW GameTooltip -->
+  <div id="wow-tooltip" class="wow-tooltip" role="tooltip" hidden></div>
+
+  <!-- Toast feedback -->
+  <div id="wow-toast" class="wow-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="static/app.js" defer></script>
+</body>
+</html>

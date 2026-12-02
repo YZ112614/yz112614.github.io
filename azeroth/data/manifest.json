@@ -1,0 +1,16 @@
+{
+ "read_only": true,
+ "snapshot_kst": "2026-12-02T20:40:33+09:00",
+ "stamp": "마지막 갱신 20:40 KST (12/02)",
+ "trends": {
+  "14": "trends_14.json",
+  "30": "trends_30.json",
+  "7": "trends_7.json"
+ },
+ "workshop": {
+  "": "workshop_all.json",
+  "돌아온-여니누": "workshop_c2.json",
+  "용-구리": "workshop_c3.json",
+  "한뼘-곁": "workshop_c1.json"
+ }
+}

@@ -1,0 +1,1745 @@
+/* WoW Classic / Forever Native Dashboard Stylesheet
+   Material Split:
+     - Operational frames: Dark obsidian/iron stone (#0b0d13 / #131722) + burnished gold (#b8913a / #ffd100)
+     - Narrative & AI Copilot: Aged quest parchment (/assets/parchment_noise.png) + dark ink (#2a1506)
+   WCAG AA >= 4.5:1 contrast across all text & interactive states; zero horizontal overflow 390px..1280px+. */
+
+:root {
+  --bg-deep: #07080c;
+  --bg-iron: #0d1018;
+  --bg-panel: #131722;
+  --bg-slot: #191f2e;
+  --bg-hover: #20283b;
+
+  --gold: #ffd100;
+  --gold-soft: #e6bf5a;
+  --bronze: #b8913a;
+  --bronze-dim: #5e4921;
+  --iron-line: #2c354a;
+
+  --ink-light: #f2ece0;
+  --ink-muted: #b8b09c;
+
+  --ok: #45e38c;
+  --ok-bg: rgba(30, 175, 95, 0.18);
+  --warn: #f5b841;
+  --warn-bg: rgba(214, 148, 30, 0.2);
+  --bad: #ff6b6b;
+  --bad-bg: rgba(212, 58, 58, 0.22);
+
+  /* Blizzard exact quality hex (borders) + high-legibility dark-bg text equivalents */
+  --q-poor: #9d9d9d;
+  --q-common: #ffffff;
+  --q-uncommon: #1eff00;
+  --q-rare: #0070dd;
+  --q-rare-txt: #59b0ff;
+  --q-epic: #a335ee;
+  --q-epic-txt: #d18aff;
+
+  --parch-ink: #2a1506;
+  --parch-ink-deep: #1a0a00;
+  --parch-ink-soft: #4c2910;
+
+  --font-sans: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Noto Serif KR", "Noto Serif CJK KR", "AppleMyungjo", Georgia, serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: clip;
+  background:
+    radial-gradient(ellipse at top, #221b11 0%, #0b0d13 48%, #07080c 100%) fixed;
+  color: var(--ink-light);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.muted {
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+}
+
+/* ── Header & Party Unit Frames ── */
+.wow-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: linear-gradient(180deg, rgba(18, 21, 33, 0.97), rgba(11, 13, 19, 0.97));
+  border-bottom: 2px solid var(--bronze-dim);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.65);
+}
+
+.wow-header-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0.7rem 1rem 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.brand-crest {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #272219, #100e0a);
+  border: 2px solid var(--bronze);
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.75), 0 0 10px rgba(255, 209, 0, 0.16);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.brand-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--gold);
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 #000, 0 0 10px rgba(255, 209, 0, 0.25);
+  line-height: 1.2;
+}
+
+.brand-sub {
+  margin: 0.1rem 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.status-pill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  background: var(--bg-slot);
+  border: 1px solid var(--iron-line);
+  color: var(--ink-muted);
+}
+
+.status-pill.ok {
+  color: var(--ok);
+  border-color: rgba(69, 227, 140, 0.45);
+  background: var(--ok-bg);
+}
+
+.status-pill.warn {
+  color: var(--warn);
+  border-color: rgba(245, 184, 65, 0.48);
+  background: var(--warn-bg);
+}
+
+/* WoW Buttons */
+.wow-btn {
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 0.44rem 0.85rem;
+  border-radius: 6px;
+  cursor: pointer;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  transition: filter 120ms ease, border-color 120ms ease, transform 80ms ease;
+}
+
+.wow-btn:active {
+  transform: translateY(1px);
+}
+
+.wow-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.wow-btn-gold {
+  background: linear-gradient(180deg, #9c241b 0%, #6b120c 100%);
+  color: var(--gold);
+  border: 1px solid var(--bronze);
+  box-shadow: inset 0 1px 0 rgba(255, 224, 130, 0.35), 0 2px 6px rgba(0, 0, 0, 0.55);
+  text-shadow: 0 1px 1px #000;
+}
+
+.wow-btn-gold:hover {
+  filter: brightness(1.16);
+  border-color: var(--gold);
+}
+
+.wow-btn-iron {
+  background: linear-gradient(180deg, #242b3d, #151926);
+  color: var(--ink-light);
+  border: 1px solid #48526b;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.wow-btn-iron:hover {
+  border-color: var(--bronze);
+  color: var(--gold);
+}
+
+.wow-btn-icon {
+  background: linear-gradient(180deg, #1d2232, #121622);
+  color: var(--ink-muted);
+  border: 1px solid #3a4359;
+  padding: 0.38rem 0.65rem;
+}
+
+.wow-btn-icon[aria-pressed="true"] {
+  color: var(--gold);
+  border-color: var(--bronze);
+  background: linear-gradient(180deg, #2d2514, #18130a);
+}
+
+/* Party Unit Frames */
+.party-strip-wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0.15rem 1rem 0.55rem;
+}
+
+.party-frames {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.unit-frame {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.45rem 0.65rem;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #191e2c, #0f131d);
+  border: 1px solid var(--bronze-dim);
+  box-shadow: inset 0 1px 0 rgba(255, 215, 110, 0.12), 0 2px 8px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  min-width: 0;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.unit-frame:hover,
+.unit-frame.is-filtered {
+  border-color: var(--gold);
+  box-shadow: inset 0 0 0 1px rgba(255, 209, 0, 0.35), 0 0 12px rgba(255, 209, 0, 0.18);
+}
+
+.unit-portrait {
+  position: relative;
+  flex: none;
+  width: 46px;
+  height: 46px;
+}
+
+.unit-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid var(--bronze);
+  object-fit: cover;
+  display: block;
+  background: #090b10;
+  box-shadow: 0 0 0 2px #000;
+}
+
+.unit-level {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 35% 30%, #3a2d13, #120d05);
+  border: 1.5px solid var(--gold);
+  color: var(--gold);
+  font-size: 0.7rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  text-shadow: 0 1px 1px #000;
+}
+
+.unit-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.unit-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.unit-name {
+  font-weight: 800;
+  font-size: 0.92rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-shadow: 0 1px 2px #000;
+}
+
+.unit-owner {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.unit-bars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.3rem;
+}
+
+.wow-bar {
+  position: relative;
+  height: 17px;
+  background: #090c14;
+  border: 1px solid #594722;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.wow-bar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: linear-gradient(180deg, #286ec7, #143f7d);
+}
+
+.wow-bar-fill.green {
+  background: linear-gradient(180deg, #2e9a46, #145c25);
+}
+
+.wow-bar-fill.near {
+  background: linear-gradient(180deg, #d98e1e, #7a4808);
+}
+
+.wow-bar-fill.cap {
+  background: linear-gradient(180deg, #d9382e, #7d1510);
+  animation: pulseCap 1.8s ease-in-out infinite;
+}
+
+.wow-bar-text {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 15px;
+  color: #ffffff;
+  text-shadow: 0 1px 2px #000, 0 0 2px #000;
+  white-space: nowrap;
+}
+
+@keyframes pulseCap {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.32); }
+}
+
+/* Accessible WoW Brass Tabs */
+.wow-tabs-wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.wow-tablist {
+  display: flex;
+  gap: 0.3rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.wow-tablist::-webkit-scrollbar {
+  display: none;
+}
+
+[role="tab"] {
+  position: relative;
+  flex: none;
+  background: linear-gradient(180deg, #1b2030, #11141f);
+  border: 1px solid #3c455c;
+  border-bottom: 0;
+  border-radius: 7px 7px 0 0;
+  color: var(--ink-muted);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.56rem 1rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 120ms ease, background 120ms ease;
+}
+
+[role="tab"]:hover {
+  color: var(--ink-light);
+  border-color: var(--bronze-dim);
+}
+
+[role="tab"]:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+
+[role="tab"][aria-selected="true"] {
+  background: linear-gradient(180deg, #332714, #171412);
+  color: var(--gold);
+  border-color: var(--bronze);
+  text-shadow: 0 1px 1px #000;
+}
+
+[role="tab"][aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--gold);
+}
+
+/* ── Main Shell & Dark-Iron Beveled Frame ── */
+.main-shell {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.wow-frame {
+  position: relative;
+  background: linear-gradient(180deg, rgba(20, 24, 38, 0.97), rgba(11, 13, 19, 0.98));
+  border: 2px solid var(--bronze);
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 2px #2c210e, inset 0 0 28px rgba(0, 0, 0, 0.5), 0 10px 28px rgba(0, 0, 0, 0.65);
+  padding: 1rem 1.1rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.wow-frame::before,
+.wow-frame::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--gold);
+  pointer-events: none;
+}
+
+.wow-frame::before {
+  left: -2px;
+  top: -2px;
+  border-right: 0;
+  border-bottom: 0;
+  border-radius: 8px 0 0 0;
+}
+
+.wow-frame::after {
+  right: -2px;
+  bottom: -2px;
+  border-left: 0;
+  border-top: 0;
+  border-radius: 0 0 8px 0;
+}
+
+.frame-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgba(184, 145, 58, 0.32);
+}
+
+.frame-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--gold);
+  text-shadow: 0 1px 2px #000;
+}
+
+.frame-head h2 small {
+  display: inline-block;
+  margin-left: 0.45rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  text-shadow: none;
+}
+
+.frame-meta {
+  font-size: 0.8rem;
+  color: var(--gold-soft);
+  font-weight: 600;
+}
+
+/* Filters & Inputs */
+.filter-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.65rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 8px;
+  background: var(--bg-iron);
+  border: 1px solid var(--iron-line);
+}
+
+.wow-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  min-width: 120px;
+  flex: 1 1 135px;
+}
+
+.wow-field.compact {
+  flex: 0 1 96px;
+  min-width: 84px;
+}
+
+.wow-field.inline-field {
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.wow-field input,
+.wow-field select {
+  font: inherit;
+  font-size: 0.88rem;
+  color: var(--ink-light);
+  background: #0a0d14;
+  border: 1px solid #414c66;
+  border-radius: 6px;
+  padding: 0.42rem 0.6rem;
+  min-height: 36px;
+  width: 100%;
+}
+
+.wow-field input:focus,
+.wow-field select:focus {
+  outline: 2px solid var(--gold);
+  border-color: transparent;
+}
+
+.wow-notice {
+  padding: 0.65rem 0.85rem;
+  border-radius: 7px;
+  font-size: 0.83rem;
+  background: var(--warn-bg);
+  border: 1px solid rgba(245, 184, 65, 0.45);
+  color: #ffe09e;
+}
+
+/* ── Coin Pips ── */
+.coins {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.34rem;
+  white-space: nowrap;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.coin-part {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.16rem;
+}
+
+.coin-pip {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1px solid rgba(0, 0, 0, 0.7);
+  flex: none;
+}
+
+.coin-pip.g {
+  background: radial-gradient(circle at 32% 30%, #fff4a3, #ffd100 55%, #996b00 100%);
+}
+
+.coin-pip.s {
+  background: radial-gradient(circle at 32% 30%, #ffffff, #cfd6e0 55%, #6d7682 100%);
+}
+
+.coin-pip.c {
+  background: radial-gradient(circle at 32% 30%, #ffc7a3, #d97a41 55%, #753411 100%);
+}
+
+.coins.neg {
+  color: var(--bad);
+}
+
+.coins.pos {
+  color: var(--ok);
+}
+
+.coins.gold {
+  color: var(--gold);
+}
+
+/* ── Item Icons with Quality Borders ── */
+.item-icon {
+  display: block;
+  border-radius: 6px;
+  border: 2px solid var(--q-common);
+  background: #080a10;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+  flex: none;
+}
+
+.item-icon.sz-32 { width: 32px; height: 32px; }
+.item-icon.sz-36 { width: 36px; height: 36px; }
+.item-icon.sz-40 { width: 40px; height: 40px; }
+.item-icon.sz-48 { width: 48px; height: 48px; }
+
+.q-border-POOR { border-color: var(--q-poor); }
+.q-border-COMMON { border-color: #c8c4b8; }
+.q-border-UNCOMMON { border-color: var(--q-uncommon); }
+.q-border-RARE { border-color: var(--q-rare); }
+.q-border-EPIC { border-color: var(--q-epic); }
+
+.q-txt-POOR { color: var(--q-poor); }
+.q-txt-COMMON { color: var(--q-common); }
+.q-txt-UNCOMMON { color: #4dff38; }
+.q-txt-RARE { color: var(--q-rare-txt); }
+.q-txt-EPIC { color: var(--q-epic-txt); }
+
+.icon-trigger {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  position: relative;
+  border-radius: 6px;
+}
+
+.icon-trigger:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* ── Badges ── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  padding: 0.14rem 0.46rem;
+  border-radius: 5px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.badge-ok { background: var(--ok-bg); color: var(--ok); border: 1px solid rgba(69, 227, 140, 0.35); }
+.badge-warn { background: var(--warn-bg); color: var(--warn); border: 1px solid rgba(245, 184, 65, 0.4); }
+.badge-bad { background: var(--bad-bg); color: var(--bad); border: 1px solid rgba(255, 107, 107, 0.42); }
+.badge-gold { background: rgba(255, 209, 0, 0.15); color: var(--gold); border: 1px solid rgba(255, 209, 0, 0.35); }
+.badge-neutral { background: #1c2233; color: var(--ink-muted); border: 1px solid var(--iron-line); }
+
+/* ── TAB 1: TradeSkillFrame Split Workbench ── */
+.tradeskill-split {
+  display: grid;
+  grid-template-columns: minmax(280px, 43%) minmax(0, 57%);
+  gap: 0.9rem;
+  align-items: start;
+}
+
+.recipe-list-pane {
+  background: var(--bg-iron);
+  border: 1px solid var(--bronze-dim);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.pane-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  background: linear-gradient(180deg, #21273a, #151926);
+  border-bottom: 1px solid var(--bronze-dim);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--gold-soft);
+}
+
+.pane-hint {
+  font-weight: 400;
+  color: var(--ink-muted);
+  font-size: 0.74rem;
+}
+
+.recipe-list {
+  max-height: 640px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.recipe-row {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.62rem 0.75rem;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(44, 53, 74, 0.7);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 110ms ease;
+}
+
+.recipe-row:last-child {
+  border-bottom: 0;
+}
+
+.recipe-row:hover {
+  background: rgba(255, 209, 0, 0.06);
+}
+
+.recipe-row.is-selected {
+  background: linear-gradient(90deg, rgba(255, 209, 0, 0.18), rgba(184, 145, 58, 0.06));
+  box-shadow: inset 3px 0 0 var(--gold), inset 0 0 0 1px rgba(255, 209, 0, 0.32);
+}
+
+.recipe-row:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+
+.recipe-row-mid {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.recipe-row-title {
+  font-weight: 700;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.recipe-row-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+.crafter-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+  flex: none;
+}
+
+.recipe-row-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.22rem;
+}
+
+/* Workbench Sticky Detail Pane */
+.workbench-pane {
+  position: sticky;
+  top: 152px;
+  background: linear-gradient(180deg, #161b29, #0e111a);
+  border: 1px solid var(--bronze);
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.65), 0 6px 20px rgba(0, 0, 0, 0.45);
+  padding: 0.95rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.wb-hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--iron-line);
+}
+
+.wb-hero-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.wb-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.16rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.wb-sub {
+  margin-top: 0.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.batch-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #090c14;
+  border: 1px solid var(--bronze-dim);
+  border-radius: 7px;
+  padding: 0.2rem 0.3rem;
+}
+
+.batch-stepper-label {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  padding: 0 0.25rem;
+}
+
+.step-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  border: 1px solid #48526b;
+  background: #1b2234;
+  color: var(--gold);
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.step-btn:hover {
+  border-color: var(--gold);
+  background: #283148;
+}
+
+.step-val {
+  min-width: 30px;
+  text-align: center;
+  font-weight: 800;
+  color: var(--ink-light);
+}
+
+.synergy-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.62rem 0.75rem;
+  border-radius: 7px;
+  background: linear-gradient(90deg, rgba(255, 209, 0, 0.14), rgba(69, 227, 140, 0.12));
+  border: 1px solid rgba(255, 209, 0, 0.45);
+  color: #fff2c2;
+  font-size: 0.85rem;
+}
+
+.protect-banner {
+  padding: 0.6rem 0.75rem;
+  border-radius: 7px;
+  background: var(--bad-bg);
+  border: 1px solid rgba(255, 107, 107, 0.55);
+  color: #ffd0d0;
+  font-size: 0.83rem;
+  font-weight: 600;
+}
+
+.wb-section-title {
+  margin: 0 0 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--gold-soft);
+  letter-spacing: 0.02em;
+}
+
+.reagent-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 0.5rem;
+}
+
+.reagent-slot {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.6rem;
+  border-radius: 7px;
+  background: var(--bg-iron);
+  border: 1px solid var(--iron-line);
+}
+
+.reagent-icon-box {
+  position: relative;
+  flex: none;
+}
+
+.reagent-qty {
+  position: absolute;
+  right: -3px;
+  bottom: -3px;
+  background: #0a0c12;
+  border: 1px solid var(--bronze);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 0 4px;
+  border-radius: 4px;
+  line-height: 1.3;
+}
+
+.reagent-info {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+.reagent-name {
+  font-size: 0.84rem;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.reagent-src {
+  font-size: 0.73rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.econ-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.econ-box {
+  background: var(--bg-iron);
+  border: 1px solid var(--iron-line);
+  border-radius: 7px;
+  padding: 0.55rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+}
+
+.econ-label {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.econ-val {
+  font-size: 0.96rem;
+  font-weight: 700;
+}
+
+.wb-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--iron-line);
+}
+
+.wb-note {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  flex: 1 1 200px;
+}
+
+/* ── TAB 2: AuctionFrame Trend Board ── */
+.quest-alerts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 0.7rem;
+}
+
+.qalert-card {
+  position: relative;
+  border-radius: 8px;
+  padding: 0.75rem 0.85rem;
+  background: linear-gradient(180deg, #1b1820, #11131c);
+  border: 1px solid var(--bronze-dim);
+  border-left: 4px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.qalert-card.protected {
+  border-left-color: var(--bad);
+  background: linear-gradient(180deg, #261419, #131119);
+}
+
+.qalert-card.surge {
+  border-left-color: var(--ok);
+}
+
+.qalert-card.drop {
+  border-left-color: var(--warn);
+}
+
+.qalert-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.qalert-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+.qalert-msg {
+  font-size: 0.85rem;
+  color: var(--ink-light);
+}
+
+.sub-banner {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.sub-banner h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--gold-soft);
+}
+
+/* Responsive Semantic Table with @container */
+.table-wrapper {
+  overflow-x: auto;
+  max-width: 100%;
+  background: var(--bg-iron);
+  border: 1px solid var(--bronze-dim);
+  border-radius: 8px;
+  container-type: inline-size;
+}
+
+.wow-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.87rem;
+}
+
+.wow-table thead th {
+  background: linear-gradient(180deg, #212638, #141825);
+  color: var(--gold-soft);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: left;
+  padding: 0.62rem 0.75rem;
+  border-bottom: 1px solid var(--bronze-dim);
+  white-space: nowrap;
+}
+
+.wow-table tbody tr:hover {
+  background: rgba(255, 209, 0, 0.05);
+}
+
+.wow-table tbody th,
+.wow-table tbody td {
+  padding: 0.62rem 0.75rem;
+  border-bottom: 1px solid rgba(44, 53, 74, 0.65);
+  vertical-align: middle;
+  text-align: left;
+}
+
+.wow-table tbody tr:last-child th,
+.wow-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.item-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.item-cell-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.spark-svg {
+  width: 96px;
+  height: 26px;
+  display: block;
+}
+
+.empty-cell,
+.empty-state {
+  text-align: center;
+  color: var(--ink-muted);
+  padding: 1.75rem 1rem;
+}
+
+.pos { color: var(--ok); font-weight: 700; }
+.neg { color: var(--bad); font-weight: 700; }
+
+@container (width < 620px) {
+  .wow-table,
+  .wow-table thead,
+  .wow-table tbody,
+  .wow-table tr,
+  .wow-table th,
+  .wow-table td {
+    display: block;
+  }
+  .wow-table thead {
+    display: none;
+  }
+  .wow-table tbody tr {
+    margin: 0.6rem;
+    border: 1px solid var(--bronze-dim);
+    border-radius: 8px;
+    background: var(--bg-panel);
+    overflow: hidden;
+  }
+  .wow-table tbody th {
+    background: rgba(255, 209, 0, 0.08);
+    border-bottom: 1px solid var(--bronze-dim);
+  }
+  .wow-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.45rem 0.75rem;
+    font-size: 0.83rem;
+  }
+  .wow-table tbody td::before {
+    content: attr(data-label);
+    color: var(--ink-muted);
+    font-weight: 600;
+    flex: none;
+  }
+}
+
+/* ── TAB 3: Ledger Plaques & Layout ── */
+.kpi-plaques {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  gap: 0.7rem;
+}
+
+.kpi-plaque {
+  background: linear-gradient(180deg, #1b2030, #10141f);
+  border: 1px solid var(--bronze-dim);
+  border-radius: 8px;
+  padding: 0.78rem 0.9rem;
+  box-shadow: inset 0 1px 0 rgba(255, 215, 110, 0.14);
+}
+
+.kpi-label {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.kpi-val {
+  margin-top: 0.25rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--ink-light);
+}
+
+.ledger-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 370px) minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: start;
+}
+
+.iron-card {
+  background: var(--bg-iron);
+  border: 1px solid var(--bronze-dim);
+  border-radius: 8px;
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.iron-card h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  color: var(--gold);
+}
+
+.form-2col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.form-status {
+  font-size: 0.82rem;
+  color: var(--ok);
+  font-weight: 600;
+}
+
+/* ── TAB 4: Quest-Parchment AI Copilot (Strict Material Split) ── */
+.qframe {
+  position: relative;
+  background: linear-gradient(180deg, #3a2a1c, #1a120c 55%, #140e0a);
+  border: 2px solid #0a0704;
+  box-shadow: 0 0 0 1px #6a4c28, 0 0 0 3px #1a1008, 0 10px 24px rgba(0, 0, 0, 0.7);
+  border-radius: 6px;
+  padding: 0 6px 8px;
+}
+
+.qframe::before,
+.qframe::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffe66d, #8a5a18 55%, #3a2208 100%);
+  box-shadow: 0 0 0 1px #2a1a08;
+  z-index: 2;
+}
+
+.qframe::before { left: 8px; top: 10px; }
+.qframe::after { right: 8px; bottom: 8px; }
+
+.qhead {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  background: linear-gradient(180deg, #4c2f1a 0%, #2b1b10 48%, #1a120c 100%);
+  border-bottom: 1px solid #755326;
+  padding: 0.75rem 1.25rem;
+}
+
+.qbang {
+  width: 22px;
+  height: 34px;
+  flex: none;
+  filter: drop-shadow(0 1px 2px #000);
+}
+
+.qhead-text {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.qhead-text h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--gold);
+  text-shadow: 0 1px 0 #000;
+}
+
+.qhead-text p {
+  margin: 0.15rem 0 0;
+  font-size: 0.78rem;
+  color: #dfd0ae;
+}
+
+.deep-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: #f0dfba;
+  cursor: pointer;
+}
+
+.qparch {
+  margin: 8px 4px 6px;
+  padding: 0.9rem 1rem;
+  color: var(--parch-ink);
+  position: relative;
+  border: 1px solid #6a4420;
+  border-radius: 3px;
+  background-color: #d8a962;
+  background-image:
+    url("../assets/parchment_noise.png"),
+    radial-gradient(ellipse at 50% 18%, rgba(244, 206, 140, 0.92) 0%, rgba(232, 184, 112, 0.35) 55%, rgba(122, 86, 44, 0.42) 100%),
+    linear-gradient(180deg, #f2c882 0%, #e8ba72 30%, #d2a360 72%, #b58345 100%);
+  background-blend-mode: multiply, normal, normal;
+  background-size: 192px 192px, auto, auto;
+  box-shadow: inset 0 0 42px rgba(72, 36, 8, 0.3), inset 0 0 0 2px rgba(96, 54, 20, 0.32);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.quest-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.quest-chip {
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.36rem 0.72rem;
+  border-radius: 5px;
+  background: rgba(54, 28, 9, 0.12);
+  border: 1px solid rgba(74, 40, 14, 0.48);
+  color: var(--parch-ink-deep);
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+
+.quest-chip:hover {
+  background: rgba(54, 28, 9, 0.24);
+  border-color: var(--parch-ink-deep);
+}
+
+.parch-chat-log {
+  min-height: 310px;
+  max-height: 54vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding-right: 0.25rem;
+}
+
+.scroll-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.72rem 0.85rem;
+  border-radius: 5px;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.scroll-entry.assistant {
+  background: rgba(255, 244, 214, 0.48);
+  border: 1px solid rgba(84, 45, 16, 0.34);
+  border-left: 4px solid #6b2b0e;
+  color: var(--parch-ink);
+}
+
+.scroll-entry.user {
+  align-self: flex-end;
+  max-width: 86%;
+  background: rgba(46, 26, 12, 0.88);
+  border: 1px solid #8a6427;
+  color: #f5ebd6;
+}
+
+.scroll-speaker {
+  font-family: var(--font-serif);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #5c2208;
+}
+
+.scroll-entry.user .scroll-speaker {
+  color: var(--gold);
+}
+
+.scroll-body {
+  font-size: 0.92rem;
+  line-height: 1.58;
+  white-space: pre-wrap;
+}
+
+.scroll-body code {
+  background: rgba(42, 21, 6, 0.14);
+  padding: 0.08rem 0.32rem;
+  border-radius: 3px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.84em;
+}
+
+/* Interactive WoW Item Links inside Parchment (dark pill for guaranteed >8:1 contrast) */
+.wow-item-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.05rem 0.42rem;
+  margin: 0 0.08rem;
+  border-radius: 4px;
+  background: #121622;
+  border: 1px solid #8a6a26;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.35;
+  cursor: pointer;
+  vertical-align: baseline;
+  text-decoration: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.wow-item-link:hover,
+.wow-item-link:focus-visible {
+  border-color: var(--gold);
+  box-shadow: 0 0 8px rgba(255, 209, 0, 0.45);
+  outline: none;
+}
+
+.quest-objectives {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding-top: 0.35rem;
+  border-top: 1px dashed rgba(74, 38, 12, 0.32);
+}
+
+.quest-obj-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #1c4a1c;
+  background: rgba(34, 110, 42, 0.16);
+  border: 1px solid rgba(34, 110, 42, 0.42);
+  padding: 0.12rem 0.48rem;
+  border-radius: 4px;
+}
+
+.chat-composer {
+  display: flex;
+  gap: 0.55rem;
+  padding: 0.35rem 4px 2px;
+}
+
+.chat-composer input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 0.92rem;
+  background: #0e1017;
+  color: var(--ink-light);
+  border: 1px solid #6b5228;
+  border-radius: 6px;
+  padding: 0.58rem 0.85rem;
+  min-height: 42px;
+}
+
+.chat-composer input:focus {
+  outline: 2px solid var(--gold);
+  border-color: transparent;
+}
+
+/* ── Native <dialog> Modal ── */
+.wow-dialog {
+  padding: 0;
+  border: 2px solid var(--bronze);
+  border-radius: 10px;
+  background: linear-gradient(180deg, #1b2030, #0d1018);
+  color: var(--ink-light);
+  box-shadow: 0 0 0 2px #000, 0 20px 50px rgba(0, 0, 0, 0.85);
+  width: min(520px, calc(100vw - 1.5rem));
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+}
+
+.wow-dialog::backdrop {
+  background: rgba(4, 6, 12, 0.76);
+  backdrop-filter: blur(4px);
+}
+
+.wow-dialog-inner {
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--bronze-dim);
+}
+
+.dialog-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.dialog-title-wrap h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--gold);
+}
+
+.dialog-title-wrap p {
+  margin: 0.1rem 0 0;
+}
+
+.dialog-close {
+  background: #1a1f2e;
+  border: 1px solid #48526b;
+  color: var(--ink-light);
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.dialog-close:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.modal-preview {
+  padding: 0.55rem 0.75rem;
+  border-radius: 6px;
+  background: #0a0d14;
+  border: 1px solid var(--iron-line);
+  font-size: 0.83rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.55rem;
+  padding-top: 0.25rem;
+}
+
+/* ── Floating Authentic WoW GameTooltip ── */
+.wow-tooltip {
+  position: fixed;
+  z-index: 120;
+  width: max-content;
+  max-width: min(310px, calc(100vw - 16px));
+  padding: 0.65rem 0.78rem;
+  border-radius: 6px;
+  background: rgba(8, 10, 18, 0.96);
+  border: 1px solid #8a7340;
+  box-shadow: inset 0 0 0 1px #1f1a10, 0 8px 26px rgba(0, 0, 0, 0.85);
+  color: var(--ink-light);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  pointer-events: none;
+}
+
+.tt-head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.4rem;
+}
+
+.tt-name {
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+.tt-sub {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.tt-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.2rem;
+}
+
+.tt-divider {
+  height: 1px;
+  background: rgba(138, 115, 64, 0.35);
+  margin: 0.4rem 0;
+}
+
+.tt-warn {
+  color: #ff5555;
+  font-weight: 700;
+  font-size: 0.79rem;
+}
+
+.tt-synergy {
+  color: #ffd100;
+  font-size: 0.79rem;
+}
+
+/* Toast */
+.wow-toast {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 110;
+  padding: 0.65rem 0.95rem;
+  border-radius: 7px;
+  background: linear-gradient(180deg, #1d2c22, #0f1913);
+  border: 1px solid var(--ok);
+  color: #dfffe9;
+  font-size: 0.85rem;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
+}
+
+/* ── Responsive Breakpoints (390px mobile to 1280px+ desktop) ── */
+@media (max-width: 960px) {
+  .party-frames {
+    grid-template-columns: 1fr;
+  }
+  .ledger-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .wow-header {
+    position: static;
+  }
+  .wow-header-inner {
+    padding: 0.55rem 0.75rem 0.4rem;
+  }
+  .wow-tab {
+    padding: 0.55rem 0.62rem;
+    font-size: 0.82rem;
+  }
+  .party-strip-wrap,
+  .wow-tabs-wrap {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  .main-shell {
+    padding: 0.65rem;
+  }
+  .wow-frame {
+    padding: 0.75rem;
+  }
+  .tradeskill-split {
+    grid-template-columns: 1fr;
+  }
+  .workbench-pane {
+    position: static;
+  }
+  .recipe-list {
+    max-height: 340px;
+  }
+  .econ-grid,
+  .form-2col {
+    grid-template-columns: 1fr;
+  }
+  .sfx-label {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
