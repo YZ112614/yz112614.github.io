@@ -251,10 +251,17 @@
     }
   }
 
-  function renderIconButton(itemId, quality, size = 36, alt = '') {
+  function renderIconBox(itemId, quality, size = 36, alt = '', extraCls = '', iconUrl = null, withItemAttr = false) {
     const q = quality || 'COMMON';
+    const cls = `wow-icon-box sz-${size} q-border-${q} ${extraCls}`.trim();
+    const src = iconUrl || `api/icon/${itemId}.svg`;
+    const attr = withItemAttr ? ` data-item-id="${itemId}"` : '';
+    return `<span class="${cls}"${attr}><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" /></span>`;
+  }
+
+  function renderIconButton(itemId, quality, size = 36, alt = '', extraCls = '', iconUrl = null) {
     return `<button type="button" class="icon-trigger" data-item-id="${itemId}" aria-label="${esc(alt || '아이템 정보 보기')}">
-      <img class="item-icon sz-${size} q-border-${q}" src="api/icon/${itemId}.svg" alt="${esc(alt)}" loading="lazy" />
+      ${renderIconBox(itemId, quality, size, alt, extraCls, iconUrl)}
     </button>`;
   }
 
@@ -343,7 +350,9 @@
     const tt = $('#wow-tooltip');
     tt.innerHTML = `
       <div class="tt-head">
-        <img class="item-icon sz-32 q-border-${q}" src="${esc(item.icon_url || `api/icon/${id}.svg`)}" alt="" />
+        <span class="wow-icon-box tt-icon sz-32 q-border-${q}">
+          <img src="${esc(item.icon_url || `api/icon/${id}.svg`)}" alt="" />
+        </span>
         <div>
           <div class="tt-name q-txt-${q}">${esc(item.name_ko)}</div>
           <div class="tt-sub">${esc(QUALITY_KO[q] || '일반')}${item.group ? ` · ${esc(item.group)}` : ''} · #${id}</div>
@@ -459,9 +468,16 @@
               : '';
             const label = PROF_KO[p.name_en] || p.name_en;
             const capTitle = isEnchCap ? '마부 150 상한 임박 — 숙련 재료 보호 활성' : `${label} ${p.skill}/${p.max}`;
-            return `<div class="wow-bar" title="${esc(capTitle)}">
-              <div class="wow-bar-fill ${fillCls}" style="width:${pct}%"></div>
-              <div class="wow-bar-text"><span>${esc(label)}${isEnchCap ? ' !' : ''}</span><span>${p.skill}/${p.max}</span></div>
+            const profIconUrl = p.icon_url || (p.id ? `api/prof-icon/${p.id}.svg` : '');
+            const profIconHtml = profIconUrl
+              ? `<span class="prof-icon-frame" aria-hidden="true"><img class="prof-icon-img" src="${esc(profIconUrl)}" alt="" loading="lazy" /></span>`
+              : '';
+            return `<div class="prof-bar-item" title="${esc(capTitle)}">
+              ${profIconHtml}
+              <div class="wow-bar">
+                <div class="wow-bar-fill ${fillCls}" style="width:${pct}%"></div>
+                <div class="wow-bar-text"><span>${esc(label)}${isEnchCap ? ' !' : ''}</span><span>${p.skill}/${p.max}</span></div>
+              </div>
             </div>`;
           })
           .join('');
@@ -547,7 +563,7 @@
         const hasSyn = (r.synergy_helpers || []).length > 0;
 
         return `<button type="button" class="recipe-row ${sel ? 'is-selected' : ''}" role="option" aria-selected="${sel}" data-recipe-key="${esc(key)}">
-          <img class="item-icon sz-36 q-border-${q}" src="${esc(r.icon_url || `api/icon/${r.item_id}.svg`)}" alt="" data-item-id="${r.item_id}" />
+          ${renderIconBox(r.item_id, q, 36, '', '', r.icon_url, true)}
           <span class="recipe-row-mid">
             <span class="recipe-row-title q-txt-${q}">${esc(r.name_ko)}</span>
             <span class="recipe-row-meta">
@@ -625,7 +641,7 @@
         const mq = m.quality || 'COMMON';
         return `<div class="reagent-slot">
           <div class="reagent-icon-box">
-            ${renderIconButton(m.item_id, mq, 40, m.name_ko)}
+            ${renderIconButton(m.item_id, mq, 40, m.name_ko, 'reagent-icon', m.icon_url)}
             <span class="reagent-qty">×${m.qty_total}</span>
           </div>
           <div class="reagent-info">
@@ -740,9 +756,10 @@
   function openTradeModal(r) {
     const dlg = $('#trade-modal');
     const q = r.quality || 'COMMON';
+    const iconBox = $('#m-icon-box');
     const icon = $('#m-icon');
     icon.src = r.icon_url || `api/icon/${r.item_id}.svg`;
-    icon.className = `item-icon sz-36 q-border-${q}`;
+    if (iconBox) iconBox.className = `wow-icon-box sz-36 q-border-${q}`;
     $('#m-subtitle').textContent = `${r.crafter_owner}(${r.crafter_name}) · ${r.name_ko} 공방 추천값 자동 입력`;
     $('#m-item-id').value = String(r.item_id);
     $('#m-pred-profit').value = String(r.unit_profit_c ?? '');
