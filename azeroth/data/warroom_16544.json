@@ -1,0 +1,4582 @@
+{
+"alt_cards":[
+{
+"active_quest_count":14,
+"avatar_fallback_url":"api/avatar/c4.svg",
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/72/1283144-avatar.jpg",
+"avg_ilvl":30.1,
+"class_color":"#F48CBA",
+"class_en":"PALADIN",
+"class_ko":"성기사",
+"completed_quest_count":446,
+"delta":{
+"completed_quests_diff":{
+"count":0,
+"quests":[]
+},
+"has_prev":true,
+"level_diff":0,
+"new_items":[],
+"prev_ts_kst":"2026-12-03T21:40:00+09:00"
+},
+"empty_slots":[
+{
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1"
+},
+{
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2"
+},
+{
+"slot":"RANGED",
+"slot_ko":"원거리"
+}
+],
+"guild_name":"귀족",
+"has_snapshot":true,
+"is_alt":true,
+"last_login_kst":"2026-12-03 21:20",
+"level":33,
+"name":"망치든 여니누",
+"owner":"주연",
+"professions":[
+{
+"icon_url":"api/prof-icon/186.jpg",
+"id":186,
+"max":150,
+"name_en":"Mining",
+"recipe_count":6,
+"skill":128
+},
+{
+"icon_url":"api/prof-icon/164.jpg",
+"id":164,
+"max":150,
+"name_en":"Blacksmithing",
+"recipe_count":39,
+"skill":88
+},
+{
+"icon_url":"api/prof-icon/185.jpg",
+"id":185,
+"max":75,
+"name_en":"Cooking",
+"recipe_count":7,
+"skill":54
+},
+{
+"icon_url":"api/prof-icon/129.jpg",
+"id":129,
+"max":150,
+"name_en":"First Aid",
+"recipe_count":7,
+"skill":150
+}
+],
+"race_ko":"인간",
+"render_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/72/1283144-main-raw.png",
+"role":"성기사 부캐",
+"slots":[
+{
+"armor":168,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/1282.jpg",
+"inventory_type":"HEAD",
+"item_class_id":4,
+"item_id":1282,
+"item_level":33,
+"item_subclass_name":"사슬",
+"name_ko":"불금속 코이프",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"HEAD",
+"slot_ko":"머리",
+"stats":[
+"힘 +9",
+"정신력 +8"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/281321.jpg",
+"inventory_type":"NECK",
+"item_class_id":4,
+"item_id":281321,
+"item_level":32,
+"item_subclass_name":"기타",
+"name_ko":"거인석 메달",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"NECK",
+"slot_ko":"목",
+"stats":[
+"정신력 +10"
+],
+"two_hand_occupied":false
+},
+{
+"armor":155,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/7424.svg",
+"inventory_type":"SHOULDER",
+"item_class_id":4,
+"item_id":7424,
+"item_level":28,
+"item_subclass_name":"사슬",
+"name_ko":"민첩성의 결사단 어깨갑옷",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":28,
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"stats":[
+"민첩성 +9"
+],
+"two_hand_occupied":false
+},
+{
+"armor":22,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/281305.jpg",
+"inventory_type":"CLOAK",
+"item_class_id":4,
+"item_id":281305,
+"item_level":31,
+"item_subclass_name":"천",
+"name_ko":"발굴 망토",
+"needs_enchant":true,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"BACK",
+"slot_ko":"등",
+"stats":[
+"힘 +4",
+"체력 +4"
+],
+"two_hand_occupied":false
+},
+{
+"armor":183,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/1275.jpg",
+"inventory_type":"CHEST",
+"item_class_id":4,
+"item_id":1275,
+"item_level":25,
+"item_subclass_name":"사슬",
+"name_ko":"부관의 사슬 갑옷",
+"needs_enchant":true,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"CHEST",
+"slot_ko":"가슴",
+"stats":[
+"체력 +4",
+"정신력 +7"
+],
+"two_hand_occupied":false
+},
+{
+"armor":104,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/10333.svg",
+"inventory_type":"WRIST",
+"item_class_id":4,
+"item_id":10333,
+"item_level":31,
+"item_subclass_name":"사슬",
+"name_ko":"붉은십자군 손목보호구",
+"needs_enchant":true,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":31,
+"slot":"WRIST",
+"slot_ko":"손목",
+"stats":[
+"체력 +11"
+],
+"two_hand_occupied":false
+},
+{
+"armor":118,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/3047.svg",
+"inventory_type":"HAND",
+"item_class_id":4,
+"item_id":3047,
+"item_level":22,
+"item_subclass_name":"사슬",
+"name_ko":"아른거리는 미늘 장갑",
+"needs_enchant":true,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":22,
+"slot":"HANDS",
+"slot_ko":"손",
+"stats":[
+"민첩성 +3",
+"힘 +6"
+],
+"two_hand_occupied":false
+},
+{
+"armor":117,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/7107.jpg",
+"inventory_type":"WAIST",
+"item_class_id":4,
+"item_id":7107,
+"item_level":33,
+"item_subclass_name":"사슬",
+"name_ko":"별빛 허리띠",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"WAIST",
+"slot_ko":"허리",
+"stats":[
+"힘 +6",
+"체력 +6"
+],
+"two_hand_occupied":false
+},
+{
+"armor":173,
+"empty":false,
+"enchant":"마법부여: 체력 +2 / 방어도 +16",
+"enchantable":false,
+"icon_url":"api/icon/6087.svg",
+"inventory_type":"LEGS",
+"item_class_id":4,
+"item_id":6087,
+"item_level":0,
+"item_subclass_name":"사슬",
+"name_ko":"서부 몰락지대 다리보호구",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"LEGS",
+"slot_ko":"다리",
+"stats":[
+"힘 +11",
+"체력 +5"
+],
+"two_hand_occupied":false
+},
+{
+"armor":132,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/277234.jpg",
+"inventory_type":"FEET",
+"item_class_id":4,
+"item_id":277234,
+"item_level":28,
+"item_subclass_name":"사슬",
+"name_ko":"명민의 발보호대",
+"needs_enchant":true,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"FEET",
+"slot_ko":"발",
+"stats":[
+"민첩성 +5",
+"힘 +5"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/2933.jpg",
+"inventory_type":"FINGER",
+"item_class_id":4,
+"item_id":2933,
+"item_level":31,
+"item_subclass_name":"기타",
+"name_ko":"린의 인장",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"FINGER_1",
+"slot_ko":"손가락 1",
+"stats":[
+"지능 +4",
+"민첩성 +3",
+"힘 +3",
+"체력 +4"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/270053.jpg",
+"inventory_type":"FINGER",
+"item_class_id":4,
+"item_id":270053,
+"item_level":35,
+"item_subclass_name":"기타",
+"name_ko":"파멸의 반지",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"FINGER_2",
+"slot_ko":"손가락 2",
+"stats":[
+"민첩성 +6",
+"힘 +4"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":true,
+"enchant":null,
+"enchantable":false,
+"icon_url":null,
+"inventory_type":null,
+"item_class_id":null,
+"item_id":null,
+"item_level":0,
+"item_subclass_name":null,
+"name_ko":"비어 있음",
+"needs_enchant":false,
+"quality":"POOR",
+"quality_color":"#9d9d9d",
+"required_level":0,
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1",
+"stats":[],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":true,
+"enchant":null,
+"enchantable":false,
+"icon_url":null,
+"inventory_type":null,
+"item_class_id":null,
+"item_id":null,
+"item_level":0,
+"item_subclass_name":null,
+"name_ko":"비어 있음",
+"needs_enchant":false,
+"quality":"POOR",
+"quality_color":"#9d9d9d",
+"required_level":0,
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2",
+"stats":[],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/281313.jpg",
+"inventory_type":"TWOHWEAPON",
+"item_class_id":2,
+"item_id":281313,
+"item_level":32,
+"item_subclass_name":"도검",
+"name_ko":"믿음직한 검",
+"needs_enchant":true,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"MAIN_HAND",
+"slot_ko":"주장비",
+"stats":[
+"체력 +12",
+"정신력 +12"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":true,
+"enchant":null,
+"enchantable":false,
+"icon_url":null,
+"inventory_type":null,
+"item_class_id":null,
+"item_id":null,
+"item_level":0,
+"item_subclass_name":null,
+"name_ko":"양손 무기 착용 중",
+"needs_enchant":false,
+"quality":"POOR",
+"quality_color":"#9d9d9d",
+"required_level":0,
+"slot":"OFF_HAND",
+"slot_ko":"보조장비",
+"stats":[],
+"two_hand_occupied":true
+},
+{
+"armor":null,
+"empty":true,
+"enchant":null,
+"enchantable":false,
+"icon_url":null,
+"inventory_type":null,
+"item_class_id":null,
+"item_id":null,
+"item_level":0,
+"item_subclass_name":null,
+"name_ko":"비어 있음",
+"needs_enchant":false,
+"quality":"POOR",
+"quality_color":"#9d9d9d",
+"required_level":0,
+"slot":"RANGED",
+"slot_ko":"원거리",
+"stats":[],
+"two_hand_occupied":false
+}
+],
+"slug":"망치든-여니누",
+"snapshot_kst":"2026-12-03T21:51:14+09:00",
+"stats":{
+"highlights":[
+{
+"label":"생명력",
+"value":"1,729"
+},
+{
+"label":"방어도",
+"value":"1,320"
+},
+{
+"label":"힘",
+"value":"117"
+},
+{
+"label":"전투력",
+"value":"313"
+},
+{
+"label":"회피·무막·방막",
+"value":"20.9%"
+}
+],
+"raw":{
+"agility":66,
+"armor":1320,
+"attack_power":313,
+"block":4.8,
+"dodge":6.3,
+"health":1729,
+"intellect":50,
+"mana_regen":89.0,
+"melee_crit":11.6,
+"parry":9.8,
+"power":1268,
+"power_type":"마나",
+"spell_crit":12.0,
+"spell_power":0,
+"stamina":105,
+"strength":117
+}
+},
+"talents":{
+"expected_points":24,
+"has_data":true,
+"spent_points":24,
+"summary":"신성 5 / 보호 8 / 징벌 11",
+"trees":[
+{
+"name":"신성",
+"points":5
+},
+{
+"name":"보호",
+"points":8
+},
+{
+"name":"징벌",
+"points":11
+}
+],
+"unspent_points":0
+},
+"weakest_slots":[
+{
+"icon_url":"api/icon/3047.svg",
+"item_id":3047,
+"item_level":22,
+"name_ko":"아른거리는 미늘 장갑",
+"quality":"UNCOMMON",
+"slot":"HANDS",
+"slot_ko":"손"
+},
+{
+"icon_url":"api/icon/1275.jpg",
+"item_id":1275,
+"item_level":25,
+"name_ko":"부관의 사슬 갑옷",
+"quality":"UNCOMMON",
+"slot":"CHEST",
+"slot_ko":"가슴"
+},
+{
+"icon_url":"api/icon/7424.svg",
+"item_id":7424,
+"item_level":28,
+"name_ko":"민첩성의 결사단 어깨갑옷",
+"quality":"UNCOMMON",
+"slot":"SHOULDER",
+"slot_ko":"어깨"
+}
+]
+}
+],
+"boe_sniper":{
+"by_char":{
+"돌아온-여니누":[
+{
+"buyout_c":9387,
+"buyout_fmt":"93실 87코",
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"current_item_id":7478,
+"current_item_level":38,
+"current_item_name":"산적의 순찰자 다리보호구",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/8193.jpg",
+"ilvl_gain":8,
+"item_id":8193,
+"item_level":46,
+"listings":111,
+"name_ko":"밤하늘 바지",
+"owner":"주연",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":41,
+"score":8.0,
+"slot":"LEGS",
+"slot_ko":"다리",
+"slug":"돌아온-여니누",
+"subclass_ko":"가죽"
+},
+{
+"buyout_c":14200,
+"buyout_fmt":"1골 42실 0코",
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"current_item_id":275002,
+"current_item_level":40,
+"current_item_name":"전쟁 조련사의 시선",
+"current_quality":"RARE",
+"icon_url":"api/icon/10033.jpg",
+"ilvl_gain":8,
+"item_id":10033,
+"item_level":48,
+"listings":38,
+"name_ko":"붉은 마법매듭 머리띠",
+"owner":"주연",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":43,
+"score":5.63,
+"slot":"HEAD",
+"slot_ko":"머리",
+"slug":"돌아온-여니누",
+"subclass_ko":"천"
+},
+{
+"buyout_c":6579,
+"buyout_fmt":"65실 79코",
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"current_item_id":7478,
+"current_item_level":38,
+"current_item_name":"산적의 순찰자 다리보호구",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10009.jpg",
+"ilvl_gain":5,
+"item_id":10009,
+"item_level":43,
+"listings":46,
+"name_ko":"붉은 마법매듭 바지",
+"owner":"주연",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":38,
+"score":5.0,
+"slot":"LEGS",
+"slot_ko":"다리",
+"slug":"돌아온-여니누",
+"subclass_ko":"천"
+},
+{
+"buyout_c":19004,
+"buyout_fmt":"1골 90실 4코",
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"current_item_id":4509,
+"current_item_level":40,
+"current_item_name":"해적 장갑",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10019.jpg",
+"ilvl_gain":5,
+"item_id":10019,
+"item_level":45,
+"listings":52,
+"name_ko":"꿈매듭 장갑",
+"owner":"주연",
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":40,
+"score":3.81,
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"돌아온-여니누",
+"subclass_ko":"천"
+},
+{
+"buyout_c":3700,
+"buyout_fmt":"37실 0코",
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"current_item_id":4509,
+"current_item_level":40,
+"current_item_name":"해적 장갑",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10003.jpg",
+"ilvl_gain":3,
+"item_id":10003,
+"item_level":43,
+"listings":79,
+"name_ko":"검은 마법매듭 장갑",
+"owner":"주연",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":38,
+"score":3.0,
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"돌아온-여니누",
+"subclass_ko":"천"
+}
+],
+"용-구리":[
+{
+"buyout_c":39999,
+"buyout_fmt":"3골 99실 99코",
+"char_name":"용 구리",
+"class_color":"#C69B6D",
+"current_item_id":275006,
+"current_item_level":41,
+"current_item_name":"크롤도크 전쟁판금 투구",
+"current_quality":"RARE",
+"icon_url":"api/icon/7937.jpg",
+"ilvl_gain":8,
+"item_id":7937,
+"item_level":49,
+"listings":44,
+"name_ko":"화려한 미스릴 투구",
+"owner":"진규",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":44,
+"score":2.0,
+"slot":"HEAD",
+"slot_ko":"머리",
+"slug":"용-구리",
+"subclass_ko":"판금"
+}
+],
+"한뼘-곁":[
+{
+"buyout_c":3700,
+"buyout_fmt":"37실 0코",
+"char_name":"한뼘 곁",
+"class_color":"#FFFFFF",
+"current_item_id":7433,
+"current_item_level":32,
+"current_item_name":"장로의 황혼 장갑",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10003.jpg",
+"ilvl_gain":11,
+"item_id":10003,
+"item_level":43,
+"listings":79,
+"name_ko":"검은 마법매듭 장갑",
+"owner":"유집",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":38,
+"score":11.0,
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"한뼘-곁",
+"subclass_ko":"천"
+},
+{
+"buyout_c":19004,
+"buyout_fmt":"1골 90실 4코",
+"char_name":"한뼘 곁",
+"class_color":"#FFFFFF",
+"current_item_id":7433,
+"current_item_level":32,
+"current_item_name":"장로의 황혼 장갑",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10019.jpg",
+"ilvl_gain":13,
+"item_id":10019,
+"item_level":45,
+"listings":52,
+"name_ko":"꿈매듭 장갑",
+"owner":"유집",
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":40,
+"score":9.92,
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"한뼘-곁",
+"subclass_ko":"천"
+},
+{
+"buyout_c":14200,
+"buyout_fmt":"1골 42실 0코",
+"char_name":"한뼘 곁",
+"class_color":"#FFFFFF",
+"current_item_id":4041,
+"current_item_level":34,
+"current_item_name":"서광의 두건",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10033.jpg",
+"ilvl_gain":14,
+"item_id":10033,
+"item_level":48,
+"listings":38,
+"name_ko":"붉은 마법매듭 머리띠",
+"owner":"유집",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":43,
+"score":9.86,
+"slot":"HEAD",
+"slot_ko":"머리",
+"slug":"한뼘-곁",
+"subclass_ko":"천"
+}
+]
+},
+"cached_boe_evaluated":85,
+"live_auctions_scanned":4067,
+"snapshot_kst":"2026-12-03T22:44:07+09:00",
+"top_snipes":[
+{
+"buyout_c":3700,
+"buyout_fmt":"37실 0코",
+"char_name":"한뼘 곁",
+"class_color":"#FFFFFF",
+"current_item_id":7433,
+"current_item_level":32,
+"current_item_name":"장로의 황혼 장갑",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10003.jpg",
+"ilvl_gain":11,
+"item_id":10003,
+"item_level":43,
+"listings":79,
+"name_ko":"검은 마법매듭 장갑",
+"owner":"유집",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":38,
+"score":11.0,
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"한뼘-곁",
+"subclass_ko":"천"
+},
+{
+"buyout_c":19004,
+"buyout_fmt":"1골 90실 4코",
+"char_name":"한뼘 곁",
+"class_color":"#FFFFFF",
+"current_item_id":7433,
+"current_item_level":32,
+"current_item_name":"장로의 황혼 장갑",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10019.jpg",
+"ilvl_gain":13,
+"item_id":10019,
+"item_level":45,
+"listings":52,
+"name_ko":"꿈매듭 장갑",
+"owner":"유집",
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":40,
+"score":9.92,
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"한뼘-곁",
+"subclass_ko":"천"
+},
+{
+"buyout_c":14200,
+"buyout_fmt":"1골 42실 0코",
+"char_name":"한뼘 곁",
+"class_color":"#FFFFFF",
+"current_item_id":4041,
+"current_item_level":34,
+"current_item_name":"서광의 두건",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10033.jpg",
+"ilvl_gain":14,
+"item_id":10033,
+"item_level":48,
+"listings":38,
+"name_ko":"붉은 마법매듭 머리띠",
+"owner":"유집",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":43,
+"score":9.86,
+"slot":"HEAD",
+"slot_ko":"머리",
+"slug":"한뼘-곁",
+"subclass_ko":"천"
+},
+{
+"buyout_c":9387,
+"buyout_fmt":"93실 87코",
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"current_item_id":7478,
+"current_item_level":38,
+"current_item_name":"산적의 순찰자 다리보호구",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/8193.jpg",
+"ilvl_gain":8,
+"item_id":8193,
+"item_level":46,
+"listings":111,
+"name_ko":"밤하늘 바지",
+"owner":"주연",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":41,
+"score":8.0,
+"slot":"LEGS",
+"slot_ko":"다리",
+"slug":"돌아온-여니누",
+"subclass_ko":"가죽"
+},
+{
+"buyout_c":14200,
+"buyout_fmt":"1골 42실 0코",
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"current_item_id":275002,
+"current_item_level":40,
+"current_item_name":"전쟁 조련사의 시선",
+"current_quality":"RARE",
+"icon_url":"api/icon/10033.jpg",
+"ilvl_gain":8,
+"item_id":10033,
+"item_level":48,
+"listings":38,
+"name_ko":"붉은 마법매듭 머리띠",
+"owner":"주연",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":43,
+"score":5.63,
+"slot":"HEAD",
+"slot_ko":"머리",
+"slug":"돌아온-여니누",
+"subclass_ko":"천"
+},
+{
+"buyout_c":6579,
+"buyout_fmt":"65실 79코",
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"current_item_id":7478,
+"current_item_level":38,
+"current_item_name":"산적의 순찰자 다리보호구",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10009.jpg",
+"ilvl_gain":5,
+"item_id":10009,
+"item_level":43,
+"listings":46,
+"name_ko":"붉은 마법매듭 바지",
+"owner":"주연",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":38,
+"score":5.0,
+"slot":"LEGS",
+"slot_ko":"다리",
+"slug":"돌아온-여니누",
+"subclass_ko":"천"
+},
+{
+"buyout_c":19004,
+"buyout_fmt":"1골 90실 4코",
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"current_item_id":4509,
+"current_item_level":40,
+"current_item_name":"해적 장갑",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10019.jpg",
+"ilvl_gain":5,
+"item_id":10019,
+"item_level":45,
+"listings":52,
+"name_ko":"꿈매듭 장갑",
+"owner":"주연",
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":40,
+"score":3.81,
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"돌아온-여니누",
+"subclass_ko":"천"
+},
+{
+"buyout_c":3700,
+"buyout_fmt":"37실 0코",
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"current_item_id":4509,
+"current_item_level":40,
+"current_item_name":"해적 장갑",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/10003.jpg",
+"ilvl_gain":3,
+"item_id":10003,
+"item_level":43,
+"listings":79,
+"name_ko":"검은 마법매듭 장갑",
+"owner":"주연",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":38,
+"score":3.0,
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"돌아온-여니누",
+"subclass_ko":"천"
+},
+{
+"buyout_c":39999,
+"buyout_fmt":"3골 99실 99코",
+"char_name":"용 구리",
+"class_color":"#C69B6D",
+"current_item_id":275006,
+"current_item_level":41,
+"current_item_name":"크롤도크 전쟁판금 투구",
+"current_quality":"RARE",
+"icon_url":"api/icon/7937.jpg",
+"ilvl_gain":8,
+"item_id":7937,
+"item_level":49,
+"listings":44,
+"name_ko":"화려한 미스릴 투구",
+"owner":"진규",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":44,
+"score":2.0,
+"slot":"HEAD",
+"slot_ko":"머리",
+"slug":"용-구리",
+"subclass_ko":"판금"
+}
+]
+},
+"cliff_radar":{
+"alert_count":23,
+"alerts":[
+{
+"class_color":"#FFFFFF",
+"kind":"prof_cap",
+"message":"유집 마부 147/150 상한 임박 — 진규가 #7836 금마법막대 보유! 라이브 재료 원가 22실 51코",
+"owner":"유집",
+"severity":"high",
+"slug":"한뼘-곁",
+"synergy":{
+"ah_buyout_c":2944,
+"ah_buyout_fmt":"29실 44코",
+"craft_cost_c":2251,
+"craft_cost_fmt":"22실 51코",
+"helper_owner":"진규",
+"helper_slug":"용-구리",
+"item_id":11128,
+"item_name_ko":"금마법막대",
+"reagents":[
+{
+"icon_url":"api/icon/3577.jpg",
+"item_id":3577,
+"name_ko":"금괴",
+"qty":1,
+"source":"경매장 #110",
+"total_c":1275,
+"unit_price_c":1275
+},
+{
+"icon_url":"api/icon/3478.jpg",
+"item_id":3478,
+"name_ko":"일반 연마석",
+"qty":2,
+"source":"경매장 #110",
+"total_c":976,
+"unit_price_c":488
+}
+],
+"recipe_id":7836
+},
+"title":"Enchanting 147/150"
+},
+{
+"class_color":"#FFFFFF",
+"faction_id":577,
+"kind":"rep_cliff",
+"message":"유집 · 눈망루 마을 중립적 2,873/3,000 — 다음 평판 단계까지 127점 남음",
+"owner":"유집",
+"remaining":127,
+"severity":"high",
+"slug":"한뼘-곁",
+"title":"눈망루 마을 승급 임박 (127점 남음)"
+},
+{
+"class_color":"#FFFFFF",
+"faction_id":470,
+"kind":"rep_cliff",
+"message":"유집 · 톱니항 중립적 2,873/3,000 — 다음 평판 단계까지 127점 남음",
+"owner":"유집",
+"remaining":127,
+"severity":"high",
+"slug":"한뼘-곁",
+"title":"톱니항 승급 임박 (127점 남음)"
+},
+{
+"class_color":"#FFFFFF",
+"faction_id":369,
+"kind":"rep_cliff",
+"message":"유집 · 가젯잔 중립적 2,973/3,000 — 다음 평판 단계까지 27점 남음",
+"owner":"유집",
+"remaining":27,
+"severity":"high",
+"slug":"한뼘-곁",
+"title":"가젯잔 승급 임박 (27점 남음)"
+},
+{
+"class_color":"#FFFFFF",
+"faction_id":72,
+"kind":"rep_cliff",
+"message":"유집 · 스톰윈드 우호적 11,997/12,000 — 다음 평판 단계까지 3점 남음",
+"owner":"유집",
+"remaining":3,
+"severity":"high",
+"slug":"한뼘-곁",
+"title":"스톰윈드 승급 임박 (3점 남음)"
+},
+{
+"class_color":"#FFFFFF",
+"faction_id":69,
+"kind":"rep_cliff",
+"message":"유집 · 다르나서스 약간 우호적 5,903/6,000 — 다음 평판 단계까지 97점 남음",
+"owner":"유집",
+"remaining":97,
+"severity":"high",
+"slug":"한뼘-곁",
+"title":"다르나서스 승급 임박 (97점 남음)"
+},
+{
+"class_color":"#FFFFFF",
+"faction_id":2827,
+"kind":"rep_cliff",
+"message":"유집 · 화약심지 중립적 2,823/3,000 — 다음 평판 단계까지 177점 남음",
+"owner":"유집",
+"remaining":177,
+"severity":"high",
+"slug":"한뼘-곁",
+"title":"화약심지 승급 임박 (177점 남음)"
+},
+{
+"class_color":"#FF7C0A",
+"faction_id":577,
+"kind":"rep_cliff",
+"message":"주연 · 눈망루 마을 중립적 2,873/3,000 — 다음 평판 단계까지 127점 남음",
+"owner":"주연",
+"remaining":127,
+"severity":"high",
+"slug":"돌아온-여니누",
+"title":"눈망루 마을 승급 임박 (127점 남음)"
+},
+{
+"class_color":"#FF7C0A",
+"faction_id":609,
+"kind":"rep_cliff",
+"message":"주연 · 세나리온 의회 중립적 2,885/3,000 — 다음 평판 단계까지 115점 남음",
+"owner":"주연",
+"remaining":115,
+"severity":"high",
+"slug":"돌아온-여니누",
+"title":"세나리온 의회 승급 임박 (115점 남음)"
+},
+{
+"class_color":"#FF7C0A",
+"faction_id":470,
+"kind":"rep_cliff",
+"message":"주연 · 톱니항 중립적 2,873/3,000 — 다음 평판 단계까지 127점 남음",
+"owner":"주연",
+"remaining":127,
+"severity":"high",
+"slug":"돌아온-여니누",
+"title":"톱니항 승급 임박 (127점 남음)"
+},
+{
+"class_color":"#FF7C0A",
+"faction_id":369,
+"kind":"rep_cliff",
+"message":"주연 · 가젯잔 중립적 2,973/3,000 — 다음 평판 단계까지 27점 남음",
+"owner":"주연",
+"remaining":27,
+"severity":"high",
+"slug":"돌아온-여니누",
+"title":"가젯잔 승급 임박 (27점 남음)"
+},
+{
+"class_color":"#FF7C0A",
+"faction_id":2827,
+"kind":"rep_cliff",
+"message":"주연 · 화약심지 중립적 2,823/3,000 — 다음 평판 단계까지 177점 남음",
+"owner":"주연",
+"remaining":177,
+"severity":"high",
+"slug":"돌아온-여니누",
+"title":"화약심지 승급 임박 (177점 남음)"
+},
+{
+"class_color":"#C69B6D",
+"faction_id":21,
+"kind":"rep_cliff",
+"message":"진규 · 무법항 중립적 2,823/3,000 — 다음 평판 단계까지 177점 남음",
+"owner":"진규",
+"remaining":177,
+"severity":"high",
+"slug":"용-구리",
+"title":"무법항 승급 임박 (177점 남음)"
+},
+{
+"class_color":"#FFFFFF",
+"faction_id":2586,
+"kind":"rep_cliff",
+"message":"유집 · 아제로스 상업 관리국 중립적 2,000/3,000 — 다음 평판 단계까지 1,000점 남음",
+"owner":"유집",
+"remaining":1000,
+"severity":"warn",
+"slug":"한뼘-곁",
+"title":"아제로스 상업 관리국 승급 임박 (1,000점 남음)"
+},
+{
+"class_color":"#FFFFFF",
+"faction_id":2740,
+"kind":"rep_cliff",
+"message":"유집 · 키린 토 중립적 2,164/3,000 — 다음 평판 단계까지 836점 남음",
+"owner":"유집",
+"remaining":836,
+"severity":"warn",
+"slug":"한뼘-곁",
+"title":"키린 토 승급 임박 (836점 남음)"
+},
+{
+"class_color":"#FF7C0A",
+"faction_id":54,
+"kind":"rep_cliff",
+"message":"주연 · 놈리건 약간 우호적 4,796/6,000 — 다음 평판 단계까지 1,204점 남음",
+"owner":"주연",
+"remaining":1204,
+"severity":"warn",
+"slug":"돌아온-여니누",
+"title":"놈리건 승급 임박 (1,204점 남음)"
+},
+{
+"class_color":"#FF7C0A",
+"faction_id":2586,
+"kind":"rep_cliff",
+"message":"주연 · 아제로스 상업 관리국 중립적 2,075/3,000 — 다음 평판 단계까지 925점 남음",
+"owner":"주연",
+"remaining":925,
+"severity":"warn",
+"slug":"돌아온-여니누",
+"title":"아제로스 상업 관리국 승급 임박 (925점 남음)"
+},
+{
+"class_color":"#C69B6D",
+"faction_id":577,
+"kind":"rep_cliff",
+"message":"진규 · 눈망루 마을 중립적 2,255/3,000 — 다음 평판 단계까지 745점 남음",
+"owner":"진규",
+"remaining":745,
+"severity":"warn",
+"slug":"용-구리",
+"title":"눈망루 마을 승급 임박 (745점 남음)"
+},
+{
+"class_color":"#C69B6D",
+"faction_id":92,
+"kind":"rep_cliff",
+"message":"진규 · 켄타우로스 - 겔키스일족 중립적 2,020/3,000 — 다음 평판 단계까지 980점 남음",
+"owner":"진규",
+"remaining":980,
+"severity":"warn",
+"slug":"용-구리",
+"title":"켄타우로스 - 겔키스일족 승급 임박 (980점 남음)"
+},
+{
+"class_color":"#C69B6D",
+"faction_id":470,
+"kind":"rep_cliff",
+"message":"진규 · 톱니항 중립적 2,381/3,000 — 다음 평판 단계까지 619점 남음",
+"owner":"진규",
+"remaining":619,
+"severity":"warn",
+"slug":"용-구리",
+"title":"톱니항 승급 임박 (619점 남음)"
+},
+{
+"class_color":"#C69B6D",
+"faction_id":2586,
+"kind":"rep_cliff",
+"message":"진규 · 아제로스 상업 관리국 중립적 2,000/3,000 — 다음 평판 단계까지 1,000점 남음",
+"owner":"진규",
+"remaining":1000,
+"severity":"warn",
+"slug":"용-구리",
+"title":"아제로스 상업 관리국 승급 임박 (1,000점 남음)"
+},
+{
+"class_color":"#C69B6D",
+"faction_id":369,
+"kind":"rep_cliff",
+"message":"진규 · 가젯잔 중립적 2,268/3,000 — 다음 평판 단계까지 732점 남음",
+"owner":"진규",
+"remaining":732,
+"severity":"warn",
+"slug":"용-구리",
+"title":"가젯잔 승급 임박 (732점 남음)"
+},
+{
+"class_color":"#C69B6D",
+"faction_id":93,
+"kind":"rep_cliff",
+"message":"진규 · 켄타우로스 - 마그람일족 중립적 1,900/3,000 — 다음 평판 단계까지 1,100점 남음",
+"owner":"진규",
+"remaining":1100,
+"severity":"warn",
+"slug":"용-구리",
+"title":"켄타우로스 - 마그람일족 승급 임박 (1,100점 남음)"
+}
+],
+"golden_rod_synergy":{
+"ah_buyout_c":2944,
+"ah_buyout_fmt":"29실 44코",
+"craft_cost_c":2251,
+"craft_cost_fmt":"22실 51코",
+"helper_owner":"진규",
+"helper_slug":"용-구리",
+"item_id":11128,
+"item_name_ko":"금마법막대",
+"reagents":[
+{
+"icon_url":"api/icon/3577.jpg",
+"item_id":3577,
+"name_ko":"금괴",
+"qty":1,
+"source":"경매장 #110",
+"total_c":1275,
+"unit_price_c":1275
+},
+{
+"icon_url":"api/icon/3478.jpg",
+"item_id":3478,
+"name_ko":"일반 연마석",
+"qty":2,
+"source":"경매장 #110",
+"total_c":976,
+"unit_price_c":488
+}
+],
+"recipe_id":7836
+},
+"top_reputations":{
+"돌아온-여니누":[
+{
+"faction_id":72,
+"faction_name":"스톰윈드",
+"max":21000,
+"raw":22363,
+"remaining":19637,
+"standing_name":"매우 우호적",
+"tier":6,
+"value":1363
+},
+{
+"faction_id":47,
+"faction_name":"아이언포지",
+"max":12000,
+"raw":10877,
+"remaining":10123,
+"standing_name":"우호적",
+"tier":5,
+"value":1877
+},
+{
+"faction_id":54,
+"faction_name":"놈리건",
+"max":6000,
+"raw":7796,
+"remaining":1204,
+"standing_name":"약간 우호적",
+"tier":4,
+"value":4796
+},
+{
+"faction_id":69,
+"faction_name":"다르나서스",
+"max":6000,
+"raw":6311,
+"remaining":2689,
+"standing_name":"약간 우호적",
+"tier":4,
+"value":3311
+},
+{
+"faction_id":2779,
+"faction_name":"고등 마법원",
+"max":6000,
+"raw":6060,
+"remaining":2940,
+"standing_name":"약간 우호적",
+"tier":4,
+"value":3060
+}
+],
+"용-구리":[
+{
+"faction_id":72,
+"faction_name":"스톰윈드",
+"max":21000,
+"raw":22263,
+"remaining":19737,
+"standing_name":"매우 우호적",
+"tier":6,
+"value":1263
+},
+{
+"faction_id":47,
+"faction_name":"아이언포지",
+"max":12000,
+"raw":12645,
+"remaining":8355,
+"standing_name":"우호적",
+"tier":5,
+"value":3645
+},
+{
+"faction_id":69,
+"faction_name":"다르나서스",
+"max":12000,
+"raw":11047,
+"remaining":9953,
+"standing_name":"우호적",
+"tier":5,
+"value":2047
+},
+{
+"faction_id":54,
+"faction_name":"놈리건",
+"max":12000,
+"raw":9340,
+"remaining":11660,
+"standing_name":"우호적",
+"tier":5,
+"value":340
+},
+{
+"faction_id":2779,
+"faction_name":"고등 마법원",
+"max":6000,
+"raw":6135,
+"remaining":2865,
+"standing_name":"약간 우호적",
+"tier":4,
+"value":3135
+}
+],
+"한뼘-곁":[
+{
+"faction_id":72,
+"faction_name":"스톰윈드",
+"max":12000,
+"raw":20997,
+"remaining":3,
+"standing_name":"우호적",
+"tier":5,
+"value":11997
+},
+{
+"faction_id":47,
+"faction_name":"아이언포지",
+"max":12000,
+"raw":16978,
+"remaining":4022,
+"standing_name":"우호적",
+"tier":5,
+"value":7978
+},
+{
+"faction_id":54,
+"faction_name":"놈리건",
+"max":12000,
+"raw":14190,
+"remaining":6810,
+"standing_name":"우호적",
+"tier":5,
+"value":5190
+},
+{
+"faction_id":69,
+"faction_name":"다르나서스",
+"max":6000,
+"raw":8903,
+"remaining":97,
+"standing_name":"약간 우호적",
+"tier":4,
+"value":5903
+},
+{
+"faction_id":21,
+"faction_name":"무법항",
+"max":6000,
+"raw":4996,
+"remaining":4004,
+"standing_name":"약간 우호적",
+"tier":4,
+"value":1996
+}
+]
+}
+},
+"dungeon_readiness":{
+"dungeons":[
+{
+"area_id":1337,
+"entrance_x":44.6,
+"entrance_y":12.1,
+"entrance_zone":"Badlands",
+"meet_level":45,
+"name_en":"Uldaman",
+"name_ko":"울다만",
+"plan_range":"41–51",
+"quest_count":19,
+"slug":"uldaman"
+},
+{
+"area_id":796,
+"entrance_x":82.6,
+"entrance_y":33.8,
+"entrance_zone":"Tirisfal Glades",
+"meet_level":40,
+"name_en":"Scarlet Monastery",
+"name_ko":"붉은십자군 수도원",
+"plan_range":"묘지 30–38 / 도서관 33–41 / 무기고 36–44 / 대성당 38–46",
+"quest_count":4,
+"slug":"scarlet-monastery"
+},
+{
+"area_id":722,
+"entrance_x":49.0,
+"entrance_y":93.9,
+"entrance_zone":"The Barrens",
+"meet_level":41,
+"name_en":"Razorfen Downs",
+"name_ko":"가시덩굴 구릉",
+"plan_range":"37–46",
+"quest_count":4,
+"slug":"razorfen-downs"
+},
+{
+"area_id":721,
+"entrance_x":24.3,
+"entrance_y":39.8,
+"entrance_zone":"Dun Morogh",
+"meet_level":34,
+"name_en":"Gnomeregan",
+"name_ko":"놈리건",
+"plan_range":"29–38",
+"quest_count":25,
+"slug":"gnomeregan"
+},
+{
+"area_id":491,
+"entrance_x":42.9,
+"entrance_y":90.2,
+"entrance_zone":"The Barrens",
+"meet_level":34,
+"name_en":"Razorfen Kraul",
+"name_ko":"가시덩굴 우리",
+"plan_range":"29–38",
+"quest_count":5,
+"slug":"razorfen-kraul"
+},
+{
+"area_id":16544,
+"entrance_x":8.46,
+"entrance_y":59.21,
+"entrance_zone":"Alterac Mountains",
+"meet_level":33,
+"name_en":"City of Dalaran",
+"name_ko":"달라란",
+"plan_range":"28–35",
+"quest_count":6,
+"slug":"city-of-dalaran"
+},
+{
+"area_id":16732,
+"entrance_x":47.79,
+"entrance_y":56.16,
+"entrance_zone":"Wetlands",
+"meet_level":30,
+"name_en":"Excavation Site: Wetlands",
+"name_ko":"발굴 현장: 저습지",
+"plan_range":"26–33",
+"quest_count":16,
+"slug":"excavation-site"
+}
+],
+"member_summary":{
+"돌아온-여니누":{
+"active":0,
+"class_color":"#FF7C0A",
+"done":6,
+"missing":0,
+"name":"돌아온 여니누",
+"owner":"주연"
+},
+"용-구리":{
+"active":0,
+"class_color":"#C69B6D",
+"done":6,
+"missing":0,
+"name":"용 구리",
+"owner":"진규"
+},
+"한뼘-곁":{
+"active":0,
+"class_color":"#FFFFFF",
+"done":6,
+"missing":0,
+"name":"한뼘 곁",
+"owner":"유집"
+}
+},
+"quests":[
+{
+"faction":"alliance",
+"id":92432,
+"level":33,
+"min_level":30,
+"name_en":"An Alarming Request",
+"name_ko":"다급한 요청",
+"pre_quests":[],
+"reward_summary":"XP 660 / 평판: 2740:10",
+"start_name_ko":"사절 자크",
+"start_x":48.3,
+"start_y":60.0,
+"start_zone":"Hillsbrad Foothills",
+"statuses":{
+"돌아온-여니누":{
+"missing_pre_quests":[],
+"owner":"주연",
+"status":"done"
+},
+"용-구리":{
+"missing_pre_quests":[],
+"owner":"진규",
+"status":"done"
+},
+"한뼘-곁":{
+"missing_pre_quests":[],
+"owner":"유집",
+"status":"done"
+}
+}
+},
+{
+"faction":"alliance",
+"id":92456,
+"level":33,
+"min_level":24,
+"name_en":"A Green Sample",
+"name_ko":"녹빛 표본",
+"pre_quests":[],
+"reward_summary":"아이템: Vine Pruner's Cloak, Thorn Protecting Girdle",
+"start_name_ko":"샤이라미르",
+"start_x":31.5,
+"start_y":62.6,
+"start_zone":"Stormwind City",
+"statuses":{
+"돌아온-여니누":{
+"missing_pre_quests":[],
+"owner":"주연",
+"status":"done"
+},
+"용-구리":{
+"missing_pre_quests":[],
+"owner":"진규",
+"status":"done"
+},
+"한뼘-곁":{
+"missing_pre_quests":[],
+"owner":"유집",
+"status":"done"
+}
+}
+},
+{
+"faction":"alliance",
+"id":92457,
+"level":33,
+"min_level":24,
+"name_en":"Starving Arcane",
+"name_ko":"비전에 굶주린 자들",
+"pre_quests":[],
+"reward_summary":"아이템: Fallen Guard's Pendant, Arcane Infused Rod / 평판: 2740:100",
+"start_name_ko":null,
+"start_x":14.3,
+"start_y":59.6,
+"start_zone":"Alterac Mountains",
+"statuses":{
+"돌아온-여니누":{
+"missing_pre_quests":[],
+"owner":"주연",
+"status":"done"
+},
+"용-구리":{
+"missing_pre_quests":[],
+"owner":"진규",
+"status":"done"
+},
+"한뼘-곁":{
+"missing_pre_quests":[],
+"owner":"유집",
+"status":"done"
+}
+}
+},
+{
+"faction":"alliance",
+"id":92458,
+"level":33,
+"min_level":24,
+"name_en":"Heart of Disruption",
+"name_ko":"분열의 심장",
+"pre_quests":[],
+"reward_summary":"평판: 2740:100",
+"start_name_ko":null,
+"start_x":14.3,
+"start_y":59.6,
+"start_zone":"Alterac Mountains",
+"statuses":{
+"돌아온-여니누":{
+"missing_pre_quests":[],
+"owner":"주연",
+"status":"done"
+},
+"용-구리":{
+"missing_pre_quests":[],
+"owner":"진규",
+"status":"done"
+},
+"한뼘-곁":{
+"missing_pre_quests":[],
+"owner":"유집",
+"status":"done"
+}
+}
+},
+{
+"faction":"alliance",
+"id":92459,
+"level":33,
+"min_level":24,
+"name_en":"Friend of the Kirin Tor",
+"name_ko":"키린 토의 친구",
+"pre_quests":[],
+"reward_summary":"XP 265 / 평판: 2740:10",
+"start_name_ko":null,
+"start_x":14.3,
+"start_y":59.6,
+"start_zone":"Alterac Mountains",
+"statuses":{
+"돌아온-여니누":{
+"missing_pre_quests":[],
+"owner":"주연",
+"status":"done"
+},
+"용-구리":{
+"missing_pre_quests":[],
+"owner":"진규",
+"status":"done"
+},
+"한뼘-곁":{
+"missing_pre_quests":[],
+"owner":"유집",
+"status":"done"
+}
+}
+},
+{
+"faction":"alliance",
+"id":92489,
+"level":33,
+"min_level":24,
+"name_en":"Power Overwhelming",
+"name_ko":"압도적인 힘",
+"pre_quests":[],
+"reward_summary":null,
+"start_name_ko":"고위마술사 안드로매스",
+"start_x":48.7,
+"start_y":87.6,
+"start_zone":"Stormwind City",
+"statuses":{
+"돌아온-여니누":{
+"missing_pre_quests":[],
+"owner":"주연",
+"status":"done"
+},
+"용-구리":{
+"missing_pre_quests":[],
+"owner":"진규",
+"status":"done"
+},
+"한뼘-곁":{
+"missing_pre_quests":[],
+"owner":"유집",
+"status":"done"
+}
+}
+}
+],
+"recommended_area":1337,
+"selected_area":16544,
+"selected_dungeon":{
+"area_id":16544,
+"entrance_x":8.46,
+"entrance_y":59.21,
+"entrance_zone":"Alterac Mountains",
+"meet_level":33,
+"name_en":"City of Dalaran",
+"name_ko":"달라란",
+"plan_range":"28–35",
+"quest_count":6,
+"slug":"city-of-dalaran"
+},
+"shared_active_quests":[
+{
+"id":1364,
+"member_count":3,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+},
+{
+"class_color":"#C69B6D",
+"name":"용 구리",
+"owner":"진규",
+"slug":"용-구리"
+}
+],
+"name":"Mazen's Behest",
+"others":[]
+},
+{
+"id":1448,
+"member_count":3,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+},
+{
+"class_color":"#C69B6D",
+"name":"용 구리",
+"owner":"진규",
+"slug":"용-구리"
+}
+],
+"name":"In Search of The Temple",
+"others":[]
+},
+{
+"id":96770,
+"member_count":3,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+},
+{
+"class_color":"#C69B6D",
+"name":"용 구리",
+"owner":"진규",
+"slug":"용-구리"
+}
+],
+"name":"The Witch Doctor's Head",
+"others":[]
+},
+{
+"id":197,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Raptor Mastery",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"done"
+}
+]
+},
+{
+"id":206,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Mai'Zoth",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"missing"
+}
+]
+},
+{
+"id":580,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Whiskey Slim's Lost Grog",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"missing"
+}
+]
+},
+{
+"id":609,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Voodoo Dues",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"missing"
+}
+]
+},
+{
+"id":611,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"The Curse of the Tides",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"missing"
+}
+]
+},
+{
+"id":621,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Zanzil's Secret",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"missing"
+}
+]
+},
+{
+"id":627,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Favor for Krazek",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"done"
+}
+]
+},
+{
+"id":687,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Theldurin the Lost",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"done"
+}
+]
+},
+{
+"id":707,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#C69B6D",
+"name":"용 구리",
+"owner":"진규",
+"slug":"용-구리"
+}
+],
+"name":"Ironband Wants You!",
+"others":[
+{
+"owner":"주연",
+"slug":"돌아온-여니누",
+"status":"done"
+}
+]
+},
+{
+"id":1179,
+"member_count":2,
+"members":[
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+},
+{
+"class_color":"#C69B6D",
+"name":"용 구리",
+"owner":"진규",
+"slug":"용-구리"
+}
+],
+"name":"The Brassbolts Brothers",
+"others":[
+{
+"owner":"유집",
+"slug":"한뼘-곁",
+"status":"missing"
+}
+]
+},
+{
+"id":2846,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Tiara of the Deep",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"missing"
+}
+]
+},
+{
+"id":2864,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Tran'rek",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"done"
+}
+]
+},
+{
+"id":2872,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Stoley's Debt",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"done"
+}
+]
+},
+{
+"id":7070,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Shadowshard Fragments",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"missing"
+}
+]
+},
+{
+"id":8551,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"The Captain's Chest",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"missing"
+}
+]
+},
+{
+"id":95534,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"Strahnbrad Mystery",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"missing"
+}
+]
+},
+{
+"id":96609,
+"member_count":2,
+"members":[
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+},
+{
+"class_color":"#C69B6D",
+"name":"용 구리",
+"owner":"진규",
+"slug":"용-구리"
+}
+],
+"name":"A Taste of Home",
+"others":[
+{
+"owner":"유집",
+"slug":"한뼘-곁",
+"status":"missing"
+}
+]
+},
+{
+"id":96773,
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"name":"The Coldbringer's Eye",
+"others":[
+{
+"owner":"진규",
+"slug":"용-구리",
+"status":"done"
+}
+]
+}
+]
+},
+"enchant_matrix":{
+"enchanter_owner":"유집",
+"enchanter_skill":147,
+"enchanter_slug":"한뼘-곁",
+"entries":[
+{
+"char_name":"한뼘 곁",
+"class_color":"#FFFFFF",
+"icon_url":"api/icon/7433.svg",
+"item_id":7433,
+"item_level":32,
+"item_name_ko":"장로의 황혼 장갑",
+"item_quality":"UNCOMMON",
+"owner":"유집",
+"recommendations":[],
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"한뼘-곁"
+},
+{
+"char_name":"한뼘 곁",
+"class_color":"#FFFFFF",
+"icon_url":"api/icon/7721.svg",
+"item_id":7721,
+"item_level":39,
+"item_name_ko":"정의의 망치",
+"item_quality":"RARE",
+"owner":"유집",
+"recommendations":[],
+"slot":"MAIN_HAND",
+"slot_ko":"주장비",
+"slug":"한뼘-곁"
+},
+{
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"icon_url":"api/icon/274612.svg",
+"item_id":274612,
+"item_level":35,
+"item_name_ko":"물에 젖은 장례 수의",
+"item_quality":"RARE",
+"owner":"주연",
+"recommendations":[
+{
+"name_en":"Enchant Cloak - Minor Protection",
+"name_ko":"망토 마법부여 - 최하급 보호",
+"protected_mat_names":[
+"이상한 가루"
+],
+"reagents":[
+{
+"icon_url":"api/icon/10940.jpg",
+"item_id":10940,
+"name_ko":"이상한 가루",
+"protected":true,
+"qty":2,
+"source":"경매장 #110",
+"total_c":346,
+"unit_price_c":173
+}
+],
+"recipe_id":4362,
+"total_cost_c":346,
+"total_cost_fmt":"3실 46코",
+"uses_protected_mats":true
+},
+{
+"name_en":"Enchant Cloak - Lesser Protection",
+"name_ko":"망토 마법부여 - 하급 보호",
+"protected_mat_names":[
+"이상한 가루"
+],
+"reagents":[
+{
+"icon_url":"api/icon/10940.jpg",
+"item_id":10940,
+"name_ko":"이상한 가루",
+"protected":true,
+"qty":3,
+"source":"경매장 #110",
+"total_c":519,
+"unit_price_c":173
+},
+{
+"icon_url":"api/icon/10978.jpg",
+"item_id":10978,
+"name_ko":"희미하게 빛나는 작은 결정",
+"protected":false,
+"qty":1,
+"source":"경매장 #110",
+"total_c":960,
+"unit_price_c":960
+}
+],
+"recipe_id":7377,
+"total_cost_c":1479,
+"total_cost_fmt":"14실 79코",
+"uses_protected_mats":true
+}
+],
+"slot":"BACK",
+"slot_ko":"등",
+"slug":"돌아온-여니누"
+},
+{
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"icon_url":"api/icon/4509.jpg",
+"item_id":4509,
+"item_level":40,
+"item_name_ko":"해적 장갑",
+"item_quality":"UNCOMMON",
+"owner":"주연",
+"recommendations":[],
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"돌아온-여니누"
+},
+{
+"char_name":"돌아온 여니누",
+"class_color":"#FF7C0A",
+"icon_url":"api/icon/270066.jpg",
+"item_id":270066,
+"item_level":39,
+"item_name_ko":"대형 장화",
+"item_quality":"UNCOMMON",
+"owner":"주연",
+"recommendations":[
+{
+"name_en":"Enchant Boots - Minor Agility",
+"name_ko":"장화 마법부여 - 최하급 민첩성",
+"protected_mat_names":[
+"이상한 가루",
+"하급 별의 정수"
+],
+"reagents":[
+{
+"icon_url":"api/icon/10940.jpg",
+"item_id":10940,
+"name_ko":"이상한 가루",
+"protected":true,
+"qty":3,
+"source":"경매장 #110",
+"total_c":519,
+"unit_price_c":173
+},
+{
+"icon_url":"api/icon/10998.jpg",
+"item_id":10998,
+"name_ko":"하급 별의 정수",
+"protected":true,
+"qty":1,
+"source":"경매장 #110",
+"total_c":787,
+"unit_price_c":787
+}
+],
+"recipe_id":4404,
+"total_cost_c":1306,
+"total_cost_fmt":"13실 6코",
+"uses_protected_mats":true
+},
+{
+"name_en":"Enchant Boots - Minor Stamina",
+"name_ko":"장화 마법부여 - 최하급 체력",
+"protected_mat_names":[
+"이상한 가루"
+],
+"reagents":[
+{
+"icon_url":"api/icon/10940.jpg",
+"item_id":10940,
+"name_ko":"이상한 가루",
+"protected":true,
+"qty":4,
+"source":"경매장 #110",
+"total_c":692,
+"unit_price_c":173
+}
+],
+"recipe_id":4402,
+"total_cost_c":692,
+"total_cost_fmt":"6실 92코",
+"uses_protected_mats":true
+}
+],
+"slot":"FEET",
+"slot_ko":"발",
+"slug":"돌아온-여니누"
+},
+{
+"char_name":"용 구리",
+"class_color":"#C69B6D",
+"icon_url":"api/icon/281319.jpg",
+"item_id":281319,
+"item_level":32,
+"item_name_ko":"골렘 전쟁 망토",
+"item_quality":"RARE",
+"owner":"진규",
+"recommendations":[
+{
+"name_en":"Enchant Cloak - Minor Protection",
+"name_ko":"망토 마법부여 - 최하급 보호",
+"protected_mat_names":[
+"이상한 가루"
+],
+"reagents":[
+{
+"icon_url":"api/icon/10940.jpg",
+"item_id":10940,
+"name_ko":"이상한 가루",
+"protected":true,
+"qty":2,
+"source":"경매장 #110",
+"total_c":346,
+"unit_price_c":173
+}
+],
+"recipe_id":4362,
+"total_cost_c":346,
+"total_cost_fmt":"3실 46코",
+"uses_protected_mats":true
+},
+{
+"name_en":"Enchant Cloak - Lesser Protection",
+"name_ko":"망토 마법부여 - 하급 보호",
+"protected_mat_names":[
+"이상한 가루"
+],
+"reagents":[
+{
+"icon_url":"api/icon/10940.jpg",
+"item_id":10940,
+"name_ko":"이상한 가루",
+"protected":true,
+"qty":3,
+"source":"경매장 #110",
+"total_c":519,
+"unit_price_c":173
+},
+{
+"icon_url":"api/icon/10978.jpg",
+"item_id":10978,
+"name_ko":"희미하게 빛나는 작은 결정",
+"protected":false,
+"qty":1,
+"source":"경매장 #110",
+"total_c":960,
+"unit_price_c":960
+}
+],
+"recipe_id":7377,
+"total_cost_c":1479,
+"total_cost_fmt":"14실 79코",
+"uses_protected_mats":true
+}
+],
+"slot":"BACK",
+"slot_ko":"등",
+"slug":"용-구리"
+},
+{
+"char_name":"용 구리",
+"class_color":"#C69B6D",
+"icon_url":"api/icon/274600.svg",
+"item_id":274600,
+"item_level":34,
+"item_name_ko":"광전사의 족쇄",
+"item_quality":"RARE",
+"owner":"진규",
+"recommendations":[
+{
+"name_en":"Enchant Bracer - Minor Stamina",
+"name_ko":"손목보호구 마법부여 - 최하급 체력",
+"protected_mat_names":[
+"이상한 가루"
+],
+"reagents":[
+{
+"icon_url":"api/icon/10940.jpg",
+"item_id":10940,
+"name_ko":"이상한 가루",
+"protected":true,
+"qty":2,
+"source":"경매장 #110",
+"total_c":346,
+"unit_price_c":173
+}
+],
+"recipe_id":4301,
+"total_cost_c":346,
+"total_cost_fmt":"3실 46코",
+"uses_protected_mats":true
+},
+{
+"name_en":"Enchant Bracer - Inferior Stamina",
+"name_ko":"손목보호구 마법부여 - 저급 체력",
+"protected_mat_names":[],
+"reagents":[
+{
+"icon_url":"api/icon/247786.jpg",
+"item_id":247786,
+"name_ko":"마법의 티끌",
+"protected":false,
+"qty":1,
+"source":"얼라 상인(3+ NPC)",
+"total_c":10,
+"unit_price_c":10
+}
+],
+"recipe_id":4289,
+"total_cost_c":10,
+"total_cost_fmt":"10코",
+"uses_protected_mats":false
+}
+],
+"slot":"WRIST",
+"slot_ko":"손목",
+"slug":"용-구리"
+},
+{
+"char_name":"용 구리",
+"class_color":"#C69B6D",
+"icon_url":"api/icon/287012.svg",
+"item_id":287012,
+"item_level":40,
+"item_name_ko":"크롤도크 전쟁판금 건틀릿",
+"item_quality":"RARE",
+"owner":"진규",
+"recommendations":[
+{
+"name_en":"Enchant Gloves - Mining",
+"name_ko":"장갑 마법부여 - 채광",
+"protected_mat_names":[
+"영혼 가루"
+],
+"reagents":[
+{
+"icon_url":"api/icon/11083.jpg",
+"item_id":11083,
+"name_ko":"영혼 가루",
+"protected":true,
+"qty":1,
+"source":"경매장 #110",
+"total_c":620,
+"unit_price_c":620
+},
+{
+"icon_url":"api/icon/2772.jpg",
+"item_id":2772,
+"name_ko":"철 광석",
+"protected":false,
+"qty":1,
+"source":"경매장 #110",
+"total_c":345,
+"unit_price_c":345
+}
+],
+"recipe_id":7497,
+"total_cost_c":965,
+"total_cost_fmt":"9실 65코",
+"uses_protected_mats":true
+}
+],
+"slot":"HANDS",
+"slot_ko":"손",
+"slug":"용-구리"
+},
+{
+"char_name":"용 구리",
+"class_color":"#C69B6D",
+"icon_url":"api/icon/6829.svg",
+"item_id":6829,
+"item_level":0,
+"item_name_ko":"평온의 검",
+"item_quality":"RARE",
+"owner":"진규",
+"recommendations":[
+{
+"name_en":"Enchant Weapon - Minor Striking",
+"name_ko":"무기 마법부여 - 최하급 공격력",
+"protected_mat_names":[
+"이상한 가루",
+"하급 마법의 정수"
+],
+"reagents":[
+{
+"icon_url":"api/icon/10940.jpg",
+"item_id":10940,
+"name_ko":"이상한 가루",
+"protected":true,
+"qty":1,
+"source":"경매장 #110",
+"total_c":173,
+"unit_price_c":173
+},
+{
+"icon_url":"api/icon/10938.jpg",
+"item_id":10938,
+"name_ko":"하급 마법의 정수",
+"protected":true,
+"qty":1,
+"source":"경매장 #110",
+"total_c":197,
+"unit_price_c":197
+},
+{
+"icon_url":"api/icon/10978.jpg",
+"item_id":10978,
+"name_ko":"희미하게 빛나는 작은 결정",
+"protected":false,
+"qty":1,
+"source":"경매장 #110",
+"total_c":960,
+"unit_price_c":960
+}
+],
+"recipe_id":4367,
+"total_cost_c":1330,
+"total_cost_fmt":"13실 30코",
+"uses_protected_mats":true
+}
+],
+"slot":"MAIN_HAND",
+"slot_ko":"주장비",
+"slug":"용-구리"
+},
+{
+"char_name":"용 구리",
+"class_color":"#C69B6D",
+"icon_url":"api/icon/7726.svg",
+"item_id":7726,
+"item_level":39,
+"item_name_ko":"붉은십자군 사령관의 아이기스",
+"item_quality":"RARE",
+"owner":"진규",
+"recommendations":[
+{
+"name_en":"Enchant Shield - Minor Stamina",
+"name_ko":"방패 마법부여 - 최하급 체력",
+"protected_mat_names":[
+"이상한 가루",
+"하급 별의 정수"
+],
+"reagents":[
+{
+"icon_url":"api/icon/10998.jpg",
+"item_id":10998,
+"name_ko":"하급 별의 정수",
+"protected":true,
+"qty":1,
+"source":"경매장 #110",
+"total_c":787,
+"unit_price_c":787
+},
+{
+"icon_url":"api/icon/10940.jpg",
+"item_id":10940,
+"name_ko":"이상한 가루",
+"protected":true,
+"qty":1,
+"source":"경매장 #110",
+"total_c":173,
+"unit_price_c":173
+}
+],
+"recipe_id":7356,
+"total_cost_c":960,
+"total_cost_fmt":"9실 60코",
+"uses_protected_mats":true
+}
+],
+"slot":"OFF_HAND",
+"slot_ko":"보조장비",
+"slug":"용-구리"
+}
+],
+"known_enchant_count":20,
+"missing_count":10
+},
+"has_deep_profile":true,
+"house_id":110,
+"latest_profile_kst":"2026-12-03T21:51:14+09:00",
+"party_cards":[
+{
+"active_quest_count":25,
+"avatar_fallback_url":"api/avatar/c3.svg",
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/210/1283026-avatar.jpg",
+"avg_ilvl":36.1,
+"class_color":"#FFFFFF",
+"class_en":"PRIEST",
+"class_ko":"사제",
+"completed_quest_count":599,
+"delta":{
+"completed_quests_diff":{
+"count":0,
+"quests":[]
+},
+"has_prev":true,
+"level_diff":0,
+"new_items":[],
+"prev_ts_kst":"2026-12-03T21:40:00+09:00"
+},
+"empty_slots":[],
+"guild_name":null,
+"has_snapshot":true,
+"is_alt":false,
+"last_login_kst":"2026-12-03 01:02",
+"level":43,
+"name":"한뼘 곁",
+"owner":"유집",
+"professions":[
+{
+"icon_url":"api/prof-icon/197.jpg",
+"id":197,
+"max":225,
+"name_en":"Tailoring",
+"recipe_count":34,
+"skill":167
+},
+{
+"icon_url":"api/prof-icon/333.jpg",
+"id":333,
+"max":150,
+"name_en":"Enchanting",
+"recipe_count":29,
+"skill":147
+},
+{
+"icon_url":"api/prof-icon/185.jpg",
+"id":185,
+"max":225,
+"name_en":"Cooking",
+"recipe_count":23,
+"skill":170
+},
+{
+"icon_url":"api/prof-icon/129.jpg",
+"id":129,
+"max":225,
+"name_en":"First Aid",
+"recipe_count":9,
+"skill":191
+}
+],
+"race_ko":"노움",
+"render_url":"https://render.worldofwarcraft.com/forever-kr/character/210/1283026-main-raw.png",
+"role":"신성 던전 힐러 (21/30/0 목표)",
+"slots":[
+{
+"armor":42,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/4041.svg",
+"inventory_type":"HEAD",
+"item_class_id":4,
+"item_id":4041,
+"item_level":34,
+"item_subclass_name":"천",
+"name_ko":"서광의 두건",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":34,
+"slot":"HEAD",
+"slot_ko":"머리",
+"stats":[
+"지능 +10",
+"체력 +10"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/7722.svg",
+"inventory_type":"NECK",
+"item_class_id":4,
+"item_id":7722,
+"item_level":39,
+"item_subclass_name":"기타",
+"name_ko":"삼위일체의 아뮬렛",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":39,
+"slot":"NECK",
+"slot_ko":"목",
+"stats":[
+"체력 +7",
+"주문력 +8",
+"정신력 +7"
+],
+"two_hand_occupied":false
+},
+{
+"armor":36,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/7057.jpg",
+"inventory_type":"SHOULDER",
+"item_class_id":4,
+"item_id":7057,
+"item_level":36,
+"item_subclass_name":"천",
+"name_ko":"녹색 비단 어깨보호구",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":31,
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"stats":[
+"지능 +11",
+"주문력 +8"
+],
+"two_hand_occupied":false
+},
+{
+"armor":29,
+"empty":false,
+"enchant":"마법부여: 방어도 +20",
+"enchantable":true,
+"icon_url":"api/icon/274613.svg",
+"inventory_type":"CLOAK",
+"item_class_id":4,
+"item_id":274613,
+"item_level":35,
+"item_subclass_name":"천",
+"name_ko":"여사제 망토",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":35,
+"slot":"BACK",
+"slot_ko":"등",
+"stats":[
+"지능 +9",
+"주문 공격력 +4",
+"주문 치유 +11",
+"5초당 마나 회복 +4"
+],
+"two_hand_occupied":false
+},
+{
+"armor":49,
+"empty":false,
+"enchant":"마법부여: 체력 +4",
+"enchantable":true,
+"icon_url":"api/icon/7058.jpg",
+"inventory_type":"CHEST",
+"item_class_id":4,
+"item_id":7058,
+"item_level":37,
+"item_subclass_name":"천",
+"name_ko":"심홍색 비단 조끼",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":32,
+"slot":"CHEST",
+"slot_ko":"가슴",
+"stats":[
+"지능 +10",
+"주문력 +12"
+],
+"two_hand_occupied":false
+},
+{
+"armor":24,
+"empty":false,
+"enchant":"마법부여: 체력 +3",
+"enchantable":true,
+"icon_url":"api/icon/279883.svg",
+"inventory_type":"WRIST",
+"item_class_id":4,
+"item_id":279883,
+"item_level":0,
+"item_subclass_name":"천",
+"name_ko":"반란의 소매장식",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"WRIST",
+"slot_ko":"손목",
+"stats":[
+"체력 +7",
+"주문력 +7"
+],
+"two_hand_occupied":false
+},
+{
+"armor":31,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/7433.svg",
+"inventory_type":"HAND",
+"item_class_id":4,
+"item_id":7433,
+"item_level":32,
+"item_subclass_name":"천",
+"name_ko":"장로의 황혼 장갑",
+"needs_enchant":true,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":32,
+"slot":"HANDS",
+"slot_ko":"손",
+"stats":[
+"지능 +8",
+"주문력 +4",
+"정신력 +5"
+],
+"two_hand_occupied":false
+},
+{
+"armor":30,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/7476.svg",
+"inventory_type":"WAIST",
+"item_class_id":4,
+"item_id":7476,
+"item_level":35,
+"item_subclass_name":"천",
+"name_ko":"지능의 제왕 장식띠",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":35,
+"slot":"WAIST",
+"slot_ko":"허리",
+"stats":[
+"지능 +12"
+],
+"two_hand_occupied":false
+},
+{
+"armor":52,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/279878.svg",
+"inventory_type":"LEGS",
+"item_class_id":4,
+"item_id":279878,
+"item_level":0,
+"item_subclass_name":"천",
+"name_ko":"수습 마술사의 바지",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"LEGS",
+"slot_ko":"다리",
+"stats":[
+"지능 +9",
+"주문 공격력 +8",
+"정신력 +17"
+],
+"two_hand_occupied":false
+},
+{
+"armor":35,
+"empty":false,
+"enchant":"마법부여: 체력 +3",
+"enchantable":true,
+"icon_url":"api/icon/15104.jpg",
+"inventory_type":"FEET",
+"item_class_id":4,
+"item_id":15104,
+"item_level":39,
+"item_subclass_name":"천",
+"name_ko":"깃털날개 장화",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"FEET",
+"slot_ko":"발",
+"stats":[
+"주문력 +6",
+"정신력 +10"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/273031.svg",
+"inventory_type":"FINGER",
+"item_class_id":4,
+"item_id":273031,
+"item_level":27,
+"item_subclass_name":"기타",
+"name_ko":"룬치유사의 인장",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":27,
+"slot":"FINGER_1",
+"slot_ko":"손가락 1",
+"stats":[
+"지능 +6",
+"주문 공격력 +3",
+"주문 치유 +9",
+"정신력 +6"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/286428.svg",
+"inventory_type":"FINGER",
+"item_class_id":4,
+"item_id":286428,
+"item_level":40,
+"item_subclass_name":"기타",
+"name_ko":"두목의 고리",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":40,
+"slot":"FINGER_2",
+"slot_ko":"손가락 2",
+"stats":[
+"체력 +6",
+"주문 공격력 +7",
+"주문 치유 +22",
+"정신력 +5"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/280766.jpg",
+"inventory_type":"TRINKET",
+"item_class_id":4,
+"item_id":280766,
+"item_level":33,
+"item_subclass_name":"기타",
+"name_ko":"물약 가방",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1",
+"stats":[],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/274615.svg",
+"inventory_type":"TRINKET",
+"item_class_id":4,
+"item_id":274615,
+"item_level":35,
+"item_subclass_name":"기타",
+"name_ko":"태고의 심장",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":35,
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2",
+"stats":[
+"냉기 저항력 +18"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/7721.svg",
+"inventory_type":"WEAPONMAINHAND",
+"item_class_id":2,
+"item_id":7721,
+"item_level":39,
+"item_subclass_name":"둔기",
+"name_ko":"정의의 망치",
+"needs_enchant":true,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":39,
+"slot":"MAIN_HAND",
+"slot_ko":"주장비",
+"stats":[
+"체력 +7",
+"정신력 +8"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/11262.svg",
+"inventory_type":"HOLDABLE",
+"item_class_id":4,
+"item_id":11262,
+"item_level":0,
+"item_subclass_name":"기타",
+"name_ko":"로리카의 보주",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"OFF_HAND",
+"slot_ko":"보조장비",
+"stats":[
+"지능 +10",
+"주문 공격력 +6",
+"주문 치유 +18"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/277256.jpg",
+"inventory_type":"RANGEDRIGHT",
+"item_class_id":2,
+"item_id":277256,
+"item_level":45,
+"item_subclass_name":"마법봉",
+"name_ko":"더드가 2번째로 아끼는 마법봉",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":40,
+"slot":"RANGED",
+"slot_ko":"원거리",
+"stats":[
+"지능 +5",
+"5초당 마나 회복 +1"
+],
+"two_hand_occupied":false
+}
+],
+"slug":"한뼘-곁",
+"snapshot_kst":"2026-12-03T21:51:14+09:00",
+"stats":{
+"highlights":[
+{
+"label":"생명력",
+"value":"1,720"
+},
+{
+"label":"마나",
+"value":"3,809"
+},
+{
+"label":"지능",
+"value":"194"
+},
+{
+"label":"주문력",
+"value":"104"
+},
+{
+"label":"주문 극대화",
+"value":"5.6%"
+}
+],
+"raw":{
+"agility":36,
+"armor":420,
+"attack_power":14,
+"block":0.0,
+"dodge":4.9,
+"health":1720,
+"intellect":194,
+"mana_regen":126.0,
+"melee_crit":0.0,
+"parry":0.0,
+"power":3809,
+"power_type":"마나",
+"spell_crit":5.6,
+"spell_power":104,
+"stamina":85,
+"strength":24
+}
+},
+"talents":{
+"expected_points":34,
+"has_data":true,
+"spent_points":34,
+"summary":"수양 16 / 신성 18",
+"trees":[
+{
+"name":"수양",
+"points":16
+},
+{
+"name":"신성",
+"points":18
+}
+],
+"unspent_points":0
+},
+"weakest_slots":[
+{
+"icon_url":"api/icon/273031.svg",
+"item_id":273031,
+"item_level":27,
+"name_ko":"룬치유사의 인장",
+"quality":"RARE",
+"slot":"FINGER_1",
+"slot_ko":"손가락 1"
+},
+{
+"icon_url":"api/icon/7433.svg",
+"item_id":7433,
+"item_level":32,
+"name_ko":"장로의 황혼 장갑",
+"quality":"UNCOMMON",
+"slot":"HANDS",
+"slot_ko":"손"
+},
+{
+"icon_url":"api/icon/280766.jpg",
+"item_id":280766,
+"item_level":33,
+"name_ko":"물약 가방",
+"quality":"UNCOMMON",
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1"
+}
+]
+},
+{
+"active_quest_count":30,
+"avatar_fallback_url":"api/avatar/c2.svg",
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/249/1282809-avatar.jpg",
+"avg_ilvl":36.5,
+"class_color":"#FF7C0A",
+"class_en":"DRUID",
+"class_ko":"드루이드",
+"completed_quest_count":654,
+"delta":{
+"completed_quests_diff":{
+"count":0,
+"quests":[]
+},
+"has_prev":true,
+"level_diff":0,
+"new_items":[],
+"prev_ts_kst":"2026-12-03T21:40:00+09:00"
+},
+"empty_slots":[],
+"guild_name":null,
+"has_snapshot":true,
+"is_alt":false,
+"last_login_kst":"2026-12-03 21:18",
+"level":44,
+"name":"돌아온 여니누",
+"owner":"주연",
+"professions":[
+{
+"icon_url":"api/prof-icon/171.jpg",
+"id":171,
+"max":225,
+"name_en":"Alchemy",
+"recipe_count":29,
+"skill":192
+},
+{
+"icon_url":"api/prof-icon/182.jpg",
+"id":182,
+"max":300,
+"name_en":"Herbalism",
+"recipe_count":4,
+"skill":245
+},
+{
+"icon_url":"api/prof-icon/185.jpg",
+"id":185,
+"max":225,
+"name_en":"Cooking",
+"recipe_count":36,
+"skill":199
+},
+{
+"icon_url":"api/prof-icon/356.jpg",
+"id":356,
+"max":225,
+"name_en":"Fishing",
+"recipe_count":2,
+"skill":131
+},
+{
+"icon_url":"api/prof-icon/129.jpg",
+"id":129,
+"max":300,
+"name_en":"First Aid",
+"recipe_count":16,
+"skill":225
+}
+],
+"race_ko":"고등 마법원 스카이본",
+"render_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/249/1282809-main-raw.png",
+"role":"딜러 · 연금/약초",
+"slots":[
+{
+"armor":109,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/275002.svg",
+"inventory_type":"HEAD",
+"item_class_id":4,
+"item_id":275002,
+"item_level":40,
+"item_subclass_name":"가죽",
+"name_ko":"전쟁 조련사의 시선",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":40,
+"slot":"HEAD",
+"slot_ko":"머리",
+"stats":[
+"지능 +10",
+"민첩성 +11",
+"체력 +17"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/12040.svg",
+"inventory_type":"NECK",
+"item_class_id":4,
+"item_id":12040,
+"item_level":33,
+"item_subclass_name":"기타",
+"name_ko":"산적의 수목 펜던트",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":33,
+"slot":"NECK",
+"slot_ko":"목",
+"stats":[
+"민첩성 +3",
+"체력 +6",
+"전투력 +7"
+],
+"two_hand_occupied":false
+},
+{
+"armor":93,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/279879.svg",
+"inventory_type":"SHOULDER",
+"item_class_id":4,
+"item_id":279879,
+"item_level":0,
+"item_subclass_name":"가죽",
+"name_ko":"룬새김 견장",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"stats":[
+"민첩성 +11",
+"체력 +12",
+"방어 +4"
+],
+"two_hand_occupied":false
+},
+{
+"armor":29,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/274612.svg",
+"inventory_type":"CLOAK",
+"item_class_id":4,
+"item_id":274612,
+"item_level":35,
+"item_subclass_name":"천",
+"name_ko":"물에 젖은 장례 수의",
+"needs_enchant":true,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":35,
+"slot":"BACK",
+"slot_ko":"등",
+"stats":[
+"체력 +7",
+"치명타 및 극대화 +7",
+"전투력 +12"
+],
+"two_hand_occupied":false
+},
+{
+"armor":109,
+"empty":false,
+"enchant":"마법부여: 체력 +4",
+"enchantable":true,
+"icon_url":"api/icon/280505.svg",
+"inventory_type":"CHEST",
+"item_class_id":4,
+"item_id":280505,
+"item_level":0,
+"item_subclass_name":"가죽",
+"name_ko":"낡은 가죽 재킷",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"CHEST",
+"slot_ko":"가슴",
+"stats":[
+"민첩성 +2",
+"힘 +15",
+"체력 +2"
+],
+"two_hand_occupied":false
+},
+{
+"armor":55,
+"empty":false,
+"enchant":"마법부여: 민첩성 +3",
+"enchantable":true,
+"icon_url":"api/icon/19508.svg",
+"inventory_type":"WRIST",
+"item_class_id":4,
+"item_id":19508,
+"item_level":37,
+"item_subclass_name":"가죽",
+"name_ko":"낙인 찍힌 가죽 팔보호구",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":37,
+"slot":"WRIST",
+"slot_ko":"손목",
+"stats":[
+"체력 +6",
+"전투력 +20"
+],
+"two_hand_occupied":false
+},
+{
+"armor":69,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/4509.jpg",
+"inventory_type":"HAND",
+"item_class_id":4,
+"item_id":4509,
+"item_level":40,
+"item_subclass_name":"가죽",
+"name_ko":"해적 장갑",
+"needs_enchant":true,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"HANDS",
+"slot_ko":"손",
+"stats":[
+"민첩성 +3",
+"힘 +11"
+],
+"two_hand_occupied":false
+},
+{
+"armor":57,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/3562.svg",
+"inventory_type":"WAIST",
+"item_class_id":4,
+"item_id":3562,
+"item_level":0,
+"item_subclass_name":"가죽",
+"name_ko":"지지의 허리띠",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"WAIST",
+"slot_ko":"허리",
+"stats":[
+"민첩성 +7",
+"체력 +3"
+],
+"two_hand_occupied":false
+},
+{
+"armor":103,
+"empty":false,
+"enchant":"마법부여: 체력 +4 / 방어도 +32",
+"enchantable":false,
+"icon_url":"api/icon/7478.svg",
+"inventory_type":"LEGS",
+"item_class_id":4,
+"item_id":7478,
+"item_level":38,
+"item_subclass_name":"가죽",
+"name_ko":"산적의 순찰자 다리보호구",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":38,
+"slot":"LEGS",
+"slot_ko":"다리",
+"stats":[
+"민첩성 +6",
+"체력 +13",
+"전투력 +15"
+],
+"two_hand_occupied":false
+},
+{
+"armor":75,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/270066.jpg",
+"inventory_type":"FEET",
+"item_class_id":4,
+"item_id":270066,
+"item_level":39,
+"item_subclass_name":"가죽",
+"name_ko":"대형 장화",
+"needs_enchant":true,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"FEET",
+"slot_ko":"발",
+"stats":[
+"힘 +9",
+"체력 +6"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/274614.svg",
+"inventory_type":"FINGER",
+"item_class_id":4,
+"item_id":274614,
+"item_level":36,
+"item_subclass_name":"기타",
+"name_ko":"손마디뼈 반지",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":36,
+"slot":"FINGER_1",
+"slot_ko":"손가락 1",
+"stats":[
+"체력 +7",
+"물리 공격력 +2"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/4549.jpg",
+"inventory_type":"FINGER",
+"item_class_id":4,
+"item_id":4549,
+"item_level":46,
+"item_subclass_name":"기타",
+"name_ko":"불바다 반지",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"FINGER_2",
+"slot_ko":"손가락 2",
+"stats":[
+"민첩성 +2",
+"힘 +2",
+"체력 +10"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/275009.svg",
+"inventory_type":"TRINKET",
+"item_class_id":4,
+"item_id":275009,
+"item_level":42,
+"item_subclass_name":"기타",
+"name_ko":"격돌의 문장",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":42,
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1",
+"stats":[
+"전투력 +14"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/280766.jpg",
+"inventory_type":"TRINKET",
+"item_class_id":4,
+"item_id":280766,
+"item_level":33,
+"item_subclass_name":"기타",
+"name_ko":"물약 가방",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2",
+"stats":[],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":"마법부여: 무기 공격력 +4",
+"enchantable":true,
+"icon_url":"api/icon/7723.svg",
+"inventory_type":"TWOHWEAPON",
+"item_class_id":2,
+"item_id":7723,
+"item_level":39,
+"item_subclass_name":"둔기",
+"name_ko":"모그레인의 철퇴",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":39,
+"slot":"MAIN_HAND",
+"slot_ko":"주장비",
+"stats":[
+"지능 +16",
+"힘 +8",
+"체력 +14"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":true,
+"enchant":null,
+"enchantable":false,
+"icon_url":null,
+"inventory_type":null,
+"item_class_id":null,
+"item_id":null,
+"item_level":0,
+"item_subclass_name":null,
+"name_ko":"양손 무기 착용 중",
+"needs_enchant":false,
+"quality":"POOR",
+"quality_color":"#9d9d9d",
+"required_level":0,
+"slot":"OFF_HAND",
+"slot_ko":"보조장비",
+"stats":[],
+"two_hand_occupied":true
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/263411.jpg",
+"inventory_type":"RELIC",
+"item_class_id":4,
+"item_id":263411,
+"item_level":16,
+"item_subclass_name":"우상",
+"name_ko":"변덕스러운 조류의 우상",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"RANGED",
+"slot_ko":"원거리",
+"stats":[],
+"two_hand_occupied":false
+}
+],
+"slug":"돌아온-여니누",
+"snapshot_kst":"2026-12-03T21:51:14+09:00",
+"stats":{
+"highlights":[
+{
+"label":"생명력",
+"value":"2,973"
+},
+{
+"label":"마나",
+"value":"2,359"
+},
+{
+"label":"민첩",
+"value":"98"
+},
+{
+"label":"지능",
+"value":"113"
+},
+{
+"label":"전투력",
+"value":"232"
+}
+],
+"raw":{
+"agility":98,
+"armor":927,
+"attack_power":232,
+"block":0.0,
+"dodge":11.4,
+"health":2973,
+"intellect":113,
+"mana_regen":78.0,
+"melee_crit":2.6,
+"parry":0.0,
+"power":2359,
+"power_type":"마나",
+"spell_crit":5.0,
+"spell_power":0,
+"stamina":162,
+"strength":92
+}
+},
+"talents":{
+"expected_points":35,
+"has_data":true,
+"spent_points":35,
+"summary":"조화 4 / 야성 23 / 회복 8",
+"trees":[
+{
+"name":"조화",
+"points":4
+},
+{
+"name":"야성",
+"points":23
+},
+{
+"name":"회복",
+"points":8
+}
+],
+"unspent_points":0
+},
+"weakest_slots":[
+{
+"icon_url":"api/icon/263411.jpg",
+"item_id":263411,
+"item_level":16,
+"name_ko":"변덕스러운 조류의 우상",
+"quality":"UNCOMMON",
+"slot":"RANGED",
+"slot_ko":"원거리"
+},
+{
+"icon_url":"api/icon/12040.svg",
+"item_id":12040,
+"item_level":33,
+"name_ko":"산적의 수목 펜던트",
+"quality":"UNCOMMON",
+"slot":"NECK",
+"slot_ko":"목"
+},
+{
+"icon_url":"api/icon/280766.jpg",
+"item_id":280766,
+"item_level":33,
+"name_ko":"물약 가방",
+"quality":"UNCOMMON",
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2"
+}
+]
+},
+{
+"active_quest_count":29,
+"avatar_fallback_url":"api/avatar/c1.svg",
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/202/1063370-avatar.jpg",
+"avg_ilvl":35.4,
+"class_color":"#C69B6D",
+"class_en":"WARRIOR",
+"class_ko":"전사",
+"completed_quest_count":765,
+"delta":{
+"completed_quests_diff":{
+"count":0,
+"quests":[]
+},
+"has_prev":true,
+"level_diff":0,
+"new_items":[],
+"prev_ts_kst":"2026-12-03T21:40:00+09:00"
+},
+"empty_slots":[],
+"guild_name":null,
+"has_snapshot":true,
+"is_alt":false,
+"last_login_kst":"2026-12-03 11:12",
+"level":46,
+"name":"용 구리",
+"owner":"진규",
+"professions":[
+{
+"icon_url":"api/prof-icon/186.jpg",
+"id":186,
+"max":225,
+"name_en":"Mining",
+"recipe_count":11,
+"skill":200
+},
+{
+"icon_url":"api/prof-icon/164.jpg",
+"id":164,
+"max":225,
+"name_en":"Blacksmithing",
+"recipe_count":47,
+"skill":140
+},
+{
+"icon_url":"api/prof-icon/185.jpg",
+"id":185,
+"max":225,
+"name_en":"Cooking",
+"recipe_count":40,
+"skill":214
+},
+{
+"icon_url":"api/prof-icon/356.jpg",
+"id":356,
+"max":150,
+"name_en":"Fishing",
+"recipe_count":2,
+"skill":102
+},
+{
+"icon_url":"api/prof-icon/129.jpg",
+"id":129,
+"max":225,
+"name_en":"First Aid",
+"recipe_count":15,
+"skill":210
+}
+],
+"race_ko":"고등 마법원 스카이본",
+"render_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/202/1063370-main-raw.png",
+"role":"탱커 · 채광/대장",
+"slots":[
+{
+"armor":398,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/275006.svg",
+"inventory_type":"HEAD",
+"item_class_id":4,
+"item_id":275006,
+"item_level":41,
+"item_subclass_name":"판금",
+"name_ko":"크롤도크 전쟁판금 투구",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":41,
+"slot":"HEAD",
+"slot_ko":"머리",
+"stats":[
+"힘 +19",
+"체력 +10",
+"정신력 +10"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/7746.svg",
+"inventory_type":"NECK",
+"item_class_id":4,
+"item_id":7746,
+"item_level":0,
+"item_subclass_name":"기타",
+"name_ko":"탐험가 연맹 증표",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"NECK",
+"slot_ko":"목",
+"stats":[
+"체력 +9",
+"정신력 +9"
+],
+"two_hand_occupied":false
+},
+{
+"armor":173,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/6792.jpg",
+"inventory_type":"SHOULDER",
+"item_class_id":4,
+"item_id":6792,
+"item_level":40,
+"item_subclass_name":"사슬",
+"name_ko":"핏빛 어깨갑옷",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"stats":[
+"힘 +8",
+"정신력 +8"
+],
+"two_hand_occupied":false
+},
+{
+"armor":24,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/281319.jpg",
+"inventory_type":"CLOAK",
+"item_class_id":4,
+"item_id":281319,
+"item_level":32,
+"item_subclass_name":"천",
+"name_ko":"골렘 전쟁 망토",
+"needs_enchant":true,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"BACK",
+"slot_ko":"등",
+"stats":[
+"힘 +6",
+"추가 방어도 +72"
+],
+"two_hand_occupied":false
+},
+{
+"armor":250,
+"empty":false,
+"enchant":"마법부여: 체력 +4 / 방어도 +32",
+"enchantable":true,
+"icon_url":"api/icon/10328.svg",
+"inventory_type":"CHEST",
+"item_class_id":4,
+"item_id":10328,
+"item_level":34,
+"item_subclass_name":"사슬",
+"name_ko":"붉은십자군 흉갑",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":34,
+"slot":"CHEST",
+"slot_ko":"가슴",
+"stats":[
+"힘 +8",
+"체력 +19"
+],
+"two_hand_occupied":false
+},
+{
+"armor":109,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/274600.svg",
+"inventory_type":"WRIST",
+"item_class_id":4,
+"item_id":274600,
+"item_level":34,
+"item_subclass_name":"사슬",
+"name_ko":"광전사의 족쇄",
+"needs_enchant":true,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":34,
+"slot":"WRIST",
+"slot_ko":"손목",
+"stats":[
+"힘 +7",
+"방어 +6"
+],
+"two_hand_occupied":false
+},
+{
+"armor":300,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/287012.svg",
+"inventory_type":"HAND",
+"item_class_id":4,
+"item_id":287012,
+"item_level":40,
+"item_subclass_name":"판금",
+"name_ko":"크롤도크 전쟁판금 건틀릿",
+"needs_enchant":true,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":40,
+"slot":"HANDS",
+"slot_ko":"손",
+"stats":[
+"체력 +9",
+"무기 막기 +15"
+],
+"two_hand_occupied":false
+},
+{
+"armor":136,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/10329.svg",
+"inventory_type":"WAIST",
+"item_class_id":4,
+"item_id":10329,
+"item_level":32,
+"item_subclass_name":"사슬",
+"name_ko":"붉은십자군 허리띠",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":32,
+"slot":"WAIST",
+"slot_ko":"허리",
+"stats":[
+"힘 +12",
+"체력 +10"
+],
+"two_hand_occupied":false
+},
+{
+"armor":211,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/9625.svg",
+"inventory_type":"LEGS",
+"item_class_id":4,
+"item_id":9625,
+"item_level":0,
+"item_subclass_name":"사슬",
+"name_ko":"이중 강화 다리보호구",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"LEGS",
+"slot_ko":"다리",
+"stats":[
+"힘 +12",
+"방어 +5",
+"추가 방어도 +120"
+],
+"two_hand_occupied":false
+},
+{
+"armor":180,
+"empty":false,
+"enchant":"마법부여: 체력 +4 / 방어도 +32",
+"enchantable":true,
+"icon_url":"api/icon/19509.svg",
+"inventory_type":"FEET",
+"item_class_id":4,
+"item_id":19509,
+"item_level":37,
+"item_subclass_name":"사슬",
+"name_ko":"더러운 사슬 장화",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":37,
+"slot":"FEET",
+"slot_ko":"발",
+"stats":[
+"체력 +14",
+"추가 방어도 +90"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/276899.jpg",
+"inventory_type":"FINGER",
+"item_class_id":4,
+"item_id":276899,
+"item_level":38,
+"item_subclass_name":"기타",
+"name_ko":"손마디 골무",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"FINGER_1",
+"slot_ko":"손가락 1",
+"stats":[
+"체력 +8",
+"5초당 생명력 +9",
+"추가 방어도 +50"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/275000.svg",
+"inventory_type":"FINGER",
+"item_class_id":4,
+"item_id":275000,
+"item_level":40,
+"item_subclass_name":"기타",
+"name_ko":"자르모크의 판금 인장",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":40,
+"slot":"FINGER_2",
+"slot_ko":"손가락 2",
+"stats":[
+"체력 +9",
+"적중 +5",
+"피해 방어량 +11"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/3456.svg",
+"inventory_type":"TRINKET",
+"item_class_id":4,
+"item_id":3456,
+"item_level":25,
+"item_subclass_name":"기타",
+"name_ko":"사냥개 호각",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":25,
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1",
+"stats":[
+"암흑 저항력 +5"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/280766.jpg",
+"inventory_type":"TRINKET",
+"item_class_id":4,
+"item_id":280766,
+"item_level":33,
+"item_subclass_name":"기타",
+"name_ko":"물약 가방",
+"needs_enchant":false,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":0,
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2",
+"stats":[],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/6829.svg",
+"inventory_type":"WEAPON",
+"item_class_id":2,
+"item_id":6829,
+"item_level":0,
+"item_subclass_name":"도검",
+"name_ko":"평온의 검",
+"needs_enchant":true,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":0,
+"slot":"MAIN_HAND",
+"slot_ko":"주장비",
+"stats":[
+"체력 +9",
+"정신력 +4"
+],
+"two_hand_occupied":false
+},
+{
+"armor":1548,
+"empty":false,
+"enchant":null,
+"enchantable":true,
+"icon_url":"api/icon/7726.svg",
+"inventory_type":"SHIELD",
+"item_class_id":4,
+"item_id":7726,
+"item_level":39,
+"item_subclass_name":"방패",
+"name_ko":"붉은십자군 사령관의 아이기스",
+"needs_enchant":true,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":39,
+"slot":"OFF_HAND",
+"slot_ko":"보조장비",
+"stats":[
+"힘 +7",
+"체력 +8"
+],
+"two_hand_occupied":false
+},
+{
+"armor":null,
+"empty":false,
+"enchant":null,
+"enchantable":false,
+"icon_url":"api/icon/274160.svg",
+"inventory_type":"THROWN",
+"item_class_id":2,
+"item_id":274160,
+"item_level":31,
+"item_subclass_name":"투척 무기",
+"name_ko":"가시분노 투척용 도끼",
+"needs_enchant":false,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":31,
+"slot":"RANGED",
+"slot_ko":"원거리",
+"stats":[
+"힘 +4",
+"추가 방어도 +40"
+],
+"two_hand_occupied":false
+}
+],
+"slug":"용-구리",
+"snapshot_kst":"2026-12-03T21:51:14+09:00",
+"stats":{
+"highlights":[
+{
+"label":"생명력",
+"value":"3,526"
+},
+{
+"label":"방어도",
+"value":"3,995"
+},
+{
+"label":"힘",
+"value":"170"
+},
+{
+"label":"전투력",
+"value":"458"
+},
+{
+"label":"회피·무막·방막",
+"value":"22.3%"
+}
+],
+"raw":{
+"agility":65,
+"armor":3995,
+"attack_power":458,
+"block":10.7,
+"dodge":5.0,
+"health":3526,
+"intellect":31,
+"mana_regen":0.0,
+"melee_crit":9.3,
+"parry":6.6,
+"power":100,
+"power_type":"분노",
+"spell_crit":0.0,
+"spell_power":0,
+"stamina":195,
+"strength":170
+}
+},
+"talents":{
+"expected_points":37,
+"has_data":true,
+"spent_points":37,
+"summary":"분노 5 / 방어 32",
+"trees":[
+{
+"name":"분노",
+"points":5
+},
+{
+"name":"방어",
+"points":32
+}
+],
+"unspent_points":0
+},
+"weakest_slots":[
+{
+"icon_url":"api/icon/3456.svg",
+"item_id":3456,
+"item_level":25,
+"name_ko":"사냥개 호각",
+"quality":"RARE",
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1"
+},
+{
+"icon_url":"api/icon/274160.svg",
+"item_id":274160,
+"item_level":31,
+"name_ko":"가시분노 투척용 도끼",
+"quality":"RARE",
+"slot":"RANGED",
+"slot_ko":"원거리"
+},
+{
+"icon_url":"api/icon/281319.jpg",
+"item_id":281319,
+"item_level":32,
+"name_ko":"골렘 전쟁 망토",
+"quality":"RARE",
+"slot":"BACK",
+"slot_ko":"등"
+}
+]
+}
+],
+"party_deltas":[]
+}

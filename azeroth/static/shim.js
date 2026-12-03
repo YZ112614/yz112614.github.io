@@ -46,6 +46,11 @@
         return jsonRes(await getData(m.trends[days] || m.trends['14']));
       }
       if (u.pathname === '/api/ledger') return jsonRes(await getData('ledger.json'));
+      if (u.pathname === '/api/warroom') {
+        const area = u.searchParams.get('dungeon_area') || '';
+        const map = m.warroom || { '': 'warroom.json' };
+        return jsonRes(await getData(map[area] || map[''] || 'warroom.json'));
+      }
     } catch (e) {
       return jsonRes({ detail: String(e && e.message || e) }, 502);
     }

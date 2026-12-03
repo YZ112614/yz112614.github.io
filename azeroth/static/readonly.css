@@ -1,5 +1,6 @@
 /* 읽기 전용 스냅샷: 쓰기 기능은 숨긴다 */
 #btn-refresh,
+#btn-sync-profile,
 #tab-chat,
 #panel-chat,
 #ledger-form,
