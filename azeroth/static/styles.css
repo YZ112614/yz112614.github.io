@@ -1770,11 +1770,499 @@ html, body {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
 }
 
+/* ── TAB 1: Party War Room (원정 · 작전실) ── */
+.warroom-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.warroom-radar {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 0.6rem;
+}
+
+.radar-pill {
+  border-radius: 8px;
+  padding: 0.62rem 0.78rem;
+  background: linear-gradient(180deg, #1b1822, #11131d);
+  border: 1px solid var(--bronze-dim);
+  border-left: 4px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.radar-pill.sev-high {
+  border-left-color: var(--bad);
+  background: linear-gradient(180deg, #27151b, #14111a);
+}
+
+.radar-pill.sev-warn {
+  border-left-color: var(--warn);
+}
+
+.radar-pill.sev-delta {
+  border-left-color: var(--ok);
+  background: linear-gradient(180deg, #13241d, #0f1419);
+}
+
+.radar-pill-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.radar-pill-msg {
+  font-size: 0.83rem;
+  color: var(--ink-light);
+  line-height: 1.4;
+}
+
+.radar-synergy-line {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: #ffe8a3;
+  margin-top: 0.15rem;
+}
+
+.warroom-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.wr-char-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 9px;
+  background: linear-gradient(180deg, #181d2c 0%, #0e111a 100%);
+  border: 1px solid var(--bronze-dim);
+  box-shadow: inset 0 1px 0 rgba(255, 215, 110, 0.14), 0 4px 16px rgba(0, 0, 0, 0.45);
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  transition: border-color 140ms ease, box-shadow 140ms ease, opacity 140ms ease;
+}
+
+.wr-char-card.is-focused {
+  border-color: var(--gold);
+  box-shadow: inset 0 0 0 1px rgba(255, 209, 0, 0.35), 0 0 18px rgba(255, 209, 0, 0.22);
+}
+
+.wr-char-card.is-dimmed {
+  opacity: 0.56;
+}
+
+.wr-render-bg {
+  position: absolute;
+  right: -18px;
+  top: -12px;
+  width: 170px;
+  height: 195px;
+  object-fit: cover;
+  object-position: top center;
+  opacity: 0.22;
+  pointer-events: none;
+  mask-image: linear-gradient(to left, rgba(0, 0, 0, 0.95) 20%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 0.95) 20%, transparent 100%);
+}
+
+.wr-card-hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.wr-card-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.wr-card-meta {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.5rem;
+  align-items: center;
+  margin-top: 0.18rem;
+}
+
+.wr-ilvl-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.08rem 0.42rem;
+  border-radius: 4px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  background: rgba(255, 209, 0, 0.14);
+  border: 1px solid rgba(255, 209, 0, 0.45);
+  color: var(--gold);
+}
+
+.wr-stats-bar {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(74px, 1fr));
+  gap: 0.35rem;
+}
+
+.wr-stat-pill {
+  background: rgba(9, 12, 20, 0.85);
+  border: 1px solid var(--iron-line);
+  border-radius: 6px;
+  padding: 0.3rem 0.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+}
+
+.wr-stat-lbl {
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
+.wr-stat-val {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--ink-light);
+}
+
+.wr-talent-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  padding: 0.35rem 0.55rem;
+  border-radius: 6px;
+  background: rgba(10, 13, 21, 0.78);
+  border: 1px solid rgba(44, 53, 74, 0.9);
+  font-size: 0.78rem;
+}
+
+.wr-gear-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.36rem;
+}
+
+.gear-slot-btn {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  color: var(--ink-muted);
+  font: inherit;
+}
+
+.gear-slot-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.gear-slot-empty {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  border: 1px dashed #4a556e;
+  background: rgba(9, 12, 20, 0.7);
+  display: grid;
+  place-items: center;
+  font-size: 0.64rem;
+  color: #7d879e;
+  text-align: center;
+  line-height: 1.1;
+}
+
+.gear-slot-lbl {
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.gear-ilvl-tag {
+  position: absolute;
+  left: 1px;
+  top: 1px;
+  background: rgba(7, 9, 14, 0.88);
+  color: #f2ece0;
+  font-size: 0.62rem;
+  font-weight: 800;
+  padding: 0 3px;
+  border-radius: 3px;
+  line-height: 1.25;
+  pointer-events: none;
+}
+
+.gear-ench-dot {
+  position: absolute;
+  right: 1px;
+  top: 1px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1px solid #000;
+  pointer-events: none;
+}
+
+.gear-ench-dot.ok {
+  background: var(--ok);
+  box-shadow: 0 0 6px rgba(69, 227, 140, 0.85);
+}
+
+.gear-ench-dot.miss {
+  background: var(--warn);
+  box-shadow: 0 0 6px rgba(245, 184, 65, 0.85);
+}
+
+.wr-card-foot {
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid rgba(44, 53, 74, 0.7);
+  padding-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+  font-size: 0.76rem;
+}
+
+.wr-rep-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.wr-rep-pill {
+  font-size: 0.71rem;
+  padding: 0.12rem 0.42rem;
+  border-radius: 4px;
+  background: #0d111b;
+  border: 1px solid var(--iron-line);
+  color: var(--ink-muted);
+}
+
+.wr-rep-pill.near {
+  border-color: rgba(245, 184, 65, 0.6);
+  color: #ffe299;
+  background: rgba(214, 148, 30, 0.16);
+}
+
+/* Dungeon Readiness */
+.warroom-dungeon-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.warroom-dungeon-head p {
+  margin: 0.2rem 0 0;
+}
+
+.wr-member-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.wr-member-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  background: #121724;
+  border: 1px solid var(--iron-line);
+  font-size: 0.8rem;
+}
+
+.wr-shared-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.52rem 0.7rem;
+  border-radius: 7px;
+  background: rgba(255, 209, 0, 0.06);
+  border: 1px solid rgba(184, 145, 58, 0.35);
+  font-size: 0.8rem;
+}
+
+.wr-shared-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.52rem;
+  border-radius: 5px;
+  background: #141926;
+  border: 1px solid var(--bronze-dim);
+  font-size: 0.77rem;
+}
+
+.wr-qstatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.14rem 0.48rem;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.wr-qstatus.done {
+  background: var(--ok-bg);
+  color: var(--ok);
+  border: 1px solid rgba(69, 227, 140, 0.45);
+}
+
+.wr-qstatus.active {
+  background: rgba(255, 209, 0, 0.16);
+  color: var(--gold);
+  border: 1px solid rgba(255, 209, 0, 0.45);
+}
+
+.wr-qstatus.missing {
+  background: rgba(184, 176, 156, 0.12);
+  color: var(--ink-muted);
+  border: 1px solid rgba(184, 176, 156, 0.32);
+}
+
+/* Enchant Matrix & BoE Sniper 2-column Split */
+.warroom-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  align-items: start;
+}
+
+.wr-col-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.wr-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.wr-row-card {
+  border-radius: 7px;
+  background: var(--bg-panel);
+  border: 1px solid var(--iron-line);
+  padding: 0.62rem 0.72rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.wr-row-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.wr-row-item {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.wr-row-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.wr-row-sub {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+.wr-ench-recs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-top: 0.35rem;
+  border-top: 1px dashed rgba(44, 53, 74, 0.85);
+}
+
+.wr-ench-opt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+}
+
+.wr-reag-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.15rem;
+}
+
+.wr-reag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  background: #0b0e16;
+  border: 1px solid var(--iron-line);
+  border-radius: 4px;
+  padding: 0.08rem 0.35rem;
+}
+
+.wr-reag-chip img {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+}
+
 /* ── Responsive Breakpoints (390px mobile to 1280px+ desktop) ── */
 @media (max-width: 960px) {
-  .party-frames {
-    grid-template-columns: 1fr;
-  }
+  .party-frames,
+  .warroom-cards-grid,
+  .warroom-split,
   .ledger-grid {
     grid-template-columns: 1fr;
   }

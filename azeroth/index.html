@@ -38,7 +38,7 @@
           <span class="sfx-icon" aria-hidden="true">🔇</span>
           <span class="sfx-label">효과음 끔</span>
         </button>
-        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 19:44 KST (12/03)</div>
+        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 21:44 KST (12/03)</div>
         <button id="btn-refresh" type="button" class="wow-btn wow-btn-iron" title="Blizzard API로 최신 경매장·아머리 갱신">
           시세 갱신
         </button>
@@ -51,7 +51,10 @@
 
     <nav class="wow-tabs-wrap" aria-label="공방 메뉴">
       <div class="wow-tablist" role="tablist" aria-label="대시보드 메뉴">
-        <button type="button" role="tab" id="tab-workshop" aria-selected="true" tabindex="0" data-panel="panel-workshop">
+        <button type="button" role="tab" id="tab-warroom" aria-selected="true" tabindex="0" data-panel="panel-warroom">
+          원정 · 작전실
+        </button>
+        <button type="button" role="tab" id="tab-workshop" aria-selected="false" tabindex="-1" data-panel="panel-workshop">
           전문기술 공방
         </button>
         <button type="button" role="tab" id="tab-trends" aria-selected="false" tabindex="-1" data-panel="panel-trends">
@@ -69,8 +72,105 @@
   <div class="ro-banner" role="note">읽기 전용 스냅샷입니다. 시세는 약 1시간마다 새로 올라와요. 시세 갱신 · 경매장 등록 기록 · 거래 장부 쓰기 · 아제로스 서기관 채팅은 맥미니 앱에서만 쓸 수 있어요.</div>
 
   <main class="main-shell">
-    <!-- TAB 1: TradeSkillFrame Split Workbench -->
-    <section id="panel-workshop" role="tabpanel" aria-labelledby="tab-workshop">
+    <!-- TAB 1: Party War Room (원정 · 작전실) -->
+    <section id="panel-warroom" role="tabpanel" aria-labelledby="tab-warroom">
+      <div class="wow-frame">
+        <div class="frame-head">
+          <div>
+            <h2>원정 · 작전실 <small>3인 라이브 아머리 · 마부 작전표 · 인던 선행 퀘스트 차집합 · BoE 스나이퍼</small></h2>
+          </div>
+          <div class="warroom-head-actions">
+            <span id="warroom-meta" class="frame-meta">아머리 불러오는 중…</span>
+            <button id="btn-wr-clear-filter" type="button" class="wow-btn wow-btn-iron" hidden>전체 파티 보기</button>
+            <button id="btn-sync-profile" type="button" class="wow-btn wow-btn-gold" title="Blizzard profile-forever-kr에서 3인 장비·퀘스트·평판·특성·BoE 동기화">
+              아머리 동기화
+            </button>
+          </div>
+        </div>
+
+        <div id="warroom-notice" class="wow-notice" hidden></div>
+
+        <!-- 1. Cliff Radar & Party Deltas -->
+        <div id="warroom-radar" class="warroom-radar" aria-label="절벽 레이더 및 3인 변화 요약"></div>
+
+        <!-- 2. 3-Person Character War Cards -->
+        <div class="sub-banner">
+          <h3>3인 캐릭터 작전 카드</h3>
+          <span class="muted">장비 슬롯에 마우스를 올리거나 탭하면 마부·능력치 툴팁이 열립니다 · 녹색 점 = 마부 완료 · 주황 점 = 빈 마부</span>
+        </div>
+        <div id="warroom-cards" class="warroom-cards-grid" aria-label="3인 캐릭터 장비 및 전투 상태">
+          <div class="empty-state">3인 작전 카드를 불러오는 중…</div>
+        </div>
+
+        <!-- 3. Dungeon Readiness (3-Person Quest Diff + Shared Active Quests) -->
+        <div class="iron-card warroom-dungeon-card">
+          <div class="warroom-dungeon-head">
+            <div>
+              <h3>인던 원정 준비 · 선행 퀘스트 3인 차집합</h3>
+              <p id="wr-dungeon-info" class="muted">WoW Forever 전용 퀘스트 기준 (classic_only 제외)</p>
+            </div>
+            <label class="wow-field inline-field">
+              <span>목표 던전</span>
+              <select id="wr-dungeon-select" aria-label="목표 던전 선택">
+                <option value="1337" selected>울다만 (41–51)</option>
+                <option value="796">붉은십자군 수도원</option>
+                <option value="722">가시덩굴 구릉</option>
+                <option value="721">놈리건</option>
+                <option value="491">가시덩굴 우리</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="wr-dungeon-summary" class="wr-member-pills"></div>
+          <div id="wr-shared-quests" class="wr-shared-box"></div>
+
+          <div tabindex="0" role="region" aria-labelledby="wr-quest-cap" class="table-wrapper">
+            <table class="wow-table wr-quest-table">
+              <caption id="wr-quest-cap" class="sr-only">던전 선행 퀘스트 3인 완료·진행·미수령 현황</caption>
+              <thead>
+                <tr>
+                  <th>퀘스트 · 권장 레벨</th>
+                  <th>시작 NPC · 위치</th>
+                  <th>선행 퀘스트</th>
+                  <th>유집</th>
+                  <th>주연</th>
+                  <th>진규</th>
+                </tr>
+              </thead>
+              <tbody id="wr-quest-tbody">
+                <tr><td colspan="6" class="empty-cell">던전 퀘스트 차집합 계산 중…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 4. Enchant Matrix & Live AH #110 BoE Sniper -->
+        <div class="warroom-split">
+          <div class="iron-card">
+            <div class="wr-col-head">
+              <h3>파티 마부 작전표</h3>
+              <span id="wr-enchant-meta" class="muted">유집 보유 마부 도안 × 경매장 #110 원가</span>
+            </div>
+            <div id="warroom-enchants" class="wr-list">
+              <div class="empty-state">마부 분석 중…</div>
+            </div>
+          </div>
+
+          <div class="iron-card">
+            <div class="wr-col-head">
+              <h3>경매장 #110 BoE 업그레이드 스나이퍼</h3>
+              <span id="wr-boe-meta" class="muted">직업 착용 가능 · 최저 부위 +3 ilvl 이상</span>
+            </div>
+            <div id="warroom-boe" class="wr-list">
+              <div class="empty-state">경매장 매물 스캔 중…</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: TradeSkillFrame Split Workbench -->
+    <section id="panel-workshop" role="tabpanel" aria-labelledby="tab-workshop" hidden>
       <div class="wow-frame">
         <div class="frame-head">
           <div>
@@ -277,6 +377,7 @@
 
         <div class="qparch">
           <div class="quest-chips" aria-label="빠른 퀘스트 질문">
+            <button type="button" class="quest-chip" data-q="작전실 브리핑: 울다만 선행 퀘스트, 파티 마부, BoE 스나이퍼 요약해 줘">작전실 · 울다만 · 마부 · BoE</button>
             <button type="button" class="quest-chip" data-q="오늘 30분, 5골 예산으로 우리 셋이 같이 만들어 팔 만한 것 추천해 줘">30분 · 5골 3인 제작 추천</button>
             <button type="button" class="quest-chip" data-q="지금 경매장 110 트렌드 급등락 요약해 줘. 영혼 가루 팔아도 돼?">경매장 트렌드 · 영혼 가루</button>
             <button type="button" class="quest-chip" data-q="붉은십자군 수도원 던전 정보랑 선행 퀘스트 알려줘">수도원 던전 · 선행 퀘스트</button>
