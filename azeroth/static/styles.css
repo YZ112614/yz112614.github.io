@@ -4,56 +4,7 @@
    Strict 4-step dashboard type scale on 16px root, 2 font families, zero nested card cages,
    zero decorative non-interactive pills, WCAG AA >= 4.5:1 contrast, 390px..1280px+ responsive. */
 
-/* ── Self-Hosted Open-License Korean WOFF2 Typography (/assets/fonts/) ── */
-@font-face {
-  font-family: "Hahmlet";
-  src: url("../assets/fonts/Hahmlet-SemiBold.woff2") format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Hahmlet";
-  src: url("../assets/fonts/Hahmlet-Bold.woff2") format("woff2");
-  font-weight: 700 800;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "PretendardLocal";
-  src: url("../assets/fonts/Pretendard-Regular.subset.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "PretendardLocal";
-  src: url("../assets/fonts/Pretendard-Medium.subset.woff2") format("woff2");
-  font-weight: 500 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "PretendardLocal";
-  src: url("../assets/fonts/Pretendard-Bold.subset.woff2") format("woff2");
-  font-weight: 700 800;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "MaruBuri";
-  src: url("../assets/fonts/MaruBuri-SemiBold.woff2") format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "MaruBuri";
-  src: url("../assets/fonts/MaruBuri-Bold.woff2") format("woff2");
-  font-weight: 700 800;
-  font-style: normal;
-  font-display: swap;
-}
+/* ── Self-Hosted Open-License Korean WOFF2 Typography (Theme C: Paperlogy + SUIT Variable) ── */
 @font-face {
   font-family: "SUITVariable";
   src: url("../assets/fonts/SUIT-Variable.woff2") format("woff2-variations"),
@@ -120,10 +71,10 @@
   --parch-ink-deep: #1a0a00;
   --parch-ink-soft: #4c2910;
 
-  /* Strict 2-Font Pairing (default: Theme B - MaruBuri + SUIT Variable) */
+  /* Strict 2-Font Pairing (Theme C: Modern Command — Paperlogy Display + SUIT Variable UI) */
   --font-sans: "SUITVariable", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-serif: "MaruBuri", Georgia, serif;
-  --display-tracking: -0.025em;
+  --font-serif: "Paperlogy", -apple-system, BlinkMacSystemFont, sans-serif;
+  --display-tracking: -0.02em;
   --body-tracking: -0.008em;
 
   /* Strict Dashboard Type Scale (16px root) */
@@ -136,28 +87,6 @@
   /* Calibrated Motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --t-fast: 160ms;
-}
-
-/* Live A/B/C Typography Pairing Prototype Themes */
-:root[data-font-theme="a"] {
-  --font-sans: "PretendardLocal", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-serif: "Hahmlet", Georgia, serif;
-  --display-tracking: -0.025em;
-  --body-tracking: -0.005em;
-}
-
-:root[data-font-theme="b"] {
-  --font-sans: "SUITVariable", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-serif: "MaruBuri", Georgia, serif;
-  --display-tracking: -0.03em;
-  --body-tracking: -0.008em;
-}
-
-:root[data-font-theme="c"] {
-  --font-sans: "SUITVariable", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-serif: "Paperlogy", -apple-system, sans-serif;
-  --display-tracking: -0.02em;
-  --body-tracking: -0.008em;
 }
 
 *, *::before, *::after {
@@ -299,29 +228,6 @@ html, body {
 
 .status-pill.warn {
   color: var(--warn);
-}
-
-.font-theme-select {
-  font: inherit;
-  font-size: var(--text-sm);
-  font-weight: 600;
-  color: var(--ink-light);
-  background: var(--surface-2);
-  border: 1px solid var(--line-subtle);
-  border-radius: 6px;
-  padding: 0.36rem 0.6rem;
-  min-height: 36px;
-  cursor: pointer;
-  transition: border-color var(--t-fast) var(--ease-out);
-}
-
-.font-theme-select:hover {
-  border-color: var(--line-brass);
-}
-
-.font-theme-select:focus-visible {
-  outline: 2px solid var(--gold);
-  outline-offset: 2px;
 }
 
 /* Refined Buttons */
@@ -2734,10 +2640,6 @@ html, body {
   }
   .sfx-label {
     display: none;
-  }
-  .font-theme-select {
-    max-width: 195px;
-    font-size: var(--text-micro);
   }
 }
 

@@ -1917,34 +1917,5 @@ const AZ_PROF_FALLBACK='jpg';
     }
   });
 
-  // ── Live Typography Theme Switcher (?font=a|b|c + localStorage) ──
-  const fontSelect = $('#font-theme-select');
-  function applyFontTheme(themeKey, persist = true) {
-    const key = ['a', 'b', 'c'].includes(themeKey) ? themeKey : 'b';
-    document.documentElement.dataset.fontTheme = key;
-    if (fontSelect) fontSelect.value = key;
-    if (persist) {
-      try {
-        localStorage.setItem('azeroth_font_theme', key);
-      } catch {
-        // Ignore storage restrictions
-      }
-    }
-  }
-  const urlFont = new URLSearchParams(window.location.search).get('font');
-  let savedFont = null;
-  try {
-    savedFont = localStorage.getItem('azeroth_font_theme');
-  } catch {
-    savedFont = null;
-  }
-  applyFontTheme(urlFont || savedFont || 'b', Boolean(urlFont));
-  if (fontSelect) {
-    fontSelect.addEventListener('change', (e) => {
-      applyFontTheme(e.target.value, true);
-      playSfx('click');
-    });
-  }
-
   Promise.all([loadWarroom(), loadBis(), loadOverview(), loadWorkshop(), loadLedger()]);
 })();
