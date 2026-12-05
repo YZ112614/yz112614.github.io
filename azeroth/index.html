@@ -15,30 +15,40 @@
     <div class="wow-header-inner">
       <div class="brand">
         <div class="brand-crest" aria-hidden="true">
-          <svg viewBox="0 0 36 36" width="28" height="28">
+          <svg viewBox="0 0 36 36" width="24" height="24">
             <defs>
               <linearGradient id="crestGold" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#ffe77a"/>
-                <stop offset="100%" stop-color="#b87c1e"/>
+                <stop offset="0%" stop-color="#f7da7c"/>
+                <stop offset="100%" stop-color="#a87928"/>
               </linearGradient>
             </defs>
-            <path d="M18 3l12 5v9c0 8-5 13-12 16C11 30 6 25 6 17V8z" fill="#17233d" stroke="url(#crestGold)" stroke-width="2.2"/>
-            <path d="M18 8v19M12 15h12" stroke="url(#crestGold)" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M18 3l12 5v9c0 8-5 13-12 16C11 30 6 25 6 17V8z" fill="#131a2b" stroke="url(#crestGold)" stroke-width="2"/>
+            <path d="M18 9v17M12.5 15.5h11" stroke="url(#crestGold)" stroke-width="2.2" stroke-linecap="round"/>
           </svg>
         </div>
-        <div>
+        <div class="brand-text">
           <h1 class="brand-title">아제로스 3인 공방</h1>
-          <p class="brand-sub">WoW Forever · KR PvP 얼라이언스 경매장 #110</p>
+          <p class="brand-sub">WoW Forever · KR PvP 얼라이언스 #110</p>
         </div>
       </div>
 
       <div class="header-controls">
         <div id="health-pill" class="status-pill" aria-live="polite">시세 불러오는 중…</div>
-        <button id="btn-sfx" type="button" class="wow-btn wow-btn-icon" aria-pressed="false" title="효과음 켜기/끄기 (기본 음소거)">
-          <span class="sfx-icon" aria-hidden="true">🔇</span>
-          <span class="sfx-label">효과음 끔</span>
+        <select id="font-theme-select" class="font-theme-select" aria-label="서체 스타일 선택" title="서체 페어링 전환 (A/B/C)">
+          <option value="a">A · 각인 세리프 (Hahmlet+Pretendard)</option>
+          <option value="b" selected>B · 네오 포지 (MaruBuri+SUIT)</option>
+          <option value="c">C · 모던 커맨드 (Paperlogy+SUIT)</option>
+        </select>
+        <button id="btn-sfx" type="button" class="wow-btn wow-btn-ghost wow-btn-icon" aria-pressed="false" title="효과음 켜기/끄기 (기본 음소거)">
+          <span class="sfx-icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 8v4h3.5L11 15.5v-11L6.5 8H3z"/>
+              <path d="M14.5 7.5l3 5m0-5l-3 5"/>
+            </svg>
+          </span>
+          <span class="sfx-label">음소거</span>
         </button>
-        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 07:44 KST (12/05)</div>
+        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 08:44 KST (12/05)</div>
         <button id="btn-refresh" type="button" class="wow-btn wow-btn-iron" title="Blizzard API로 최신 경매장·아머리 갱신">
           시세 갱신
         </button>
@@ -61,7 +71,7 @@
           경매장 시세판
         </button>
         <button type="button" role="tab" id="tab-ledger" aria-selected="false" tabindex="-1" data-panel="panel-ledger">
-          거래 장부 · 성적표
+          거래 장부
         </button>
         <button type="button" role="tab" id="tab-chat" aria-selected="false" tabindex="-1" data-panel="panel-chat">
           아제로스 서기관
@@ -72,12 +82,13 @@
   <div class="ro-banner" role="note">읽기 전용 스냅샷입니다. 시세는 약 1시간마다 새로 올라와요. 시세 갱신 · 아머리 동기화 · 경매장 등록 기록 · 거래 장부 쓰기 · 아제로스 서기관 채팅은 맥미니 앱에서만 쓸 수 있어요.</div>
 
   <main class="main-shell">
-    <!-- TAB 1: Party War Room (원정 · 작전실) -->
+    <!-- TAB 1: Party War Room -->
     <section id="panel-warroom" role="tabpanel" aria-labelledby="tab-warroom">
       <div class="wow-frame">
         <div class="frame-head">
-          <div>
-            <h2>원정 · 작전실 <small>3인 라이브 아머리 · 마부 작전표 · 인던 선행 퀘스트 차집합 · BoE 스나이퍼</small></h2>
+          <div class="frame-head-title">
+            <h2>원정 · 작전실</h2>
+            <p class="frame-desc">3인 라이브 아머리, 마부 작전표, 인던 선행 퀘스트 차집합, BoE 스나이퍼</p>
           </div>
           <div class="warroom-head-actions">
             <span id="warroom-meta" class="frame-meta">아머리 불러오는 중…</span>
@@ -90,29 +101,31 @@
 
         <div id="warroom-notice" class="wow-notice" hidden></div>
 
-        <!-- 1. Cliff Radar & Party Deltas -->
-        <div id="warroom-radar" class="warroom-radar" aria-label="절벽 레이더 및 3인 변화 요약"></div>
+        <!-- 1. Compact Activity & Urgent Radar -->
+        <div id="warroom-radar" class="warroom-radar-wrap" aria-label="절벽 레이더 및 3인 변화 요약"></div>
 
-        <!-- 2. 3-Person Character War Cards -->
-        <div class="sub-banner">
-          <h3>3인 캐릭터 작전 카드</h3>
-          <span class="muted">장비 슬롯에 마우스를 올리거나 탭하면 마부·능력치 툴팁이 열립니다 · 녹색 점 = 마부 완료 · 주황 점 = 빈 마부</span>
-        </div>
-        <div id="warroom-cards" class="warroom-cards-grid" aria-label="3인 캐릭터 장비 및 전투 상태">
-          <div class="empty-state">3인 작전 카드를 불러오는 중…</div>
+        <!-- 2. 3-Person Character War Cards (Primary Stage) -->
+        <div class="section-block">
+          <div class="sub-banner">
+            <h3>3인 캐릭터 작전 현황</h3>
+            <span class="muted">장비 슬롯을 누르거나 올리면 상세 툴팁 표시 · 녹색 점 마부 완료 · 주황 점 빈 마부</span>
+          </div>
+          <div id="warroom-cards" class="warroom-cards-grid" aria-label="3인 캐릭터 장비 및 전투 상태">
+            <div class="empty-state">3인 작전 카드를 불러오는 중…</div>
+          </div>
         </div>
 
-        <!-- 3. Dungeon Readiness (3-Person Quest Diff + Shared Active Quests) -->
-        <div class="iron-card warroom-dungeon-card">
+        <!-- 3. Dungeon Readiness -->
+        <div class="section-block surface-section warroom-dungeon-card">
           <div class="warroom-dungeon-head">
             <div>
               <h3>인던 원정 준비 · 선행 퀘스트 3인 차집합</h3>
-              <p id="wr-dungeon-info" class="muted">WoW Forever 전용 퀘스트 기준 (classic_only 제외)</p>
+              <p id="wr-dungeon-info" class="muted">WoW Forever 전용 퀘스트 기준</p>
             </div>
             <label class="wow-field inline-field">
               <span>목표 던전</span>
               <select id="wr-dungeon-select" aria-label="목표 던전 선택">
-                <option value="1337" selected>울다만 (41–51)</option>
+                <option value="1337" selected>울다만 (41~51)</option>
                 <option value="796">붉은십자군 수도원</option>
                 <option value="722">가시덩굴 구릉</option>
                 <option value="721">놈리건</option>
@@ -132,9 +145,9 @@
                   <th>퀘스트 · 권장 레벨</th>
                   <th>시작 NPC · 위치</th>
                   <th>선행 퀘스트</th>
-                  <th>유집</th>
-                  <th>주연</th>
-                  <th>진규</th>
+                  <th class="col-member">유집</th>
+                  <th class="col-member">주연</th>
+                  <th class="col-member">진규</th>
                 </tr>
               </thead>
               <tbody id="wr-quest-tbody">
@@ -146,17 +159,17 @@
 
         <!-- 4. Enchant Matrix & Live AH #110 BoE Sniper -->
         <div class="warroom-split">
-          <div class="iron-card">
+          <div class="surface-section">
             <div class="wr-col-head">
               <h3>파티 마부 작전표</h3>
-              <span id="wr-enchant-meta" class="muted">유집 보유 마부 도안 × 경매장 #110 원가</span>
+              <span id="wr-enchant-meta" class="muted">유집 보유 마부 도안 · 경매장 #110 원가</span>
             </div>
             <div id="warroom-enchants" class="wr-list">
               <div class="empty-state">마부 분석 중…</div>
             </div>
           </div>
 
-          <div class="iron-card">
+          <div class="surface-section">
             <div class="wr-col-head">
               <h3>경매장 #110 BoE 업그레이드 스나이퍼</h3>
               <span id="wr-boe-meta" class="muted">직업 착용 가능 · 최저 부위 +3 ilvl 이상</span>
@@ -173,8 +186,9 @@
     <section id="panel-workshop" role="tabpanel" aria-labelledby="tab-workshop" hidden>
       <div class="wow-frame">
         <div class="frame-head">
-          <div>
-            <h2>전문기술 공방 <small>호가창 buyN · 3인 협업 DAG · 보증금 잠식 반영</small></h2>
+          <div class="frame-head-title">
+            <h2>전문기술 공방</h2>
+            <p class="frame-desc">호가창 buyN, 3인 협업 DAG, 보증금 잠식 반영</p>
           </div>
           <div id="workshop-count" class="frame-meta">도안 계산 중…</div>
         </div>
@@ -210,7 +224,7 @@
           <div class="recipe-list-pane" aria-label="제작 가능 도안 목록">
             <div class="pane-label">
               <span>검증 도안 목록</span>
-              <span class="pane-hint">항목 선택 시 우측 공방 상세 표시</span>
+              <span class="pane-hint">항목 선택 시 우측 상세 표시</span>
             </div>
             <div id="recipe-list" class="recipe-list" role="listbox" aria-label="제작 도안 선택">
               <div class="empty-state">도안을 불러오는 중…</div>
@@ -224,12 +238,13 @@
       </div>
     </section>
 
-    <!-- TAB 2: AuctionFrame Trend Board -->
+    <!-- TAB 3: AuctionFrame Trend Board -->
     <section id="panel-trends" role="tabpanel" aria-labelledby="tab-trends" hidden>
       <div class="wow-frame">
         <div class="frame-head">
-          <div>
-            <h2>경매장 시세판 <small>KST 동일시간대 buy20 Robust Z-score · 마부 147→175 보호 가드</small></h2>
+          <div class="frame-head-title">
+            <h2>경매장 시세판</h2>
+            <p class="frame-desc">KST 동일시간대 buy20 Robust Z-score · 마부 147→175 보호 가드</p>
           </div>
           <label class="wow-field inline-field">
             <span>기준 기간</span>
@@ -243,47 +258,50 @@
 
         <div id="trend-alerts-grid" class="quest-alerts-grid" aria-label="활성 경매장 경보"></div>
 
-        <div class="sub-banner">
-          <h3>추적 재료 시세 펄스</h3>
-          <span class="muted">아이콘에 마우스를 올리거나 탭하면 실시간 게임 툴팁이 열립니다</span>
-        </div>
+        <div class="section-block">
+          <div class="sub-banner">
+            <h3>추적 재료 시세 펄스</h3>
+            <span class="muted">아이콘에 마우스를 올리거나 누르면 실시간 게임 툴팁이 열립니다</span>
+          </div>
 
-        <div tabindex="0" role="region" aria-labelledby="pulse-cap" class="table-wrapper">
-          <table class="wow-table pulse-table">
-            <caption id="pulse-cap" class="sr-only">경매장 110 추적 재료 시세 및 Z-score</caption>
-            <thead>
-              <tr>
-                <th>아이템</th>
-                <th>현재가 (buy20)</th>
-                <th>기준 대비</th>
-                <th>Z-score</th>
-                <th>재고 · 매물</th>
-                <th>14일 추이</th>
-                <th>판정</th>
-              </tr>
-            </thead>
-            <tbody id="pulse-tbody">
-              <tr><td colspan="7" class="empty-cell">시세를 불러오는 중…</td></tr>
-            </tbody>
-          </table>
+          <div tabindex="0" role="region" aria-labelledby="pulse-cap" class="table-wrapper">
+            <table class="wow-table pulse-table">
+              <caption id="pulse-cap" class="sr-only">경매장 110 추적 재료 시세 및 Z-score</caption>
+              <thead>
+                <tr>
+                  <th>아이템</th>
+                  <th>현재가 (buy20)</th>
+                  <th>기준 대비</th>
+                  <th>Z-score</th>
+                  <th>재고 · 매물</th>
+                  <th>14일 추이</th>
+                  <th>판정</th>
+                </tr>
+              </thead>
+              <tbody id="pulse-tbody">
+                <tr><td colspan="7" class="empty-cell">시세를 불러오는 중…</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 3: Trade Ledger & Calibration Scorecard -->
+    <!-- TAB 4: Trade Ledger & Calibration Scorecard -->
     <section id="panel-ledger" role="tabpanel" aria-labelledby="tab-ledger" hidden>
       <div class="wow-frame">
         <div class="frame-head">
-          <div>
-            <h2>거래 장부 · 예측 성적표 <small>실판매·유찰 기록으로 24시간 판매 속도 모델 자동 보정</small></h2>
+          <div class="frame-head-title">
+            <h2>거래 장부 · 예측 성적표</h2>
+            <p class="frame-desc">실판매·유찰 기록으로 24시간 판매 속도 모델 자동 보정</p>
           </div>
         </div>
 
         <div id="scorecard-grid" class="kpi-plaques"></div>
 
         <div class="ledger-grid">
-          <form id="ledger-form" class="iron-card ledger-form-card">
-            <h3>10초 실거래 수동 기록</h3>
+          <form id="ledger-form" class="surface-section ledger-form-card">
+            <h3>실거래 빠른 기록</h3>
             <div class="form-2col">
               <label class="wow-field">
                 <span>캐릭터</span>
@@ -316,7 +334,7 @@
             </div>
             <label class="wow-field">
               <span>메모</span>
-              <input name="note" type="text" placeholder="예: 저녁 피크 2시간 만에 완판 / 언더컷 심함" />
+              <input name="note" type="text" placeholder="예: 저녁 피크 2시간 만에 완판" />
             </label>
             <div class="form-actions">
               <button type="submit" class="wow-btn wow-btn-gold">장부에 기록</button>
@@ -324,7 +342,7 @@
             </div>
           </form>
 
-          <div class="iron-card ledger-history-card">
+          <div class="surface-section ledger-history-card">
             <h3>최근 거래 이력</h3>
             <div tabindex="0" role="region" aria-labelledby="ledger-cap" class="table-wrapper">
               <table class="wow-table ledger-table">
@@ -348,7 +366,7 @@
       </div>
     </section>
 
-    <!-- TAB 4: Quest-Parchment AI Copilot -->
+    <!-- TAB 5: Quest-Parchment AI Copilot -->
     <section id="panel-chat" role="tabpanel" aria-labelledby="tab-chat" hidden>
       <div class="qframe">
         <div class="qhead">
@@ -356,8 +374,8 @@
             <defs>
               <linearGradient id="qBangGold" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0%" stop-color="#ffe77a"/>
-                <stop offset="45%" stop-color="#ffd100"/>
-                <stop offset="100%" stop-color="#b87a00"/>
+                <stop offset="45%" stop-color="#f0c351"/>
+                <stop offset="100%" stop-color="#a87216"/>
               </linearGradient>
             </defs>
             <path fill="#4a2e00" d="M16 1.1c5.1 0 8.6 3.3 8.6 8.6 0 5.3-2 17.6-3.3 24.2-.5 2.5-2.4 3.9-5.3 3.9s-4.8-1.4-5.3-3.9C9.4 27.3 7.4 15 7.4 9.7 7.4 4.4 10.9 1.1 16 1.1z"/>
@@ -366,12 +384,12 @@
             <circle cx="16" cy="42.2" r="4.4" fill="url(#qBangGold)"/>
           </svg>
           <div class="qhead-text">
-            <h2>아제로스 서기관 · 고인물 AI 코파일럿</h2>
+            <h2>아제로스 서기관 · AI 코파일럿</h2>
             <p id="chat-mode-note">모든 시세·마진·퀘스트 답변은 결정적 엔진 도구 호출 결과에만 근거합니다</p>
           </div>
           <label class="deep-toggle">
             <input type="checkbox" id="chat-deep" />
-            <span>심화 추론 (gemini-4-argon)</span>
+            <span>심화 추론</span>
           </label>
         </div>
 

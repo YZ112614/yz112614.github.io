@@ -1,4 +1,4 @@
-const AZ_ICON_EXT={"10003":"jpg","10018":"jpg","10019":"jpg","10033":"jpg","10045":"jpg","10047":"jpg","1015":"jpg","1017":"jpg","10328":"jpg","10329":"jpg","10333":"jpg","10421":"jpg","10423":"jpg","1080":"jpg","1081":"jpg","1082":"jpg","10823":"jpg","10841":"jpg","10938":"jpg","10939":"jpg","10940":"jpg","10978":"jpg","10998":"jpg","11083":"jpg","11128":"jpg","11262":"jpg","11287":"jpg","11288":"jpg","1179":"jpg","118":"jpg","12040":"jpg","1205":"jpg","1210":"jpg","12184":"jpg","12202":"jpg","12206":"jpg","12208":"jpg","12210":"jpg","12212":"jpg","1251":"jpg","1275":"jpg","1282":"jpg","13129":"jpg","13754":"jpg","13758":"jpg","13856":"jpg","13927":"jpg","13930":"jpg","1468":"jpg","1475":"jpg","15104":"jpg","15869":"jpg","15870":"jpg","159":"jpg","16766":"jpg","17034":"jpg","1710":"jpg","18045":"jpg","19508":"jpg","19509":"jpg","20744":"jpg","21071":"jpg","21072":"jpg","21153":"jpg","21217":"jpg","2251":"jpg","2318":"jpg","2319":"jpg","2320":"jpg","2321":"jpg","2325":"jpg","2447":"jpg","2449":"jpg","2450":"jpg","2452":"jpg","2453":"jpg","2454":"jpg","2455":"jpg","2456":"jpg","2458":"jpg","247754":"jpg","247755":"jpg","247786":"jpg","247789":"jpg","249391":"jpg","249399":"jpg","249409":"jpg","249410":"jpg","249424":"jpg","249430":"jpg","249865":"jpg","249867":"jpg","250079":"jpg","250080":"jpg","252467":"jpg","253664":"jpg","253667":"jpg","255716":"jpg","255718":"jpg","255720":"jpg","2570":"jpg","2572":"jpg","2580":"jpg","2581":"jpg","2584":"jpg","2589":"jpg","2592":"jpg","2596":"jpg","2604":"jpg","2605":"jpg","263411":"jpg","263509":"jpg","263512":"jpg","2672":"jpg","2673":"jpg","2674":"jpg","2675":"jpg","2677":"jpg","2678":"jpg","2679":"jpg","2680":"jpg","2681":"jpg","2682":"jpg","2683":"jpg","2684":"jpg","2685":"jpg","2687":"jpg","2692":"jpg","270053":"jpg","270066":"jpg","2723":"jpg","273031":"jpg","274160":"jpg","274600":"jpg","274612":"jpg","274613":"jpg","274614":"jpg","274615":"jpg","274971":"jpg","274976":"jpg","275000":"jpg","275002":"jpg","275006":"jpg","275009":"jpg","276899":"jpg","2770":"jpg","2771":"jpg","2772":"jpg","277256":"jpg","2775":"jpg","2776":"jpg","279878":"jpg","279879":"jpg","279883":"jpg","279944":"jpg","279956":"jpg","279960":"jpg","279962":"jpg","279967":"jpg","279968":"jpg","279973":"jpg","279976":"jpg","279981":"jpg","279988":"jpg","280505":"jpg","280766":"jpg","281305":"jpg","281313":"jpg","281319":"jpg","281321":"jpg","2835":"jpg","2836":"jpg","2838":"jpg","2840":"jpg","2841":"jpg","2842":"jpg","2845":"jpg","2847":"jpg","2851":"jpg","2852":"jpg","2853":"jpg","2854":"jpg","2857":"jpg","2862":"jpg","2863":"jpg","286428":"jpg","2865":"jpg","2866":"jpg","2868":"jpg","287012":"jpg","2871":"jpg","2880":"jpg","2886":"jpg","2888":"jpg","2894":"jpg","2933":"jpg","2996":"jpg","2997":"jpg","3047":"jpg","3172":"jpg","3173":"jpg","3174":"jpg","3182":"jpg","3220":"jpg","3239":"jpg","3240":"jpg","3241":"jpg","3355":"jpg","3356":"jpg","3357":"jpg","3369":"jpg","3371":"jpg","3372":"jpg","3382":"jpg","3383":"jpg","3385":"jpg","3388":"jpg","3389":"jpg","3391":"jpg","3456":"jpg","3469":"jpg","3470":"jpg","3472":"jpg","3478":"jpg","3480":"jpg","3482":"jpg","3483":"jpg","3486":"jpg","3487":"jpg","3530":"jpg","3531":"jpg","3575":"jpg","3576":"jpg","3577":"jpg","3663":"jpg","3664":"jpg","3665":"jpg","3666":"jpg","3667":"jpg","3685":"jpg","3712":"jpg","3713":"jpg","3726":"jpg","3728":"jpg","3729":"jpg","3730":"jpg","3731":"jpg","3818":"jpg","3819":"jpg","3820":"jpg","3821":"jpg","3824":"jpg","3842":"jpg","3857":"jpg","3858":"jpg","3859":"jpg","3860":"jpg","4041":"jpg","4120":"jpg","4131":"jpg","4234":"jpg","4238":"jpg","4240":"jpg","4245":"jpg","4291":"jpg","4305":"jpg","4306":"jpg","4312":"jpg","4313":"jpg","4314":"jpg","4318":"jpg","4320":"jpg","4321":"jpg","4338":"jpg","4339":"jpg","4340":"jpg","4344":"jpg","4470":"jpg","4509":"jpg","4536":"jpg","4549":"jpg","4592":"jpg","4593":"jpg","4594":"jpg","4655":"jpg","5095":"jpg","5468":"jpg","5469":"jpg","5471":"jpg","5476":"jpg","5477":"jpg","5480":"jpg","5500":"jpg","5503":"jpg","5504":"jpg","5525":"jpg","5527":"jpg","5631":"jpg","5634":"jpg","5635":"jpg","5762":"jpg","5763":"jpg","5764":"jpg","5765":"jpg","5766":"jpg","5996":"jpg","5997":"jpg","6038":"jpg","6048":"jpg","6050":"jpg","6051":"jpg","6052":"jpg","6214":"jpg","6217":"jpg","6260":"jpg","6263":"jpg","6289":"jpg","6290":"jpg","6291":"jpg","6303":"jpg","6308":"jpg","6338":"jpg","6350":"jpg","6358":"jpg","6359":"jpg","6361":"jpg","6362":"jpg","6370":"jpg","6371":"jpg","6372":"jpg","6373":"jpg","6384":"jpg","6450":"jpg","6451":"jpg","6452":"jpg","6731":"jpg","6792":"jpg","6888":"jpg","6889":"jpg","7057":"jpg","7058":"jpg","7070":"jpg","7071":"jpg","7107":"jpg","7166":"jpg","723":"jpg","724":"jpg","729":"jpg","730":"jpg","731":"jpg","733":"jpg","7424":"jpg","7433":"jpg","7476":"jpg","7478":"jpg","765":"jpg","769":"jpg","7721":"jpg","7722":"jpg","7723":"jpg","7726":"jpg","7746":"jpg","785":"jpg","787":"jpg","7930":"jpg","7937":"jpg","7955":"jpg","7974":"jpg","818":"jpg","8189":"jpg","8193":"jpg","8195":"jpg","8197":"jpg","8198":"jpg","8364":"jpg","8365":"jpg","8544":"jpg","858":"jpg","929":"jpg","9625":"jpg"};
+const AZ_ICON_EXT={"10003":"jpg","10018":"jpg","10019":"jpg","10033":"jpg","10045":"jpg","10047":"jpg","10328":"jpg","10329":"jpg","10333":"jpg","10421":"jpg","10423":"jpg","1080":"jpg","1081":"jpg","1082":"jpg","10823":"jpg","10841":"jpg","10938":"jpg","10939":"jpg","10940":"jpg","10978":"jpg","10998":"jpg","11083":"jpg","11128":"jpg","11262":"jpg","11287":"jpg","11288":"jpg","1179":"jpg","118":"jpg","12040":"jpg","1205":"jpg","1210":"jpg","12184":"jpg","12202":"jpg","12206":"jpg","12208":"jpg","12210":"jpg","12212":"jpg","1251":"jpg","1275":"jpg","1282":"jpg","13129":"jpg","13754":"jpg","13758":"jpg","13856":"jpg","13927":"jpg","13930":"jpg","1468":"jpg","1475":"jpg","15104":"jpg","15869":"jpg","15870":"jpg","159":"jpg","16766":"jpg","17034":"jpg","1710":"jpg","18045":"jpg","19508":"jpg","19509":"jpg","20744":"jpg","21071":"jpg","21072":"jpg","21153":"jpg","21217":"jpg","2251":"jpg","2318":"jpg","2319":"jpg","2320":"jpg","2321":"jpg","2325":"jpg","2447":"jpg","2449":"jpg","2450":"jpg","2452":"jpg","2453":"jpg","2454":"jpg","2455":"jpg","2456":"jpg","2458":"jpg","247754":"jpg","247755":"jpg","247786":"jpg","247789":"jpg","249391":"jpg","249399":"jpg","249409":"jpg","249410":"jpg","249424":"jpg","249430":"jpg","249865":"jpg","249867":"jpg","250079":"jpg","250080":"jpg","252467":"jpg","253664":"jpg","253667":"jpg","255716":"jpg","255718":"jpg","255720":"jpg","2570":"jpg","2572":"jpg","2580":"jpg","2581":"jpg","2584":"jpg","2589":"jpg","2592":"jpg","2596":"jpg","2604":"jpg","2605":"jpg","263411":"jpg","263509":"jpg","263512":"jpg","2672":"jpg","2673":"jpg","2674":"jpg","2675":"jpg","2677":"jpg","2678":"jpg","2679":"jpg","2680":"jpg","2681":"jpg","2682":"jpg","2683":"jpg","2684":"jpg","2685":"jpg","2687":"jpg","2692":"jpg","270053":"jpg","270066":"jpg","2723":"jpg","273031":"jpg","274160":"jpg","274600":"jpg","274612":"jpg","274613":"jpg","274614":"jpg","274615":"jpg","274971":"jpg","274976":"jpg","275000":"jpg","275002":"jpg","275006":"jpg","275009":"jpg","276899":"jpg","2770":"jpg","2771":"jpg","2772":"jpg","277256":"jpg","2775":"jpg","2776":"jpg","279878":"jpg","279879":"jpg","279883":"jpg","279944":"jpg","279956":"jpg","279960":"jpg","279962":"jpg","279967":"jpg","279968":"jpg","279973":"jpg","279976":"jpg","279981":"jpg","279988":"jpg","280505":"jpg","280766":"jpg","281305":"jpg","281313":"jpg","281319":"jpg","281321":"jpg","2835":"jpg","2836":"jpg","2838":"jpg","2840":"jpg","2841":"jpg","2842":"jpg","2845":"jpg","2847":"jpg","2851":"jpg","2852":"jpg","2853":"jpg","2854":"jpg","2857":"jpg","2862":"jpg","2863":"jpg","286428":"jpg","2865":"jpg","2866":"jpg","2868":"jpg","287012":"jpg","2871":"jpg","2880":"jpg","2886":"jpg","2888":"jpg","2894":"jpg","2933":"jpg","2996":"jpg","2997":"jpg","3047":"jpg","3172":"jpg","3173":"jpg","3174":"jpg","3182":"jpg","3220":"jpg","3239":"jpg","3240":"jpg","3241":"jpg","3355":"jpg","3356":"jpg","3357":"jpg","3369":"jpg","3371":"jpg","3372":"jpg","3382":"jpg","3383":"jpg","3385":"jpg","3388":"jpg","3389":"jpg","3391":"jpg","3456":"jpg","3469":"jpg","3470":"jpg","3472":"jpg","3478":"jpg","3480":"jpg","3482":"jpg","3483":"jpg","3486":"jpg","3487":"jpg","3530":"jpg","3531":"jpg","3575":"jpg","3576":"jpg","3577":"jpg","3663":"jpg","3664":"jpg","3665":"jpg","3666":"jpg","3667":"jpg","3685":"jpg","3712":"jpg","3713":"jpg","3726":"jpg","3728":"jpg","3729":"jpg","3730":"jpg","3731":"jpg","3818":"jpg","3819":"jpg","3820":"jpg","3821":"jpg","3824":"jpg","3842":"jpg","3857":"jpg","3858":"jpg","3859":"jpg","3860":"jpg","4041":"jpg","4120":"jpg","4131":"jpg","4234":"jpg","4238":"jpg","4240":"jpg","4245":"jpg","4291":"jpg","4305":"jpg","4306":"jpg","4312":"jpg","4313":"jpg","4314":"jpg","4318":"jpg","4320":"jpg","4321":"jpg","4338":"jpg","4339":"jpg","4340":"jpg","4344":"jpg","4470":"jpg","4509":"jpg","4536":"jpg","4549":"jpg","4592":"jpg","4593":"jpg","4594":"jpg","4655":"jpg","5095":"jpg","5468":"jpg","5469":"jpg","5471":"jpg","5476":"jpg","5477":"jpg","5480":"jpg","5500":"jpg","5503":"jpg","5504":"jpg","5525":"jpg","5527":"jpg","5631":"jpg","5634":"jpg","5635":"jpg","5762":"jpg","5763":"jpg","5764":"jpg","5765":"jpg","5766":"jpg","5996":"jpg","5997":"jpg","6038":"jpg","6048":"jpg","6050":"jpg","6051":"jpg","6052":"jpg","6214":"jpg","6217":"jpg","6260":"jpg","6263":"jpg","6289":"jpg","6290":"jpg","6291":"jpg","6303":"jpg","6308":"jpg","6338":"jpg","6350":"jpg","6358":"jpg","6359":"jpg","6361":"jpg","6362":"jpg","6370":"jpg","6371":"jpg","6372":"jpg","6373":"jpg","6384":"jpg","6450":"jpg","6451":"jpg","6452":"jpg","6731":"jpg","6792":"jpg","6888":"jpg","6889":"jpg","7057":"jpg","7058":"jpg","7070":"jpg","7071":"jpg","7107":"jpg","7166":"jpg","723":"jpg","724":"jpg","729":"jpg","730":"jpg","731":"jpg","733":"jpg","7424":"jpg","7433":"jpg","7476":"jpg","7478":"jpg","765":"jpg","769":"jpg","7721":"jpg","7722":"jpg","7723":"jpg","7726":"jpg","7746":"jpg","785":"jpg","787":"jpg","7930":"jpg","7937":"jpg","7955":"jpg","7974":"jpg","818":"jpg","8189":"jpg","8193":"jpg","8195":"jpg","8197":"jpg","8198":"jpg","8364":"jpg","8365":"jpg","8544":"jpg","858":"jpg","929":"jpg","9625":"jpg"};
 const AZ_PROF_EXT={"129":"jpg","164":"jpg","171":"jpg","182":"jpg","185":"jpg","186":"jpg","197":"jpg","333":"jpg","356":"jpg"};
 const AZ_ICON_FALLBACK='jpg';
 const AZ_PROF_FALLBACK='jpg';
@@ -68,7 +68,7 @@ const AZ_PROF_FALLBACK='jpg';
   }
 
   function copperLabel(copper) {
-    if (copper == null || Number.isNaN(Number(copper))) return '—';
+    if (copper == null || Number.isNaN(Number(copper))) return '-';
     const sign = copper < 0 ? '-' : '';
     const v = Math.abs(Math.round(Number(copper)));
     const g = Math.floor(v / 10000);
@@ -83,7 +83,7 @@ const AZ_PROF_FALLBACK='jpg';
 
   function renderCoins(copper, extraCls = '') {
     if (copper == null || Number.isNaN(Number(copper))) {
-      return '<span class="muted">—</span>';
+      return '<span class="muted">-</span>';
     }
     const num = Math.round(Number(copper));
     const neg = num < 0;
@@ -309,7 +309,7 @@ const AZ_PROF_FALLBACK='jpg';
   }
 
   function renderSparkline(points) {
-    if (!points || points.length < 2) return '<span class="muted">—</span>';
+    if (!points || points.length < 2) return '<span class="muted">-</span>';
     const vals = points.map((p) => p.buy20_c || 0);
     const min = Math.min(...vals);
     const max = Math.max(...vals);
@@ -391,7 +391,7 @@ const AZ_PROF_FALLBACK='jpg';
       rows.push(`<div class="tt-row"><span class="muted">14일 변동</span><span class="${cls}">${item.pct_window > 0 ? '+' : ''}${item.pct_window}%</span></div>`);
     }
     if (item.cur_qty != null) {
-      rows.push(`<div class="tt-row"><span class="muted">경매장 재고</span><span>${Number(item.cur_qty).toLocaleString()}개 (${item.listings ?? '—'}건)</span></div>`);
+      rows.push(`<div class="tt-row"><span class="muted">경매장 재고</span><span>${Number(item.cur_qty).toLocaleString()}개 (${item.listings ?? '-'}건)</span></div>`);
     }
     if (item.source_hint) {
       rows.push(`<div class="tt-row"><span class="muted">최저 조달</span><span>${esc(item.source_hint)}</span></div>`);
@@ -399,20 +399,20 @@ const AZ_PROF_FALLBACK='jpg';
 
     const extras = [];
     if (item.enchant) {
-      extras.push(`<div class="tt-divider"></div><div style="color:#1eff00;font-weight:700;font-size:0.79rem">✦ ${esc(item.enchant)}</div>`);
+      extras.push(`<div class="tt-divider"></div><div class="tt-enchant">${esc(item.enchant)}</div>`);
     } else if (item.needs_enchant) {
       extras.push(`<div class="tt-divider"></div><div class="tt-warn">마법부여 비어 있음 (작전실 마부 작전표 확인)</div>`);
     }
     if (item.boe_upgrade_note) {
-      extras.push(`<div class="tt-divider"></div><div class="tt-synergy">🎯 ${esc(item.boe_upgrade_note)}</div>`);
+      extras.push(`<div class="tt-divider"></div><div class="tt-synergy">${esc(item.boe_upgrade_note)}</div>`);
     }
     if (item.protected) {
-      extras.push(`<div class="tt-divider"></div><div class="tt-warn">🛡️ 마부 147→175 숙련 보호: ${esc(item.protection_note || '임의 전량 매도 금지')}</div>`);
+      extras.push(`<div class="tt-divider"></div><div class="tt-warn">마부 147→175 숙련 보호: ${esc(item.protection_note || '임의 전량 매도 금지')}</div>`);
     }
     if (item.synergy_note) {
-      extras.push(`<div class="tt-divider"></div><div class="tt-synergy">🤝 ${esc(item.synergy_note)}</div>`);
+      extras.push(`<div class="tt-divider"></div><div class="tt-synergy">${esc(item.synergy_note)}</div>`);
     } else if (item.crafter_note) {
-      extras.push(`<div class="tt-divider"></div><div class="tt-synergy">⚒ ${esc(item.crafter_note)}</div>`);
+      extras.push(`<div class="tt-divider"></div><div class="tt-synergy">${esc(item.crafter_note)}</div>`);
     } else if (item.owner_note) {
       extras.push(`<div class="tt-divider"></div><div class="tt-sub">${esc(item.owner_note)}</div>`);
     }
@@ -493,6 +493,9 @@ const AZ_PROF_FALLBACK='jpg';
     }
     state.activeTab = tab.dataset.panel;
     tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    if (window.scrollY > 120) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
     hideTooltip();
     if (!silent) playSfx('parchment');
   }
@@ -537,7 +540,7 @@ const AZ_PROF_FALLBACK='jpg';
               ? 'green'
               : '';
             const label = PROF_KO[p.name_en] || p.name_en;
-            const capTitle = isEnchCap ? '마부 150 상한 임박 — 숙련 재료 보호 활성' : `${label} ${p.skill}/${p.max}`;
+            const capTitle = isEnchCap ? '마부 150 상한 임박, 숙련 재료 보호 활성' : `${label} ${p.skill}/${p.max}`;
             const profIconUrl = p.icon_url || (p.id ? `api/prof-icon/${p.id}.${AZ_PROF_EXT[p.id]||AZ_PROF_FALLBACK}` : '');
             const profIconHtml = profIconUrl
               ? `<span class="prof-icon-frame" aria-hidden="true"><img class="prof-icon-img" src="${esc(profIconUrl)}" alt="" loading="lazy" /></span>`
@@ -621,55 +624,61 @@ const AZ_PROF_FALLBACK='jpg';
       noticeEl.hidden = true;
     }
 
-    // 1. Cliff Radar & Party Deltas
+    // 1. Compact Activity Ticker & Priority Radar
     const radarEl = $('#warroom-radar');
     const alerts = (data.cliff_radar?.alerts || []).filter((a) => !filterSlug || a.slug === filterSlug);
     const deltas = (data.party_deltas || []).filter((d) => !filterSlug || d.slug === filterSlug);
-    const radarCards = [];
 
+    const deltaItems = [];
     for (const d of deltas) {
       const parts = [];
-      if (d.level_diff > 0) parts.push(`레벨 +${d.level_diff} 상승`);
-      if (d.new_items?.length) parts.push(`새 장비 ${d.new_items.length}부위 교체 (${d.new_items.slice(0, 2).map((x) => x.name_ko).join(', ')})`);
-      if (d.completed_quests_diff?.count > 0) parts.push(`퀘스트 +${d.completed_quests_diff.count}개 완료`);
+      if (d.level_diff > 0) parts.push(`레벨 +${d.level_diff}`);
+      if (d.new_items?.length) parts.push(`장비 ${d.new_items.length}부위 교체 (${d.new_items.slice(0, 2).map((x) => x.name_ko).join(', ')})`);
+      if (d.completed_quests_diff?.count > 0) parts.push(`퀘스트 +${d.completed_quests_diff.count}`);
       if (parts.length) {
-        radarCards.push(`<article class="radar-pill sev-delta">
-          <div class="radar-pill-top">
-            <span style="color:${esc(d.class_color)}">✦ ${esc(d.owner)} 최근 변화</span>
-            <span class="badge badge-ok">업데이트</span>
-          </div>
-          <div class="radar-pill-msg">${esc(parts.join(' · '))}</div>
-        </article>`);
+        deltaItems.push(`<span class="ticker-entry"><strong style="color:${esc(d.class_color)}">${esc(d.owner)}</strong> ${esc(parts.join(', '))}</span>`);
       }
     }
+    const tickerHtml = deltaItems.length
+      ? `<div class="wr-activity-ticker"><span class="ticker-label">최근 변화</span><div class="ticker-items">${deltaItems.join('<span class="ticker-sep" aria-hidden="true">·</span>')}</div></div>`
+      : '';
 
-    for (const a of alerts.slice(0, 8)) {
+    const renderAlertCard = (a) => {
       const sevCls = a.severity === 'high' ? 'sev-high' : 'sev-warn';
-      const badgeCls = a.severity === 'high' ? 'badge-bad' : 'badge-warn';
       const kindLbl = a.kind === 'prof_cap' ? '숙련 상한' : a.kind === 'rep_cliff' ? '평판 임박' : a.kind === 'talent_unspent' ? '특성 미배분' : '빈 슬롯';
       let synHtml = '';
       if (a.synergy) {
         synHtml = `<div class="radar-synergy-line">
-          <span>🤝 진규 #${a.synergy.recipe_id} ${esc(a.synergy.item_name_ko)} 제작 원가</span>
+          <span>진규 #${a.synergy.recipe_id} ${esc(a.synergy.item_name_ko)} 제작 원가</span>
           ${renderCoins(a.synergy.craft_cost_c, 'gold')}
           ${a.synergy.ah_buyout_c ? `<span class="muted">(경매장 ${copperLabel(a.synergy.ah_buyout_c)})</span>` : ''}
         </div>`;
       }
-      radarCards.push(`<article class="radar-pill ${sevCls}">
+      return `<article class="radar-pill ${sevCls}">
         <div class="radar-pill-top">
-          <span style="color:${esc(a.class_color)}">${esc(a.owner)} · ${esc(a.title)}</span>
-          <span class="badge ${badgeCls}">${kindLbl}</span>
+          <span class="radar-owner" style="color:${esc(a.class_color)}">${esc(a.owner)} · ${esc(a.title)}</span>
+          <span class="radar-kind ${sevCls}">${kindLbl}</span>
         </div>
         <div class="radar-pill-msg">${esc(a.message)}</div>
         ${synHtml}
-      </article>`);
-    }
+      </article>`;
+    };
 
-    if (!radarCards.length) {
-      radarEl.innerHTML = '<article class="radar-pill"><div class="radar-pill-top"><span>절벽 레이더 이상 없음</span><span class="badge badge-ok">안정</span></div><div class="radar-pill-msg muted">현재 임박한 숙련 상한·미배분 특성·평판 절벽 경보가 없습니다.</div></article>';
-    } else {
-      radarEl.innerHTML = radarCards.join('');
+    const primaryAlerts = alerts.slice(0, 3);
+    const overflowAlerts = alerts.slice(3, 10);
+    let alertsHtml = '';
+    if (primaryAlerts.length) {
+      alertsHtml = `<div class="warroom-radar">${primaryAlerts.map(renderAlertCard).join('')}</div>`;
+      if (overflowAlerts.length) {
+        alertsHtml += `<details class="radar-more">
+          <summary>추가 절벽 알림 ${overflowAlerts.length}건 더 보기</summary>
+          <div class="warroom-radar">${overflowAlerts.map(renderAlertCard).join('')}</div>
+        </details>`;
+      }
+    } else if (!tickerHtml) {
+      alertsHtml = '<div class="wr-activity-ticker"><span class="ticker-label">절벽 레이더</span><span class="muted">현재 임박한 숙련 상한, 미배분 특성, 평판 절벽 경보가 없습니다.</span></div>';
     }
+    radarEl.innerHTML = tickerHtml + alertsHtml;
 
     // 2. 3-Person Character War Cards
     const cardsEl = $('#warroom-cards');
@@ -685,12 +694,12 @@ const AZ_PROF_FALLBACK='jpg';
 
         const statsHtml = (c.stats?.highlights || []).length
           ? c.stats.highlights
-              .map((st) => `<div class="wr-stat-pill"><span class="wr-stat-lbl">${esc(st.label)}</span><span class="wr-stat-val">${esc(st.value)}</span></div>`)
+              .map((st) => `<div class="wr-stat-item"><span class="wr-stat-lbl">${esc(st.label)}</span><span class="wr-stat-val">${esc(st.value)}</span></div>`)
               .join('')
-          : '<div class="wr-stat-pill"><span class="wr-stat-lbl">전투 능력치</span><span class="wr-stat-val muted">동기화 대기</span></div>';
+          : '<div class="wr-stat-item"><span class="wr-stat-lbl">전투 능력치</span><span class="wr-stat-val muted">동기화 대기</span></div>';
 
         const unspentBadge = c.talents?.unspent_points > 0
-          ? `<span class="badge badge-bad">미배분 +${c.talents.unspent_points}</span>`
+          ? `<span class="wr-talent-alert">미배분 +${c.talents.unspent_points}</span>`
           : `<span class="muted">${c.talents?.spent_points ?? 0}/${c.talents?.expected_points ?? 0}pt</span>`;
 
         const slotsHtml = (c.slots || [])
@@ -709,7 +718,7 @@ const AZ_PROF_FALLBACK='jpg';
               : '';
             const ilvlHtml = s.item_level ? `<span class="gear-ilvl-tag">${s.item_level}</span>` : '';
             return `<button type="button" class="gear-slot-btn" data-item-id="${s.item_id}" aria-label="${esc(s.slot_ko)} ${esc(s.name_ko)}">
-              <span style="position:relative;display:inline-block">
+              <span class="gear-slot-icon-wrap">
                 ${renderIconBox(s.item_id, s.quality, 36, s.name_ko, '', s.icon_url)}
                 ${ilvlHtml}
                 ${dotHtml}
@@ -720,17 +729,17 @@ const AZ_PROF_FALLBACK='jpg';
           .join('');
 
         const weakText = (c.weakest_slots || []).length
-          ? c.weakest_slots.slice(0, 2).map((w) => `${w.slot_ko}(${w.item_level})`).join(' · ')
-          : '—';
+          ? c.weakest_slots.slice(0, 2).map((w) => `${w.slot_ko}(${w.item_level})`).join(', ')
+          : '-';
 
         const topReps = (repsBySlug[c.slug] || []).slice(0, 3);
         const repHtml = topReps.length
-          ? `<div class="wr-rep-pills">${topReps
+          ? `<div class="wr-rep-line">${topReps
               .map((r) => {
                 const near = r.remaining != null && r.remaining > 0 && r.remaining <= 1500 && r.tier < 7;
-                return `<span class="wr-rep-pill ${near ? 'near' : ''}">${esc(r.faction_name)} ${esc(r.standing_name)}${near ? ` (-${r.remaining})` : ''}</span>`;
+                return `<span class="wr-rep-item ${near ? 'near' : ''}">${esc(r.faction_name)} ${esc(r.standing_name)}${near ? ` (-${r.remaining})` : ''}</span>`;
               })
-              .join('')}</div>`
+              .join('<span class="rep-sep" aria-hidden="true">·</span>')}</div>`
           : '';
 
         return `<article class="${cardCls}" data-wr-slug="${esc(c.slug)}">
@@ -740,15 +749,15 @@ const AZ_PROF_FALLBACK='jpg';
               <img class="unit-avatar wr-avatar" src="${esc(c.avatar_url)}" data-fallback="${esc(c.avatar_fallback_url)}" alt="${esc(c.name)}" style="border-color:${esc(c.class_color)}" />
               <span class="unit-level">${c.level}</span>
             </div>
-            <div style="min-width:0;flex:1">
-              <h4 class="wr-card-title" style="color:${esc(c.class_color)}">${esc(c.name)}</h4>
-              <div class="wr-card-meta">
-                <span>${esc(c.owner)} · ${esc(c.class_ko)}</span>
-                <span class="wr-ilvl-badge">ilvl ${c.avg_ilvl != null ? c.avg_ilvl : '—'}</span>
-                ${c.guild_name ? `<span>&lt;${esc(c.guild_name)}&gt;</span>` : ''}
+            <div class="wr-hero-info">
+              <div class="wr-title-row">
+                <h4 class="wr-card-title" style="color:${esc(c.class_color)}">${esc(c.name)}</h4>
+                <span class="wr-ilvl-inline">ilvl ${c.avg_ilvl != null ? c.avg_ilvl : '-'}</span>
               </div>
               <div class="wr-card-meta">
-                <span>${c.last_login_kst ? `최근 접속 ${esc(c.last_login_kst)}` : esc(c.role)}</span>
+                <span>${esc(c.owner)} · ${esc(c.class_ko)}</span>
+                ${c.guild_name ? `<span>&lt;${esc(c.guild_name)}&gt;</span>` : ''}
+                <span>${c.last_login_kst ? `접속 ${esc(c.last_login_kst.slice(5))}` : esc(c.role)}</span>
               </div>
             </div>
           </div>
@@ -756,14 +765,14 @@ const AZ_PROF_FALLBACK='jpg';
           <div class="wr-stats-bar">${statsHtml}</div>
 
           <div class="wr-talent-row">
-            <span>특성 · <strong>${esc(c.talents?.summary || '미동기화')}</strong></span>
+            <span>특성 <strong>${esc(c.talents?.summary || '미동기화')}</strong></span>
             ${unspentBadge}
           </div>
 
           <div class="wr-gear-grid" aria-label="${esc(c.name)} 장착 장비 17슬롯">${slotsHtml}</div>
 
           <div class="wr-card-foot">
-            <div class="muted">취약 부위: <strong>${esc(weakText)}</strong> · 완료 퀘스트 ${c.completed_quest_count}개</div>
+            <div class="muted">취약 부위 <strong>${esc(weakText)}</strong> · 완료 퀘스트 ${c.completed_quest_count}개</div>
             ${repHtml}
           </div>
         </article>`;
@@ -794,8 +803,8 @@ const AZ_PROF_FALLBACK='jpg';
     }
     const selD = dr.selected_dungeon;
     if (selD) {
-      const ent = selD.entrance_zone ? `입구: ${selD.entrance_zone}${selD.entrance_x ? ` (${selD.entrance_x}, ${selD.entrance_y})` : ''}` : '';
-      $('#wr-dungeon-info').textContent = `${selD.name_ko} · 권장 ${selD.plan_range || '—'}${ent ? ` · ${ent}` : ''} · Forever 전용 퀘스트 ${selD.quest_count}건`;
+      const ent = selD.entrance_zone ? `입구 ${selD.entrance_zone}${selD.entrance_x ? ` (${selD.entrance_x}, ${selD.entrance_y})` : ''}` : '';
+      $('#wr-dungeon-info').textContent = `${selD.name_ko} · 권장 ${selD.plan_range || '-'}${ent ? ` · ${ent}` : ''} · Forever 전용 퀘스트 ${selD.quest_count}건`;
     }
 
     const sumWrap = $('#wr-dungeon-summary');
@@ -804,11 +813,11 @@ const AZ_PROF_FALLBACK='jpg';
       .map((slug) => {
         const m = (dr.member_summary || {})[slug];
         if (!m) return '';
-        return `<div class="wr-member-pill">
+        return `<div class="wr-member-summary">
           <strong style="color:${esc(m.class_color)}">${esc(m.owner)}</strong>
-          <span class="wr-qstatus done">완료 ${m.done}</span>
-          <span class="wr-qstatus active">진행 ${m.active}</span>
-          <span class="wr-qstatus missing">미수령 ${m.missing}</span>
+          <span class="ms-stat done">완료 <b>${m.done}</b></span>
+          <span class="ms-stat active">진행 <b>${m.active}</b></span>
+          <span class="ms-stat missing">미수령 <b>${m.missing}</b></span>
         </div>`;
       })
       .join('');
@@ -816,18 +825,18 @@ const AZ_PROF_FALLBACK='jpg';
     const sharedWrap = $('#wr-shared-quests');
     const shared = dr.shared_active_quests || [];
     if (!shared.length) {
-      sharedWrap.innerHTML = '<strong style="color:var(--gold-soft)">3인 공통 진행 퀘스트</strong><span class="muted">현재 2인 이상 함께 보유 중인 진행 퀘스트가 없습니다.</span>';
+      sharedWrap.innerHTML = '<strong class="shared-title">3인 공통 진행 퀘스트</strong><span class="muted">현재 2인 이상 함께 보유 중인 진행 퀘스트가 없습니다.</span>';
     } else {
-      sharedWrap.innerHTML = `<strong style="color:var(--gold-soft)">3인 공통 진행 퀘스트 (${shared.length}건)</strong>` +
+      sharedWrap.innerHTML = `<strong class="shared-title">공통 진행 퀘스트 (${shared.length}건)</strong><div class="wr-shared-list">` +
         shared
           .slice(0, 8)
           .map((q) => {
             const dots = q.members
               .map((m) => `<span style="color:${esc(m.class_color)};font-weight:700">${esc(m.owner)}</span>`)
               .join('·');
-            return `<span class="wr-shared-chip"><span>${esc(q.name)}</span><span class="muted">[${dots}]</span></span>`;
+            return `<span class="wr-shared-item"><span>${esc(q.name)}</span><span class="muted">(${dots})</span></span>`;
           })
-          .join('');
+          .join('<span class="shared-sep" aria-hidden="true">/</span>') + '</div>';
     }
 
     const qTbody = $('#wr-quest-tbody');
@@ -836,11 +845,11 @@ const AZ_PROF_FALLBACK='jpg';
       qTbody.innerHTML = '<tr><td colspan="6" class="empty-cell">이 던전에 등록된 Forever 얼라이언스 퀘스트가 없습니다.</td></tr>';
     } else {
       const renderStatusCell = (stObj) => {
-        if (!stObj) return '<span class="wr-qstatus missing">—</span>';
-        if (stObj.status === 'done') return '<span class="wr-qstatus done">✓ 완료</span>';
-        if (stObj.status === 'active') return '<span class="wr-qstatus active">● 진행 중</span>';
+        if (!stObj) return '<span class="wr-qstatus missing">-</span>';
+        if (stObj.status === 'done') return '<span class="wr-qstatus done">완료</span>';
+        if (stObj.status === 'active') return '<span class="wr-qstatus active">진행 중</span>';
         const preMiss = (stObj.missing_pre_quests || []).length
-          ? `<div class="muted" style="font-size:0.7rem;margin-top:2px">선행 ${stObj.missing_pre_quests.length}건 필요</div>`
+          ? `<div class="q-pre-hint">선행 ${stObj.missing_pre_quests.length}건 필요</div>`
           : '';
         return `<span class="wr-qstatus missing">미수령</span>${preMiss}`;
       };
@@ -850,7 +859,7 @@ const AZ_PROF_FALLBACK='jpg';
           const coord = q.start_x && q.start_y ? ` (${q.start_x}, ${q.start_y})` : '';
           const loc = [q.start_name_ko, q.start_zone ? `${q.start_zone}${coord}` : ''].filter(Boolean).join(' · ') || '던전 내부 / 드랍';
           const preHtml = (q.pre_quests || []).length
-            ? q.pre_quests.map((p) => `<span class="badge badge-neutral">${esc(p.name_ko)}</span>`).join(' ')
+            ? `<span class="pre-quest-txt">${q.pre_quests.map((p) => esc(p.name_ko)).join(', ')}</span>`
             : '<span class="muted">없음</span>';
           return `<tr>
             <th>
@@ -861,9 +870,9 @@ const AZ_PROF_FALLBACK='jpg';
             </th>
             <td data-label="시작 NPC · 위치">${esc(loc)}</td>
             <td data-label="선행 퀘스트">${preHtml}</td>
-            <td data-label="유집">${renderStatusCell(q.statuses?.['한뼘-곁'])}</td>
-            <td data-label="주연">${renderStatusCell(q.statuses?.['돌아온-여니누'])}</td>
-            <td data-label="진규">${renderStatusCell(q.statuses?.['용-구리'])}</td>
+            <td data-label="유집" class="col-member">${renderStatusCell(q.statuses?.['한뼘-곁'])}</td>
+            <td data-label="주연" class="col-member">${renderStatusCell(q.statuses?.['돌아온-여니누'])}</td>
+            <td data-label="진규" class="col-member">${renderStatusCell(q.statuses?.['용-구리'])}</td>
           </tr>`;
         })
         .join('');
@@ -872,10 +881,10 @@ const AZ_PROF_FALLBACK='jpg';
     // 4A. Enchant Matrix
     const em = data.enchant_matrix || {};
     const enchEntries = (em.entries || []).filter((e) => !filterSlug || e.slug === filterSlug);
-    $('#wr-enchant-meta').textContent = `유집 마부 ${em.enchanter_skill ?? '—'} · 보유 도안 ${em.known_enchant_count ?? 0}종 · 빈 슬롯 ${enchEntries.length}건`;
+    $('#wr-enchant-meta').textContent = `유집 마부 ${em.enchanter_skill ?? '-'} · 보유 도안 ${em.known_enchant_count ?? 0}종 · 빈 슬롯 ${enchEntries.length}건`;
     const enchEl = $('#warroom-enchants');
     if (!enchEntries.length) {
-      enchEl.innerHTML = `<div class="empty-state">${data.has_deep_profile ? '빈 마법부여 슬롯이 없습니다! 모든 부위 마부 완료.' : '아머리 동기화 후 빈 마부 슬롯과 유집 보유 마부 도안 원가가 자동 매칭됩니다.'}</div>`;
+      enchEl.innerHTML = `<div class="empty-state">${data.has_deep_profile ? '빈 마법부여 슬롯이 없습니다. 모든 부위 마부 완료 상태입니다.' : '아머리 동기화 후 빈 마부 슬롯과 유집 보유 마부 도안 원가가 자동 매칭됩니다.'}</div>`;
     } else {
       enchEl.innerHTML = enchEntries
         .map((e) => {
@@ -883,32 +892,31 @@ const AZ_PROF_FALLBACK='jpg';
             ? e.recommendations
                 .map((r) => {
                   const reags = (r.reagents || [])
-                    .map((rg) => `<span class="wr-reag-chip"><img src="${esc(rg.icon_url)}" alt="" loading="lazy" />${esc(rg.name_ko)}×${rg.qty}</span>`)
+                    .map((rg) => `<span class="wr-reag-item"><img src="${esc(rg.icon_url)}" alt="" loading="lazy" /><span>${esc(rg.name_ko)}×${rg.qty}</span></span>`)
                     .join('');
-                  const prot = r.uses_protected_mats ? '<span class="badge badge-warn">🛡️ 숙련재료</span>' : '';
-                  return `<div>
+                  const prot = r.uses_protected_mats ? '<span class="inline-warn-txt">숙련재료 보호</span>' : '';
+                  return `<div class="wr-ench-block">
                     <div class="wr-ench-opt">
                       <span><strong>${esc(r.name_ko)}</strong> ${prot}</span>
                       ${renderCoins(r.total_cost_c, 'gold')}
                     </div>
-                    <div class="wr-reag-chips">${reags}</div>
+                    <div class="wr-reag-list">${reags}</div>
                   </div>`;
                 })
                 .join('')
             : '<div class="muted">유집 보유 마부 중 이 직업·부위에 맞는 추천 도안 없음</div>';
 
-          return `<article class="wr-row-card">
+          return `<article class="wr-row-item-block">
             <div class="wr-row-top">
               <div class="wr-row-item">
                 ${renderIconButton(e.item_id, e.item_quality, 36, e.item_name_ko, '', e.icon_url)}
-                <div style="min-width:0">
+                <div class="wr-row-meta-wrap">
                   <div class="wr-row-title q-txt-${e.item_quality}">${esc(e.item_name_ko)}</div>
                   <div class="wr-row-sub">
                     <strong style="color:${esc(e.class_color)}">${esc(e.owner)}</strong> · ${esc(e.slot_ko)} · ilvl ${e.item_level}
                   </div>
                 </div>
               </div>
-              <span class="badge badge-warn">빈 마부</span>
             </div>
             <div class="wr-ench-recs">${recsHtml}</div>
           </article>`;
@@ -927,21 +935,21 @@ const AZ_PROF_FALLBACK='jpg';
       boeEl.innerHTML = `<div class="empty-state">${boe.live_auctions_scanned ? '현재 50골 이하에서 직업 착용 가능 +3 ilvl 이상 업그레이드 BoE 매물이 없습니다.' : '라이브 경매장 수집 및 아머리 동기화 후 실시간 BoE 업그레이드 스나이퍼가 가동됩니다.'}</div>`;
     } else {
       boeEl.innerHTML = boeList
-        .map((b) => `<article class="wr-row-card">
+        .map((b) => `<article class="wr-row-item-block">
           <div class="wr-row-top">
             <div class="wr-row-item">
               ${renderIconButton(b.item_id, b.quality, 36, b.name_ko, '', b.icon_url)}
-              <div style="min-width:0">
+              <div class="wr-row-meta-wrap">
                 <div class="wr-row-title q-txt-${b.quality}">${esc(b.name_ko)}</div>
                 <div class="wr-row-sub">
                   <strong style="color:${esc(b.class_color)}">${esc(b.owner)}</strong> · ${esc(b.slot_ko)} (${esc(b.subclass_ko || '장비')}) · ilvl <strong>${b.item_level}</strong>${b.required_level ? ` (요구 Lv.${b.required_level})` : ''}
                 </div>
                 <div class="wr-row-sub">
-                  현재: ${esc(b.current_item_name)} (ilvl ${b.current_item_level}) → <span class="pos">+${b.ilvl_gain} ilvl</span> · 매물 ${b.listings}건
+                  현재 ${esc(b.current_item_name)} (ilvl ${b.current_item_level}) → <span class="pos">+${b.ilvl_gain} ilvl</span> · 매물 ${b.listings}건
                 </div>
               </div>
             </div>
-            <div style="text-align:right;flex:none">
+            <div class="wr-row-price">
               ${renderCoins(b.buyout_c, 'gold')}
             </div>
           </div>
@@ -958,7 +966,7 @@ const AZ_PROF_FALLBACK='jpg';
     const banner = $('#workshop-alert');
     if (data.collector_stale) {
       banner.hidden = false;
-      banner.textContent = `기준 스냅샷: ${data.snapshot_kst || '없음'} (${data.snapshot_source}) — 라이브 수집기 2.5시간 이상 미갱신 상태라 얇은 시장은 보수적 시험 수량 상한이 적용됩니다.`;
+      banner.textContent = `기준 스냅샷 ${data.snapshot_kst || '없음'} (${data.snapshot_source}) · 라이브 수집기 2.5시간 이상 미갱신 상태라 얇은 시장에 보수적 시험 수량 상한이 적용됩니다.`;
     } else {
       banner.hidden = true;
     }
@@ -997,11 +1005,11 @@ const AZ_PROF_FALLBACK='jpg';
             <span class="recipe-row-meta">
               <i class="crafter-dot" style="background:${esc(dotColor)}"></i>
               <span>${esc(r.crafter_owner)} · ${esc(r.profession_ko)}</span>
-              ${hasSyn ? '<span class="badge badge-gold">🤝 협업</span>' : ''}
+              ${hasSyn ? '<span class="inline-gold-txt">협업</span>' : ''}
             </span>
           </span>
           <span class="recipe-row-right">
-            <span class="badge ${badgeCls}">${esc(r.verdict.split('(')[0])}</span>
+            <span class="verdict-txt ${badgeCls}">${esc(r.verdict.split('(')[0])}</span>
             ${renderCoins(r.unit_profit_c, profitCls)}
           </span>
         </button>`;
@@ -1053,7 +1061,7 @@ const AZ_PROF_FALLBACK='jpg';
         (h) => `<div class="synergy-banner">
           ${renderIconButton(h.item_id, h.quality || 'UNCOMMON', 32, h.item_name)}
           <div>
-            <strong>🤝 3인 협업 절감</strong> · ${esc(h.helper_owner)}님이 <strong>${esc(h.item_name)}</strong> 직접 제작 시 개당
+            <strong>3인 협업 절감</strong> · ${esc(h.helper_owner)}님이 <strong>${esc(h.item_name)}</strong> 직접 제작 시 개당
             ${renderCoins(h.saving_per_unit_c, 'gold')} 절감
           </div>
         </div>`
@@ -1061,7 +1069,7 @@ const AZ_PROF_FALLBACK='jpg';
       .join('');
 
     const protHtml = (r.protected_warnings || []).length
-      ? `<div class="protect-banner">🛡️ ${esc(r.protected_warnings[0])}</div>`
+      ? `<div class="protect-banner">${esc(r.protected_warnings[0])}</div>`
       : '';
 
     const reagentsHtml = (r.materials || [])
@@ -1088,9 +1096,8 @@ const AZ_PROF_FALLBACK='jpg';
           <div>
             <h3 class="wb-title q-txt-${q}">${esc(r.name_ko)}</h3>
             <div class="wb-sub">
-              <span>${esc(r.crafter_owner)} · ${esc(r.crafter_name)} (${esc(r.profession_ko)})</span>
-              <span class="badge badge-neutral">${esc(r.recipe_status)}</span>
-              <span class="badge ${badgeCls}">${esc(r.verdict)}</span>
+              <span>${esc(r.crafter_owner)} · ${esc(r.crafter_name)} (${esc(r.profession_ko)}) · ${esc(r.recipe_status)}</span>
+              <span class="verdict-txt ${badgeCls}">${esc(r.verdict)}</span>
             </div>
           </div>
         </div>
@@ -1100,7 +1107,7 @@ const AZ_PROF_FALLBACK='jpg';
           <button type="button" class="step-btn" id="wb-step-minus" aria-label="배치 수량 감소">−</button>
           <span class="step-val" title="요청 상한 ${state.batchSize}개 / 시장 권장 ${r.recommended_batch}개">${state.batchSize}개</span>
           <button type="button" class="step-btn" id="wb-step-plus" aria-label="배치 수량 증가">+</button>
-          ${r.recommended_batch < state.batchSize ? `<span class="badge badge-warn" title="얇은 시장·예산 안전 상한 적용">권장 ${r.recommended_batch}개</span>` : ''}
+          ${r.recommended_batch < state.batchSize ? `<span class="inline-warn-txt" title="얇은 시장·예산 안전 상한 적용">권장 ${r.recommended_batch}개</span>` : ''}
         </div>
       </div>
 
@@ -1139,7 +1146,7 @@ const AZ_PROF_FALLBACK='jpg';
 
       <div class="wb-actions">
         <div class="wb-note">
-          매물 ${r.cur_listings}건 · 재고 ${r.cur_qty}개 · ${esc(r.velocity_24h.confidence)}${r.price_note ? ` — ${esc(r.price_note)}` : ''}
+          매물 ${r.cur_listings}건 · 재고 ${r.cur_qty}개 · ${esc(r.velocity_24h.confidence)}${r.price_note ? ` · ${esc(r.price_note)}` : ''}
         </div>
         <button type="button" id="wb-open-modal" class="wow-btn wow-btn-gold">
           경매장 등록 기록
@@ -1263,9 +1270,9 @@ const AZ_PROF_FALLBACK='jpg';
               <div class="qalert-item">
                 ${renderIconButton(a.item_id, q, 32, a.item_name)}
                 <span class="q-txt-${q}">${esc(a.item_name)}</span>
-                ${a.protected_guard ? '<span class="badge badge-bad">🛡️ 마부보호</span>' : ''}
+                ${a.protected_guard ? '<span class="inline-bad-txt">마부보호</span>' : ''}
               </div>
-              <span class="badge ${sevCls}">Z ${a.z_score > 0 ? '+' : ''}${a.z_score}</span>
+              <span class="verdict-txt ${sevCls}">Z ${a.z_score > 0 ? '+' : ''}${a.z_score}</span>
             </div>
             <div class="qalert-msg">${esc(a.message)}</div>
             <div class="muted">${esc(a.driver_tag)} · 판정: <strong>${esc(a.verdict)}</strong></div>
@@ -1280,7 +1287,7 @@ const AZ_PROF_FALLBACK='jpg';
         const q = p.quality || 'COMMON';
         const pctCls = p.pct_vs_baseline > 0 ? 'pos' : p.pct_vs_baseline < 0 ? 'neg' : '';
         const zCls = Math.abs(p.z_score) >= 3 ? 'badge-bad' : Math.abs(p.z_score) >= 2.5 ? 'badge-warn' : 'badge-neutral';
-        const prot = p.protected ? ' <span class="badge badge-bad">마부보호</span>' : '';
+        const prot = p.protected ? ' <span class="inline-bad-txt">마부보호</span>' : '';
         return `<tr>
           <th>
             <div class="item-cell">
@@ -1318,7 +1325,7 @@ const AZ_PROF_FALLBACK='jpg';
       </div>
       <div class="kpi-plaque">
         <div class="kpi-label">실판매율 (판매/등록)</div>
-        <div class="kpi-val">${sc.overall_sell_through_pct ?? '—'}% <span class="muted">(${sc.total_sold}/${sc.total_listed})</span></div>
+        <div class="kpi-val">${sc.overall_sell_through_pct ?? '-'}% <span class="muted">(${sc.total_sold}/${sc.total_listed})</span></div>
       </div>
       <div class="kpi-plaque">
         <div class="kpi-label">예측 수익 중앙 오차</div>
@@ -1326,7 +1333,7 @@ const AZ_PROF_FALLBACK='jpg';
       </div>
       <div class="kpi-plaque">
         <div class="kpi-label">수익 실현 배치 비율</div>
-        <div class="kpi-val">${sc.profitable_batch_rate_pct != null ? sc.profitable_batch_rate_pct + '%' : '—'} <span class="muted">(${sc.total_trades}건)</span></div>
+        <div class="kpi-val">${sc.profitable_batch_rate_pct != null ? sc.profitable_batch_rate_pct + '%' : '-'} <span class="muted">(${sc.total_trades}건)</span></div>
       </div>
     `;
   }
@@ -1358,7 +1365,7 @@ const AZ_PROF_FALLBACK='jpg';
           <td data-label="등록/판매/유찰">${t.qty_listed} / <strong>${t.qty_sold}</strong> / ${t.qty_expired}</td>
           <td data-label="판매가">${renderCoins(t.unit_price_c)}</td>
           <td data-label="실현 순손익">${renderCoins(t.realized_net_profit_c, pCls)}</td>
-          <td data-label="메모">${esc(t.note || '—')}</td>
+          <td data-label="메모">${esc(t.note || '-')}</td>
         </tr>`;
       })
       .join('');
@@ -1634,8 +1641,10 @@ const AZ_PROF_FALLBACK='jpg';
     state.sfxEnabled = !state.sfxEnabled;
     const btn = $('#btn-sfx');
     btn.setAttribute('aria-pressed', String(state.sfxEnabled));
-    btn.querySelector('.sfx-icon').textContent = state.sfxEnabled ? '🔊' : '🔇';
-    btn.querySelector('.sfx-label').textContent = state.sfxEnabled ? '효과음 켬' : '효과음 끔';
+    btn.querySelector('.sfx-icon').innerHTML = state.sfxEnabled
+      ? '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8v4h3.5L11 15.5v-11L6.5 8H3z"/><path d="M14 7.5a3.5 3.5 0 0 1 0 5M16.5 5.5a6.5 6.5 0 0 1 0 9"/></svg>'
+      : '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8v4h3.5L11 15.5v-11L6.5 8H3z"/><path d="M14.5 7.5l3 5m0-5l-3 5"/></svg>';
+    btn.querySelector('.sfx-label').textContent = state.sfxEnabled ? '효과음' : '음소거';
     if (state.sfxEnabled) playSfx('coin');
   });
 
@@ -1658,6 +1667,35 @@ const AZ_PROF_FALLBACK='jpg';
       btn.textContent = '시세 갱신';
     }
   });
+
+  // ── Live Typography Theme Switcher (?font=a|b|c + localStorage) ──
+  const fontSelect = $('#font-theme-select');
+  function applyFontTheme(themeKey, persist = true) {
+    const key = ['a', 'b', 'c'].includes(themeKey) ? themeKey : 'b';
+    document.documentElement.dataset.fontTheme = key;
+    if (fontSelect) fontSelect.value = key;
+    if (persist) {
+      try {
+        localStorage.setItem('azeroth_font_theme', key);
+      } catch {
+        // Ignore storage restrictions
+      }
+    }
+  }
+  const urlFont = new URLSearchParams(window.location.search).get('font');
+  let savedFont = null;
+  try {
+    savedFont = localStorage.getItem('azeroth_font_theme');
+  } catch {
+    savedFont = null;
+  }
+  applyFontTheme(urlFont || savedFont || 'b', Boolean(urlFont));
+  if (fontSelect) {
+    fontSelect.addEventListener('change', (e) => {
+      applyFontTheme(e.target.value, true);
+      playSfx('click');
+    });
+  }
 
   Promise.all([loadWarroom(), loadOverview(), loadWorkshop(), loadLedger()]);
 })();
