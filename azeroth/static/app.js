@@ -44,6 +44,9 @@ const AZ_PROF_FALLBACK='jpg';
     itemsByName: new Map(),
     party: [],
     warroomData: null,
+    bisData: null,
+    bisActiveSlug: '한뼘-곁',
+    bisPresetOverrides: {},
     workshopData: null,
     trendsData: null,
     ledgerData: null,
@@ -290,6 +293,32 @@ const AZ_PROF_FALLBACK='jpg';
           listings: b.listings,
           boe_upgrade_note: `${b.owner} [${b.slot_ko}] 현재 ilvl ${b.current_item_level} 대비 +${b.ilvl_gain} 업그레이드`,
         });
+      }
+    }
+    const bis = state.bisData;
+    if (bis && Array.isArray(bis.party_bis)) {
+      for (const ch of bis.party_bis) {
+        for (const s of ch.slots || []) {
+          if (s.bis_item_id) {
+            upsertItemMeta({
+              item_id: s.bis_item_id,
+              name_ko: s.bis_name_ko,
+              quality: s.bis_quality || 'RARE',
+              icon_url: s.bis_icon_url,
+              group: `BiS · ${s.slot_ko}`,
+              item_level: s.bis_ilvl || null,
+              buyout_c: s.ah_buyout_c,
+              listings: s.ah_listings || null,
+              source_hint: s.primary_source_ko,
+              enchant: s.bis_enchant_ko || null,
+              boe_upgrade_note: s.owned
+                ? `${ch.owner} 보유 완료`
+                : s.ilvl_gain != null
+                ? `${ch.owner} [${s.slot_ko}] BiS 목표 (+${s.ilvl_gain} ilvl)`
+                : `${ch.owner} [${s.slot_ko}] BiS 목표`,
+            });
+          }
+        }
       }
     }
   }
@@ -589,6 +618,9 @@ const AZ_PROF_FALLBACK='jpg';
         playSfx('click');
         if (state.activeTab === 'panel-warroom') {
           renderWarroom();
+        } else if (state.activeTab === 'panel-bis') {
+          if (state.charFilter) state.bisActiveSlug = state.charFilter;
+          loadBis();
         } else if (state.activeTab === 'panel-workshop') {
           loadWorkshop();
         } else {
@@ -951,6 +983,180 @@ const AZ_PROF_FALLBACK='jpg';
             </div>
             <div class="wr-row-price">
               ${renderCoins(b.buyout_c, 'gold')}
+            </div>
+          </div>
+        </article>`)
+        .join('');
+    }
+  }
+
+  // ── TAB 1.5: Personalized BiS & Dungeon Farming Map ──
+  function renderBis() {
+    const data = state.bisData;
+    if (!data) return;
+
+    const metaEl = $('#bis-meta');
+    if (data.has_mirror && data.synced_kst) {
+      const ts = data.synced_kst.slice(0, 16).replace('T', ' ');
+      metaEl.textContent = `WoWSims Forever 미러 ${ts} KST · 공식 한국어 ${data.static_forever_verified}/${data.unique_bis_items}종`;
+    } else {
+      metaEl.textContent = 'WoWSims Forever 미러 대기 중';
+    }
+
+    const notesEl = $('#bis-notes');
+    if (notesEl) {
+      notesEl.innerHTML = (data.reniehour_notes || []).map((n) => `<div>${esc(n)}</div>`).join('');
+    }
+
+    const dngWrap = $('#bis-dungeons');
+    const dngs = data.dungeon_recommendations || [];
+    if (!data.has_mirror) {
+      dngWrap.innerHTML = '<div class="empty-state">우측 상단 "WoWSims DB 갱신" 버튼을 누르면 오픈소스 WoWSims Forever BiS DB를 로컬로 미러링합니다.</div>';
+    } else if (!dngs.length) {
+      dngWrap.innerHTML = '<div class="empty-state">현재 조건에서 필요한 5인 인던 드랍 BiS가 없습니다.</div>';
+    } else {
+      dngWrap.innerHTML = dngs
+        .slice(0, 6)
+        .map((d, idx) => {
+          const membersHtml = (d.members || [])
+            .map((m) => `<strong style="color:${esc(m.class_color)}">${esc(m.owner)}</strong>`)
+            .join(' · ');
+          const dropsHtml = (d.drops || [])
+            .slice(0, 5)
+            .map((dr) => {
+              const srcTag = dr.source_kind === 'quest' ? `퀘스트 확정 · ${dr.source_detail_ko}` : dr.source_detail_ko;
+              return `<div class="bis-drop-row">
+                ${renderIconButton(dr.item_id, dr.quality, 32, dr.name_ko, '', dr.icon_url)}
+                <div class="bis-drop-info">
+                  <div class="bis-drop-name q-txt-${dr.quality}">${esc(dr.name_ko)}</div>
+                  <div class="bis-drop-sub">
+                    <strong style="color:${esc(dr.class_color)}">${esc(dr.owner)}</strong> · ${esc(dr.slot_ko)} · ${esc(srcTag)}
+                  </div>
+                </div>
+              </div>`;
+            })
+            .join('');
+          return `<article class="bis-dungeon-card ${idx === 0 ? 'is-top' : ''}">
+            <div class="bis-dng-head">
+              <h4 class="bis-dng-title">${idx + 1}위 · ${esc(d.zone_ko)}</h4>
+              <span class="bis-dng-score">점수 ${d.party_score}</span>
+            </div>
+            <div class="bis-dng-meta">
+              <span>${membersHtml}</span>
+              <span>필요 BiS ${d.drop_count}점</span>
+            </div>
+            <div class="bis-dng-drops">${dropsHtml}</div>
+          </article>`;
+        })
+        .join('');
+    }
+
+    const partyBis = data.party_bis || [];
+    if (!partyBis.length) return;
+    if (!partyBis.some((c) => c.slug === state.bisActiveSlug)) {
+      state.bisActiveSlug = partyBis[0].slug;
+    }
+    const activeChar = partyBis.find((c) => c.slug === state.bisActiveSlug) || partyBis[0];
+
+    const picker = $('#bis-char-picker');
+    picker.innerHTML = partyBis
+      .map((c) => {
+        const active = c.slug === activeChar.slug;
+        return `<button type="button" class="bis-char-tab" aria-pressed="${active}" data-bis-slug="${esc(c.slug)}">
+          <span style="color:${active ? 'var(--gold)' : esc(c.class_color)}">${esc(c.owner)}</span> · ${esc(c.name)} (${c.owned_count}/${c.total_slots})
+        </button>`;
+      })
+      .join('');
+
+    picker.querySelectorAll('[data-bis-slug]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.bisActiveSlug = btn.dataset.bisSlug;
+        playSfx('click');
+        renderBis();
+      });
+    });
+
+    const pSelect = $('#bis-preset-select');
+    pSelect.innerHTML = (activeChar.available_presets || [])
+      .map((p) => `<option value="${esc(p.preset_id)}" ${p.preset_id === activeChar.selected_preset_id ? 'selected' : ''}>${esc(p.label_ko)}</option>`)
+      .join('');
+
+    const simLink = $('#bis-sim-link');
+    if (simLink && activeChar.selected_sim_url) {
+      simLink.href = activeChar.selected_sim_url;
+    }
+
+    $('#bis-char-summary').innerHTML = `
+      <span><strong style="color:${esc(activeChar.class_color)}">${esc(activeChar.owner)} (${esc(activeChar.name)}, Lv.${activeChar.level})</strong> · ${esc(activeChar.auto_match_reason)}</span>
+      <span>BiS 달성률 <strong style="color:var(--gold)">${activeChar.owned_count}/${activeChar.total_slots} (${activeChar.completion_pct}%)</strong></span>
+    `;
+
+    const tbody = $('#bis-slots-tbody');
+    tbody.innerHTML = (activeChar.slots || [])
+      .map((s) => {
+        const curHtml = s.current
+          ? `<div class="item-cell">
+              ${renderIconButton(s.current.item_id, s.current.quality, 32, s.current.name_ko, '', s.current.icon_url)}
+              <div class="item-cell-txt">
+                <span class="q-txt-${s.current.quality}">${esc(s.current.name_ko)}</span>
+                <span class="muted">ilvl ${s.current.item_level || '-'}${s.current.enchant ? ` · ${esc(s.current.enchant)}` : ''}</span>
+              </div>
+            </div>`
+          : '<span class="muted">비어 있음</span>';
+
+        const bisTag = !s.forever_verified ? ' <span class="inline-warn-txt">Forever 신규</span>' : '';
+        const enchLine = s.bis_enchant_ko ? `<span class="bis-ench-line">마부: ${esc(s.bis_enchant_ko)}</span>` : '';
+        const bisHtml = `<div class="item-cell">
+          ${renderIconButton(s.bis_item_id, s.bis_quality, 36, s.bis_name_ko, '', s.bis_icon_url)}
+          <div class="item-cell-txt">
+            <span class="q-txt-${s.bis_quality}"><strong>${esc(s.bis_name_ko)}</strong>${bisTag}</span>
+            <span class="muted">ilvl ${s.bis_ilvl || '-'}</span>
+            ${enchLine}
+          </div>
+        </div>`;
+
+        const ahLine = s.ah_buyout_c
+          ? `<div>경매장 #110 ${renderCoins(s.ah_buyout_c, 'gold')}${s.expensive_boe_warn ? ' <span class="inline-warn-txt">고가 주의</span>' : ''}</div>`
+          : '';
+        const srcHtml = `<div>${esc(s.primary_source_ko)}</div>${ahLine}`;
+
+        const stHtml = s.owned
+          ? '<span class="wr-qstatus done">보유 완료</span>'
+          : s.ilvl_gain != null && s.ilvl_gain > 0
+          ? `<span class="wr-qstatus active">+${s.ilvl_gain} ilvl</span>`
+          : '<span class="wr-qstatus missing">파밍 목표</span>';
+
+        return `<tr>
+          <th class="col-slot"><strong>${esc(s.slot_ko)}</strong></th>
+          <td data-label="현재 착용 장비">${curHtml}</td>
+          <td data-label="WoWSims Forever BiS">${bisHtml}</td>
+          <td data-label="획득처 · 경매장 #110">${srcHtml}</td>
+          <td data-label="상태" class="col-member">${stHtml}</td>
+        </tr>`;
+      })
+      .join('');
+
+    const altEl = $('#bis-alt-paths');
+    const alts = data.non_dungeon_paths || [];
+    if (!alts.length) {
+      altEl.innerHTML = '<div class="empty-state">인던 외 확보 경로가 없습니다.</div>';
+    } else {
+      altEl.innerHTML = alts
+        .slice(0, 12)
+        .map((a) => `<article class="wr-row-item-block">
+          <div class="wr-row-top">
+            <div class="wr-row-item">
+              ${renderIconButton(a.item_id, a.quality, 36, a.name_ko, '', a.icon_url)}
+              <div class="wr-row-meta-wrap">
+                <div class="wr-row-title q-txt-${a.quality}">${esc(a.name_ko)}</div>
+                <div class="wr-row-sub">
+                  <strong style="color:${esc(a.class_color)}">${esc(a.owner)}</strong> · ${esc(a.slot_ko)} · ${esc(a.source_ko)}
+                </div>
+              </div>
+            </div>
+            <div class="wr-row-price">
+              ${a.ah_buyout_c ? renderCoins(a.ah_buyout_c, 'gold') : '<span class="muted">제작·교환</span>'}
+              ${a.expensive_boe_warn ? '<div class="inline-warn-txt">고가 BoE 주의</div>' : ''}
             </div>
           </div>
         </article>`)
@@ -1546,7 +1752,50 @@ const AZ_PROF_FALLBACK='jpg';
     renderWarroom();
   }
 
+  async function loadBis() {
+    const params = new URLSearchParams();
+    if (state.charFilter) params.set('char_slug', state.charFilter);
+    if (state.bisPresetOverrides['한뼘-곁']) params.set('preset_yujip', state.bisPresetOverrides['한뼘-곁']);
+    if (state.bisPresetOverrides['돌아온-여니누']) params.set('preset_juyeon', state.bisPresetOverrides['돌아온-여니누']);
+    if (state.bisPresetOverrides['용-구리']) params.set('preset_jingyu', state.bisPresetOverrides['용-구리']);
+    const qs = params.toString() ? `?${params.toString()}` : '';
+    const res = await fetch(`/api/bis${qs}`);
+    state.bisData = await res.json();
+    indexAllItems();
+    renderBis();
+  }
+
   // ── Event Wiring ──
+  $('#bis-preset-select').addEventListener('change', (e) => {
+    const pid = e.target.value;
+    if (state.bisActiveSlug && pid) {
+      state.bisPresetOverrides[state.bisActiveSlug] = pid;
+      playSfx('click');
+      loadBis();
+    }
+  });
+
+  $('#btn-bis-sync').addEventListener('click', async () => {
+    const btn = $('#btn-bis-sync');
+    btn.disabled = true;
+    btn.textContent = 'WoWSims 동기화 중…';
+    try {
+      const res = await fetch('/api/bis/sync', { method: 'POST' });
+      const data = await res.json();
+      if (!res.ok) {
+        showToast(data.detail || '읽기 전용 스냅샷입니다.');
+      } else {
+        playSfx('coin');
+        showToast(`WoWSims Forever BiS 미러 완료 (${data.preset_count || 0}종 프리셋 · 공식 한국어 ${data.static_verified || 0}/${data.unique_bis_items || 0})`);
+        await loadBis();
+      }
+    } catch (err) {
+      showToast(`BiS 동기화 실패: ${err.message}`);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'WoWSims DB 갱신';
+    }
+  });
   $('#wr-dungeon-select').addEventListener('change', (e) => {
     state.warroomDungeonArea = Number(e.target.value) || null;
     playSfx('click');
@@ -1697,5 +1946,5 @@ const AZ_PROF_FALLBACK='jpg';
     });
   }
 
-  Promise.all([loadWarroom(), loadOverview(), loadWorkshop(), loadLedger()]);
+  Promise.all([loadWarroom(), loadBis(), loadOverview(), loadWorkshop(), loadLedger()]);
 })();

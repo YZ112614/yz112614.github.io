@@ -2481,6 +2481,187 @@ html, body {
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6);
 }
 
+/* ── TAB 1.5: Personalized BiS & Dungeon Farming Map ── */
+.bis-note-bar {
+  padding: 0.65rem 0.95rem;
+  border-radius: 6px;
+  background: rgba(240, 195, 81, 0.06);
+  border-left: 3px solid var(--gold-soft);
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  word-break: keep-all;
+}
+
+.bis-dungeon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.bis-dungeon-card {
+  background: var(--surface-2);
+  border: 1px solid var(--line-subtle);
+  border-radius: 8px;
+  padding: 1rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.bis-dungeon-card.is-top {
+  border-color: var(--line-brass);
+}
+
+.bis-dng-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.bis-dng-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-heading);
+  font-weight: 700;
+  color: var(--gold);
+  word-break: keep-all;
+}
+
+.bis-dng-score {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--ok);
+  white-space: nowrap;
+}
+
+.bis-dng-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+.bis-dng-drops {
+  display: flex;
+  flex-direction: column;
+}
+
+.bis-drop-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.bis-drop-row:first-child { padding-top: 0.1rem; }
+.bis-drop-row:last-child { border-bottom: 0; padding-bottom: 0; }
+
+.bis-drop-info {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.bis-drop-name {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  line-height: 1.3;
+  word-break: keep-all;
+}
+
+.bis-drop-sub {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  word-break: keep-all;
+}
+
+.bis-char-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.bis-char-picker {
+  display: inline-flex;
+  align-items: center;
+  background: var(--surface-recessed);
+  border: 1px solid var(--line-subtle);
+  border-radius: 7px;
+  padding: 3px;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+
+.bis-char-tab {
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  padding: 0.42rem 0.85rem;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: background-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+
+.bis-char-tab:hover {
+  color: var(--ink-light);
+}
+
+.bis-char-tab[aria-pressed="true"] {
+  background: var(--surface-3);
+  color: var(--gold);
+}
+
+.bis-preset-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.bis-char-summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--line-subtle);
+}
+
+.col-slot {
+  width: 82px;
+  white-space: nowrap;
+}
+
+.bis-ench-line {
+  font-size: var(--text-sm);
+  color: var(--ok);
+}
+
+.bis-alt-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1.4rem;
+}
+
 /* ── Responsive Breakpoints (390px mobile to 1280px+ desktop) ── */
 @media (max-width: 960px) {
   .wow-header {
@@ -2490,6 +2671,8 @@ html, body {
   .warroom-radar,
   .warroom-cards-grid,
   .warroom-split,
+  .bis-dungeon-grid,
+  .bis-alt-grid,
   .ledger-grid {
     grid-template-columns: 1fr;
   }

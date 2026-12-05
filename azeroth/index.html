@@ -48,7 +48,7 @@
           </span>
           <span class="sfx-label">음소거</span>
         </button>
-        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 17:44 KST (12/05)</div>
+        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 18:44 KST (12/05)</div>
         <button id="btn-refresh" type="button" class="wow-btn wow-btn-iron" title="Blizzard API로 최신 경매장·아머리 갱신">
           시세 갱신
         </button>
@@ -63,6 +63,9 @@
       <div class="wow-tablist" role="tablist" aria-label="대시보드 메뉴">
         <button type="button" role="tab" id="tab-warroom" aria-selected="true" tabindex="0" data-panel="panel-warroom">
           원정 · 작전실
+        </button>
+        <button type="button" role="tab" id="tab-bis" aria-selected="false" tabindex="-1" data-panel="panel-bis">
+          맞춤형 BiS
         </button>
         <button type="button" role="tab" id="tab-workshop" aria-selected="false" tabindex="-1" data-panel="panel-workshop">
           전문기술 공방
@@ -177,6 +180,81 @@
             <div id="warroom-boe" class="wr-list">
               <div class="empty-state">경매장 매물 스캔 중…</div>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 1.5: Personalized BiS & Dungeon Farming Map -->
+    <section id="panel-bis" role="tabpanel" aria-labelledby="tab-bis" hidden>
+      <div class="wow-frame">
+        <div class="frame-head">
+          <div class="frame-head-title">
+            <h2>맞춤형 BiS · 파밍 작전판</h2>
+            <p class="frame-desc">WoWSims Forever 오픈소스 DB 미러 · Blizzard 공식 한국어 정합 · 3인 장비 대조 인던 추천</p>
+          </div>
+          <div class="warroom-head-actions">
+            <span id="bis-meta" class="frame-meta">BiS DB 불러오는 중…</span>
+            <button id="btn-bis-sync" type="button" class="wow-btn wow-btn-gold" title="GitHub wowsims/forever 최신 프리셋·DB와 공식 한국어·아이콘 재동기화">
+              WoWSims DB 갱신
+            </button>
+          </div>
+        </div>
+
+        <div id="bis-notes" class="bis-note-bar"></div>
+
+        <!-- 1. 3-Person Recommended Dungeons -->
+        <div class="section-block">
+          <div class="sub-banner">
+            <h3>지금 가야 할 인던 추천 (3인 미보유 BiS 합산)</h3>
+            <span id="bis-dungeon-sub" class="muted">파티원 다수가 동시에 BiS를 노릴 수 있는 5인 인던과 미완료 퀘스트 확정 보상을 우선 추천합니다</span>
+          </div>
+          <div id="bis-dungeons" class="bis-dungeon-grid" aria-label="3인 맞춤형 인던 추천 순위">
+            <div class="empty-state">인던 추천 계산 중…</div>
+          </div>
+        </div>
+
+        <!-- 2. Character-Specific 17-Slot BiS Comparison -->
+        <div class="section-block surface-section">
+          <div class="bis-char-controls">
+            <div id="bis-char-picker" class="bis-char-picker" role="group" aria-label="캐릭터 선택"></div>
+            <div class="bis-preset-controls">
+              <label class="wow-field inline-field">
+                <span>특성 BiS 프리셋</span>
+                <select id="bis-preset-select" aria-label="특성별 BiS 프리셋 선택"></select>
+              </label>
+              <a id="bis-sim-link" class="wow-btn wow-btn-ghost" href="https://www.wowsims.com/forever/" target="_blank" rel="noopener noreferrer">WoWSims 열기</a>
+            </div>
+          </div>
+          <div id="bis-char-summary" class="bis-char-summary"></div>
+
+          <div tabindex="0" role="region" aria-labelledby="bis-table-cap" class="table-wrapper">
+            <table class="wow-table bis-table">
+              <caption id="bis-table-cap" class="sr-only">선택 캐릭터 현재 착용 장비 대 WoWSims Forever BiS 17슬롯 비교</caption>
+              <thead>
+                <tr>
+                  <th class="col-slot">부위</th>
+                  <th>현재 착용 장비</th>
+                  <th>WoWSims Forever BiS · 추천 마부</th>
+                  <th>획득처 · 경매장 #110</th>
+                  <th class="col-member">상태</th>
+                </tr>
+              </thead>
+              <tbody id="bis-slots-tbody">
+                <tr><td colspan="5" class="empty-cell">BiS 슬롯 비교 계산 중…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 3. Non-Dungeon Fast Paths (AH #110 / Crafted / Vendor / Rep) -->
+        <div class="section-block surface-section">
+          <div class="wr-col-head">
+            <h3>인던 외 확보 경로 (경매장 #110 · 전문기술 제작 · 티어 0.5 교환)</h3>
+            <span class="muted">100골 이상 고가 BoE는 단일 구매 전 세트 효율을 먼저 비교하세요</span>
+          </div>
+          <div id="bis-alt-paths" class="bis-alt-grid">
+            <div class="empty-state">확보 경로 정리 중…</div>
           </div>
         </div>
       </div>
