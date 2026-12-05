@@ -402,8 +402,25 @@
 },
 "non_dungeon_paths":[
 {
+"ah_buyout_c":49899,
+"ah_listings":4,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/10247.jpg",
+"ilvl":63,
+"ilvl_gain":24,
+"item_id":10247,
+"name_ko":"지배자 장화",
+"owner":"유집",
+"path_kind":"ah",
+"quality":"UNCOMMON",
+"slot_ko":"발",
+"slug":"한뼘-곁",
+"source_ko":"경매장 #110 (4골 98실 99코)"
+},
+{
 "ah_buyout_c":110000,
-"ah_listings":12,
+"ah_listings":14,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -419,25 +436,8 @@
 "source_ko":"가죽세공 제작"
 },
 {
-"ah_buyout_c":489899,
-"ah_listings":3,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/10247.jpg",
-"ilvl":63,
-"ilvl_gain":24,
-"item_id":10247,
-"name_ko":"지배자 장화",
-"owner":"유집",
-"path_kind":"ah",
-"quality":"UNCOMMON",
-"slot_ko":"발",
-"slug":"한뼘-곁",
-"source_ko":"경매장 #110 (48골 98실 99코)"
-},
-{
-"ah_buyout_c":549999,
-"ah_listings":5,
+"ah_buyout_c":549687,
+"ah_listings":6,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -454,7 +454,7 @@
 },
 {
 "ah_buyout_c":2970000,
-"ah_listings":3,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -468,23 +468,6 @@
 "slot_ko":"발",
 "slug":"용-구리",
 "source_ko":"아즈샤라 · Multiple NPCs"
-},
-{
-"ah_buyout_c":2990100,
-"ah_listings":1,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/252484.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":252484,
-"name_ko":"나무구렁 튜닉",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"가슴",
-"slug":"돌아온-여니누",
-"source_ko":"가죽세공 제작"
 },
 {
 "ah_buyout_c":7200000,
@@ -740,6 +723,23 @@
 "slot_ko":"다리",
 "slug":"한뼘-곁",
 "source_ko":"획득처 미분류 (월드/제작/교환)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/21563.jpg",
+"ilvl":60,
+"ilvl_gain":null,
+"item_id":21563,
+"name_ko":"돈 로드리고의 고리",
+"owner":"유집",
+"path_kind":"vendor",
+"quality":"EPIC",
+"slot_ko":"손가락 2",
+"slug":"한뼘-곁",
+"source_ko":"상인 (알터랙 계곡) · Gaelden Hammersmith"
 }
 ],
 "party_bis":[
@@ -960,8 +960,8 @@
 }
 },
 {
-"ah_buyout_c":106200,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2002,8 +2002,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":2451400,
+"ah_listings":1,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2203,8 +2203,8 @@
 ]
 },
 {
-"ah_buyout_c":549999,
-"ah_listings":5,
+"ah_buyout_c":549687,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -2965,8 +2965,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":506800,
+"ah_listings":2,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4016,8 +4016,8 @@
 "sources":[]
 },
 {
-"ah_buyout_c":489899,
-"ah_listings":3,
+"ah_buyout_c":49899,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4269,7 +4269,7 @@
 "forever_verified":true,
 "ilvl_gain":24,
 "owned":false,
-"primary_source_ko":"경매장 #110 (48골 98실 99코)",
+"primary_source_ko":"경매장 #110 (4골 98실 99코)",
 "slot":"FEET",
 "slot_ko":"발",
 "sources":[]
@@ -8014,12 +8014,12 @@
 ]
 },
 {
-"ah_buyout_c":2990100,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":3990000,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -8276,7 +8276,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":null,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -9375,7 +9375,7 @@
 },
 {
 "ah_buyout_c":110000,
-"ah_listings":12,
+"ah_listings":14,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -15759,7 +15759,7 @@
 },
 {
 "ah_buyout_c":2970000,
-"ah_listings":3,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,

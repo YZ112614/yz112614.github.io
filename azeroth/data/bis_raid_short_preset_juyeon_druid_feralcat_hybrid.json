@@ -282,7 +282,7 @@
 },
 {
 "ah_buyout_c":2970000,
-"ah_listings":3,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -782,8 +782,8 @@
 }
 },
 {
-"ah_buyout_c":245000,
-"ah_listings":2,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -807,7 +807,7 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"경매장 #110 (24골 50실 0코)",
+"primary_source_ko":"월드 드랍 / 교환",
 "quality":"RARE",
 "sources":[],
 "stats_vec":{
@@ -984,8 +984,8 @@
 }
 },
 {
-"ah_buyout_c":800000,
-"ah_listings":5,
+"ah_buyout_c":790000,
+"ah_listings":6,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1009,7 +1009,7 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"경매장 #110 (80골 0실 0코)",
+"primary_source_ko":"경매장 #110 (79골 0실 0코)",
 "quality":"EPIC",
 "sources":[],
 "stats_vec":{
@@ -1512,8 +1512,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":2451400,
+"ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4797,8 +4797,8 @@
 }
 },
 {
-"ah_buyout_c":750080,
-"ah_listings":4,
+"ah_buyout_c":750000,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4822,7 +4822,7 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"경매장 #110 (75골 0실 80코)",
+"primary_source_ko":"경매장 #110 (75골 0실 0코)",
 "quality":"RARE",
 "sources":[],
 "stats_vec":{
@@ -5040,8 +5040,8 @@
 }
 },
 {
-"ah_buyout_c":750080,
-"ah_listings":4,
+"ah_buyout_c":750000,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -5065,7 +5065,7 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"경매장 #110 (75골 0실 80코)",
+"primary_source_ko":"경매장 #110 (75골 0실 0코)",
 "quality":"RARE",
 "sources":[],
 "stats_vec":{
@@ -7733,7 +7733,7 @@
 },
 {
 "ah_buyout_c":3990000,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":{
@@ -15546,7 +15546,7 @@
 },
 {
 "ah_buyout_c":2970000,
-"ah_listings":3,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,

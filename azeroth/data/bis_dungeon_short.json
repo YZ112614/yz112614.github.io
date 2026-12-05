@@ -277,7 +277,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":110000,
-"ah_listings":12,
+"ah_listings":14,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -311,7 +311,7 @@
 },
 {
 "ah_buyout_c":2970000,
-"ah_listings":3,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -325,23 +325,6 @@
 "slot_ko":"발",
 "slug":"용-구리",
 "source_ko":"아즈샤라 · Multiple NPCs"
-},
-{
-"ah_buyout_c":2990100,
-"ah_listings":1,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/252484.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":252484,
-"name_ko":"나무구렁 튜닉",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"가슴",
-"slug":"돌아온-여니누",
-"source_ko":"가죽세공 제작"
 },
 {
 "ah_buyout_c":7200000,
@@ -614,6 +597,23 @@
 "slot_ko":"등",
 "slug":"한뼘-곁",
 "source_ko":"획득처 미분류 (월드/제작/교환)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/254061.jpg",
+"ilvl":50,
+"ilvl_gain":null,
+"item_id":254061,
+"name_ko":"황천공물 소매장식",
+"owner":"유집",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"손목",
+"slug":"한뼘-곁",
+"source_ko":"재봉술 제작"
 }
 ],
 "party_bis":[
@@ -794,8 +794,8 @@
 }
 },
 {
-"ah_buyout_c":245000,
-"ah_listings":2,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -819,7 +819,7 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"경매장 #110 (24골 50실 0코)",
+"primary_source_ko":"월드 드랍 / 교환",
 "quality":"RARE",
 "sources":[],
 "stats_vec":{
@@ -996,8 +996,8 @@
 }
 },
 {
-"ah_buyout_c":800000,
-"ah_listings":5,
+"ah_buyout_c":790000,
+"ah_listings":6,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1021,7 +1021,7 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"경매장 #110 (80골 0실 0코)",
+"primary_source_ko":"경매장 #110 (79골 0실 0코)",
 "quality":"EPIC",
 "sources":[],
 "stats_vec":{
@@ -1524,8 +1524,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":2451400,
+"ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4809,8 +4809,8 @@
 }
 },
 {
-"ah_buyout_c":750080,
-"ah_listings":4,
+"ah_buyout_c":750000,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4834,7 +4834,7 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"경매장 #110 (75골 0실 80코)",
+"primary_source_ko":"경매장 #110 (75골 0실 0코)",
 "quality":"RARE",
 "sources":[],
 "stats_vec":{
@@ -5052,8 +5052,8 @@
 }
 },
 {
-"ah_buyout_c":750080,
-"ah_listings":4,
+"ah_buyout_c":750000,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -5077,7 +5077,7 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"경매장 #110 (75골 0실 80코)",
+"primary_source_ko":"경매장 #110 (75골 0실 0코)",
 "quality":"RARE",
 "sources":[],
 "stats_vec":{
@@ -7521,12 +7521,12 @@
 ]
 },
 {
-"ah_buyout_c":2990100,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":3990000,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -7783,7 +7783,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":null,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -8882,7 +8882,7 @@
 },
 {
 "ah_buyout_c":110000,
-"ah_listings":12,
+"ah_listings":14,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -15266,7 +15266,7 @@
 },
 {
 "ah_buyout_c":2970000,
-"ah_listings":3,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
