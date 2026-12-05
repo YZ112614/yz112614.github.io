@@ -1650,8 +1650,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2451400,
-"ah_listings":1,
+"ah_buyout_c":2401400,
+"ah_listings":2,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -6421,8 +6421,8 @@
 }
 },
 {
-"ah_buyout_c":240000,
-"ah_listings":8,
+"ah_buyout_c":99999,
+"ah_listings":6,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -6446,7 +6446,7 @@
 "name_en":"Defias Enforcer's Mask",
 "name_ko":"Defias Enforcer's Mask",
 "owned":false,
-"primary_source_ko":"경매장 #110 (24골 0실 0코)",
+"primary_source_ko":"경매장 #110 (9골 99실 99코)",
 "quality":"RARE",
 "sources":[],
 "stats_vec":{
@@ -7954,7 +7954,7 @@
 },
 {
 "ah_buyout_c":119900,
-"ah_listings":10,
+"ah_listings":9,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -11176,7 +11176,7 @@
 },
 {
 "ah_buyout_c":200000,
-"ah_listings":8,
+"ah_listings":7,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,

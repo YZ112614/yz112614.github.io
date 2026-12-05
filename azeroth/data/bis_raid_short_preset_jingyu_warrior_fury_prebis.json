@@ -271,7 +271,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":110000,
-"ah_listings":12,
+"ah_listings":9,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -288,7 +288,7 @@
 },
 {
 "ah_buyout_c":199900,
-"ah_listings":22,
+"ah_listings":21,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15063.jpg",
@@ -321,8 +321,8 @@
 "source_ko":"재봉술 제작"
 },
 {
-"ah_buyout_c":620000,
-"ah_listings":5,
+"ah_buyout_c":630000,
+"ah_listings":3,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15062.jpg",
@@ -338,7 +338,7 @@
 "source_ko":"가죽세공 제작"
 },
 {
-"ah_buyout_c":2405000,
+"ah_buyout_c":2404999,
 "ah_listings":5,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -352,7 +352,7 @@
 "quality":"EPIC",
 "slot_ko":"보조장비",
 "slug":"용-구리",
-"source_ko":"경매장 #110 (240골 50실 0코)"
+"source_ko":"경매장 #110 (240골 49실 99코)"
 },
 {
 "ah_buyout_c":2970000,
@@ -372,8 +372,8 @@
 "source_ko":"아즈샤라 · Multiple NPCs"
 },
 {
-"ah_buyout_c":2990000,
-"ah_listings":1,
+"ah_buyout_c":2980000,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -389,8 +389,8 @@
 "source_ko":"가죽세공 제작"
 },
 {
-"ah_buyout_c":2990000,
-"ah_listings":1,
+"ah_buyout_c":2980000,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -1622,8 +1622,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2451400,
-"ah_listings":1,
+"ah_buyout_c":2401400,
+"ah_listings":2,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -7619,12 +7619,12 @@
 ]
 },
 {
-"ah_buyout_c":2990000,
-"ah_listings":1,
+"ah_buyout_c":2980000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":3990000,
-"ah_listings":5,
+"ah_listings":2,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -8980,7 +8980,7 @@
 },
 {
 "ah_buyout_c":110000,
-"ah_listings":12,
+"ah_listings":9,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -13391,12 +13391,12 @@
 ]
 },
 {
-"ah_buyout_c":2990000,
-"ah_listings":1,
+"ah_buyout_c":2980000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":3990000,
-"ah_listings":5,
+"ah_listings":2,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -14201,7 +14201,7 @@
 },
 {
 "ah_buyout_c":199900,
-"ah_listings":22,
+"ah_listings":21,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -14978,8 +14978,8 @@
 ]
 },
 {
-"ah_buyout_c":620000,
-"ah_listings":5,
+"ah_buyout_c":630000,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -17457,7 +17457,7 @@
 ]
 },
 {
-"ah_buyout_c":2405000,
+"ah_buyout_c":2404999,
 "ah_listings":5,
 "alternatives":[
 {
@@ -17826,7 +17826,7 @@
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
-"primary_source_ko":"경매장 #110 (240골 50실 0코)",
+"primary_source_ko":"경매장 #110 (240골 49실 99코)",
 "slot":"OFF_HAND",
 "slot_ko":"보조장비",
 "sources":[]

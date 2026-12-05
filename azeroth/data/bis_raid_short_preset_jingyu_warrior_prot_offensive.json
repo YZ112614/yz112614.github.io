@@ -327,7 +327,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":110000,
-"ah_listings":12,
+"ah_listings":9,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -377,8 +377,8 @@
 "source_ko":"아즈샤라 · Multiple NPCs"
 },
 {
-"ah_buyout_c":2990000,
-"ah_listings":1,
+"ah_buyout_c":2980000,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -1678,8 +1678,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2451400,
-"ah_listings":1,
+"ah_buyout_c":2401400,
+"ah_listings":2,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -7675,12 +7675,12 @@
 ]
 },
 {
-"ah_buyout_c":2990000,
-"ah_listings":1,
+"ah_buyout_c":2980000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":3990000,
-"ah_listings":5,
+"ah_listings":2,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -9036,7 +9036,7 @@
 },
 {
 "ah_buyout_c":110000,
-"ah_listings":12,
+"ah_listings":9,
 "alternatives":[
 {
 "ah_buyout_c":null,
