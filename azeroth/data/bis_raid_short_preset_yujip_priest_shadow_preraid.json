@@ -420,7 +420,7 @@
 },
 {
 "ah_buyout_c":110000,
-"ah_listings":9,
+"ah_listings":10,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -2547,8 +2547,8 @@
 }
 },
 {
-"ah_buyout_c":149000,
-"ah_listings":2,
+"ah_buyout_c":139000,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -8152,8 +8152,8 @@
 "ah_listings":2,
 "alternatives":[
 {
-"ah_buyout_c":3990000,
-"ah_listings":2,
+"ah_buyout_c":3980000,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -9509,7 +9509,7 @@
 },
 {
 "ah_buyout_c":110000,
-"ah_listings":9,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,

@@ -258,25 +258,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":33300,
-"ah_listings":4,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/10256.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":10256,
-"name_ko":"모험가 팔보호구",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"UNCOMMON",
-"slot_ko":"손목",
-"slug":"돌아온-여니누",
-"source_ko":"경매장 #110 (3골 33실 0코)"
-},
-{
-"ah_buyout_c":209998,
-"ah_listings":23,
+"ah_buyout_c":209999,
+"ah_listings":21,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -594,6 +577,23 @@
 "path_kind":"crafted",
 "quality":"RARE",
 "slot_ko":"손",
+"slug":"한뼘-곁",
+"source_ko":"재봉술 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/14137.jpg",
+"ilvl":58,
+"ilvl_gain":null,
+"item_id":14137,
+"name_ko":"달빛매듭 다리보호구",
+"owner":"유집",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"다리",
 "slug":"한뼘-곁",
 "source_ko":"재봉술 제작"
 }
@@ -1083,7 +1083,7 @@
 },
 {
 "ah_buyout_c":777777,
-"ah_listings":7,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -3002,8 +3002,8 @@
 ]
 },
 {
-"ah_buyout_c":209998,
-"ah_listings":23,
+"ah_buyout_c":209999,
+"ah_listings":21,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -8027,8 +8027,8 @@
 ]
 },
 {
-"ah_buyout_c":33300,
-"ah_listings":4,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -8389,7 +8389,7 @@
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
-"primary_source_ko":"경매장 #110 (3골 33실 0코)",
+"primary_source_ko":"획득처 미분류 (월드/제작/교환)",
 "slot":"WRIST",
 "slot_ko":"손목",
 "sources":[]

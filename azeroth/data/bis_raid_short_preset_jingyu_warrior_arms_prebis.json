@@ -293,7 +293,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":110000,
-"ah_listings":9,
+"ah_listings":10,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -310,7 +310,7 @@
 },
 {
 "ah_buyout_c":199900,
-"ah_listings":21,
+"ah_listings":24,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15063.jpg",
@@ -326,8 +326,8 @@
 "source_ko":"가죽세공 제작"
 },
 {
-"ah_buyout_c":209998,
-"ah_listings":23,
+"ah_buyout_c":209999,
+"ah_listings":21,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -344,7 +344,7 @@
 },
 {
 "ah_buyout_c":630000,
-"ah_listings":3,
+"ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15062.jpg",
@@ -360,8 +360,8 @@
 "source_ko":"가죽세공 제작"
 },
 {
-"ah_buyout_c":2290000,
-"ah_listings":6,
+"ah_buyout_c":2280000,
+"ah_listings":8,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/647.jpg",
@@ -1117,7 +1117,7 @@
 },
 {
 "ah_buyout_c":777777,
-"ah_listings":7,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -3036,8 +3036,8 @@
 ]
 },
 {
-"ah_buyout_c":209998,
-"ah_listings":23,
+"ah_buyout_c":209999,
+"ah_listings":21,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -7645,8 +7645,8 @@
 "ah_listings":2,
 "alternatives":[
 {
-"ah_buyout_c":3990000,
-"ah_listings":2,
+"ah_buyout_c":3980000,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -9002,7 +9002,7 @@
 },
 {
 "ah_buyout_c":110000,
-"ah_listings":9,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -13397,8 +13397,8 @@
 "ah_listings":2,
 "alternatives":[
 {
-"ah_buyout_c":3990000,
-"ah_listings":2,
+"ah_buyout_c":3980000,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -14213,7 +14213,7 @@
 },
 {
 "ah_buyout_c":199900,
-"ah_listings":21,
+"ah_listings":24,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -14991,7 +14991,7 @@
 },
 {
 "ah_buyout_c":630000,
-"ah_listings":3,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -17113,8 +17113,8 @@
 ]
 },
 {
-"ah_buyout_c":2290000,
-"ah_listings":6,
+"ah_buyout_c":2280000,
+"ah_listings":8,
 "alternatives":[
 {
 "ah_buyout_c":null,

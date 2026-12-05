@@ -298,8 +298,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":209998,
-"ah_listings":23,
+"ah_buyout_c":209999,
+"ah_listings":21,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -350,7 +350,7 @@
 },
 {
 "ah_buyout_c":8000000,
-"ah_listings":1,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/14557.jpg",
@@ -1123,7 +1123,7 @@
 },
 {
 "ah_buyout_c":777777,
-"ah_listings":7,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -3042,8 +3042,8 @@
 ]
 },
 {
-"ah_buyout_c":209998,
-"ah_listings":23,
+"ah_buyout_c":209999,
+"ah_listings":21,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6422,7 +6422,7 @@
 },
 {
 "ah_buyout_c":99999,
-"ah_listings":6,
+"ah_listings":4,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -10604,7 +10604,7 @@
 },
 {
 "ah_buyout_c":8000000,
-"ah_listings":1,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -11175,8 +11175,8 @@
 }
 },
 {
-"ah_buyout_c":200000,
-"ah_listings":7,
+"ah_buyout_c":199900,
+"ah_listings":6,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -11200,7 +11200,7 @@
 "name_en":"Warden Staff",
 "name_ko":"교도관 지팡이",
 "owned":false,
-"primary_source_ko":"경매장 #110 (20골 0실 0코)",
+"primary_source_ko":"경매장 #110 (19골 99실 0코)",
 "quality":"EPIC",
 "sources":[],
 "stats_vec":{
