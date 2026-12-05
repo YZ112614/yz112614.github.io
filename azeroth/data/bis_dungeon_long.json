@@ -277,7 +277,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":110000,
-"ah_listings":10,
+"ah_listings":12,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -293,8 +293,8 @@
 "source_ko":"가죽세공 제작"
 },
 {
-"ah_buyout_c":229999,
-"ah_listings":3,
+"ah_buyout_c":209999,
+"ah_listings":23,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -344,7 +344,7 @@
 "source_ko":"가죽세공 제작"
 },
 {
-"ah_buyout_c":7150000,
+"ah_buyout_c":7200000,
 "ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -794,8 +794,8 @@
 }
 },
 {
-"ah_buyout_c":150000,
-"ah_listings":4,
+"ah_buyout_c":245000,
+"ah_listings":2,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -819,7 +819,7 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"경매장 #110 (15골 0실 0코)",
+"primary_source_ko":"경매장 #110 (24골 50실 0코)",
 "quality":"RARE",
 "sources":[],
 "stats_vec":{
@@ -2916,8 +2916,8 @@
 ]
 },
 {
-"ah_buyout_c":229999,
-"ah_listings":3,
+"ah_buyout_c":209999,
+"ah_listings":23,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4810,8 +4810,8 @@
 }
 },
 {
-"ah_buyout_c":700080,
-"ah_listings":9,
+"ah_buyout_c":750080,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4835,7 +4835,7 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"경매장 #110 (70골 0실 80코)",
+"primary_source_ko":"경매장 #110 (75골 0실 80코)",
 "quality":"RARE",
 "sources":[],
 "stats_vec":{
@@ -5053,8 +5053,8 @@
 }
 },
 {
-"ah_buyout_c":700080,
-"ah_listings":9,
+"ah_buyout_c":750080,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -5078,7 +5078,7 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"경매장 #110 (70골 0실 80코)",
+"primary_source_ko":"경매장 #110 (75골 0실 80코)",
 "quality":"RARE",
 "sources":[],
 "stats_vec":{
@@ -7527,7 +7527,7 @@
 "alternatives":[
 {
 "ah_buyout_c":3990000,
-"ah_listings":2,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -8883,7 +8883,7 @@
 },
 {
 "ah_buyout_c":110000,
-"ah_listings":10,
+"ah_listings":12,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -11684,7 +11684,7 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7150000,
+"ah_buyout_c":7200000,
 "ah_listings":1,
 "alternatives":[
 {
@@ -18363,8 +18363,8 @@
 ],
 "source_repo":"wowsims/forever",
 "source_site":"https://www.wowsims.com/forever/",
-"static_forever_verified":454,
-"synced_kst":"2026-12-05T21:19:10+09:00",
+"static_forever_verified":544,
+"synced_kst":"2026-12-06T02:06:29+09:00",
 "target_env":"dungeon",
 "unique_bis_items":190
 }

@@ -403,7 +403,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":110000,
-"ah_listings":10,
+"ah_listings":12,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -419,25 +419,8 @@
 "source_ko":"가죽세공 제작"
 },
 {
-"ah_buyout_c":419999,
-"ah_listings":2,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/14136.jpg",
-"ilvl":57,
-"ilvl_gain":17,
-"item_id":14136,
-"name_ko":"겨울밤의 로브",
-"owner":"유집",
-"path_kind":"ah",
-"quality":"RARE",
-"slot_ko":"가슴",
-"slug":"한뼘-곁",
-"source_ko":"재봉술 제작"
-},
-{
 "ah_buyout_c":489899,
-"ah_listings":2,
+"ah_listings":3,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -451,6 +434,23 @@
 "slot_ko":"발",
 "slug":"한뼘-곁",
 "source_ko":"경매장 #110 (48골 98실 99코)"
+},
+{
+"ah_buyout_c":549999,
+"ah_listings":5,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/14136.jpg",
+"ilvl":57,
+"ilvl_gain":17,
+"item_id":14136,
+"name_ko":"겨울밤의 로브",
+"owner":"유집",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"가슴",
+"slug":"한뼘-곁",
+"source_ko":"재봉술 제작"
 },
 {
 "ah_buyout_c":2970000,
@@ -487,7 +487,7 @@
 "source_ko":"가죽세공 제작"
 },
 {
-"ah_buyout_c":7150000,
+"ah_buyout_c":7200000,
 "ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -960,8 +960,8 @@
 }
 },
 {
-"ah_buyout_c":26200,
-"ah_listings":2,
+"ah_buyout_c":106200,
+"ah_listings":1,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2203,8 +2203,8 @@
 ]
 },
 {
-"ah_buyout_c":419999,
-"ah_listings":2,
+"ah_buyout_c":549999,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -2965,8 +2965,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":497677,
-"ah_listings":4,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4017,7 +4017,7 @@
 },
 {
 "ah_buyout_c":489899,
-"ah_listings":2,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -8019,7 +8019,7 @@
 "alternatives":[
 {
 "ah_buyout_c":3990000,
-"ah_listings":2,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -9375,7 +9375,7 @@
 },
 {
 "ah_buyout_c":110000,
-"ah_listings":10,
+"ah_listings":12,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12176,7 +12176,7 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7150000,
+"ah_buyout_c":7200000,
 "ah_listings":1,
 "alternatives":[
 {
@@ -18855,8 +18855,8 @@
 ],
 "source_repo":"wowsims/forever",
 "source_site":"https://www.wowsims.com/forever/",
-"static_forever_verified":454,
-"synced_kst":"2026-12-05T21:19:10+09:00",
+"static_forever_verified":544,
+"synced_kst":"2026-12-06T02:06:29+09:00",
 "target_env":"raid",
 "unique_bis_items":190
 }

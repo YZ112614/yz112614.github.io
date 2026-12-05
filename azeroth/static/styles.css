@@ -1980,10 +1980,12 @@ html, body {
     font-weight: 600;
     flex: none;
   }
-  .bis-table tbody td.bis-cell-main {
+  .bis-table tbody td.bis-cell-main,
+  .bis-table tbody td.bis-cell-src,
+  .tier-table tbody td.tier-cell-stack {
     flex-direction: column;
     align-items: stretch;
-    gap: 0.45rem;
+    gap: 0.35rem;
   }
   .bis-alt-src,
   .bis-ripple-line {
@@ -2471,6 +2473,8 @@ html, body {
 .tt-enchant { color: #4dff38; font-weight: 700; font-size: var(--text-sm); }
 .tt-warn { color: var(--bad); font-weight: 700; font-size: var(--text-sm); }
 .tt-synergy { color: var(--gold); font-size: var(--text-sm); }
+.tt-prov-tag { color: var(--gold-soft); font-weight: 700; text-align: right; }
+.tt-prov-val { color: var(--ink-light); text-align: right; max-width: 230px; word-break: keep-all; }
 
 /* Toast */
 .wow-toast {
@@ -3218,6 +3222,415 @@ html, body {
   font-size: 0.875rem;
 }
 
+/* ── BiS 2-Subview Switcher, Source Provenance & WoW Forever Tier Guide ── */
+.bis-subview-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  flex-wrap: wrap;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.bis-subview-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 7px;
+  background: var(--surface-recessed);
+  border: 1px solid var(--line-subtle);
+  flex-wrap: wrap;
+}
+
+.bis-subview-btn {
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 0.44rem 0.95rem;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+
+.bis-subview-btn:hover {
+  color: var(--ink-light);
+}
+
+.bis-subview-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+
+.bis-subview-btn[aria-pressed="true"] {
+  background: var(--surface-3);
+  color: var(--gold);
+}
+
+.bis-view-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+/* Restrained inline provenance accents (zero pill cages) */
+.prov-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  font-size: 0.875rem;
+  line-height: 1.44;
+  word-break: keep-all;
+}
+
+.prov-line {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.14rem 0.45rem;
+}
+
+.prov-tag {
+  color: var(--gold-soft);
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.prov-tag::after {
+  content: "·";
+  margin-left: 0.45rem;
+  color: var(--line-strong);
+  font-weight: 400;
+}
+
+.prov-sub {
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  line-height: 1.42;
+  word-break: keep-all;
+}
+
+.prov-ah {
+  font-size: 0.875rem;
+  color: var(--ink-light);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.4rem;
+}
+
+/* Tier Guide Subview */
+.tier-controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  flex-wrap: wrap;
+}
+
+.tier-summary-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line-subtle);
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.tier-summary-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+  padding: 0.72rem 0.9rem;
+  background: transparent;
+  border: 0;
+  border-right: 1px solid var(--line-subtle);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  min-width: 0;
+  transition: background-color var(--t-fast) var(--ease-out);
+}
+
+.tier-summary-btn:last-child {
+  border-right: 0;
+}
+
+.tier-summary-btn:hover,
+.tier-summary-btn:focus-visible {
+  background: rgba(240, 195, 81, 0.05);
+  outline: none;
+}
+
+.tier-summary-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.tier-summary-key {
+  font-family: var(--font-serif);
+  font-size: var(--text-body);
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.tier-summary-owned {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--ink-light);
+  font-variant-numeric: tabular-nums;
+}
+
+.tier-summary-set {
+  font-size: 0.875rem;
+  color: var(--ink-light);
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tier-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.tier-section {
+  gap: 0.85rem;
+}
+
+.tier-sec-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
+  flex-wrap: wrap;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.tier-sec-title-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  min-width: 0;
+}
+
+.tier-sec-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-heading);
+  font-weight: 700;
+  color: var(--ink-light);
+  word-break: keep-all;
+}
+
+.tier-set-title {
+  color: var(--gold);
+}
+
+.tier-sec-sub {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  word-break: keep-all;
+}
+
+.tier-sec-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  flex: none;
+}
+
+.tier-status-txt {
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tier-status-txt.is-available {
+  color: var(--ok);
+}
+
+.tier-status-txt.is-upcoming_soon {
+  color: var(--gold);
+}
+
+.tier-status-txt.is-upcoming {
+  color: var(--ink-muted);
+}
+
+.tier-owned-count {
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tier-owned-count strong {
+  color: var(--ink-light);
+}
+
+.tier-variant-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.85rem;
+  flex-wrap: wrap;
+}
+
+.tier-variant-label {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--gold-soft);
+}
+
+.tier-variant-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 6px;
+  background: var(--surface-recessed);
+  border: 1px solid var(--line-subtle);
+  flex-wrap: wrap;
+}
+
+.tier-variant-btn {
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.32rem 0.72rem;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+
+.tier-variant-btn:hover {
+  color: var(--ink-light);
+}
+
+.tier-variant-btn[aria-pressed="true"] {
+  background: var(--surface-3);
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.tier-bonuses {
+  display: flex;
+  flex-direction: column;
+  gap: 0.24rem;
+  padding: 0.55rem 0 0.55rem 0.85rem;
+  border-left: 2px solid var(--line-brass);
+  font-size: 0.875rem;
+  line-height: 1.48;
+  color: #8ee883;
+  word-break: keep-all;
+}
+
+.tier-table tbody th,
+.tier-table tbody td {
+  vertical-align: middle;
+}
+
+.tier-prereq-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+  font-size: 0.875rem;
+  line-height: 1.42;
+  word-break: keep-all;
+}
+
+.tier-roadmap {
+  border-top: 1px solid var(--line-subtle);
+  padding-top: 0.75rem;
+}
+
+.tier-roadmap summary {
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: var(--text-body);
+  font-weight: 700;
+  color: var(--gold-soft);
+  user-select: none;
+  padding: 0.3rem 0;
+}
+
+.tier-roadmap summary:hover {
+  color: var(--gold);
+}
+
+.tier-roadmap-list {
+  margin-top: 0.65rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.tier-roadmap-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  flex-wrap: wrap;
+  padding: 0.72rem 0;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.tier-roadmap-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0.1rem;
+}
+
+.tier-roadmap-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+  min-width: 0;
+  flex: 1 1 320px;
+}
+
+.tier-roadmap-title {
+  font-size: var(--text-body);
+  font-weight: 700;
+  color: var(--ink-light);
+  word-break: keep-all;
+}
+
+.tier-roadmap-set {
+  color: var(--gold);
+  margin-left: 0.35rem;
+}
+
+.tier-roadmap-desc {
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  word-break: keep-all;
+}
+
+.tier-roadmap-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
 /* ── Responsive Breakpoints (390px mobile to 1280px+ desktop) ── */
 @media (max-width: 960px) {
   .wow-header {
@@ -3234,12 +3647,34 @@ html, body {
   .ledger-grid {
     grid-template-columns: 1fr;
   }
+  .tier-summary-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tier-summary-btn {
+    border-bottom: 1px solid var(--line-subtle);
+  }
+  .tier-summary-btn:nth-child(2n) {
+    border-right: 0;
+  }
+  .tier-summary-btn:nth-last-child(-n+2) {
+    border-bottom: 0;
+  }
   .workbench-pane {
     position: static;
   }
 }
 
 @media (max-width: 760px) {
+  .tier-summary-strip {
+    grid-template-columns: 1fr;
+  }
+  .tier-summary-btn {
+    border-right: 0;
+    border-bottom: 1px solid var(--line-subtle);
+  }
+  .tier-summary-btn:last-child {
+    border-bottom: 0;
+  }
   .wow-header-inner {
     padding: 0.6rem 0.85rem 0.45rem;
   }
