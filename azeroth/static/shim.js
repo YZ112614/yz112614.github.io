@@ -51,6 +51,18 @@
         const map = m.warroom || { '': 'warroom.json' };
         return jsonRes(await getData(map[area] || map[''] || 'warroom.json'));
       }
+      if (u.pathname === '/api/bis') {
+        const env = u.searchParams.get('target_env') || 'raid';
+        const mode = u.searchParams.get('fight_mode') || 'short';
+        const map = m.bis || {};
+        const bits = [env + '|' + mode];
+        for (const k of ['preset_yujip', 'preset_juyeon', 'preset_jingyu']) {
+          const v = u.searchParams.get(k);
+          if (v) bits.push(k + '=' + v);
+        }
+        const file = map[bits.join('|')] || map[env + '|' + mode] || map[''] || 'bis_raid_short.json';
+        return jsonRes(await getData(file));
+      }
     } catch (e) {
       return jsonRes({ detail: String(e && e.message || e) }, 502);
     }

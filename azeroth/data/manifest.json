@@ -1,7 +1,23 @@
 {
+ "bis": {
+  "": "bis_raid_short.json",
+  "dungeon|long": "bis_dungeon_long.json",
+  "dungeon|short": "bis_dungeon_short.json",
+  "raid|long": "bis_raid_long.json",
+  "raid|short": "bis_raid_short.json",
+  "raid|short|preset_jingyu=warrior_arms_prebis": "bis_raid_short_preset_jingyu_warrior_arms_prebis.json",
+  "raid|short|preset_jingyu=warrior_fury_prebis": "bis_raid_short_preset_jingyu_warrior_fury_prebis.json",
+  "raid|short|preset_jingyu=warrior_prot_offensive": "bis_raid_short_preset_jingyu_warrior_prot_offensive.json",
+  "raid|short|preset_jingyu=warrior_prot_p1": "bis_raid_short_preset_jingyu_warrior_prot_p1.json",
+  "raid|short|preset_jingyu=warrior_prot_preraid": "bis_raid_short_preset_jingyu_warrior_prot_preraid.json",
+  "raid|short|preset_juyeon=druid_balance_preraid": "bis_raid_short_preset_juyeon_druid_balance_preraid.json",
+  "raid|short|preset_juyeon=druid_feralbear_preraid": "bis_raid_short_preset_juyeon_druid_feralbear_preraid.json",
+  "raid|short|preset_juyeon=druid_feralcat_hybrid": "bis_raid_short_preset_juyeon_druid_feralcat_hybrid.json",
+  "raid|short|preset_yujip=priest_shadow_preraid": "bis_raid_short_preset_yujip_priest_shadow_preraid.json"
+ },
  "read_only": true,
- "snapshot_kst": "2026-12-05T18:44:07+09:00",
- "stamp": "마지막 갱신 18:44 KST (12/05)",
+ "snapshot_kst": "2026-12-05T19:44:07+09:00",
+ "stamp": "마지막 갱신 19:44 KST (12/05)",
  "trends": {
   "14": "trends_14.json",
   "30": "trends_30.json",

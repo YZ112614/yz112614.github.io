@@ -43,7 +43,7 @@
           </span>
           <span class="sfx-label">음소거</span>
         </button>
-        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 18:44 KST (12/05)</div>
+        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 19:44 KST (12/05)</div>
         <button id="btn-refresh" type="button" class="wow-btn wow-btn-iron" title="Blizzard API로 최신 경매장·아머리 갱신">
           시세 갱신
         </button>
@@ -77,7 +77,7 @@
       </div>
     </nav>
   </header>
-  <div class="ro-banner" role="note">읽기 전용 스냅샷입니다. 시세는 약 1시간마다 새로 올라와요. 시세 갱신 · 아머리 동기화 · 경매장 등록 기록 · 거래 장부 쓰기 · 아제로스 서기관 채팅은 맥미니 앱에서만 쓸 수 있어요.</div>
+  <div class="ro-banner" role="note">읽기 전용 스냅샷입니다. 시세는 약 1시간마다 새로 올라와요. 시세 갱신 · 아머리 동기화 · WoWSims DB 갱신 · 경매장 등록 기록 · 거래 장부 쓰기 · 아제로스 서기관 채팅은 맥미니 앱에서만 쓸 수 있어요.</div>
 
   <main class="main-shell">
     <!-- TAB 1: Party War Room -->
@@ -218,10 +218,25 @@
                 <span>특성 BiS 프리셋</span>
                 <select id="bis-preset-select" aria-label="특성별 BiS 프리셋 선택"></select>
               </label>
+              <label class="wow-field inline-field">
+                <span>전투 환경</span>
+                <select id="bis-target-env" aria-label="전투 환경 선택">
+                  <option value="raid" selected>60 레이드 (+3 우두머리)</option>
+                  <option value="dungeon">5인 인던 (+0~+2)</option>
+                </select>
+              </label>
+              <label class="wow-field inline-field">
+                <span>전투 길이</span>
+                <select id="bis-fight-mode" aria-label="전투 길이 선택">
+                  <option value="short" selected>3분 단기전</option>
+                  <option value="long">4~5분 장기전</option>
+                </select>
+              </label>
               <a id="bis-sim-link" class="wow-btn wow-btn-ghost" href="https://www.wowsims.com/forever/" target="_blank" rel="noopener noreferrer">WoWSims 열기</a>
             </div>
           </div>
           <div id="bis-char-summary" class="bis-char-summary"></div>
+          <div id="bis-stat-guide" class="bis-stat-guide" aria-label="캐릭터별 스탯 우선순위 및 캡 지침"></div>
 
           <div tabindex="0" role="region" aria-labelledby="bis-table-cap" class="table-wrapper">
             <table class="wow-table bis-table">
@@ -230,9 +245,9 @@
                 <tr>
                   <th class="col-slot">부위</th>
                   <th>현재 착용 장비</th>
-                  <th>WoWSims Forever BiS · 추천 마부</th>
+                  <th>WoWSims Forever BiS · EP · 추천 마부</th>
                   <th>획득처 · 경매장 #110</th>
-                  <th class="col-member">상태</th>
+                  <th class="col-member">상태 · EP차</th>
                 </tr>
               </thead>
               <tbody id="bis-slots-tbody">
@@ -468,6 +483,7 @@
 
         <div class="qparch">
           <div class="quest-chips" aria-label="빠른 퀘스트 질문">
+            <button type="button" class="quest-chip" data-q="우리 3인 특성별 스탯 우선순위와 적중·숙련·방숙 캡 알려줘">3인 스탯 우선순위 · 캡 지침</button>
             <button type="button" class="quest-chip" data-q="작전실 브리핑: 울다만 선행 퀘스트, 파티 마부, BoE 스나이퍼 요약해 줘">작전실 · 울다만 · 마부 · BoE</button>
             <button type="button" class="quest-chip" data-q="오늘 30분, 5골 예산으로 우리 셋이 같이 만들어 팔 만한 것 추천해 줘">30분 · 5골 3인 제작 추천</button>
             <button type="button" class="quest-chip" data-q="지금 경매장 110 트렌드 급등락 요약해 줘. 영혼 가루 팔아도 돼?">경매장 트렌드 · 영혼 가루</button>

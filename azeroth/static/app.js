@@ -1,4 +1,4 @@
-const AZ_ICON_EXT={"10003":"jpg","10018":"jpg","10019":"jpg","10033":"jpg","10045":"jpg","10047":"jpg","1015":"jpg","1017":"jpg","10328":"jpg","10329":"jpg","10333":"jpg","10421":"jpg","10423":"jpg","1080":"jpg","1081":"jpg","1082":"jpg","10823":"jpg","10841":"jpg","10938":"jpg","10939":"jpg","10940":"jpg","10978":"jpg","10998":"jpg","11083":"jpg","11128":"jpg","11262":"jpg","11287":"jpg","11288":"jpg","1179":"jpg","118":"jpg","12040":"jpg","1205":"jpg","1210":"jpg","12184":"jpg","12202":"jpg","12206":"jpg","12208":"jpg","12210":"jpg","12212":"jpg","12425":"jpg","1251":"jpg","1275":"jpg","1282":"jpg","13129":"jpg","13754":"jpg","13758":"jpg","13856":"jpg","13927":"jpg","13930":"jpg","1468":"jpg","1475":"jpg","15083":"jpg","15104":"jpg","15869":"jpg","15870":"jpg","159":"jpg","16766":"jpg","17034":"jpg","1710":"jpg","18045":"jpg","19508":"jpg","19509":"jpg","20744":"jpg","21071":"jpg","21072":"jpg","21153":"jpg","21217":"jpg","2251":"jpg","2318":"jpg","2319":"jpg","2320":"jpg","2321":"jpg","2325":"jpg","2447":"jpg","2449":"jpg","2450":"jpg","2452":"jpg","2453":"jpg","2454":"jpg","2455":"jpg","2456":"jpg","2458":"jpg","247754":"jpg","247755":"jpg","247786":"jpg","247789":"jpg","249391":"jpg","249399":"jpg","249409":"jpg","249410":"jpg","249424":"jpg","249430":"jpg","249865":"jpg","249867":"jpg","250079":"jpg","250080":"jpg","252467":"jpg","252574":"jpg","253664":"jpg","253667":"jpg","255716":"jpg","255718":"jpg","255720":"jpg","2570":"jpg","2572":"jpg","2580":"jpg","2581":"jpg","2584":"jpg","2589":"jpg","2592":"jpg","2596":"jpg","2604":"jpg","2605":"jpg","263411":"jpg","263509":"jpg","263512":"jpg","2672":"jpg","2673":"jpg","2674":"jpg","2675":"jpg","2677":"jpg","2678":"jpg","2679":"jpg","2680":"jpg","2681":"jpg","2682":"jpg","2683":"jpg","2684":"jpg","2685":"jpg","2687":"jpg","2692":"jpg","270053":"jpg","270066":"jpg","2723":"jpg","273031":"jpg","274160":"jpg","274600":"jpg","274612":"jpg","274613":"jpg","274614":"jpg","274615":"jpg","274971":"jpg","274976":"jpg","275000":"jpg","275002":"jpg","275006":"jpg","275009":"jpg","276899":"jpg","2770":"jpg","2771":"jpg","2772":"jpg","277256":"jpg","2775":"jpg","2776":"jpg","279878":"jpg","279879":"jpg","279883":"jpg","279944":"jpg","279956":"jpg","279960":"jpg","279962":"jpg","279967":"jpg","279968":"jpg","279973":"jpg","279976":"jpg","279981":"jpg","279988":"jpg","280505":"jpg","280766":"jpg","281305":"jpg","281313":"jpg","281319":"jpg","281321":"jpg","2835":"jpg","2836":"jpg","2838":"jpg","2840":"jpg","2841":"jpg","2842":"jpg","2845":"jpg","2847":"jpg","2851":"jpg","2852":"jpg","2853":"jpg","2854":"jpg","2857":"jpg","2862":"jpg","2863":"jpg","286428":"jpg","2865":"jpg","2866":"jpg","2868":"jpg","287012":"jpg","2871":"jpg","2880":"jpg","2886":"jpg","2888":"jpg","2894":"jpg","2933":"jpg","2996":"jpg","2997":"jpg","3047":"jpg","3172":"jpg","3173":"jpg","3174":"jpg","3182":"jpg","3220":"jpg","3239":"jpg","3240":"jpg","3241":"jpg","3355":"jpg","3356":"jpg","3357":"jpg","3369":"jpg","3371":"jpg","3372":"jpg","3382":"jpg","3383":"jpg","3385":"jpg","3388":"jpg","3389":"jpg","3391":"jpg","3456":"jpg","3469":"jpg","3470":"jpg","3472":"jpg","3478":"jpg","3480":"jpg","3482":"jpg","3483":"jpg","3486":"jpg","3487":"jpg","3530":"jpg","3531":"jpg","3575":"jpg","3576":"jpg","3577":"jpg","3663":"jpg","3664":"jpg","3665":"jpg","3666":"jpg","3667":"jpg","3685":"jpg","3712":"jpg","3713":"jpg","3726":"jpg","3728":"jpg","3729":"jpg","3730":"jpg","3731":"jpg","3818":"jpg","3819":"jpg","3820":"jpg","3821":"jpg","3824":"jpg","3842":"jpg","3857":"jpg","3858":"jpg","3859":"jpg","3860":"jpg","4041":"jpg","4120":"jpg","4131":"jpg","4234":"jpg","4238":"jpg","4240":"jpg","4245":"jpg","4291":"jpg","4305":"jpg","4306":"jpg","4312":"jpg","4313":"jpg","4314":"jpg","4318":"jpg","4320":"jpg","4321":"jpg","4338":"jpg","4339":"jpg","4340":"jpg","4344":"jpg","4470":"jpg","4509":"jpg","4536":"jpg","4549":"jpg","4592":"jpg","4593":"jpg","4594":"jpg","4655":"jpg","5095":"jpg","5468":"jpg","5469":"jpg","5471":"jpg","5476":"jpg","5477":"jpg","5480":"jpg","5500":"jpg","5503":"jpg","5504":"jpg","5525":"jpg","5527":"jpg","5631":"jpg","5634":"jpg","5635":"jpg","5762":"jpg","5763":"jpg","5764":"jpg","5765":"jpg","5766":"jpg","5996":"jpg","5997":"jpg","6038":"jpg","6048":"jpg","6050":"jpg","6051":"jpg","6052":"jpg","6214":"jpg","6217":"jpg","6260":"jpg","6263":"jpg","6289":"jpg","6290":"jpg","6291":"jpg","6303":"jpg","6308":"jpg","6338":"jpg","6350":"jpg","6358":"jpg","6359":"jpg","6361":"jpg","6362":"jpg","6370":"jpg","6371":"jpg","6372":"jpg","6373":"jpg","6384":"jpg","6450":"jpg","6451":"jpg","6452":"jpg","6731":"jpg","6792":"jpg","6888":"jpg","6889":"jpg","7057":"jpg","7058":"jpg","7070":"jpg","7071":"jpg","7107":"jpg","7166":"jpg","723":"jpg","724":"jpg","729":"jpg","730":"jpg","731":"jpg","733":"jpg","7424":"jpg","7433":"jpg","7476":"jpg","7478":"jpg","765":"jpg","769":"jpg","7721":"jpg","7722":"jpg","7723":"jpg","7726":"jpg","7746":"jpg","785":"jpg","787":"jpg","7930":"jpg","7955":"jpg","7974":"jpg","818":"jpg","8189":"jpg","8193":"jpg","8195":"jpg","8197":"jpg","8364":"jpg","8365":"jpg","8544":"jpg","858":"jpg","929":"jpg","9625":"jpg"};
+const AZ_ICON_EXT={"10003":"jpg","10018":"jpg","10019":"jpg","10020":"jpg","10033":"jpg","10045":"jpg","10047":"jpg","10148":"jpg","1015":"jpg","1017":"jpg","10247":"jpg","10252":"jpg","10256":"jpg","10328":"jpg","10329":"jpg","10333":"jpg","10418":"jpg","10421":"jpg","10423":"jpg","10659":"jpg","10779":"jpg","1080":"jpg","1081":"jpg","1082":"jpg","10823":"jpg","10841":"jpg","10938":"jpg","10939":"jpg","10940":"jpg","10978":"jpg","10998":"jpg","11083":"jpg","11128":"jpg","11262":"jpg","11287":"jpg","11288":"jpg","11604":"jpg","11684":"jpg","1179":"jpg","118":"jpg","12040":"jpg","1205":"jpg","1210":"jpg","12184":"jpg","12202":"jpg","12206":"jpg","12208":"jpg","12210":"jpg","12212":"jpg","12425":"jpg","1251":"jpg","12543":"jpg","12619":"jpg","12620":"jpg","12625":"jpg","12640":"jpg","1275":"jpg","12774":"jpg","1282":"jpg","12936":"jpg","13070":"jpg","13077":"jpg","13129":"jpg","13258":"jpg","13340":"jpg","13396":"jpg","13400":"jpg","13409":"jpg","13498":"jpg","13754":"jpg","13758":"jpg","13856":"jpg","13927":"jpg","13930":"jpg","13937":"jpg","13965":"jpg","13968":"jpg","14136":"jpg","14137":"jpg","14139":"jpg","14140":"jpg","14146":"jpg","14557":"jpg","1468":"jpg","1475":"jpg","15062":"jpg","15063":"jpg","15065":"jpg","15083":"jpg","15104":"jpg","15411":"jpg","15855":"jpg","15869":"jpg","15870":"jpg","159":"jpg","16735":"jpg","16737":"jpg","16766":"jpg","16996":"jpg","16998":"jpg","17034":"jpg","1710":"jpg","18045":"jpg","18323":"jpg","18404":"jpg","18405":"jpg","18466":"jpg","18531":"jpg","18879":"jpg","19047":"jpg","19049":"jpg","19107":"jpg","19321":"jpg","19323":"jpg","19325":"jpg","19426":"jpg","19491":"jpg","19508":"jpg","19509":"jpg","19527":"jpg","20744":"jpg","21071":"jpg","21072":"jpg","21153":"jpg","21217":"jpg","21563":"jpg","220606":"jpg","22149":"jpg","22150":"jpg","22241":"jpg","22267":"jpg","22321":"jpg","22339":"jpg","22384":"jpg","22397":"jpg","22403":"jpg","2251":"jpg","226772":"jpg","226773":"jpg","226774":"jpg","226776":"jpg","226777":"jpg","226778":"jpg","226788":"jpg","226790":"jpg","226792":"jpg","226794":"jpg","226796":"jpg","226798":"jpg","226799":"jpg","226801":"jpg","226803":"jpg","226804":"jpg","226857":"jpg","226861":"jpg","226862":"jpg","226865":"jpg","226867":"jpg","226870":"jpg","226955":"jpg","2318":"jpg","2319":"jpg","23198":"jpg","2320":"jpg","2321":"jpg","2325":"jpg","2447":"jpg","2449":"jpg","2450":"jpg","2452":"jpg","2453":"jpg","2454":"jpg","2455":"jpg","2456":"jpg","2458":"jpg","247754":"jpg","247755":"jpg","247786":"jpg","247789":"jpg","249385":"jpg","249391":"jpg","249399":"jpg","249409":"jpg","249410":"jpg","249424":"jpg","249430":"jpg","249454":"jpg","249865":"jpg","249867":"jpg","250079":"jpg","250080":"jpg","252467":"jpg","252484":"jpg","252486":"jpg","252574":"jpg","253664":"jpg","253667":"jpg","254061":"jpg","254095":"jpg","255716":"jpg","255718":"jpg","255720":"jpg","2570":"jpg","2572":"jpg","2580":"jpg","2581":"jpg","2584":"jpg","2589":"jpg","2592":"jpg","2596":"jpg","260216":"jpg","2604":"jpg","2605":"jpg","263411":"jpg","263509":"jpg","263512":"jpg","2672":"jpg","2673":"jpg","2674":"jpg","2675":"jpg","2677":"jpg","2678":"jpg","2679":"jpg","2680":"jpg","2681":"jpg","2682":"jpg","2683":"jpg","2684":"jpg","2685":"jpg","2687":"jpg","2692":"jpg","270053":"jpg","270066":"jpg","2723":"jpg","272396":"jpg","272403":"jpg","272406":"jpg","272408":"jpg","272409":"jpg","272411":"jpg","272414":"jpg","272415":"jpg","272430":"jpg","272437":"jpg","272438":"jpg","272439":"jpg","273031":"jpg","274160":"jpg","274600":"jpg","274612":"jpg","274613":"jpg","274614":"jpg","274615":"jpg","274971":"jpg","274976":"jpg","275000":"jpg","275002":"jpg","275006":"jpg","275009":"jpg","275609":"jpg","275736":"jpg","275738":"jpg","275740":"jpg","276742":"jpg","276899":"jpg","2770":"jpg","2771":"jpg","2772":"jpg","277256":"jpg","2775":"jpg","2776":"jpg","279878":"jpg","279879":"jpg","279883":"jpg","279944":"jpg","279956":"jpg","279960":"jpg","279962":"jpg","279967":"jpg","279968":"jpg","279973":"jpg","279976":"jpg","279981":"jpg","279988":"jpg","280065":"jpg","280505":"jpg","280766":"jpg","281305":"jpg","281313":"jpg","281319":"jpg","281321":"jpg","2835":"jpg","2836":"jpg","2838":"jpg","2840":"jpg","2841":"jpg","2842":"jpg","2845":"jpg","2847":"jpg","2851":"jpg","2852":"jpg","2853":"jpg","2854":"jpg","2857":"jpg","2862":"jpg","2863":"jpg","286428":"jpg","2865":"jpg","2866":"jpg","2868":"jpg","287012":"jpg","287022":"jpg","287033":"jpg","287040":"jpg","2871":"jpg","2880":"jpg","2886":"jpg","2888":"jpg","2894":"jpg","2933":"jpg","2996":"jpg","2997":"jpg","3047":"jpg","3172":"jpg","3173":"jpg","3174":"jpg","3182":"jpg","3220":"jpg","3239":"jpg","3240":"jpg","3241":"jpg","3355":"jpg","3356":"jpg","3357":"jpg","3369":"jpg","3371":"jpg","3372":"jpg","3382":"jpg","3383":"jpg","3385":"jpg","3388":"jpg","3389":"jpg","3391":"jpg","3456":"jpg","3469":"jpg","3470":"jpg","3472":"jpg","3478":"jpg","3480":"jpg","3482":"jpg","3483":"jpg","3486":"jpg","3487":"jpg","3530":"jpg","3531":"jpg","3575":"jpg","3576":"jpg","3577":"jpg","3663":"jpg","3664":"jpg","3665":"jpg","3666":"jpg","3667":"jpg","3685":"jpg","3712":"jpg","3713":"jpg","3726":"jpg","3728":"jpg","3729":"jpg","3730":"jpg","3731":"jpg","3818":"jpg","3819":"jpg","3820":"jpg","3821":"jpg","3824":"jpg","3842":"jpg","3857":"jpg","3858":"jpg","3859":"jpg","3860":"jpg","4041":"jpg","4120":"jpg","4131":"jpg","4234":"jpg","4238":"jpg","4240":"jpg","4245":"jpg","4291":"jpg","4305":"jpg","4306":"jpg","4312":"jpg","4313":"jpg","4314":"jpg","4318":"jpg","4320":"jpg","4321":"jpg","4338":"jpg","4339":"jpg","4340":"jpg","4344":"jpg","4470":"jpg","4509":"jpg","4536":"jpg","4549":"jpg","4592":"jpg","4593":"jpg","4594":"jpg","4655":"jpg","5095":"jpg","5468":"jpg","5469":"jpg","5471":"jpg","5476":"jpg","5477":"jpg","5480":"jpg","5500":"jpg","5503":"jpg","5504":"jpg","5525":"jpg","5527":"jpg","5631":"jpg","5634":"jpg","5635":"jpg","5762":"jpg","5763":"jpg","5764":"jpg","5765":"jpg","5766":"jpg","5996":"jpg","5997":"jpg","6038":"jpg","6048":"jpg","6050":"jpg","6051":"jpg","6052":"jpg","6214":"jpg","6217":"jpg","6260":"jpg","6263":"jpg","6289":"jpg","6290":"jpg","6291":"jpg","6303":"jpg","6308":"jpg","6338":"jpg","6350":"jpg","6358":"jpg","6359":"jpg","6361":"jpg","6362":"jpg","6370":"jpg","6371":"jpg","6372":"jpg","6373":"jpg","6384":"jpg","6450":"jpg","6451":"jpg","6452":"jpg","647":"jpg","6731":"jpg","6792":"jpg","6888":"jpg","6889":"jpg","7057":"jpg","7058":"jpg","7070":"jpg","7071":"jpg","7107":"jpg","7166":"jpg","723":"jpg","724":"jpg","729":"jpg","730":"jpg","731":"jpg","733":"jpg","7424":"jpg","7433":"jpg","7476":"jpg","7478":"jpg","765":"jpg","769":"jpg","7721":"jpg","7722":"jpg","7723":"jpg","7726":"jpg","7746":"jpg","785":"jpg","787":"jpg","7930":"jpg","7955":"jpg","7974":"jpg","818":"jpg","8189":"jpg","8193":"jpg","8195":"jpg","8197":"jpg","8364":"jpg","8365":"jpg","8544":"jpg","858":"jpg","871":"jpg","929":"jpg","9625":"jpg"};
 const AZ_PROF_EXT={"129":"jpg","164":"jpg","171":"jpg","182":"jpg","185":"jpg","186":"jpg","197":"jpg","333":"jpg","356":"jpg"};
 const AZ_ICON_FALLBACK='jpg';
 const AZ_PROF_FALLBACK='jpg';
@@ -47,6 +47,8 @@ const AZ_PROF_FALLBACK='jpg';
     bisData: null,
     bisActiveSlug: '한뼘-곁',
     bisPresetOverrides: {},
+    bisTargetEnv: 'raid',
+    bisFightMode: 'short',
     workshopData: null,
     trendsData: null,
     ledgerData: null,
@@ -1091,6 +1093,8 @@ const AZ_PROF_FALLBACK='jpg';
       <span>BiS 달성률 <strong style="color:var(--gold)">${activeChar.owned_count}/${activeChar.total_slots} (${activeChar.completion_pct}%)</strong></span>
     `;
 
+    renderStatGuide(activeChar, data);
+
     const tbody = $('#bis-slots-tbody');
     tbody.innerHTML = (activeChar.slots || [])
       .map((s) => {
@@ -1099,19 +1103,22 @@ const AZ_PROF_FALLBACK='jpg';
               ${renderIconButton(s.current.item_id, s.current.quality, 32, s.current.name_ko, '', s.current.icon_url)}
               <div class="item-cell-txt">
                 <span class="q-txt-${s.current.quality}">${esc(s.current.name_ko)}</span>
-                <span class="muted">ilvl ${s.current.item_level || '-'}${s.current.enchant ? ` · ${esc(s.current.enchant)}` : ''}</span>
+                <span class="muted">ilvl ${s.current.item_level || '-'}${s.cur_ep != null ? ` · EP ${s.cur_ep}` : ''}${s.current.enchant ? ` · ${esc(s.current.enchant)}` : ''}</span>
               </div>
             </div>`
           : '<span class="muted">비어 있음</span>';
 
         const bisTag = !s.forever_verified ? ' <span class="inline-warn-txt">Forever 신규</span>' : '';
         const enchLine = s.bis_enchant_ko ? `<span class="bis-ench-line">마부: ${esc(s.bis_enchant_ko)}</span>` : '';
+        const epLine = s.bis_ep != null ? ` · <span class="bis-ep-line">EP ${s.bis_ep}</span>` : '';
+        const capWarnLine = s.cap_warning ? `<div class="inline-warn-txt">${esc(s.cap_warning)}</div>` : '';
         const bisHtml = `<div class="item-cell">
           ${renderIconButton(s.bis_item_id, s.bis_quality, 36, s.bis_name_ko, '', s.bis_icon_url)}
           <div class="item-cell-txt">
             <span class="q-txt-${s.bis_quality}"><strong>${esc(s.bis_name_ko)}</strong>${bisTag}</span>
-            <span class="muted">ilvl ${s.bis_ilvl || '-'}</span>
+            <span class="muted">ilvl ${s.bis_ilvl || '-'}${epLine}</span>
             ${enchLine}
+            ${capWarnLine}
           </div>
         </div>`;
 
@@ -1120,18 +1127,22 @@ const AZ_PROF_FALLBACK='jpg';
           : '';
         const srcHtml = `<div>${esc(s.primary_source_ko)}</div>${ahLine}`;
 
-        const stHtml = s.owned
+        const stBase = s.owned
           ? '<span class="wr-qstatus done">보유 완료</span>'
           : s.ilvl_gain != null && s.ilvl_gain > 0
           ? `<span class="wr-qstatus active">+${s.ilvl_gain} ilvl</span>`
           : '<span class="wr-qstatus missing">파밍 목표</span>';
+        const epDeltaHtml = !s.owned && s.ep_delta != null
+          ? `<div class="bis-ep-delta ${s.ep_delta >= 0 ? 'pos' : 'neg'}">${s.ep_delta >= 0 ? '+' : ''}${s.ep_delta} EP</div>`
+          : '';
+        const stHtml = `<div>${stBase}${epDeltaHtml}</div>`;
 
         return `<tr>
           <th class="col-slot"><strong>${esc(s.slot_ko)}</strong></th>
           <td data-label="현재 착용 장비">${curHtml}</td>
           <td data-label="WoWSims Forever BiS">${bisHtml}</td>
           <td data-label="획득처 · 경매장 #110">${srcHtml}</td>
-          <td data-label="상태" class="col-member">${stHtml}</td>
+          <td data-label="상태 · EP차" class="col-member">${stHtml}</td>
         </tr>`;
       })
       .join('');
@@ -1162,6 +1173,116 @@ const AZ_PROF_FALLBACK='jpg';
         </article>`)
         .join('');
     }
+  }
+
+  function renderStatGuide(activeChar, bisData) {
+    const el = $('#bis-stat-guide');
+    if (!el) return;
+    const sg = activeChar?.stat_guide;
+    if (!sg) {
+      el.hidden = true;
+      return;
+    }
+    el.hidden = false;
+
+    const gauges = sg.cap_gauges || [];
+    const capsHtml = gauges.length
+      ? gauges
+          .map((g) => {
+            const stCls = g.status === 'met' ? 'is-met' : g.status === 'over' ? 'is-over' : 'is-under';
+            const talTxt = g.talent_pct > 0 ? ` (장비 ${g.gear_pct}% + 특성 ${g.talent_pct}%)` : '';
+            return `<div class="sg-cap-item">
+              <div class="sg-cap-top">
+                <span class="sg-cap-label">${esc(g.label_ko)}</span>
+                <span class="sg-cap-status ${stCls}">${g.current_pct}${esc(g.unit)} / 목표 ${g.target_pct}${esc(g.unit)} · ${esc(g.status_ko)}</span>
+              </div>
+              <div class="sg-bar-track" role="progressbar" aria-valuenow="${g.fill_pct}" aria-valuemin="0" aria-valuemax="100">
+                <div class="sg-bar-fill ${stCls}" style="width:${g.fill_pct}%"></div>
+              </div>
+              <div class="sg-cap-foot">
+                <span>${esc(g.talent_note_ko)}${esc(talTxt)}</span>
+                <span class="sg-ep-cliff">캡 전 EP ${g.pre_cap_ep} → 캡 후 ${g.post_cap_ep}</span>
+              </div>
+            </div>`;
+          })
+          .join('')
+      : `<div class="muted">힐러 특성은 고정 적중·숙련 캡이 없으며, 전투 길이(${esc(sg.fight_mode_ko)})에 따라 MP5·지능·치유량 가중치가 자동 조정됩니다.</div>`;
+
+    const weightsHtml = (sg.ranked_stat_weights || [])
+      .map(
+        (w, i) => `<span class="sg-weight-item">${i + 1}. <span>${esc(w.stat_ko)}</span> <span class="sg-weight-val">${w.weight}</span></span>`
+      )
+      .join('');
+
+    const stepsHtml = (sg.priority_steps || [])
+      .map(
+        (st) => `<div class="sg-step">
+          <div class="sg-step-phase">${esc(st.phase)}</div>
+          <div class="sg-step-rule">${esc(st.rule)}</div>
+        </div>`
+      )
+      .join('');
+
+    const trapsHtml = (sg.traps || []).length
+      ? `<div class="sg-traps-box">
+          <strong>맹목적 BiS 주의 함정</strong>
+          ${(sg.traps || []).map((t) => `<div>• ${esc(t)}</div>`).join('')}
+        </div>`
+      : '';
+
+    const rg = sg.race_guidance || {};
+    const raceHtml = rg.summary_ko
+      ? `<div class="sg-race-box">
+          <strong>종족 시너지 · ${esc(rg.race_ko || '')}</strong> · ${esc(rg.summary_ko)}
+          ${rg.note_ko ? `<div class="sg-race-note">${esc(rg.note_ko)}</div>` : ''}
+        </div>`
+      : '';
+
+    const classicTraps = bisData?.forever_vs_classic_traps || sg.forever_vs_classic_traps || [];
+    const classicDetailsHtml = classicTraps.length
+      ? `<details class="radar-more">
+          <summary>WoW Forever vs 2004 클래식 핵심 공식 차이 (${classicTraps.length}건 · wowsims/forever 코드 검증)</summary>
+          <div class="sg-classic-grid">
+            ${classicTraps
+              .map(
+                (ct) => `<div class="sg-classic-item">
+                  <div class="sg-classic-title">${esc(ct.title)}</div>
+                  <div>${esc(ct.detail)}</div>
+                  <div class="sg-classic-myth">출처: ${esc(ct.source)}</div>
+                </div>`
+              )
+              .join('')}
+          </div>
+        </details>`
+      : '';
+
+    el.innerHTML = `
+      <div class="sg-head">
+        <h4 class="sg-title">${esc(activeChar.owner)} · ${esc(sg.spec_ko)} 스탯 우선순위 · 캡 지침</h4>
+        <span class="sg-source">${esc(sg.target_env_ko)} · ${esc(sg.fight_mode_ko)} · 출처: wowsims/forever (${esc(sg.source)})</span>
+      </div>
+      <div class="sg-grid">
+        <div class="sg-col">
+          <div>
+            <div class="sg-subhead">실시간 캡 달성률 &amp; 구간별 EP 급락</div>
+            <div class="sg-cap-list">${capsHtml}</div>
+          </div>
+          <div>
+            <div class="sg-subhead">현재 실효 EP 가중치 (캡·전투시간 반영)</div>
+            <div class="sg-weights-strip">${weightsHtml || '<span class="muted">가중치 없음</span>'}</div>
+          </div>
+          ${raceHtml}
+        </div>
+        <div class="sg-col">
+          <div>
+            <div class="sg-subhead">단계별 스탯 세팅 지침</div>
+            <div class="sg-steps">${stepsHtml}</div>
+          </div>
+          ${trapsHtml}
+        </div>
+      </div>
+      ${classicDetailsHtml}
+    `;
   }
 
   // ── TAB 2: TradeSkillFrame Split Workbench ──
@@ -1758,6 +1879,8 @@ const AZ_PROF_FALLBACK='jpg';
     if (state.bisPresetOverrides['한뼘-곁']) params.set('preset_yujip', state.bisPresetOverrides['한뼘-곁']);
     if (state.bisPresetOverrides['돌아온-여니누']) params.set('preset_juyeon', state.bisPresetOverrides['돌아온-여니누']);
     if (state.bisPresetOverrides['용-구리']) params.set('preset_jingyu', state.bisPresetOverrides['용-구리']);
+    params.set('target_env', state.bisTargetEnv || 'raid');
+    params.set('fight_mode', state.bisFightMode || 'short');
     const qs = params.toString() ? `?${params.toString()}` : '';
     const res = await fetch(`/api/bis${qs}`);
     state.bisData = await res.json();
@@ -1773,6 +1896,18 @@ const AZ_PROF_FALLBACK='jpg';
       playSfx('click');
       loadBis();
     }
+  });
+
+  $('#bis-target-env').addEventListener('change', (e) => {
+    state.bisTargetEnv = e.target.value || 'raid';
+    playSfx('click');
+    loadBis();
+  });
+
+  $('#bis-fight-mode').addEventListener('change', (e) => {
+    state.bisFightMode = e.target.value || 'short';
+    playSfx('click');
+    loadBis();
   });
 
   $('#btn-bis-sync').addEventListener('click', async () => {

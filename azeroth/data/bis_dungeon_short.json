@@ -1,0 +1,3248 @@
+{
+"db_item_count":7426,
+"dungeon_recommendations":[
+{
+"drop_count":3,
+"drops":[
+{
+"class_color":"#C69B6D",
+"icon_url":"api/icon/18466.jpg",
+"ilvl":62,
+"ilvl_gain":29,
+"item_id":18466,
+"name_ko":"엘드레탈라스 옥새",
+"owner":"진규",
+"quality":"RARE",
+"score":35.8,
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2",
+"slug":"용-구리",
+"source_detail_ko":"Codex of Defense",
+"source_kind":"quest"
+},
+{
+"class_color":"#FFFFFF",
+"icon_url":"api/icon/22149.jpg",
+"ilvl":63,
+"ilvl_gain":null,
+"item_id":22149,
+"name_ko":"오우거 주술 목걸이",
+"owner":"유집",
+"quality":"RARE",
+"score":20.3,
+"slot":"NECK",
+"slot_ko":"목",
+"slug":"한뼘-곁",
+"source_detail_ko":"팔린의 복수",
+"source_kind":"quest"
+},
+{
+"class_color":"#C69B6D",
+"icon_url":"api/icon/18323.jpg",
+"ilvl":58,
+"ilvl_gain":null,
+"item_id":18323,
+"name_ko":"사티로스의 활",
+"owner":"진규",
+"quality":"RARE",
+"score":14.2,
+"slot":"RANGED",
+"slot_ko":"원거리",
+"slug":"용-구리",
+"source_detail_ko":"제브림 쏜후프",
+"source_kind":"drop"
+}
+],
+"member_count":2,
+"members":[
+{
+"class_color":"#FFFFFF",
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁"
+},
+{
+"class_color":"#C69B6D",
+"name":"용 구리",
+"owner":"진규",
+"slug":"용-구리"
+}
+],
+"party_score":87.9,
+"zone_id":2557,
+"zone_kind":"dungeon",
+"zone_ko":"혈투의 전장"
+},
+{
+"drop_count":2,
+"drops":[
+{
+"class_color":"#FF7C0A",
+"icon_url":"api/icon/13965.jpg",
+"ilvl":63,
+"ilvl_gain":null,
+"item_id":13965,
+"name_ko":"블랙핸드의 팔찌",
+"owner":"주연",
+"quality":"RARE",
+"score":27.3,
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1",
+"slug":"돌아온-여니누",
+"source_detail_ko":"사령관 드라키사스의 최후",
+"source_kind":"quest"
+},
+{
+"class_color":"#C69B6D",
+"icon_url":"api/icon/13498.jpg",
+"ilvl":60,
+"ilvl_gain":null,
+"item_id":13498,
+"name_ko":"장인의 수제 다리보호구",
+"owner":"진규",
+"quality":"RARE",
+"score":19.5,
+"slot":"LEGS",
+"slot_ko":"다리",
+"slug":"용-구리",
+"source_detail_ko":"우로크 둠하울",
+"source_kind":"drop"
+}
+],
+"member_count":2,
+"members":[
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+},
+{
+"class_color":"#C69B6D",
+"name":"용 구리",
+"owner":"진규",
+"slug":"용-구리"
+}
+],
+"party_score":58.5,
+"zone_id":1583,
+"zone_kind":"dungeon",
+"zone_ko":"검은바위 첨탑"
+},
+{
+"drop_count":1,
+"drops":[
+{
+"class_color":"#FF7C0A",
+"icon_url":"api/icon/280065.jpg",
+"ilvl":61,
+"ilvl_gain":28,
+"item_id":280065,
+"name_ko":"Behemoth Bones",
+"owner":"주연",
+"quality":"RARE",
+"score":26.1,
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2",
+"slug":"돌아온-여니누",
+"source_detail_ko":"검은아귀 거수",
+"source_kind":"drop"
+}
+],
+"member_count":1,
+"members":[
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"party_score":26.1,
+"zone_id":16554,
+"zone_kind":"dungeon",
+"zone_ko":"검은아귀 요새"
+},
+{
+"drop_count":1,
+"drops":[
+{
+"class_color":"#C69B6D",
+"icon_url":"api/icon/11684.jpg",
+"ilvl":60,
+"ilvl_gain":null,
+"item_id":11684,
+"name_ko":"무쇠폭군",
+"owner":"진규",
+"quality":"EPIC",
+"score":24.0,
+"slot":"MAIN_HAND",
+"slot_ko":"주장비",
+"slug":"용-구리",
+"source_detail_ko":"제왕 다그란 타우릿산",
+"source_kind":"drop"
+}
+],
+"member_count":1,
+"members":[
+{
+"class_color":"#C69B6D",
+"name":"용 구리",
+"owner":"진규",
+"slug":"용-구리"
+}
+],
+"party_score":24.0,
+"zone_id":1584,
+"zone_kind":"dungeon",
+"zone_ko":"검은바위 나락"
+},
+{
+"drop_count":1,
+"drops":[
+{
+"class_color":"#FF7C0A",
+"icon_url":"api/icon/13340.jpg",
+"ilvl":63,
+"ilvl_gain":null,
+"item_id":13340,
+"name_ko":"검은 남작의 단망토",
+"owner":"주연",
+"quality":"RARE",
+"score":14.2,
+"slot":"BACK",
+"slot_ko":"등",
+"slug":"돌아온-여니누",
+"source_detail_ko":"남작 리븐데어",
+"source_kind":"drop"
+}
+],
+"member_count":1,
+"members":[
+{
+"class_color":"#FF7C0A",
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누"
+}
+],
+"party_score":14.2,
+"zone_id":2017,
+"zone_kind":"dungeon",
+"zone_ko":"스트라솔름"
+}
+],
+"fight_mode":"short",
+"forever_vs_classic_traps":[
+{
+"detail":"WoW Forever는 평점제(적중도 10=1%, 숙련도 10=1%)입니다. 양손·야성·원거리·탱커는 8.0%(적중도 80) 초과 즉시 적중 효율이 0으로 떨어집니다.",
+"source":"ui/sim/constants/mechanics.ts:11-14, ui/specs/warrior/dps/spec.ts:64-71",
+"title":"물리 적중 9%가 아니라 8.0% + 숙련 6.5%"
+},
+{
+"detail":"클래식 에라의 1% 고정 빗맞힘이 제거되어, 레이드 +3 우두머리 기준 17.0%(적중도 170)에서 완전 적중합니다.",
+"source":"ui/specs/priest/dps/spec.ts:69, ui/specs/druid/balance/spec.ts:59",
+"title":"주문 적중 16%가 아니라 17.0%"
+},
+{
+"detail":"50 이하 정신력/4(초당), 50 초과 6.25+정신력/8(초당) 공식이므로 힐러는 정신력보다 MP5·지능 효율이 크게 높습니다.",
+"source":"sim/core/mana.go:15-18",
+"title":"정신력은 50 초과 시 재생 효율이 절반으로 감소"
+},
+{
+"detail":"방어 숙련도 +140으로 치명타 면역(5.6%)을 넘기면 방숙 효율이 급락하며, 우두머리 회피·무막 가속을 막는 숙련도(EP 2.06~3.55)와 체력이 최우선이 됩니다.",
+"source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:50-95",
+"title":"탱커 치명타 면역 5.6% 달성 후에는 방숙 대신 숙련도 6.5%"
+}
+],
+"has_mirror":true,
+"mechanics":{
+"armor_pen_per_pct":5.92,
+"avoidance_crit_per_defense":0.04,
+"block_rating_per_pct":5.0,
+"character_level":60,
+"combat_table_cap_pct":102.4,
+"crit_rating_per_pct":14.0,
+"defense_rating_for_crit_immune_raid":140.0,
+"defense_rating_per_level":1.0,
+"dodge_rating_per_pct":12.0,
+"expertise_rating_per_pct":10.0,
+"haste_rating_per_pct":10.0,
+"hit_rating_per_pct":10.0,
+"parry_rating_per_pct":15.0,
+"raid_boss_level":63,
+"source":"github.com/wowsims/forever/ui/sim/constants/mechanics.ts:8-20",
+"spirit_regen_breakpoint":50.0
+},
+"non_dungeon_paths":[
+{
+"ah_buyout_c":130000,
+"ah_listings":14,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/15065.jpg",
+"ilvl":57,
+"ilvl_gain":null,
+"item_id":15065,
+"name_ko":"전투곰 다리보호구",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"다리",
+"slug":"돌아온-여니누",
+"source_ko":"가죽세공 제작"
+},
+{
+"ah_buyout_c":229999,
+"ah_listings":29,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/19047.jpg",
+"ilvl":58,
+"ilvl_gain":null,
+"item_id":19047,
+"name_ko":"나무구렁의 지혜",
+"owner":"유집",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"허리",
+"slug":"한뼘-곁",
+"source_ko":"재봉술 제작"
+},
+{
+"ah_buyout_c":1253400,
+"ah_listings":1,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/19049.jpg",
+"ilvl":61,
+"ilvl_gain":21,
+"item_id":19049,
+"name_ko":"나무구렁일족 장갑",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"손",
+"slug":"돌아온-여니누",
+"source_ko":"가죽세공 제작"
+},
+{
+"ah_buyout_c":2700100,
+"ah_listings":1,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/252484.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":252484,
+"name_ko":"나무구렁 튜닉",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"가슴",
+"slug":"돌아온-여니누",
+"source_ko":"가죽세공 제작"
+},
+{
+"ah_buyout_c":3330000,
+"ah_listings":2,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/287033.jpg",
+"ilvl":58,
+"ilvl_gain":null,
+"item_id":287033,
+"name_ko":"Furbolg Berserker's Boots",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"발",
+"slug":"용-구리",
+"source_ko":"아즈샤라 · Multiple NPCs"
+},
+{
+"ah_buyout_c":7000000,
+"ah_listings":1,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/12640.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":12640,
+"name_ko":"사자심장 투구",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"머리",
+"slug":"용-구리",
+"source_ko":"대장기술 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/220606.jpg",
+"ilvl":60,
+"ilvl_gain":44,
+"item_id":220606,
+"name_ko":"꿈의 우상",
+"owner":"주연",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"원거리",
+"slug":"돌아온-여니누",
+"source_ko":"마법부여 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#C69B6D",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/272415.jpg",
+"ilvl":65,
+"ilvl_gain":33,
+"item_id":272415,
+"name_ko":"Stalwart Cloak",
+"owner":"진규",
+"path_kind":"vendor",
+"quality":"RARE",
+"slot_ko":"등",
+"slug":"용-구리",
+"source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#C69B6D",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/272408.jpg",
+"ilvl":65,
+"ilvl_gain":27,
+"item_id":272408,
+"name_ko":"자객의 인장",
+"owner":"진규",
+"path_kind":"vendor",
+"quality":"RARE",
+"slot_ko":"손가락 1",
+"slug":"용-구리",
+"source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/14139.jpg",
+"ilvl":61,
+"ilvl_gain":25,
+"item_id":14139,
+"name_ko":"달빛매듭 어깨보호구",
+"owner":"유집",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"어깨",
+"slug":"한뼘-곁",
+"source_ko":"재봉술 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#C69B6D",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/226867.jpg",
+"ilvl":65,
+"ilvl_gain":25,
+"item_id":226867,
+"name_ko":"무용의 견갑",
+"owner":"진규",
+"path_kind":"vendor",
+"quality":"RARE",
+"slot_ko":"어깨",
+"slug":"용-구리",
+"source_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/10659.jpg",
+"ilvl":57,
+"ilvl_gain":24,
+"item_id":10659,
+"name_ko":"갈래발굽 결정",
+"owner":"유집",
+"path_kind":"quest",
+"quality":"UNCOMMON",
+"slot_ko":"장신구 1",
+"slug":"한뼘-곁",
+"source_ko":"퀘스트 (저주받은 땅) · Heroes of Old"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/226794.jpg",
+"ilvl":60,
+"ilvl_gain":21,
+"item_id":226794,
+"name_ko":"야생의정수 보행화",
+"owner":"주연",
+"path_kind":"vendor",
+"quality":"EPIC",
+"slot_ko":"발",
+"slug":"돌아온-여니누",
+"source_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/275609.jpg",
+"ilvl":58,
+"ilvl_gain":19,
+"item_id":275609,
+"name_ko":"무리지기의 발보호구",
+"owner":"유집",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"발",
+"slug":"한뼘-곁",
+"source_ko":"재봉술 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/272408.jpg",
+"ilvl":65,
+"ilvl_gain":19,
+"item_id":272408,
+"name_ko":"자객의 인장",
+"owner":"주연",
+"path_kind":"vendor",
+"quality":"RARE",
+"slot_ko":"손가락 2",
+"slug":"돌아온-여니누",
+"source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/272396.jpg",
+"ilvl":60,
+"ilvl_gain":16,
+"item_id":272396,
+"name_ko":"변신술사의 허리띠",
+"owner":"주연",
+"path_kind":"vendor",
+"quality":"EPIC",
+"slot_ko":"허리",
+"slug":"돌아온-여니누",
+"source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/249385.jpg",
+"ilvl":60,
+"ilvl_gain":15,
+"item_id":249385,
+"name_ko":"영롱한 마법봉",
+"owner":"유집",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"원거리",
+"slug":"한뼘-곁",
+"source_ko":"마법부여 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/10020.jpg",
+"ilvl":45,
+"ilvl_gain":5,
+"item_id":10020,
+"name_ko":"폭풍매듭 조끼",
+"owner":"유집",
+"path_kind":"crafted",
+"quality":"UNCOMMON",
+"slot_ko":"가슴",
+"slug":"한뼘-곁",
+"source_ko":"재봉술 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/14140.jpg",
+"ilvl":62,
+"ilvl_gain":null,
+"item_id":14140,
+"name_ko":"달빛매듭 머리장식",
+"owner":"유집",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"머리",
+"slug":"한뼘-곁",
+"source_ko":"재봉술 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/19527.jpg",
+"ilvl":53,
+"ilvl_gain":null,
+"item_id":19527,
+"name_ko":"전투치유사의 망토",
+"owner":"유집",
+"path_kind":"other",
+"quality":"RARE",
+"slot_ko":"등",
+"slug":"한뼘-곁",
+"source_ko":"획득처 미분류 (월드/제작/교환)"
+}
+],
+"party_bis":[
+{
+"auto_match_reason":"특성(수양 17 / 신성 18) 기준 신성·수양 힐러 자동 매칭",
+"available_presets":[
+{
+"label_ko":"신성·수양 힐러 (프리레이드 BiS)",
+"preset_id":"priest_healer_preraid",
+"sim_url":"https://www.wowsims.com/forever/priest/healer/",
+"spec_ko":"신성 · 수양 힐러",
+"tier":"prebis"
+},
+{
+"label_ko":"암흑 딜러 (프리레이드 BiS)",
+"preset_id":"priest_shadow_preraid",
+"sim_url":"https://www.wowsims.com/forever/priest/dps/",
+"spec_ko":"암흑 딜러",
+"tier":"prebis"
+}
+],
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/210/1283026-avatar.jpg",
+"class_color":"#FFFFFF",
+"class_en":"PRIEST",
+"class_ko":"사제",
+"completion_pct":0.0,
+"level":44,
+"name":"한뼘 곁",
+"owned_count":0,
+"owner":"유집",
+"selected_preset_id":"priest_healer_preraid",
+"selected_preset_label":"신성·수양 힐러 (프리레이드 BiS)",
+"selected_sim_url":"https://www.wowsims.com/forever/priest/healer/",
+"selected_spec_ko":"신성 · 수양 힐러",
+"slots":[
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":56.2,
+"bis_icon_url":"api/icon/14140.jpg",
+"bis_ilvl":62,
+"bis_item_id":14140,
+"bis_name_en":"Mooncloth Circlet",
+"bis_name_ko":"달빛매듭 머리장식",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/4041.jpg",
+"item_id":4041,
+"item_level":0,
+"name_ko":"서광의 두건",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"재봉술 제작",
+"slot":"HEAD",
+"slot_ko":"머리",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"재봉술 제작",
+"profession_id":11,
+"profession_ko":"재봉술",
+"spell_id":18452
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":17.8,
+"bis_icon_url":"api/icon/22149.jpg",
+"bis_ilvl":63,
+"bis_item_id":22149,
+"bis_name_en":"Beads of Ogre Mojo",
+"bis_name_ko":"오우거 주술 목걸이",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":10.5,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/7722.jpg",
+"item_id":7722,
+"item_level":0,
+"name_ko":"삼위일체의 아뮬렛",
+"quality":"RARE"
+},
+"ep_delta":7.3,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"퀘스트 (혈투의 전장) · 팔린의 복수",
+"slot":"NECK",
+"slot_ko":"목",
+"sources":[
+{
+"already_completed":false,
+"kind":"quest",
+"label_ko":"퀘스트 (혈투의 전장) · 팔린의 복수",
+"quest_id":8949,
+"quest_ko":"팔린의 복수",
+"zone_id":2557,
+"zone_kind":"dungeon",
+"zone_ko":"혈투의 전장"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":40.8,
+"bis_icon_url":"api/icon/14139.jpg",
+"bis_ilvl":61,
+"bis_item_id":14139,
+"bis_name_en":"Mooncloth Shoulders",
+"bis_name_ko":"달빛매듭 어깨보호구",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/7057.jpg",
+"item_id":7057,
+"item_level":36,
+"name_ko":"녹색 비단 어깨보호구",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":25,
+"owned":false,
+"primary_source_ko":"재봉술 제작",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"재봉술 제작",
+"profession_id":11,
+"profession_ko":"재봉술",
+"spell_id":18448
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":24.4,
+"bis_icon_url":"api/icon/19527.jpg",
+"bis_ilvl":53,
+"bis_item_id":19527,
+"bis_name_en":"Battle Healer's Cloak",
+"bis_name_ko":"전투치유사의 망토",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":16.6,
+"current":{
+"enchant":"마법부여: 방어도 +20",
+"icon_url":"api/icon/274613.jpg",
+"item_id":274613,
+"item_level":0,
+"name_ko":"여사제 망토",
+"quality":"RARE"
+},
+"ep_delta":7.8,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"획득처 미분류 (월드/제작/교환)",
+"slot":"BACK",
+"slot_ko":"등",
+"sources":[]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":60.9,
+"bis_icon_url":"api/icon/10020.jpg",
+"bis_ilvl":45,
+"bis_item_id":10020,
+"bis_name_en":"Stormcloth Vest",
+"bis_name_ko":"폭풍매듭 조끼",
+"bis_quality":"UNCOMMON",
+"cap_warning":null,
+"cur_ep":6.7,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/4120.jpg",
+"item_id":4120,
+"item_level":40,
+"name_ko":"수정의 로브",
+"quality":"UNCOMMON"
+},
+"ep_delta":54.2,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":5,
+"owned":false,
+"primary_source_ko":"재봉술 제작",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"재봉술 제작",
+"profession_id":11,
+"profession_ko":"재봉술",
+"spell_id":12068
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":24.4,
+"bis_icon_url":"api/icon/254061.jpg",
+"bis_ilvl":50,
+"bis_item_id":254061,
+"bis_name_en":"Nethergeld Cuffs",
+"bis_name_ko":"황천공물 소매장식",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":7.6,
+"current":{
+"enchant":"마법부여: 체력 +3",
+"icon_url":"api/icon/279883.jpg",
+"item_id":279883,
+"item_level":0,
+"name_ko":"반란의 소매장식",
+"quality":"UNCOMMON"
+},
+"ep_delta":16.8,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"재봉술 제작",
+"slot":"WRIST",
+"slot_ko":"손목",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"재봉술 제작",
+"profession_id":11,
+"profession_ko":"재봉술",
+"spell_id":1257456
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":35.5,
+"bis_icon_url":"api/icon/254095.jpg",
+"bis_ilvl":55,
+"bis_item_id":254095,
+"bis_name_en":"Gilded Gloves",
+"bis_name_ko":"금박 장갑",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/7433.jpg",
+"item_id":7433,
+"item_level":0,
+"name_ko":"장로의 황혼 장갑",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"재봉술 제작",
+"slot":"HANDS",
+"slot_ko":"손",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"재봉술 제작",
+"profession_id":11,
+"profession_ko":"재봉술",
+"spell_id":1257473
+}
+]
+},
+{
+"ah_buyout_c":229999,
+"ah_listings":29,
+"bis_enchant_ko":null,
+"bis_ep":38.4,
+"bis_icon_url":"api/icon/19047.jpg",
+"bis_ilvl":58,
+"bis_item_id":19047,
+"bis_name_en":"Wisdom of the Timbermaw",
+"bis_name_ko":"나무구렁의 지혜",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":0.0,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/7476.jpg",
+"item_id":7476,
+"item_level":0,
+"name_ko":"지능의 제왕 장식띠",
+"quality":"UNCOMMON"
+},
+"ep_delta":38.4,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"재봉술 제작",
+"slot":"WAIST",
+"slot_ko":"허리",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"재봉술 제작",
+"profession_id":11,
+"profession_ko":"재봉술",
+"spell_id":23662
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":37.8,
+"bis_icon_url":"api/icon/14137.jpg",
+"bis_ilvl":58,
+"bis_item_id":14137,
+"bis_name_en":"Mooncloth Leggings",
+"bis_name_ko":"달빛매듭 다리보호구",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":7.9,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/279878.jpg",
+"item_id":279878,
+"item_level":0,
+"name_ko":"수습 마술사의 바지",
+"quality":"RARE"
+},
+"ep_delta":29.9,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"재봉술 제작",
+"slot":"LEGS",
+"slot_ko":"다리",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"재봉술 제작",
+"profession_id":11,
+"profession_ko":"재봉술",
+"spell_id":18440
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":43.8,
+"bis_icon_url":"api/icon/275609.jpg",
+"bis_ilvl":58,
+"bis_item_id":275609,
+"bis_name_en":"Swarmtender's Footpads",
+"bis_name_ko":"무리지기의 발보호구",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":"마법부여: 체력 +3",
+"icon_url":"api/icon/15104.jpg",
+"item_id":15104,
+"item_level":39,
+"name_ko":"깃털날개 장화",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":19,
+"owned":false,
+"primary_source_ko":"재봉술 제작",
+"slot":"FEET",
+"slot_ko":"발",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"재봉술 제작",
+"profession_id":11,
+"profession_ko":"재봉술",
+"spell_id":1297125
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":23.9,
+"bis_icon_url":"api/icon/275740.jpg",
+"bis_ilvl":61,
+"bis_item_id":275740,
+"bis_name_en":"Ring of Nature's Cycles",
+"bis_name_ko":"자연의 순환 반지",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":12.8,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/273031.jpg",
+"item_id":273031,
+"item_level":0,
+"name_ko":"룬치유사의 인장",
+"quality":"RARE"
+},
+"ep_delta":11.1,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"퀘스트 (하이잘 산) · Work Well Done",
+"slot":"FINGER_1",
+"slot_ko":"손가락 1",
+"sources":[
+{
+"already_completed":false,
+"kind":"quest",
+"label_ko":"퀘스트 (하이잘 산) · Work Well Done",
+"quest_id":93848,
+"quest_ko":"Work Well Done",
+"zone_id":616,
+"zone_kind":"world",
+"zone_ko":"하이잘 산"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":20.8,
+"bis_icon_url":"api/icon/275738.jpg",
+"bis_ilvl":61,
+"bis_item_id":275738,
+"bis_name_en":"Jereman's Bauble",
+"bis_name_ko":"제레만의 장신구",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":23.9,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/286428.jpg",
+"item_id":286428,
+"item_level":0,
+"name_ko":"두목의 고리",
+"quality":"RARE"
+},
+"ep_delta":-3.1,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"퀘스트 (하이잘 산) · Return to Jereman",
+"slot":"FINGER_2",
+"slot_ko":"손가락 2",
+"sources":[
+{
+"already_completed":false,
+"kind":"quest",
+"label_ko":"퀘스트 (하이잘 산) · Return to Jereman",
+"quest_id":99670,
+"quest_ko":"Return to Jereman",
+"zone_id":616,
+"zone_kind":"world",
+"zone_ko":"하이잘 산"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":3.6,
+"bis_icon_url":"api/icon/10659.jpg",
+"bis_ilvl":57,
+"bis_item_id":10659,
+"bis_name_en":"Shard of the Splithooves",
+"bis_name_ko":"갈래발굽 결정",
+"bis_quality":"UNCOMMON",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/280766.jpg",
+"item_id":280766,
+"item_level":33,
+"name_ko":"물약 가방",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":24,
+"owned":false,
+"primary_source_ko":"퀘스트 (저주받은 땅) · Heroes of Old",
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1",
+"sources":[
+{
+"already_completed":false,
+"kind":"quest",
+"label_ko":"퀘스트 (저주받은 땅) · Heroes of Old",
+"quest_id":2701,
+"quest_ko":"Heroes of Old",
+"zone_id":4,
+"zone_kind":"world",
+"zone_ko":"저주받은 땅"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":21.0,
+"bis_icon_url":"api/icon/272439.jpg",
+"bis_ilvl":65,
+"bis_item_id":272439,
+"bis_name_en":"Serenity Field",
+"bis_name_ko":"평온의 지대",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/274615.jpg",
+"item_id":274615,
+"item_level":0,
+"name_ko":"태고의 심장",
+"quality":"RARE"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"npc_ko":"픽스 시직스 (무법항 교환)",
+"zone_id":33,
+"zone_kind":"world",
+"zone_ko":"가시덤불 골짜기"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":111.8,
+"bis_icon_url":"api/icon/249454.jpg",
+"bis_ilvl":50,
+"bis_item_id":249454,
+"bis_name_en":"Dreamstaff",
+"bis_name_ko":"꿈지팡이",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":96.8,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/7721.jpg",
+"item_id":7721,
+"item_level":0,
+"name_ko":"정의의 망치",
+"quality":"RARE"
+},
+"ep_delta":15.0,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"마법부여 제작",
+"slot":"MAIN_HAND",
+"slot_ko":"주장비",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"마법부여 제작",
+"profession_id":3,
+"profession_ko":"마법부여",
+"spell_id":1249064
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":11.4,
+"bis_icon_url":"api/icon/249385.jpg",
+"bis_ilvl":60,
+"bis_item_id":249385,
+"bis_name_en":"Brilliant Wand",
+"bis_name_ko":"영롱한 마법봉",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":2.4,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/277256.jpg",
+"item_id":277256,
+"item_level":45,
+"name_ko":"더드가 2번째로 아끼는 마법봉",
+"quality":"UNCOMMON"
+},
+"ep_delta":9.0,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":15,
+"owned":false,
+"primary_source_ko":"마법부여 제작",
+"slot":"RANGED",
+"slot_ko":"원거리",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"마법부여 제작",
+"profession_id":3,
+"profession_ko":"마법부여",
+"spell_id":1248650
+}
+]
+}
+],
+"slug":"한뼘-곁",
+"stat_guide":{
+"cap_gauges":[],
+"effective_ep_weights":{
+"crit_rating":0.3,
+"haste_rating":0.48,
+"healing_power":1.0,
+"intellect":0.35,
+"mana":0.02,
+"mp5":0.6,
+"spirit":0.28,
+"stamina":0.08
+},
+"equipped_stat_totals":{
+"armor":188.0,
+"healing_power":169.0,
+"intellect":49.0,
+"mp5":5.0,
+"spell_damage":74.0,
+"spirit":52.0,
+"stamina":35.0
+},
+"fight_mode":"short",
+"fight_mode_ko":"3분 단기전",
+"forever_vs_classic_traps":[
+{
+"detail":"WoW Forever는 평점제(적중도 10=1%, 숙련도 10=1%)입니다. 양손·야성·원거리·탱커는 8.0%(적중도 80) 초과 즉시 적중 효율이 0으로 떨어집니다.",
+"source":"ui/sim/constants/mechanics.ts:11-14, ui/specs/warrior/dps/spec.ts:64-71",
+"title":"물리 적중 9%가 아니라 8.0% + 숙련 6.5%"
+},
+{
+"detail":"클래식 에라의 1% 고정 빗맞힘이 제거되어, 레이드 +3 우두머리 기준 17.0%(적중도 170)에서 완전 적중합니다.",
+"source":"ui/specs/priest/dps/spec.ts:69, ui/specs/druid/balance/spec.ts:59",
+"title":"주문 적중 16%가 아니라 17.0%"
+},
+{
+"detail":"50 이하 정신력/4(초당), 50 초과 6.25+정신력/8(초당) 공식이므로 힐러는 정신력보다 MP5·지능 효율이 크게 높습니다.",
+"source":"sim/core/mana.go:15-18",
+"title":"정신력은 50 초과 시 재생 효율이 절반으로 감소"
+},
+{
+"detail":"방어 숙련도 +140으로 치명타 면역(5.6%)을 넘기면 방숙 효율이 급락하며, 우두머리 회피·무막 가속을 막는 숙련도(EP 2.06~3.55)와 체력이 최우선이 됩니다.",
+"source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:50-95",
+"title":"탱커 치명타 면역 5.6% 달성 후에는 방숙 대신 숙련도 6.5%"
+}
+],
+"preset_id":"priest_healer_preraid",
+"priority_steps":[
+{
+"phase":"1순위 · 핵심 치유량",
+"rule":"치유량(+Healing, EP 1.00)이 모든 상황에서 1순위입니다. 힐러는 적중 캡이 필요 없습니다."
+},
+{
+"phase":"2순위 · 마나 지속력 (MP5 > 지능 > 정신력)",
+"rule":"WoW Forever 정신력 재생은 50 초과 시 절반(정신력/8)으로 꺾입니다. 장기전(4~5분)일수록 정신력보다 MP5(EP 0.60)와 지능(노움 마나 +5% 시너지) 효율이 압도적입니다."
+},
+{
+"phase":"3순위 · 특성에 따른 가속 vs 치명 분기",
+"rule":"신성(Holy) 비중이 높으면 가속도(0.48~0.50) > 치명(0.25~0.30), 수양(Disc) 단일/보호막 비중이 높으면 치명(0.48~0.70) > 가속(0.10~0.15)입니다."
+}
+],
+"race_guidance":{
+"note_ko":"클래식 에라의 '지능 +5%'가 아니라 WoW Forever에서는 최대 마나 +5%로 동작합니다. 장기전 마나 풀 효율이 높아 지능·MP5 시너지가 좋습니다.",
+"race_ko":"노움",
+"source":"sim/core/racials.go:49-51, 311-320",
+"summary_ko":"최대 마나 +5% (Expansive Mind) · 액티브 Eureka!(마나 소모 감소 + 주문 피해 증가)"
+},
+"ranked_stat_weights":[
+{
+"stat_key":"healing_power",
+"stat_ko":"치유량",
+"weight":1.0
+},
+{
+"stat_key":"mp5",
+"stat_ko":"5초당 마나(MP5)",
+"weight":0.6
+},
+{
+"stat_key":"haste_rating",
+"stat_ko":"가속도",
+"weight":0.48
+},
+{
+"stat_key":"intellect",
+"stat_ko":"지능",
+"weight":0.35
+},
+{
+"stat_key":"crit_rating",
+"stat_ko":"치명타/극대화",
+"weight":0.3
+},
+{
+"stat_key":"spirit",
+"stat_ko":"정신력",
+"weight":0.28
+},
+{
+"stat_key":"stamina",
+"stat_ko":"체력",
+"weight":0.08
+}
+],
+"source":"ui/specs/priest/healer/presets.ts:45-91, sim/core/mana.go:15-18",
+"spec_ko":"신성 · 수양 사제 힐러",
+"target_env":"dungeon",
+"target_env_ko":"5인 인던 (+0~+2 우두머리)",
+"traps":[
+"정신력만 높고 치유량/MP5가 비어 있는 고레벨 천 장비는 실제 힐량·마나 효율이 크게 떨어집니다.",
+"3분 단기전에서는 치유량·가속이 앞서지만, 4~5분 장기전에서는 MP5·지능이 최우선으로 올라옵니다."
+]
+},
+"total_slots":16
+},
+{
+"auto_match_reason":"특성(조화 4 / 야성 24 / 회복 8) 기준 야성 표범 딜러 자동 매칭",
+"available_presets":[
+{
+"label_ko":"야성 표범 딜러 (프리레이드 BiS)",
+"preset_id":"druid_feralcat_preraid",
+"sim_url":"https://www.wowsims.com/forever/druid/feralcat/",
+"spec_ko":"야성 (표범 딜러)",
+"tier":"prebis"
+},
+{
+"label_ko":"야성 하이브리드 (프리레이드 BiS)",
+"preset_id":"druid_feralcat_hybrid",
+"sim_url":"https://www.wowsims.com/forever/druid/feralcat/",
+"spec_ko":"야성 하이브리드",
+"tier":"prebis"
+},
+{
+"label_ko":"야성 곰 탱커 (프리레이드 BiS)",
+"preset_id":"druid_feralbear_preraid",
+"sim_url":"https://www.wowsims.com/forever/druid/feralbear/",
+"spec_ko":"야성 (곰 탱커)",
+"tier":"prebis"
+},
+{
+"label_ko":"조화 딜러 (프리레이드 BiS)",
+"preset_id":"druid_balance_preraid",
+"sim_url":"https://www.wowsims.com/forever/druid/balance/",
+"spec_ko":"조화 딜러",
+"tier":"prebis"
+}
+],
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/249/1282809-avatar.jpg",
+"class_color":"#FF7C0A",
+"class_en":"DRUID",
+"class_ko":"드루이드",
+"completion_pct":0.0,
+"level":45,
+"name":"돌아온 여니누",
+"owned_count":0,
+"owner":"주연",
+"selected_preset_id":"druid_feralcat_preraid",
+"selected_preset_label":"야성 표범 딜러 (프리레이드 BiS)",
+"selected_sim_url":"https://www.wowsims.com/forever/druid/feralcat/",
+"selected_spec_ko":"야성 (표범 딜러)",
+"slots":[
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"하급 탐욕의 영약",
+"bis_ep":29.2,
+"bis_icon_url":"api/icon/226792.jpg",
+"bis_ilvl":60,
+"bis_item_id":226792,
+"bis_name_en":"Feralheart Cap",
+"bis_name_ko":"야생의정수 모자",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":8.0,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/275002.jpg",
+"item_id":275002,
+"item_level":0,
+"name_ko":"전쟁 조련사의 시선",
+"quality":"RARE"
+},
+"ep_delta":21.2,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"slot":"HEAD",
+"slot_ko":"머리",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"npc_ko":"델리아나 (티어 0.5 교환)",
+"zone_id":1537,
+"zone_kind":"city",
+"zone_ko":"아이언포지"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"목걸이 마법부여 - 민첩성",
+"bis_ep":18.9,
+"bis_icon_url":"api/icon/19491.jpg",
+"bis_ilvl":65,
+"bis_item_id":19491,
+"bis_name_en":"Amulet of the Darkmoon",
+"bis_name_ko":"다크문의 아뮬렛",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/12040.jpg",
+"item_id":12040,
+"item_level":0,
+"name_ko":"산적의 수목 펜던트",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"퀘스트 (퀘스트) · 1200 Tickets - Amulet of the Darkmoon",
+"slot":"NECK",
+"slot_ko":"목",
+"sources":[
+{
+"already_completed":false,
+"kind":"quest",
+"label_ko":"퀘스트 (퀘스트) · 1200 Tickets - Amulet of the Darkmoon",
+"quest_id":7981,
+"quest_ko":"1200 Tickets - Amulet of the Darkmoon",
+"zone_id":-364,
+"zone_kind":"world",
+"zone_ko":"퀘스트"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"여명의 오색 장막",
+"bis_ep":17.1,
+"bis_icon_url":"api/icon/226790.jpg",
+"bis_ilvl":65,
+"bis_item_id":226790,
+"bis_name_en":"Feralheart Epaulets",
+"bis_name_ko":"야생의정수 견장",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":7.5,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/279879.jpg",
+"item_id":279879,
+"item_level":0,
+"name_ko":"룬새김 견장",
+"quality":"RARE"
+},
+"ep_delta":9.6,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"npc_ko":"델리아나 (티어 0.5 교환)",
+"zone_id":1537,
+"zone_kind":"city",
+"zone_ko":"아이언포지"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"망토 마법부여 - 민첩성",
+"bis_ep":15.0,
+"bis_icon_url":"api/icon/13340.jpg",
+"bis_ilvl":63,
+"bis_item_id":13340,
+"bis_name_en":"Cape of the Black Baron",
+"bis_name_ko":"검은 남작의 단망토",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":6.6,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/274612.jpg",
+"item_id":274612,
+"item_level":0,
+"name_ko":"물에 젖은 장례 수의",
+"quality":"RARE"
+},
+"ep_delta":8.4,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"스트라솔름 · 남작 리븐데어",
+"slot":"BACK",
+"slot_ko":"등",
+"sources":[
+{
+"kind":"drop",
+"label_ko":"스트라솔름 · 남작 리븐데어",
+"npc_id":10440,
+"npc_ko":"남작 리븐데어",
+"zone_id":2017,
+"zone_kind":"dungeon",
+"zone_ko":"스트라솔름"
+}
+]
+},
+{
+"ah_buyout_c":2700100,
+"ah_listings":1,
+"bis_enchant_ko":"가슴보호구 마법부여 - 상급 능력치",
+"bis_ep":39.5,
+"bis_icon_url":"api/icon/252484.jpg",
+"bis_ilvl":61,
+"bis_item_id":252484,
+"bis_name_en":"Timbermaw Tunic",
+"bis_name_ko":"나무구렁 튜닉",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":"마법부여: 체력 +4",
+"icon_url":"api/icon/280505.jpg",
+"item_id":280505,
+"item_level":0,
+"name_ko":"낡은 가죽 재킷",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":true,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"가죽세공 제작",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"가죽세공 제작",
+"profession_id":8,
+"profession_ko":"가죽세공",
+"spell_id":1255014
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"손목보호구 마법부여 - 민첩성",
+"bis_ep":11.9,
+"bis_icon_url":"api/icon/226788.jpg",
+"bis_ilvl":65,
+"bis_item_id":226788,
+"bis_name_en":"Feralheart Bands",
+"bis_name_ko":"야생의정수 손목매듭",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":4.8,
+"current":{
+"enchant":"마법부여: 민첩성 +3",
+"icon_url":"api/icon/19508.jpg",
+"item_id":19508,
+"item_level":0,
+"name_ko":"낙인 찍힌 가죽 팔보호구",
+"quality":"RARE"
+},
+"ep_delta":7.1,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"slot":"WRIST",
+"slot_ko":"손목",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"npc_ko":"델리아나 (티어 0.5 교환)",
+"zone_id":1537,
+"zone_kind":"city",
+"zone_ko":"아이언포지"
+}
+]
+},
+{
+"ah_buyout_c":1253400,
+"ah_listings":1,
+"bis_enchant_ko":"장갑 마법부여 - 상급 민첩성",
+"bis_ep":22.1,
+"bis_icon_url":"api/icon/19049.jpg",
+"bis_ilvl":61,
+"bis_item_id":19049,
+"bis_name_en":"Timbermaw Brawlers",
+"bis_name_ko":"나무구렁일족 장갑",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":8.6,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/4509.jpg",
+"item_id":4509,
+"item_level":40,
+"name_ko":"해적 장갑",
+"quality":"UNCOMMON"
+},
+"ep_delta":13.5,
+"expensive_boe_warn":true,
+"forever_verified":true,
+"ilvl_gain":21,
+"owned":false,
+"primary_source_ko":"가죽세공 제작",
+"slot":"HANDS",
+"slot_ko":"손",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"가죽세공 제작",
+"profession_id":8,
+"profession_ko":"가죽세공",
+"spell_id":23704
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":24.7,
+"bis_icon_url":"api/icon/272396.jpg",
+"bis_ilvl":60,
+"bis_item_id":272396,
+"bis_name_en":"Shifter's Belt",
+"bis_name_ko":"변신술사의 허리띠",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":0.5,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/4131.jpg",
+"item_id":4131,
+"item_level":44,
+"name_ko":"타락의 허리띠",
+"quality":"UNCOMMON"
+},
+"ep_delta":24.2,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":16,
+"owned":false,
+"primary_source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"slot":"WAIST",
+"slot_ko":"허리",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"npc_ko":"픽스 시직스 (무법항 교환)",
+"zone_id":33,
+"zone_kind":"world",
+"zone_ko":"가시덤불 골짜기"
+}
+]
+},
+{
+"ah_buyout_c":130000,
+"ah_listings":14,
+"bis_enchant_ko":"하급 탐욕의 영약",
+"bis_ep":29.0,
+"bis_icon_url":"api/icon/15065.jpg",
+"bis_ilvl":57,
+"bis_item_id":15065,
+"bis_name_en":"Warbear Woolies",
+"bis_name_ko":"전투곰 다리보호구",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":0.0,
+"current":{
+"enchant":"마법부여: 체력 +4 / 방어도 +32",
+"icon_url":"api/icon/7478.jpg",
+"item_id":7478,
+"item_level":0,
+"name_ko":"산적의 순찰자 다리보호구",
+"quality":"UNCOMMON"
+},
+"ep_delta":29.0,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"가죽세공 제작",
+"slot":"LEGS",
+"slot_ko":"다리",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"가죽세공 제작",
+"profession_id":8,
+"profession_ko":"가죽세공",
+"spell_id":19080
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"장화 마법부여 - 상급 민첩성",
+"bis_ep":15.5,
+"bis_icon_url":"api/icon/226794.jpg",
+"bis_ilvl":60,
+"bis_item_id":226794,
+"bis_name_en":"Feralheart Walkers",
+"bis_name_ko":"야생의정수 보행화",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/270066.jpg",
+"item_id":270066,
+"item_level":39,
+"name_ko":"대형 장화",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":21,
+"owned":false,
+"primary_source_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"slot":"FEET",
+"slot_ko":"발",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"npc_ko":"델리아나 (티어 0.5 교환)",
+"zone_id":1537,
+"zone_kind":"city",
+"zone_ko":"아이언포지"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":16.6,
+"bis_icon_url":"api/icon/19325.jpg",
+"bis_ilvl":60,
+"bis_item_id":19325,
+"bis_name_en":"Don Julio's Band",
+"bis_name_ko":"돈 훌리오의 고리",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":3.8,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/274614.jpg",
+"item_id":274614,
+"item_level":0,
+"name_ko":"손마디뼈 반지",
+"quality":"RARE"
+},
+"ep_delta":12.8,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (알터랙 계곡) · Gaelden Hammersmith",
+"slot":"FINGER_1",
+"slot_ko":"손가락 1",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (알터랙 계곡) · Gaelden Hammersmith",
+"npc_ko":"Gaelden Hammersmith",
+"zone_id":2597,
+"zone_kind":"pvp",
+"zone_ko":"알터랙 계곡"
+},
+{
+"kind":"vendor",
+"label_ko":"상인 (알터랙 산맥) · Thanthaldis Snowgleam",
+"npc_ko":"Thanthaldis Snowgleam",
+"zone_id":36,
+"zone_kind":"world",
+"zone_ko":"알터랙 산맥"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":15.3,
+"bis_icon_url":"api/icon/272408.jpg",
+"bis_ilvl":65,
+"bis_item_id":272408,
+"bis_name_en":"Cutthroat's Signet",
+"bis_name_ko":"자객의 인장",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":2.6,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/4549.jpg",
+"item_id":4549,
+"item_level":46,
+"name_ko":"불바다 반지",
+"quality":"UNCOMMON"
+},
+"ep_delta":12.7,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":19,
+"owned":false,
+"primary_source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"slot":"FINGER_2",
+"slot_ko":"손가락 2",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"npc_ko":"픽스 시직스 (무법항 교환)",
+"zone_id":33,
+"zone_kind":"world",
+"zone_ko":"가시덤불 골짜기"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":0.0,
+"bis_icon_url":"api/icon/13965.jpg",
+"bis_ilvl":63,
+"bis_item_id":13965,
+"bis_name_en":"Blackhand's Breadth",
+"bis_name_ko":"블랙핸드의 팔찌",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":3.4,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/275009.jpg",
+"item_id":275009,
+"item_level":0,
+"name_ko":"격돌의 문장",
+"quality":"RARE"
+},
+"ep_delta":-3.4,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"퀘스트 (검은바위 첨탑) · 사령관 드라키사스의 최후",
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1",
+"sources":[
+{
+"already_completed":false,
+"kind":"quest",
+"label_ko":"퀘스트 (검은바위 첨탑) · 사령관 드라키사스의 최후",
+"quest_id":5102,
+"quest_ko":"사령관 드라키사스의 최후",
+"zone_id":1583,
+"zone_kind":"dungeon",
+"zone_ko":"검은바위 첨탑"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":8.2,
+"bis_icon_url":"api/icon/280065.jpg",
+"bis_ilvl":61,
+"bis_item_id":280065,
+"bis_name_en":"Behemoth Bones",
+"bis_name_ko":"Behemoth Bones",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/280766.jpg",
+"item_id":280766,
+"item_level":33,
+"name_ko":"물약 가방",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":false,
+"ilvl_gain":28,
+"owned":false,
+"primary_source_ko":"검은아귀 요새 · 검은아귀 거수",
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2",
+"sources":[
+{
+"kind":"drop",
+"label_ko":"검은아귀 요새 · 검은아귀 거수",
+"npc_id":247207,
+"npc_ko":"검은아귀 거수",
+"zone_id":16554,
+"zone_kind":"dungeon",
+"zone_ko":"검은아귀 요새"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"양손 무기 마법부여 - 최상급 충격",
+"bis_ep":148.5,
+"bis_icon_url":"api/icon/19323.jpg",
+"bis_ilvl":60,
+"bis_item_id":19323,
+"bis_name_en":"The Unstoppable Force",
+"bis_name_ko":"단호의 철퇴",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":90.0,
+"current":{
+"enchant":"마법부여: 무기 공격력 +4",
+"icon_url":"api/icon/7723.jpg",
+"item_id":7723,
+"item_level":0,
+"name_ko":"모그레인의 철퇴",
+"quality":"RARE"
+},
+"ep_delta":58.5,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (알터랙 계곡) · Gaelden Hammersmith",
+"slot":"MAIN_HAND",
+"slot_ko":"주장비",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (알터랙 계곡) · Gaelden Hammersmith",
+"npc_ko":"Gaelden Hammersmith",
+"zone_id":2597,
+"zone_kind":"pvp",
+"zone_ko":"알터랙 계곡"
+},
+{
+"kind":"vendor",
+"label_ko":"상인 (알터랙 산맥) · Thanthaldis Snowgleam",
+"npc_ko":"Thanthaldis Snowgleam",
+"zone_id":36,
+"zone_kind":"world",
+"zone_ko":"알터랙 산맥"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":0.0,
+"bis_icon_url":"api/icon/220606.jpg",
+"bis_ilvl":60,
+"bis_item_id":220606,
+"bis_name_en":"Idol of the Dream",
+"bis_name_ko":"꿈의 우상",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/263411.jpg",
+"item_id":263411,
+"item_level":16,
+"name_ko":"변덕스러운 조류의 우상",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":44,
+"owned":false,
+"primary_source_ko":"마법부여 제작",
+"slot":"RANGED",
+"slot_ko":"원거리",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"마법부여 제작",
+"profession_id":3,
+"profession_ko":"마법부여",
+"spell_id":1249128
+}
+]
+}
+],
+"slug":"돌아온-여니누",
+"stat_guide":{
+"cap_gauges":[
+{
+"current_pct":0.0,
+"diff_pct":-5.0,
+"fill_pct":0,
+"gear_pct":0.0,
+"gear_rating":0,
+"key":"melee_hit",
+"label_ko":"물리 적중",
+"needed_rating":50,
+"post_cap_ep":0.0,
+"pre_cap_ep":0.58,
+"source":"ui/specs/druid/feralcat/spec.ts:75",
+"stat_key":"hit_rating",
+"status":"under",
+"status_ko":"부족 5.0% (평점 +50 필요)",
+"talent_note_ko":"적중도 10 = 1% · 8.0%(레이드) / 5.0%(5인 인던) 초과 즉시 효율 0",
+"talent_pct":0.0,
+"target_pct":5.0,
+"target_rating":50,
+"unit":"%"
+},
+{
+"current_pct":0.0,
+"diff_pct":-5.0,
+"fill_pct":0,
+"gear_pct":0.0,
+"gear_rating":0,
+"key":"expertise",
+"label_ko":"숙련 (우두머리 회피 제거)",
+"needed_rating":50,
+"post_cap_ep":0.0,
+"pre_cap_ep":0.55,
+"source":"ui/specs/druid/feralcat/spec.ts:75",
+"stat_key":"expertise_rating",
+"status":"under",
+"status_ko":"부족 5.0% (평점 +50 필요)",
+"talent_note_ko":"숙련도 10 = 1% · 6.5%(숙련도 65)에서 우두머리 후방 회피 완전 제거",
+"talent_pct":0.0,
+"target_pct":5.0,
+"target_rating":50,
+"unit":"%"
+}
+],
+"effective_ep_weights":{
+"agility":0.68,
+"armor_penetration":0.08,
+"attack_power":0.24,
+"crit_rating":0.53,
+"expertise_rating":0.55,
+"feral_attack_power":0.24,
+"haste_rating":0.21,
+"hit_rating":0.58,
+"intellect":0.05,
+"mh_dps":2.17,
+"mp5":0.07,
+"physical_damage":1.88,
+"spirit":0.02,
+"strength":0.6
+},
+"equipped_stat_totals":{
+"agility":27.0,
+"armor":525.0,
+"attack_power":46.0,
+"crit_rating":7.0,
+"defense_rating":4.0,
+"intellect":35.0,
+"physical_damage":2.0,
+"ranged_attack_power":46.0,
+"stamina":82.0,
+"strength":21.0
+},
+"fight_mode":"short",
+"fight_mode_ko":"3분 단기전",
+"forever_vs_classic_traps":[
+{
+"detail":"WoW Forever는 평점제(적중도 10=1%, 숙련도 10=1%)입니다. 양손·야성·원거리·탱커는 8.0%(적중도 80) 초과 즉시 적중 효율이 0으로 떨어집니다.",
+"source":"ui/sim/constants/mechanics.ts:11-14, ui/specs/warrior/dps/spec.ts:64-71",
+"title":"물리 적중 9%가 아니라 8.0% + 숙련 6.5%"
+},
+{
+"detail":"클래식 에라의 1% 고정 빗맞힘이 제거되어, 레이드 +3 우두머리 기준 17.0%(적중도 170)에서 완전 적중합니다.",
+"source":"ui/specs/priest/dps/spec.ts:69, ui/specs/druid/balance/spec.ts:59",
+"title":"주문 적중 16%가 아니라 17.0%"
+},
+{
+"detail":"50 이하 정신력/4(초당), 50 초과 6.25+정신력/8(초당) 공식이므로 힐러는 정신력보다 MP5·지능 효율이 크게 높습니다.",
+"source":"sim/core/mana.go:15-18",
+"title":"정신력은 50 초과 시 재생 효율이 절반으로 감소"
+},
+{
+"detail":"방어 숙련도 +140으로 치명타 면역(5.6%)을 넘기면 방숙 효율이 급락하며, 우두머리 회피·무막 가속을 막는 숙련도(EP 2.06~3.55)와 체력이 최우선이 됩니다.",
+"source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:50-95",
+"title":"탱커 치명타 면역 5.6% 달성 후에는 방숙 대신 숙련도 6.5%"
+}
+],
+"preset_id":"druid_feralcat_preraid",
+"priority_steps":[
+{
+"phase":"1순위 · 물리 적중 8.0% & 숙련 6.5% 캡",
+"rule":"레이드 +3 우두머리 기준 적중도 80(8%)과 숙련도 65(6.5%)가 최우선입니다. 5인 인던은 적중 5%(50)부터 체감이 확 올라갑니다. 캡을 넘기면 즉시 효율이 0으로 꺾입니다."
+},
+{
+"phase":"2순위 · 민첩성 > 힘 > 치명타",
+"rule":"캡 달성 후에는 민첩(0.68, 치명+방어+전투력) > 힘(0.60, 전투력 2배) > 치명타(0.53) > 전투력(0.24) 순입니다. 지능·정신력 몰빵 가죽은 피하세요."
+},
+{
+"phase":"3순위 · 스카이본 종족 시너지 & 장기전 변신 마나",
+"rule":"고등 마법원 스카이본 공속 +2%가 상시 적용됩니다. 4~5분 장기전 파워쉬프팅(변신) 시 지능·Energized(정신자극과 따로 사용)가 마나를 버텨 줍니다."
+}
+],
+"race_guidance":{
+"note_ko":"상시 공속/시전 +2%가 붙어 가속 부담이 줄고, 화산 심장부(정령형 우두머리)에서 피해 +5%가 크게 작동합니다. 드루이드 정신 자극(Innervate)은 Energized를 덮어쓰므로 따로 쓰세요.",
+"race_ko":"고등 마법원 스카이본",
+"source":"sim/core/racials.go:207-242",
+"summary_ko":"공격·시전 속도 +2% 상시 · 정령형 피해 +5% · Energized(2분 쿨 15초 마나재생 1.5~2배)"
+},
+"ranked_stat_weights":[
+{
+"stat_key":"physical_damage",
+"stat_ko":"물리 피해",
+"weight":1.88
+},
+{
+"stat_key":"agility",
+"stat_ko":"민첩성",
+"weight":0.68
+},
+{
+"stat_key":"strength",
+"stat_ko":"힘",
+"weight":0.6
+},
+{
+"stat_key":"hit_rating",
+"stat_ko":"적중도",
+"weight":0.58
+},
+{
+"stat_key":"expertise_rating",
+"stat_ko":"숙련도",
+"weight":0.55
+},
+{
+"stat_key":"crit_rating",
+"stat_ko":"치명타/극대화",
+"weight":0.53
+},
+{
+"stat_key":"feral_attack_power",
+"stat_ko":"야성 전투력",
+"weight":0.24
+},
+{
+"stat_key":"attack_power",
+"stat_ko":"전투력",
+"weight":0.24
+}
+],
+"source":"ui/specs/druid/feral_ep.ts:8-25, ui/specs/druid/feralcat/spec.ts:75",
+"spec_ko":"야성 드루이드 (표범 딜러)",
+"target_env":"dungeon",
+"target_env_ko":"5인 인던 (+0~+2 우두머리)",
+"traps":[
+"적중 8%를 이미 넘겼는데 고가 BoE(나무구렁 튜닉 등)나 적중 반지를 덧끼면 민첩·힘만 손해 봅니다.",
+"야성 표범에게 '높은 ilvl + 지능/정신력' 가죽 방어구는 ilvl이 낮더라도 민첩·힘·적중이 붙은 가죽보다 EP가 크게 낮습니다."
+]
+},
+"total_slots":16
+},
+{
+"auto_match_reason":"특성(무기 1 / 분노 5 / 방어 32) 기준 방어 탱커 자동 매칭",
+"available_presets":[
+{
+"label_ko":"방어 탱커 · 균형 (프리레이드 BiS)",
+"preset_id":"warrior_prot_balanced",
+"sim_url":"https://www.wowsims.com/forever/warrior/protection/",
+"spec_ko":"방어 탱커 (균형)",
+"tier":"prebis"
+},
+{
+"label_ko":"방어 탱커 · 공격/어글 (프리레이드 BiS)",
+"preset_id":"warrior_prot_offensive",
+"sim_url":"https://www.wowsims.com/forever/warrior/protection/",
+"spec_ko":"방어 탱커 (공격/어글)",
+"tier":"prebis"
+},
+{
+"label_ko":"방어 탱커 · 입문 (가성비 프리레이드)",
+"preset_id":"warrior_prot_preraid",
+"sim_url":"https://www.wowsims.com/forever/warrior/protection/",
+"spec_ko":"방어 탱커 (입문)",
+"tier":"cheap"
+},
+{
+"label_ko":"방어 탱커 · 1페이즈 레이드 BiS",
+"preset_id":"warrior_prot_p1",
+"sim_url":"https://www.wowsims.com/forever/warrior/protection/",
+"spec_ko":"방어 탱커 (1페이즈)",
+"tier":"p1"
+},
+{
+"label_ko":"분노 쌍수 딜러 (프리레이드 BiS)",
+"preset_id":"warrior_fury_prebis",
+"sim_url":"https://www.wowsims.com/forever/warrior/dps/",
+"spec_ko":"분노 쌍수 딜러",
+"tier":"prebis"
+},
+{
+"label_ko":"무기 양손 딜러 (프리레이드 BiS)",
+"preset_id":"warrior_arms_prebis",
+"sim_url":"https://www.wowsims.com/forever/warrior/dps/",
+"spec_ko":"무기 양손 딜러",
+"tier":"prebis"
+}
+],
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/202/1063370-avatar.jpg",
+"class_color":"#C69B6D",
+"class_en":"WARRIOR",
+"class_ko":"전사",
+"completion_pct":0.0,
+"level":47,
+"name":"용 구리",
+"owned_count":0,
+"owner":"진규",
+"selected_preset_id":"warrior_prot_balanced",
+"selected_preset_label":"방어 탱커 · 균형 (프리레이드 BiS)",
+"selected_sim_url":"https://www.wowsims.com/forever/warrior/protection/",
+"selected_spec_ko":"방어 탱커 (균형)",
+"slots":[
+{
+"ah_buyout_c":7000000,
+"ah_listings":1,
+"bis_enchant_ko":"하급 골격의 영약",
+"bis_ep":75.9,
+"bis_icon_url":"api/icon/12640.jpg",
+"bis_ilvl":61,
+"bis_item_id":12640,
+"bis_name_en":"Lionheart Helm",
+"bis_name_ko":"사자심장 투구",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":51.3,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/275006.jpg",
+"item_id":275006,
+"item_level":0,
+"name_ko":"크롤도크 전쟁판금 투구",
+"quality":"RARE"
+},
+"ep_delta":24.6,
+"expensive_boe_warn":true,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"대장기술 제작",
+"slot":"HEAD",
+"slot_ko":"머리",
+"sources":[
+{
+"kind":"crafted",
+"label_ko":"대장기술 제작",
+"profession_id":2,
+"profession_ko":"대장기술",
+"spell_id":16729
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"목걸이 마법부여 - 민첩성",
+"bis_ep":22.0,
+"bis_icon_url":"api/icon/275736.jpg",
+"bis_ilvl":61,
+"bis_item_id":275736,
+"bis_name_en":"Horn of Ve'han",
+"bis_name_ko":"베한의 뿔",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":10.3,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/7746.jpg",
+"item_id":7746,
+"item_level":0,
+"name_ko":"탐험가 연맹 증표",
+"quality":"RARE"
+},
+"ep_delta":11.7,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"퀘스트 (하이잘 산) · Work Well Done",
+"slot":"NECK",
+"slot_ko":"목",
+"sources":[
+{
+"already_completed":false,
+"kind":"quest",
+"label_ko":"퀘스트 (하이잘 산) · Work Well Done",
+"quest_id":93848,
+"quest_ko":"Work Well Done",
+"zone_id":616,
+"zone_kind":"world",
+"zone_ko":"하이잘 산"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":71.6,
+"bis_icon_url":"api/icon/226867.jpg",
+"bis_ilvl":65,
+"bis_item_id":226867,
+"bis_name_en":"Pauldrons of Heroism",
+"bis_name_ko":"무용의 견갑",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":17.2,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/6792.jpg",
+"item_id":6792,
+"item_level":40,
+"name_ko":"핏빛 어깨갑옷",
+"quality":"UNCOMMON"
+},
+"ep_delta":54.4,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":25,
+"owned":false,
+"primary_source_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"npc_ko":"델리아나 (티어 0.5 교환)",
+"zone_id":1537,
+"zone_kind":"city",
+"zone_ko":"아이언포지"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"망토 마법부여 - 민첩성",
+"bis_ep":31.4,
+"bis_icon_url":"api/icon/272415.jpg",
+"bis_ilvl":65,
+"bis_item_id":272415,
+"bis_name_en":"Stalwart Cloak",
+"bis_name_ko":"Stalwart Cloak",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":10.5,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/281319.jpg",
+"item_id":281319,
+"item_level":32,
+"name_ko":"골렘 전쟁 망토",
+"quality":"RARE"
+},
+"ep_delta":20.9,
+"expensive_boe_warn":false,
+"forever_verified":false,
+"ilvl_gain":33,
+"owned":false,
+"primary_source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"slot":"BACK",
+"slot_ko":"등",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"npc_ko":"픽스 시직스 (무법항 교환)",
+"zone_id":33,
+"zone_kind":"world",
+"zone_ko":"가시덤불 골짜기"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"가슴보호구 마법부여 - 일급 체력",
+"bis_ep":105.1,
+"bis_icon_url":"api/icon/226862.jpg",
+"bis_ilvl":60,
+"bis_item_id":226862,
+"bis_name_en":"Breastplate of Heroism",
+"bis_name_ko":"무용의 흉갑",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":44.4,
+"current":{
+"enchant":"마법부여: 체력 +4 / 방어도 +32",
+"icon_url":"api/icon/10328.jpg",
+"item_id":10328,
+"item_level":0,
+"name_ko":"붉은십자군 흉갑",
+"quality":"RARE"
+},
+"ep_delta":60.7,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"npc_ko":"델리아나 (티어 0.5 교환)",
+"zone_id":1537,
+"zone_kind":"city",
+"zone_ko":"아이언포지"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"팔보호구 마법부여 - 최상급 체력",
+"bis_ep":47.1,
+"bis_icon_url":"api/icon/226865.jpg",
+"bis_ilvl":65,
+"bis_item_id":226865,
+"bis_name_en":"Wristguards of Heroism",
+"bis_name_ko":"무용의 손목보호구",
+"bis_quality":"RARE",
+"cap_warning":"치명타 면역 (피치명 감소) -3 감소 (캡 이탈 주의)",
+"cur_ep":14.5,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/274600.jpg",
+"item_id":274600,
+"item_level":0,
+"name_ko":"광전사의 족쇄",
+"quality":"RARE"
+},
+"ep_delta":32.6,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"slot":"WRIST",
+"slot_ko":"손목",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"npc_ko":"델리아나 (티어 0.5 교환)",
+"zone_id":1537,
+"zone_kind":"city",
+"zone_ko":"아이언포지"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"장갑 마법부여 - 상급 힘",
+"bis_ep":60.8,
+"bis_icon_url":"api/icon/226870.jpg",
+"bis_ilvl":55,
+"bis_item_id":226870,
+"bis_name_en":"Handguards of Heroism",
+"bis_name_ko":"무용의 손보호대",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":33.3,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/287012.jpg",
+"item_id":287012,
+"item_level":0,
+"name_ko":"크롤도크 전쟁판금 건틀릿",
+"quality":"RARE"
+},
+"ep_delta":27.5,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"slot":"HANDS",
+"slot_ko":"손",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (아이언포지) · 델리아나 (티어 0.5 교환)",
+"npc_ko":"델리아나 (티어 0.5 교환)",
+"zone_id":1537,
+"zone_kind":"city",
+"zone_ko":"아이언포지"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":62.3,
+"bis_icon_url":"api/icon/272403.jpg",
+"bis_ilvl":60,
+"bis_item_id":272403,
+"bis_name_en":"Valiant's Waistguard",
+"bis_name_ko":"용맹한 자의 허리보호대",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":28.6,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/10329.jpg",
+"item_id":10329,
+"item_level":0,
+"name_ko":"붉은십자군 허리띠",
+"quality":"RARE"
+},
+"ep_delta":33.7,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"slot":"WAIST",
+"slot_ko":"허리",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"npc_ko":"픽스 시직스 (무법항 교환)",
+"zone_id":33,
+"zone_kind":"world",
+"zone_ko":"가시덤불 골짜기"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"하급 골격의 영약",
+"bis_ep":88.5,
+"bis_icon_url":"api/icon/13498.jpg",
+"bis_ilvl":60,
+"bis_item_id":13498,
+"bis_name_en":"Handcrafted Mastersmith Leggings",
+"bis_name_ko":"장인의 수제 다리보호구",
+"bis_quality":"RARE",
+"cap_warning":"치명타 면역 (피치명 감소) -5 감소 (캡 이탈 주의)",
+"cur_ep":32.8,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/9625.jpg",
+"item_id":9625,
+"item_level":0,
+"name_ko":"이중 강화 다리보호구",
+"quality":"RARE"
+},
+"ep_delta":55.7,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"검은바위 첨탑 · 우로크 둠하울",
+"slot":"LEGS",
+"slot_ko":"다리",
+"sources":[
+{
+"kind":"drop",
+"label_ko":"검은바위 첨탑 · 우로크 둠하울",
+"npc_id":10899,
+"npc_ko":"우로크 둠하울",
+"zone_id":1583,
+"zone_kind":"dungeon",
+"zone_ko":"검은바위 첨탑"
+}
+]
+},
+{
+"ah_buyout_c":3330000,
+"ah_listings":2,
+"bis_enchant_ko":"장화 마법부여 - 상급 체력",
+"bis_ep":61.1,
+"bis_icon_url":"api/icon/287033.jpg",
+"bis_ilvl":58,
+"bis_item_id":287033,
+"bis_name_en":"Furbolg Berserker's Boots",
+"bis_name_ko":"Furbolg Berserker's Boots",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":35.0,
+"current":{
+"enchant":"마법부여: 체력 +4 / 방어도 +32",
+"icon_url":"api/icon/19509.jpg",
+"item_id":19509,
+"item_level":0,
+"name_ko":"더러운 사슬 장화",
+"quality":"RARE"
+},
+"ep_delta":26.1,
+"expensive_boe_warn":true,
+"forever_verified":false,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"아즈샤라 · Multiple NPCs",
+"slot":"FEET",
+"slot_ko":"발",
+"sources":[
+{
+"kind":"drop",
+"label_ko":"아즈샤라 · Multiple NPCs",
+"npc_id":null,
+"npc_ko":"Multiple NPCs",
+"zone_id":16,
+"zone_kind":"world",
+"zone_ko":"아즈샤라"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":23.8,
+"bis_icon_url":"api/icon/272408.jpg",
+"bis_ilvl":65,
+"bis_item_id":272408,
+"bis_name_en":"Cutthroat's Signet",
+"bis_name_ko":"자객의 인장",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":12.7,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/276899.jpg",
+"item_id":276899,
+"item_level":38,
+"name_ko":"손마디 골무",
+"quality":"RARE"
+},
+"ep_delta":11.1,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":27,
+"owned":false,
+"primary_source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"slot":"FINGER_1",
+"slot_ko":"손가락 1",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"npc_ko":"픽스 시직스 (무법항 교환)",
+"zone_id":33,
+"zone_kind":"world",
+"zone_ko":"가시덤불 골짜기"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":27.8,
+"bis_icon_url":"api/icon/19325.jpg",
+"bis_ilvl":60,
+"bis_item_id":19325,
+"bis_name_en":"Don Julio's Band",
+"bis_name_ko":"돈 훌리오의 고리",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":22.4,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/275000.jpg",
+"item_id":275000,
+"item_level":0,
+"name_ko":"자르모크의 판금 인장",
+"quality":"RARE"
+},
+"ep_delta":5.4,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (알터랙 계곡) · Gaelden Hammersmith",
+"slot":"FINGER_2",
+"slot_ko":"손가락 2",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (알터랙 계곡) · Gaelden Hammersmith",
+"npc_ko":"Gaelden Hammersmith",
+"zone_id":2597,
+"zone_kind":"pvp",
+"zone_ko":"알터랙 계곡"
+},
+{
+"kind":"vendor",
+"label_ko":"상인 (알터랙 산맥) · Thanthaldis Snowgleam",
+"npc_ko":"Thanthaldis Snowgleam",
+"zone_id":36,
+"zone_kind":"world",
+"zone_ko":"알터랙 산맥"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":22.7,
+"bis_icon_url":"api/icon/272437.jpg",
+"bis_ilvl":65,
+"bis_item_id":272437,
+"bis_name_en":"Adaptive Combat Assistant",
+"bis_name_ko":"적응성 전투 보조기",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/3456.jpg",
+"item_id":3456,
+"item_level":0,
+"name_ko":"사냥개 호각",
+"quality":"RARE"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"slot":"TRINKET_1",
+"slot_ko":"장신구 1",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (가시덤불 골짜기) · 픽스 시직스 (무법항 교환)",
+"npc_ko":"픽스 시직스 (무법항 교환)",
+"zone_id":33,
+"zone_kind":"world",
+"zone_ko":"가시덤불 골짜기"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":24.0,
+"bis_icon_url":"api/icon/18466.jpg",
+"bis_ilvl":62,
+"bis_item_id":18466,
+"bis_name_en":"Royal Seal of Eldre'Thalas",
+"bis_name_ko":"엘드레탈라스 옥새",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":null,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/280766.jpg",
+"item_id":280766,
+"item_level":33,
+"name_ko":"물약 가방",
+"quality":"UNCOMMON"
+},
+"ep_delta":null,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":29,
+"owned":false,
+"primary_source_ko":"퀘스트 (혈투의 전장) · Codex of Defense",
+"slot":"TRINKET_2",
+"slot_ko":"장신구 2",
+"sources":[
+{
+"already_completed":false,
+"kind":"quest",
+"label_ko":"퀘스트 (혈투의 전장) · Codex of Defense",
+"quest_id":7499,
+"quest_ko":"Codex of Defense",
+"zone_id":2557,
+"zone_kind":"dungeon",
+"zone_ko":"혈투의 전장"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"무기 마법부여 - 성전사",
+"bis_ep":60.1,
+"bis_icon_url":"api/icon/11684.jpg",
+"bis_ilvl":60,
+"bis_item_id":11684,
+"bis_name_en":"Ironfoe",
+"bis_name_ko":"무쇠폭군",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":47.2,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/10823.jpg",
+"item_id":10823,
+"item_level":0,
+"name_ko":"정복자의 검",
+"quality":"RARE"
+},
+"ep_delta":12.9,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"검은바위 나락 · 제왕 다그란 타우릿산",
+"slot":"MAIN_HAND",
+"slot_ko":"주장비",
+"sources":[
+{
+"kind":"drop",
+"label_ko":"검은바위 나락 · 제왕 다그란 타우릿산",
+"npc_id":9019,
+"npc_ko":"제왕 다그란 타우릿산",
+"zone_id":1584,
+"zone_kind":"dungeon",
+"zone_ko":"검은바위 나락"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":"방패 마법부여 - 탁월한 체력",
+"bis_ep":229.3,
+"bis_icon_url":"api/icon/19321.jpg",
+"bis_ilvl":60,
+"bis_item_id":19321,
+"bis_name_en":"The Immovable Object",
+"bis_name_ko":"불굴의 방패",
+"bis_quality":"EPIC",
+"cap_warning":null,
+"cur_ep":140.4,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/7726.jpg",
+"item_id":7726,
+"item_level":0,
+"name_ko":"붉은십자군 사령관의 아이기스",
+"quality":"RARE"
+},
+"ep_delta":88.9,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"상인 (알터랙 계곡) · Gaelden Hammersmith",
+"slot":"OFF_HAND",
+"slot_ko":"보조장비",
+"sources":[
+{
+"kind":"vendor",
+"label_ko":"상인 (알터랙 계곡) · Gaelden Hammersmith",
+"npc_ko":"Gaelden Hammersmith",
+"zone_id":2597,
+"zone_kind":"pvp",
+"zone_ko":"알터랙 계곡"
+},
+{
+"kind":"vendor",
+"label_ko":"상인 (알터랙 산맥) · Thanthaldis Snowgleam",
+"npc_ko":"Thanthaldis Snowgleam",
+"zone_id":36,
+"zone_kind":"world",
+"zone_ko":"알터랙 산맥"
+}
+]
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"bis_enchant_ko":null,
+"bis_ep":7.6,
+"bis_icon_url":"api/icon/18323.jpg",
+"bis_ilvl":58,
+"bis_item_id":18323,
+"bis_name_en":"Satyr's Bow",
+"bis_name_ko":"사티로스의 활",
+"bis_quality":"RARE",
+"cap_warning":null,
+"cur_ep":5.3,
+"current":{
+"enchant":null,
+"icon_url":"api/icon/274160.jpg",
+"item_id":274160,
+"item_level":0,
+"name_ko":"가시분노 투척용 도끼",
+"quality":"RARE"
+},
+"ep_delta":2.3,
+"expensive_boe_warn":false,
+"forever_verified":true,
+"ilvl_gain":null,
+"owned":false,
+"primary_source_ko":"혈투의 전장 · 제브림 쏜후프",
+"slot":"RANGED",
+"slot_ko":"원거리",
+"sources":[
+{
+"kind":"drop",
+"label_ko":"혈투의 전장 · 제브림 쏜후프",
+"npc_id":11490,
+"npc_ko":"제브림 쏜후프",
+"zone_id":2557,
+"zone_kind":"dungeon",
+"zone_ko":"혈투의 전장"
+}
+]
+}
+],
+"slug":"용-구리",
+"stat_guide":{
+"cap_gauges":[
+{
+"current_pct":0.76,
+"diff_pct":-4.24,
+"fill_pct":15,
+"gear_pct":0.44,
+"gear_rating":11,
+"key":"crit_immunity",
+"label_ko":"치명타 면역 (피치명 감소)",
+"needed_rating":106,
+"post_cap_ep":0.08,
+"pre_cap_ep":0.41,
+"source":"ui/specs/warrior/protection/spec.ts:94",
+"stat_key":"defense_rating",
+"status":"under",
+"status_ko":"부족 4.24% (평점 +106 필요)",
+"talent_note_ko":"방어숙련 1 = 0.04% · 레이드 5.6%(+140 방숙) 달성 시 치명타 면역 완료, 이후 효율 급락",
+"talent_pct":0.32,
+"target_pct":5.0,
+"target_rating":125,
+"unit":"%"
+},
+{
+"current_pct":0.0,
+"diff_pct":-5.0,
+"fill_pct":0,
+"gear_pct":0.0,
+"gear_rating":0,
+"key":"expertise",
+"label_ko":"숙련 (어글·무막 가속 방지)",
+"needed_rating":50,
+"post_cap_ep":0.35,
+"pre_cap_ep":2.06,
+"source":"ui/specs/warrior/protection/presets.ts:80",
+"stat_key":"expertise_rating",
+"status":"under",
+"status_ko":"부족 5.0% (평점 +50 필요)",
+"talent_note_ko":"6.5%(숙련도 65)까지 방어 전사 압도적 1순위 효율 (EP 2.06)",
+"talent_pct":0.0,
+"target_pct":5.0,
+"target_rating":50,
+"unit":"%"
+},
+{
+"current_pct":0.5,
+"diff_pct":-4.5,
+"fill_pct":10,
+"gear_pct":0.5,
+"gear_rating":5,
+"key":"melee_hit",
+"label_ko":"물리 적중 (도발·방패 밀쳐내기)",
+"needed_rating":45,
+"post_cap_ep":0.04,
+"pre_cap_ep":0.65,
+"source":"ui/specs/warrior/protection/spec.ts:92, presets.ts:77",
+"stat_key":"hit_rating",
+"status":"under",
+"status_ko":"부족 4.5% (평점 +45 필요)",
+"talent_note_ko":"8.0%(적중도 80) 달성 이후 효율 급감 (EP 0.04)",
+"talent_pct":0.0,
+"target_pct":5.0,
+"target_rating":50,
+"unit":"%"
+}
+],
+"effective_ep_weights":{
+"agility":0.58,
+"armor":0.07,
+"armor_penetration":0.11,
+"attack_power":0.27,
+"block_value":0.8,
+"bonus_armor":0.07,
+"crit_rating":0.43,
+"defense_rating":0.41,
+"dodge_rating":0.11,
+"expertise_rating":2.06,
+"haste_rating":0.26,
+"hit_rating":0.65,
+"mh_dps":1.38,
+"parry_rating":0.13,
+"stamina":1.15,
+"strength":0.63
+},
+"equipped_stat_totals":{
+"armor":3329.0,
+"attack_power":22.0,
+"block_value":34.0,
+"bonus_armor":372.0,
+"defense_rating":11.0,
+"hit_rating":5.0,
+"hp5":9.0,
+"parry_rating":15.0,
+"ranged_attack_power":22.0,
+"spirit":27.0,
+"stamina":96.0,
+"strength":83.0
+},
+"fight_mode":"short",
+"fight_mode_ko":"3분 단기전",
+"forever_vs_classic_traps":[
+{
+"detail":"WoW Forever는 평점제(적중도 10=1%, 숙련도 10=1%)입니다. 양손·야성·원거리·탱커는 8.0%(적중도 80) 초과 즉시 적중 효율이 0으로 떨어집니다.",
+"source":"ui/sim/constants/mechanics.ts:11-14, ui/specs/warrior/dps/spec.ts:64-71",
+"title":"물리 적중 9%가 아니라 8.0% + 숙련 6.5%"
+},
+{
+"detail":"클래식 에라의 1% 고정 빗맞힘이 제거되어, 레이드 +3 우두머리 기준 17.0%(적중도 170)에서 완전 적중합니다.",
+"source":"ui/specs/priest/dps/spec.ts:69, ui/specs/druid/balance/spec.ts:59",
+"title":"주문 적중 16%가 아니라 17.0%"
+},
+{
+"detail":"50 이하 정신력/4(초당), 50 초과 6.25+정신력/8(초당) 공식이므로 힐러는 정신력보다 MP5·지능 효율이 크게 높습니다.",
+"source":"sim/core/mana.go:15-18",
+"title":"정신력은 50 초과 시 재생 효율이 절반으로 감소"
+},
+{
+"detail":"방어 숙련도 +140으로 치명타 면역(5.6%)을 넘기면 방숙 효율이 급락하며, 우두머리 회피·무막 가속을 막는 숙련도(EP 2.06~3.55)와 체력이 최우선이 됩니다.",
+"source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:50-95",
+"title":"탱커 치명타 면역 5.6% 달성 후에는 방숙 대신 숙련도 6.5%"
+}
+],
+"preset_id":"warrior_prot_balanced",
+"priority_steps":[
+{
+"phase":"1순위 · 치명타 면역 5.6% (장비 방어숙련 +140)",
+"rule":"레이드 우두머리 급사 방지의 필수선입니다. 단, 5.6%를 달성한 직후부터는 추가 방어숙련의 효율이 급격히 떨어집니다."
+},
+{
+"phase":"2순위 · 숙련 6.5% (EP 2.06) + 적중 8.0%",
+"rule":"우두머리 정면 타격 시 회피와 무막 가속(Parry Haste)을 막고 어글을 고정하는 숙련도(65)가 WoW Forever 방어 전사의 핵심 스탯입니다."
+},
+{
+"phase":"3순위 · 체력(1.15) > 방패 피해 방어량(0.80) > 힘(0.63) · 민첩(0.58)",
+"rule":"방패 막기 평점(BlockRating EP 0.00)보다 방패 밀쳐내기 딜·어글과 직결되는 방패 피해 방어량(BlockValue)과 체력이 훨씬 효율적입니다."
+}
+],
+"race_guidance":{
+"note_ko":"상시 공속/시전 +2%가 붙어 가속 부담이 줄고, 화산 심장부(정령형 우두머리)에서 피해 +5%가 크게 작동합니다. 드루이드 정신 자극(Innervate)은 Energized를 덮어쓰므로 따로 쓰세요.",
+"race_ko":"고등 마법원 스카이본",
+"source":"sim/core/racials.go:207-242",
+"summary_ko":"공격·시전 속도 +2% 상시 · 정령형 피해 +5% · Energized(2분 쿨 15초 마나재생 1.5~2배)"
+},
+"ranked_stat_weights":[
+{
+"stat_key":"expertise_rating",
+"stat_ko":"숙련도",
+"weight":2.06
+},
+{
+"stat_key":"stamina",
+"stat_ko":"체력",
+"weight":1.15
+},
+{
+"stat_key":"block_value",
+"stat_ko":"방패 피해 방어량",
+"weight":0.8
+},
+{
+"stat_key":"hit_rating",
+"stat_ko":"적중도",
+"weight":0.65
+},
+{
+"stat_key":"strength",
+"stat_ko":"힘",
+"weight":0.63
+},
+{
+"stat_key":"agility",
+"stat_ko":"민첩성",
+"weight":0.58
+},
+{
+"stat_key":"crit_rating",
+"stat_ko":"치명타/극대화",
+"weight":0.43
+},
+{
+"stat_key":"defense_rating",
+"stat_ko":"방어 숙련도",
+"weight":0.41
+}
+],
+"source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:68-95",
+"spec_ko":"방어 전사 탱커 (균형)",
+"target_env":"dungeon",
+"target_env_ko":"5인 인던 (+0~+2 우두머리)",
+"traps":[
+"치명타 면역(5.6%)을 이미 넘겼는데 방어숙련/회피/무막만 붙고 체력·숙련이 없는 파템을 끼면 어글이 밀려 파티가 위험해집니다.",
+"사자심장 투구(경매장 720골) 같은 고가 딜러 투구는 방어숙련·체력이 0이므로 치명타 면역이 깨지지 않을 때만 고려하세요."
+]
+},
+"total_slots":17
+}
+],
+"preset_count":15,
+"raid_targets":[],
+"reniehour_notes":[
+"출처: 오픈소스 WoWSims Forever 공식 DB 미러 + Blizzard static-forever-kr 공식 한국어 정합 (AI 임의 번역 없음).",
+"BiS는 전체 세트(적중·방숙 캡) 조합 기준입니다. 단일 부위만 고가 경매장 BoE로 급하게 바꾸기보다 던전 드랍·퀘스트 확정 보상·세트 합산 효율을 함께 비교하세요."
+],
+"source_repo":"wowsims/forever",
+"source_site":"https://www.wowsims.com/forever/",
+"static_forever_verified":181,
+"synced_kst":"2026-12-05T18:07:06+09:00",
+"target_env":"dungeon",
+"unique_bis_items":190
+}

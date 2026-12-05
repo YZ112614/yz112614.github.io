@@ -2568,6 +2568,257 @@ html, body {
   gap: 0 1.4rem;
 }
 
+/* ── Stat Priority, Piecewise Cap Gauges & Forever Theorycraft Guide ── */
+.bis-stat-guide {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 0.95rem 1.05rem;
+  border-radius: 8px;
+  background: var(--surface-recessed);
+  border: 1px solid var(--line-subtle);
+  margin-bottom: 0.25rem;
+}
+
+.sg-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.sg-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-heading);
+  font-weight: 700;
+  color: var(--gold);
+  word-break: keep-all;
+}
+
+.sg-source {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+.sg-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+.sg-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+.sg-subhead {
+  margin: 0 0 0.35rem;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--gold-soft);
+  letter-spacing: 0.01em;
+}
+
+.sg-cap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.72rem;
+}
+
+.sg-cap-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.sg-cap-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-size: var(--text-sm);
+}
+
+.sg-cap-label {
+  font-weight: 700;
+  color: var(--ink-light);
+}
+
+.sg-cap-status {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.sg-cap-status.is-under { color: var(--warn); }
+.sg-cap-status.is-met { color: var(--ok); }
+.sg-cap-status.is-over { color: var(--bad); }
+
+.sg-bar-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.sg-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.25s var(--ease-out);
+}
+
+.sg-bar-fill.is-under { background: var(--warn); }
+.sg-bar-fill.is-met { background: var(--ok); }
+.sg-bar-fill.is-over { background: var(--bad); }
+
+.sg-cap-foot {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  word-break: keep-all;
+}
+
+.sg-ep-cliff {
+  color: var(--gold-soft);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.sg-weights-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.9rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--line-subtle);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.sg-weight-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.28rem;
+  white-space: nowrap;
+}
+
+.sg-weight-val {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.sg-race-box {
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--line-subtle);
+  font-size: var(--text-sm);
+  color: var(--ink-light);
+  line-height: 1.5;
+  word-break: keep-all;
+}
+
+.sg-race-note {
+  color: var(--ink-muted);
+  margin-top: 0.2rem;
+}
+
+.sg-steps {
+  display: flex;
+  flex-direction: column;
+}
+
+.sg-step {
+  padding: 0.52rem 0;
+  border-bottom: 1px solid var(--line-subtle);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  word-break: keep-all;
+}
+
+.sg-step:first-child { padding-top: 0; }
+.sg-step:last-child { border-bottom: 0; padding-bottom: 0; }
+
+.sg-step-phase {
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 0.14rem;
+}
+
+.sg-step-rule {
+  color: var(--ink-light);
+}
+
+.sg-traps-box {
+  padding: 0.6rem 0.85rem;
+  border-radius: 6px;
+  border-left: 3px solid var(--bad);
+  background: rgba(242, 104, 104, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  font-size: var(--text-sm);
+  color: var(--ink-light);
+  line-height: 1.48;
+  word-break: keep-all;
+}
+
+.sg-classic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin-top: 0.55rem;
+}
+
+.sg-classic-item {
+  padding: 0.65rem 0.8rem;
+  border-radius: 6px;
+  background: var(--surface-2);
+  border-left: 3px solid var(--gold-soft);
+  font-size: var(--text-sm);
+  line-height: 1.46;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  word-break: keep-all;
+}
+
+.sg-classic-title {
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.sg-classic-myth {
+  color: var(--ink-muted);
+}
+
+.bis-ep-line {
+  font-size: var(--text-sm);
+  color: var(--gold-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.bis-ep-delta {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.bis-ep-delta.pos { color: var(--ok); }
+.bis-ep-delta.neg { color: var(--bad); }
+
 /* ── Responsive Breakpoints (390px mobile to 1280px+ desktop) ── */
 @media (max-width: 960px) {
   .wow-header {
@@ -2579,6 +2830,8 @@ html, body {
   .warroom-split,
   .bis-dungeon-grid,
   .bis-alt-grid,
+  .sg-grid,
+  .sg-classic-grid,
   .ledger-grid {
     grid-template-columns: 1fr;
   }
