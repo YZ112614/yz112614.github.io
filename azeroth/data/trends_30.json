@@ -1,145 +1,166 @@
 {
-"alert_count":7,
+"alert_count":8,
 "alerts":[
 {
 "baseline_price_c":749,
 "baseline_price_fmt":"7실 49코",
 "cur_price_c":1488,
 "cur_price_fmt":"14실 88코",
-"cur_qty":308,
+"cur_qty":319,
 "direction":"surge",
 "driver_tag":"마법부여 숙련 병목 · 장비 추출",
 "house_id":110,
 "icon_url":"api/icon/10998.jpg",
 "item_id":10998,
 "item_name":"하급 별의 정수",
-"message":"하급 별의 정수 기준 대비 +98.7% (Z=+6.23) — 단, 마부 숙련 보호 품목이므로 20개 확보 후 초과분만 매도",
+"message":"하급 별의 정수 기준 대비 +98.7% (Z=+6.12) — 단, 마부 숙련 보호 품목이므로 20개 확보 후 초과분만 매도",
 "pct_vs_baseline":98.7,
 "protected_guard":true,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "severity":"strong",
 "verdict":"보호·초과분만 판매 (마부용 20개 확보 후)",
-"z_score":6.23
+"z_score":6.12
 },
 {
-"baseline_price_c":584,
-"baseline_price_fmt":"5실 84코",
-"cur_price_c":1999,
-"cur_price_fmt":"19실 99코",
-"cur_qty":62,
+"baseline_price_c":588,
+"baseline_price_fmt":"5실 88코",
+"cur_price_c":1998,
+"cur_price_fmt":"19실 98코",
+"cur_qty":77,
 "direction":"surge",
 "driver_tag":"마법부여 숙련 병목 · 장비 추출",
 "house_id":110,
 "icon_url":"api/icon/10978.jpg",
 "item_id":10978,
 "item_name":"희미하게 빛나는 작은 결정",
-"message":"희미하게 빛나는 작은 결정 기준 대비 +242.3% 급등 (Z=+4.87, 5실 84코 → 19실 99코)",
-"pct_vs_baseline":242.3,
+"message":"희미하게 빛나는 작은 결정 기준 대비 +239.8% 급등 (Z=+4.76, 5실 88코 → 19실 98코)",
+"pct_vs_baseline":239.8,
 "protected_guard":false,
 "quality":"RARE",
 "quality_color":"#0070dd",
 "severity":"strong",
 "verdict":"매도/제작 검토 (강한 급등)",
-"z_score":4.87
+"z_score":4.76
 },
 {
 "baseline_price_c":27,
 "baseline_price_fmt":"27코",
-"cur_price_c":64,
-"cur_price_fmt":"64코",
-"cur_qty":408,
-"direction":"surge",
+"cur_price_c":78,
+"cur_price_fmt":"78코",
+"cur_qty":1467,
+"direction":"supply_drain",
 "driver_tag":"레벨 웨이브 · 재봉/가방 수요",
 "house_id":110,
 "icon_url":"api/icon/2589.jpg",
 "item_id":2589,
 "item_name":"리넨 옷감",
-"message":"리넨 옷감 기준 대비 +137.0% 급등 (Z=+4.16, 27코 → 64코)",
-"pct_vs_baseline":137.0,
+"message":"리넨 옷감 경매장 재고 -57.4% 급감 (3,442개 → 1,467개) — 가격 반영 전 선행 수요 신호",
+"pct_vs_baseline":188.9,
 "protected_guard":false,
 "quality":"COMMON",
 "quality_color":"#ffffff",
-"severity":"strong",
-"verdict":"매도/제작 검토 (강한 급등)",
-"z_score":4.16
+"severity":"watch",
+"verdict":"공급 급감 선행 신호 (가격 상승 주의)",
+"z_score":5.73
 },
 {
-"baseline_price_c":13318,
-"baseline_price_fmt":"1골 33실 18코",
-"cur_price_c":18070,
-"cur_price_fmt":"1골 80실 70코",
-"cur_qty":27,
+"baseline_price_c":13326,
+"baseline_price_fmt":"1골 33실 26코",
+"cur_price_c":18935,
+"cur_price_fmt":"1골 89실 35코",
+"cur_qty":14,
 "direction":"supply_drain",
 "driver_tag":"일반 시장",
 "house_id":110,
 "icon_url":"api/icon/249409.jpg",
 "item_id":249409,
 "item_name":"감청색 염료",
-"message":"감청색 염료 경매장 재고 -78.9% 급감 (128개 → 27개) — 가격 반영 전 선행 수요 신호",
-"pct_vs_baseline":35.7,
+"message":"감청색 염료 경매장 재고 -88.8% 급감 (124개 → 14개) — 가격 반영 전 선행 수요 신호",
+"pct_vs_baseline":42.1,
 "protected_guard":false,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "severity":"watch",
 "verdict":"공급 급감 선행 신호 (가격 상승 주의)",
-"z_score":2.07
+"z_score":2.43
 },
 {
-"baseline_price_c":5350,
-"baseline_price_fmt":"53실 50코",
-"cur_price_c":6487,
-"cur_price_fmt":"64실 87코",
-"cur_qty":156,
+"baseline_price_c":190,
+"baseline_price_fmt":"1실 90코",
+"cur_price_c":180,
+"cur_price_fmt":"1실 80코",
+"cur_qty":2312,
 "direction":"supply_drain",
-"driver_tag":"일반 시장",
+"driver_tag":"레벨 웨이브 · 재봉/가방 수요",
 "house_id":110,
-"icon_url":"api/icon/249399.jpg",
-"item_id":249399,
-"item_name":"주름진 이끼",
-"message":"주름진 이끼 경매장 재고 -50.6% 급감 (316개 → 156개) — 가격 반영 전 선행 수요 신호",
-"pct_vs_baseline":21.3,
+"icon_url":"api/icon/4306.jpg",
+"item_id":4306,
+"item_name":"비단 옷감",
+"message":"비단 옷감 경매장 재고 -41.2% 급감 (3,929개 → 2,312개) — 가격 반영 전 선행 수요 신호",
+"pct_vs_baseline":-5.3,
 "protected_guard":false,
-"quality":"UNCOMMON",
-"quality_color":"#1eff00",
+"quality":"COMMON",
+"quality_color":"#ffffff",
 "severity":"watch",
 "verdict":"공급 급감 선행 신호 (가격 상승 주의)",
-"z_score":1.25
+"z_score":-0.96
 },
 {
-"baseline_price_c":539,
-"baseline_price_fmt":"5실 39코",
+"baseline_price_c":584,
+"baseline_price_fmt":"5실 84코",
+"cur_price_c":627,
+"cur_price_fmt":"6실 27코",
+"cur_qty":1778,
+"direction":"supply_drain",
+"driver_tag":"레벨 웨이브 · 재봉/가방 수요",
+"house_id":110,
+"icon_url":"api/icon/4338.jpg",
+"item_id":4338,
+"item_name":"마법 옷감",
+"message":"마법 옷감 경매장 재고 -41.1% 급감 (3,017개 → 1,778개) — 가격 반영 전 선행 수요 신호",
+"pct_vs_baseline":7.3,
+"protected_guard":false,
+"quality":"COMMON",
+"quality_color":"#ffffff",
+"severity":"watch",
+"verdict":"공급 급감 선행 신호 (가격 상승 주의)",
+"z_score":0.91
+},
+{
+"baseline_price_c":542,
+"baseline_price_fmt":"5실 42코",
 "cur_price_c":631,
 "cur_price_fmt":"6실 31코",
-"cur_qty":207,
+"cur_qty":209,
 "direction":"supply_drain",
 "driver_tag":"마법부여 숙련 병목 · 장비 추출",
 "house_id":110,
 "icon_url":"api/icon/10939.jpg",
 "item_id":10939,
 "item_name":"상급 마법의 정수",
-"message":"상급 마법의 정수 경매장 재고 -68.5% 급감 (658개 → 207개) — 가격 반영 전 선행 수요 신호",
-"pct_vs_baseline":17.1,
+"message":"상급 마법의 정수 경매장 재고 -68.1% 급감 (654개 → 209개) — 가격 반영 전 선행 수요 신호",
+"pct_vs_baseline":16.4,
 "protected_guard":false,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "severity":"watch",
 "verdict":"공급 급감 선행 신호 (가격 상승 주의)",
-"z_score":0.38
+"z_score":0.36
 },
 {
 "baseline_price_c":12896,
 "baseline_price_fmt":"1골 28실 96코",
 "cur_price_c":12887,
 "cur_price_fmt":"1골 28실 87코",
-"cur_qty":101,
+"cur_qty":100,
 "direction":"supply_drain",
 "driver_tag":"일반 시장",
 "house_id":110,
 "icon_url":"api/icon/249430.jpg",
 "item_id":249430,
 "item_name":"자홍색 염료",
-"message":"자홍색 염료 경매장 재고 -39.2% 급감 (166개 → 101개) — 가격 반영 전 선행 수요 신호",
+"message":"자홍색 염료 경매장 재고 -39.4% 급감 (165개 → 100개) — 가격 반영 전 선행 수요 신호",
 "pct_vs_baseline":-0.1,
 "protected_guard":false,
 "quality":"UNCOMMON",
@@ -153,15 +174,15 @@
 "market_pulse":[
 {
 "baseline_c":749,
-"baseline_mode":"최근 93개 스냅샷",
+"baseline_mode":"최근 94개 스냅샷",
 "cur_price_c":1488,
 "cur_price_fmt":"14실 88코",
-"cur_qty":308,
+"cur_qty":319,
 "driver_tag":"마법부여 숙련 병목 · 장비 추출",
 "group":"마법부여",
 "icon_url":"api/icon/10998.jpg",
 "item_id":10998,
-"listings":58,
+"listings":59,
 "median_c":1488,
 "min_c":1488,
 "name_ko":"하급 별의 정수",
@@ -169,15 +190,10 @@
 "pct_window":106.7,
 "protected":true,
 "protection_note":"한뼘 곁 마부 147→175 숙련용 (최소 20개 보유 후 초과분만 판매)",
-"qty_vs_baseline_pct":44.6,
+"qty_vs_baseline_pct":49.1,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "sparkline":[
-{
-"buy20_c":719,
-"qty":79,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":700,
 "qty":104,
@@ -242,134 +258,38 @@
 "buy20_c":1488,
 "qty":308,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":1488,
+"qty":319,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"보호·초과분만 판매 (마부용 20개 확보 후)",
-"z_score":6.23
-},
-{
-"baseline_c":584,
-"baseline_mode":"최근 92개 스냅샷",
-"cur_price_c":1999,
-"cur_price_fmt":"19실 99코",
-"cur_qty":62,
-"driver_tag":"마법부여 숙련 병목 · 장비 추출",
-"group":"마법부여",
-"icon_url":"api/icon/10978.jpg",
-"item_id":10978,
-"listings":16,
-"median_c":2000,
-"min_c":1998,
-"name_ko":"희미하게 빛나는 작은 결정",
-"pct_vs_baseline":242.3,
-"pct_window":-66.1,
-"protected":false,
-"protection_note":null,
-"qty_vs_baseline_pct":-71.8,
-"quality":"RARE",
-"quality_color":"#0070dd",
-"sparkline":[
-{
-"buy20_c":400,
-"qty":233,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":400,
-"qty":221,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":383,
-"qty":180,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":383,
-"qty":214,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":383,
-"qty":208,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":313,
-"qty":255,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":380,
-"qty":203,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":580,
-"qty":97,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":596,
-"qty":84,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":465,
-"qty":79,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":598,
-"qty":28,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":596,
-"qty":29,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":1977,
-"qty":42,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":1999,
-"qty":62,
-"ts":"2026-12-06"
-}
-],
-"verdict":"매도/제작 검토 (강한 급등)",
-"z_score":4.87
+"z_score":6.12
 },
 {
 "baseline_c":27,
-"baseline_mode":"최근 93개 스냅샷",
-"cur_price_c":64,
-"cur_price_fmt":"64코",
-"cur_qty":408,
+"baseline_mode":"최근 94개 스냅샷",
+"cur_price_c":78,
+"cur_price_fmt":"78코",
+"cur_qty":1467,
 "driver_tag":"레벨 웨이브 · 재봉/가방 수요",
 "group":"재봉 옷감",
 "icon_url":"api/icon/2589.jpg",
 "item_id":2589,
-"listings":18,
-"median_c":100,
-"min_c":50,
+"listings":59,
+"median_c":90,
+"min_c":78,
 "name_ko":"리넨 옷감",
-"pct_vs_baseline":137.0,
-"pct_window":146.2,
+"pct_vs_baseline":188.9,
+"pct_window":200.0,
 "protected":false,
 "protection_note":null,
-"qty_vs_baseline_pct":-88.2,
+"qty_vs_baseline_pct":-57.4,
 "quality":"COMMON",
 "quality_color":"#ffffff",
 "sparkline":[
-{
-"buy20_c":10,
-"qty":7208,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":19,
 "qty":5778,
@@ -434,38 +354,134 @@
 "buy20_c":64,
 "qty":408,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":78,
+"qty":1467,
+"ts":"2026-12-06"
+}
+],
+"verdict":"관망",
+"z_score":5.73
+},
+{
+"baseline_c":588,
+"baseline_mode":"최근 93개 스냅샷",
+"cur_price_c":1998,
+"cur_price_fmt":"19실 98코",
+"cur_qty":77,
+"driver_tag":"마법부여 숙련 병목 · 장비 추출",
+"group":"마법부여",
+"icon_url":"api/icon/10978.jpg",
+"item_id":10978,
+"listings":18,
+"median_c":1999,
+"min_c":1998,
+"name_ko":"희미하게 빛나는 작은 결정",
+"pct_vs_baseline":239.8,
+"pct_window":-66.1,
+"protected":false,
+"protection_note":null,
+"qty_vs_baseline_pct":-65.0,
+"quality":"RARE",
+"quality_color":"#0070dd",
+"sparkline":[
+{
+"buy20_c":400,
+"qty":221,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":383,
+"qty":180,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":383,
+"qty":214,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":383,
+"qty":208,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":313,
+"qty":255,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":380,
+"qty":203,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":580,
+"qty":97,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":596,
+"qty":84,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":465,
+"qty":79,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":598,
+"qty":28,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":596,
+"qty":29,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":1977,
+"qty":42,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":1999,
+"qty":62,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":1998,
+"qty":77,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"매도/제작 검토 (강한 급등)",
-"z_score":4.16
+"z_score":4.76
 },
 {
-"baseline_c":13318,
-"baseline_mode":"최근 79개 스냅샷",
-"cur_price_c":18070,
-"cur_price_fmt":"1골 80실 70코",
-"cur_qty":27,
+"baseline_c":13326,
+"baseline_mode":"최근 80개 스냅샷",
+"cur_price_c":18935,
+"cur_price_fmt":"1골 89실 35코",
+"cur_qty":14,
 "driver_tag":"일반 시장",
 "group":"기타",
 "icon_url":"api/icon/249409.jpg",
 "item_id":249409,
-"listings":9,
-"median_c":18090,
-"min_c":18000,
+"listings":5,
+"median_c":18099,
+"min_c":17500,
 "name_ko":"감청색 염료",
-"pct_vs_baseline":35.7,
-"pct_window":69.1,
+"pct_vs_baseline":42.1,
+"pct_window":77.2,
 "protected":false,
 "protection_note":null,
-"qty_vs_baseline_pct":-78.9,
+"qty_vs_baseline_pct":-88.8,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "sparkline":[
-{
-"buy20_c":14580,
-"qty":231,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":13333,
 "qty":225,
@@ -530,22 +546,27 @@
 "buy20_c":18070,
 "qty":27,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":18935,
+"qty":14,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"관망",
-"z_score":2.07
+"z_score":2.43
 },
 {
 "baseline_c":600,
-"baseline_mode":"최근 93개 스냅샷",
+"baseline_mode":"최근 94개 스냅샷",
 "cur_price_c":759,
 "cur_price_fmt":"7실 59코",
-"cur_qty":807,
+"cur_qty":696,
 "driver_tag":"마법부여 숙련 병목 · 장비 추출",
 "group":"마법부여",
 "icon_url":"api/icon/11083.jpg",
 "item_id":11083,
-"listings":25,
+"listings":27,
 "median_c":759,
 "min_c":759,
 "name_ko":"영혼 가루",
@@ -553,15 +574,10 @@
 "pct_window":78.6,
 "protected":true,
 "protection_note":"한뼘 곁 마부 147→175 숙련용 (최소 50개 보유 후 초과분만 판매)",
-"qty_vs_baseline_pct":-19.5,
+"qty_vs_baseline_pct":-29.6,
 "quality":"COMMON",
 "quality_color":"#ffffff",
 "sparkline":[
-{
-"buy20_c":550,
-"qty":538,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":587,
 "qty":500,
@@ -626,22 +642,27 @@
 "buy20_c":759,
 "qty":807,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":759,
+"qty":696,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"보유·쟁이기 (50개 목표)",
-"z_score":2.06
+"z_score":2.04
 },
 {
 "baseline_c":191,
-"baseline_mode":"최근 93개 스냅샷",
+"baseline_mode":"최근 94개 스냅샷",
 "cur_price_c":253,
 "cur_price_fmt":"2실 53코",
-"cur_qty":1722,
+"cur_qty":2273,
 "driver_tag":"마법부여 숙련 병목 · 장비 추출",
 "group":"마법부여",
 "icon_url":"api/icon/10940.jpg",
 "item_id":10940,
-"listings":56,
+"listings":61,
 "median_c":275,
 "min_c":253,
 "name_ko":"이상한 가루",
@@ -649,15 +670,10 @@
 "pct_window":112.6,
 "protected":true,
 "protection_note":"한뼘 곁 마부 147→175 숙련용 (최소 100개 보유 후 초과분만 판매)",
-"qty_vs_baseline_pct":-19.9,
+"qty_vs_baseline_pct":7.8,
 "quality":"COMMON",
 "quality_color":"#ffffff",
 "sparkline":[
-{
-"buy20_c":150,
-"qty":1934,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":122,
 "qty":2319,
@@ -722,38 +738,38 @@
 "buy20_c":253,
 "qty":1722,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":253,
+"qty":2273,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"보유·쟁이기 (100개 목표)",
 "z_score":1.99
 },
 {
-"baseline_c":799,
-"baseline_mode":"최근 93개 스냅샷",
-"cur_price_c":1400,
-"cur_price_fmt":"14실 0코",
-"cur_qty":1463,
+"baseline_c":837,
+"baseline_mode":"최근 94개 스냅샷",
+"cur_price_c":1390,
+"cur_price_fmt":"13실 90코",
+"cur_qty":1441,
 "driver_tag":"광석/제련 · 마부 막대/계약서",
 "group":"은 제련",
 "icon_url":"api/icon/2842.jpg",
 "item_id":2842,
-"listings":204,
+"listings":208,
 "median_c":1785,
-"min_c":1400,
+"min_c":1390,
 "name_ko":"은괴",
-"pct_vs_baseline":75.2,
-"pct_window":109.9,
+"pct_vs_baseline":66.1,
+"pct_window":108.4,
 "protected":false,
 "protection_note":null,
-"qty_vs_baseline_pct":60.6,
+"qty_vs_baseline_pct":57.6,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "sparkline":[
-{
-"buy20_c":4700,
-"qty":356,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":3200,
 "qty":918,
@@ -818,38 +834,38 @@
 "buy20_c":1400,
 "qty":1463,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":1390,
+"qty":1441,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"관망",
-"z_score":1.83
+"z_score":1.5
 },
 {
-"baseline_c":5350,
-"baseline_mode":"최근 79개 스냅샷",
-"cur_price_c":6487,
-"cur_price_fmt":"64실 87코",
-"cur_qty":156,
+"baseline_c":5355,
+"baseline_mode":"최근 80개 스냅샷",
+"cur_price_c":6477,
+"cur_price_fmt":"64실 77코",
+"cur_qty":207,
 "driver_tag":"일반 시장",
 "group":"기타",
 "icon_url":"api/icon/249399.jpg",
 "item_id":249399,
-"listings":63,
-"median_c":6828,
-"min_c":6486,
+"listings":78,
+"median_c":6600,
+"min_c":6477,
 "name_ko":"주름진 이끼",
-"pct_vs_baseline":21.3,
-"pct_window":13.7,
+"pct_vs_baseline":21.0,
+"pct_window":13.5,
 "protected":false,
 "protection_note":null,
-"qty_vs_baseline_pct":-50.6,
+"qty_vs_baseline_pct":-34.1,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "sparkline":[
-{
-"buy20_c":6217,
-"qty":366,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":6535,
 "qty":360,
@@ -914,134 +930,38 @@
 "buy20_c":6487,
 "qty":156,
 "ts":"2026-12-06"
-}
-],
-"verdict":"관망",
-"z_score":1.25
 },
 {
-"baseline_c":584,
-"baseline_mode":"최근 93개 스냅샷",
-"cur_price_c":624,
-"cur_price_fmt":"6실 24코",
-"cur_qty":3245,
-"driver_tag":"레벨 웨이브 · 재봉/가방 수요",
-"group":"재봉 옷감",
-"icon_url":"api/icon/4338.jpg",
-"item_id":4338,
-"listings":157,
-"median_c":629,
-"min_c":624,
-"name_ko":"마법 옷감",
-"pct_vs_baseline":6.8,
-"pct_window":6.7,
-"protected":false,
-"protection_note":null,
-"qty_vs_baseline_pct":8.0,
-"quality":"COMMON",
-"quality_color":"#ffffff",
-"sparkline":[
-{
-"buy20_c":544,
-"qty":4180,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":498,
-"qty":3775,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":575,
-"qty":2872,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":623,
-"qty":3280,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":604,
-"qty":4541,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":605,
-"qty":4044,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":538,
-"qty":4494,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":573,
-"qty":5016,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":596,
-"qty":4205,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":605,
-"qty":2557,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":585,
-"qty":2051,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":601,
-"qty":1872,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":628,
-"qty":2231,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":624,
-"qty":3245,
+"buy20_c":6477,
+"qty":207,
 "ts":"2026-12-06"
 }
 ],
 "verdict":"관망",
-"z_score":0.87
+"z_score":1.24
 },
 {
 "baseline_c":190,
-"baseline_mode":"최근 93개 스냅샷",
-"cur_price_c":196,
-"cur_price_fmt":"1실 96코",
-"cur_qty":3146,
+"baseline_mode":"최근 94개 스냅샷",
+"cur_price_c":180,
+"cur_price_fmt":"1실 80코",
+"cur_qty":2312,
 "driver_tag":"레벨 웨이브 · 재봉/가방 수요",
 "group":"재봉 옷감",
 "icon_url":"api/icon/4306.jpg",
 "item_id":4306,
-"listings":94,
-"median_c":200,
-"min_c":196,
+"listings":79,
+"median_c":201,
+"min_c":180,
 "name_ko":"비단 옷감",
-"pct_vs_baseline":3.2,
-"pct_window":3.7,
+"pct_vs_baseline":-5.3,
+"pct_window":-4.8,
 "protected":false,
 "protection_note":null,
-"qty_vs_baseline_pct":-20.1,
+"qty_vs_baseline_pct":-41.2,
 "quality":"COMMON",
 "quality_color":"#ffffff",
 "sparkline":[
-{
-"buy20_c":188,
-"qty":2218,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":188,
 "qty":3011,
@@ -1106,38 +1026,134 @@
 "buy20_c":196,
 "qty":3146,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":180,
+"qty":2312,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"관망",
-"z_score":0.58
+"z_score":-0.96
 },
 {
-"baseline_c":1266,
-"baseline_mode":"최근 78개 스냅샷",
-"cur_price_c":1385,
-"cur_price_fmt":"13실 85코",
-"cur_qty":42,
-"driver_tag":"일반 시장",
-"group":"기타",
-"icon_url":"api/icon/253664.jpg",
-"item_id":253664,
-"listings":42,
-"median_c":1500,
-"min_c":1100,
-"name_ko":"리넨 재료 가방",
-"pct_vs_baseline":9.4,
-"pct_window":-9.2,
+"baseline_c":584,
+"baseline_mode":"최근 94개 스냅샷",
+"cur_price_c":627,
+"cur_price_fmt":"6실 27코",
+"cur_qty":1778,
+"driver_tag":"레벨 웨이브 · 재봉/가방 수요",
+"group":"재봉 옷감",
+"icon_url":"api/icon/4338.jpg",
+"item_id":4338,
+"listings":81,
+"median_c":639,
+"min_c":627,
+"name_ko":"마법 옷감",
+"pct_vs_baseline":7.3,
+"pct_window":7.2,
 "protected":false,
 "protection_note":null,
-"qty_vs_baseline_pct":-4.5,
+"qty_vs_baseline_pct":-41.1,
 "quality":"COMMON",
 "quality_color":"#ffffff",
 "sparkline":[
 {
-"buy20_c":1000,
-"qty":51,
+"buy20_c":498,
+"qty":3775,
 "ts":"2026-12-05"
 },
+{
+"buy20_c":575,
+"qty":2872,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":623,
+"qty":3280,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":604,
+"qty":4541,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":605,
+"qty":4044,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":538,
+"qty":4494,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":573,
+"qty":5016,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":596,
+"qty":4205,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":605,
+"qty":2557,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":585,
+"qty":2051,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":601,
+"qty":1872,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":628,
+"qty":2231,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":624,
+"qty":3245,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":627,
+"qty":1778,
+"ts":"2026-12-06"
+}
+],
+"verdict":"관망",
+"z_score":0.91
+},
+{
+"baseline_c":1266,
+"baseline_mode":"최근 79개 스냅샷",
+"cur_price_c":1405,
+"cur_price_fmt":"14실 5코",
+"cur_qty":41,
+"driver_tag":"일반 시장",
+"group":"기타",
+"icon_url":"api/icon/253664.jpg",
+"item_id":253664,
+"listings":41,
+"median_c":1500,
+"min_c":1400,
+"name_ko":"리넨 재료 가방",
+"pct_vs_baseline":11.0,
+"pct_window":-7.9,
+"protected":false,
+"protection_note":null,
+"qty_vs_baseline_pct":-6.8,
+"quality":"COMMON",
+"quality_color":"#ffffff",
+"sparkline":[
 {
 "buy20_c":1000,
 "qty":49,
@@ -1202,230 +1218,38 @@
 "buy20_c":1385,
 "qty":42,
 "ts":"2026-12-06"
-}
-],
-"verdict":"관망",
-"z_score":0.54
 },
 {
-"baseline_c":16633,
-"baseline_mode":"최근 77개 스냅샷",
-"cur_price_c":18153,
-"cur_price_fmt":"1골 81실 53코",
-"cur_qty":22,
-"driver_tag":"일반 시장",
-"group":"기타",
-"icon_url":"api/icon/253667.jpg",
-"item_id":253667,
-"listings":22,
-"median_c":18000,
-"min_c":16000,
-"name_ko":"양모 재료 가방",
-"pct_vs_baseline":9.1,
-"pct_window":3.4,
-"protected":false,
-"protection_note":null,
-"qty_vs_baseline_pct":-33.3,
-"quality":"COMMON",
-"quality_color":"#ffffff",
-"sparkline":[
-{
-"buy20_c":18040,
-"qty":27,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":18674,
-"qty":19,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":18711,
-"qty":18,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":18479,
-"qty":19,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":18569,
-"qty":16,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":18562,
-"qty":16,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":18827,
-"qty":11,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":18910,
-"qty":10,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":19175,
-"qty":12,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":18610,
-"qty":23,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":18289,
-"qty":26,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":18344,
-"qty":25,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":18398,
-"qty":24,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":18153,
-"qty":22,
+"buy20_c":1405,
+"qty":41,
 "ts":"2026-12-06"
 }
 ],
 "verdict":"관망",
-"z_score":0.44
+"z_score":0.65
 },
 {
-"baseline_c":539,
-"baseline_mode":"최근 93개 스냅샷",
-"cur_price_c":631,
-"cur_price_fmt":"6실 31코",
-"cur_qty":207,
-"driver_tag":"마법부여 숙련 병목 · 장비 추출",
-"group":"마법부여",
-"icon_url":"api/icon/10939.jpg",
-"item_id":10939,
-"listings":27,
-"median_c":649,
-"min_c":631,
-"name_ko":"상급 마법의 정수",
-"pct_vs_baseline":17.1,
-"pct_window":34.3,
-"protected":false,
-"protection_note":null,
-"qty_vs_baseline_pct":-68.5,
-"quality":"UNCOMMON",
-"quality_color":"#1eff00",
-"sparkline":[
-{
-"buy20_c":499,
-"qty":770,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":432,
-"qty":801,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":519,
-"qty":688,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":519,
-"qty":689,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":609,
-"qty":661,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":600,
-"qty":595,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":638,
-"qty":209,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":643,
-"qty":272,
-"ts":"2026-12-05"
-},
-{
-"buy20_c":623,
-"qty":291,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":609,
-"qty":451,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":600,
-"qty":626,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":600,
-"qty":505,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":649,
-"qty":149,
-"ts":"2026-12-06"
-},
-{
-"buy20_c":631,
-"qty":207,
-"ts":"2026-12-06"
-}
-],
-"verdict":"관망",
-"z_score":0.38
-},
-{
-"baseline_c":1265,
-"baseline_mode":"최근 93개 스냅샷",
-"cur_price_c":1209,
-"cur_price_fmt":"12실 9코",
-"cur_qty":688,
+"baseline_c":1262,
+"baseline_mode":"최근 94개 스냅샷",
+"cur_price_c":1028,
+"cur_price_fmt":"10실 28코",
+"cur_qty":664,
 "driver_tag":"광석/제련 · 마부 막대/계약서",
 "group":"은 제련",
 "icon_url":"api/icon/2775.jpg",
 "item_id":2775,
-"listings":137,
-"median_c":2118,
-"min_c":1029,
+"listings":129,
+"median_c":2119,
+"min_c":1028,
 "name_ko":"은 광석",
-"pct_vs_baseline":-4.4,
-"pct_window":21.0,
+"pct_vs_baseline":-18.6,
+"pct_window":2.9,
 "protected":false,
 "protection_note":null,
-"qty_vs_baseline_pct":68.6,
+"qty_vs_baseline_pct":61.2,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "sparkline":[
-{
-"buy20_c":5645,
-"qty":93,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":4995,
 "qty":357,
@@ -1490,38 +1314,230 @@
 "buy20_c":1209,
 "qty":688,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":1028,
+"qty":664,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"관망",
-"z_score":-0.15
+"z_score":-0.64
 },
 {
-"baseline_c":133,
-"baseline_mode":"최근 93개 스냅샷",
-"cur_price_c":129,
-"cur_price_fmt":"1실 29코",
-"cur_qty":2014,
-"driver_tag":"레벨 웨이브 · 재봉/가방 수요",
-"group":"재봉 옷감",
-"icon_url":"api/icon/2592.jpg",
-"item_id":2592,
-"listings":111,
-"median_c":148,
-"min_c":129,
-"name_ko":"양모 옷감",
-"pct_vs_baseline":-3.0,
-"pct_window":975.0,
+"baseline_c":16708,
+"baseline_mode":"최근 78개 스냅샷",
+"cur_price_c":18303,
+"cur_price_fmt":"1골 83실 3코",
+"cur_qty":21,
+"driver_tag":"일반 시장",
+"group":"기타",
+"icon_url":"api/icon/253667.jpg",
+"item_id":253667,
+"listings":21,
+"median_c":18000,
+"min_c":16000,
+"name_ko":"양모 재료 가방",
+"pct_vs_baseline":9.5,
+"pct_window":4.3,
 "protected":false,
 "protection_note":null,
-"qty_vs_baseline_pct":-21.8,
+"qty_vs_baseline_pct":-36.4,
 "quality":"COMMON",
 "quality_color":"#ffffff",
 "sparkline":[
 {
-"buy20_c":118,
-"qty":2616,
+"buy20_c":18674,
+"qty":19,
 "ts":"2026-12-05"
 },
+{
+"buy20_c":18711,
+"qty":18,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":18479,
+"qty":19,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":18569,
+"qty":16,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":18562,
+"qty":16,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":18827,
+"qty":11,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":18910,
+"qty":10,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":19175,
+"qty":12,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":18610,
+"qty":23,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":18289,
+"qty":26,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":18344,
+"qty":25,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":18398,
+"qty":24,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":18153,
+"qty":22,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":18303,
+"qty":21,
+"ts":"2026-12-06"
+}
+],
+"verdict":"관망",
+"z_score":0.47
+},
+{
+"baseline_c":542,
+"baseline_mode":"최근 94개 스냅샷",
+"cur_price_c":631,
+"cur_price_fmt":"6실 31코",
+"cur_qty":209,
+"driver_tag":"마법부여 숙련 병목 · 장비 추출",
+"group":"마법부여",
+"icon_url":"api/icon/10939.jpg",
+"item_id":10939,
+"listings":27,
+"median_c":649,
+"min_c":631,
+"name_ko":"상급 마법의 정수",
+"pct_vs_baseline":16.4,
+"pct_window":34.3,
+"protected":false,
+"protection_note":null,
+"qty_vs_baseline_pct":-68.1,
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"sparkline":[
+{
+"buy20_c":432,
+"qty":801,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":519,
+"qty":688,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":519,
+"qty":689,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":609,
+"qty":661,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":600,
+"qty":595,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":638,
+"qty":209,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":643,
+"qty":272,
+"ts":"2026-12-05"
+},
+{
+"buy20_c":623,
+"qty":291,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":609,
+"qty":451,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":600,
+"qty":626,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":600,
+"qty":505,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":649,
+"qty":149,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":631,
+"qty":207,
+"ts":"2026-12-06"
+},
+{
+"buy20_c":631,
+"qty":209,
+"ts":"2026-12-06"
+}
+],
+"verdict":"관망",
+"z_score":0.36
+},
+{
+"baseline_c":133,
+"baseline_mode":"최근 94개 스냅샷",
+"cur_price_c":122,
+"cur_price_fmt":"1실 22코",
+"cur_qty":2290,
+"driver_tag":"레벨 웨이브 · 재봉/가방 수요",
+"group":"재봉 옷감",
+"icon_url":"api/icon/2592.jpg",
+"item_id":2592,
+"listings":128,
+"median_c":135,
+"min_c":122,
+"name_ko":"양모 옷감",
+"pct_vs_baseline":-8.3,
+"pct_window":916.7,
+"protected":false,
+"protection_note":null,
+"qty_vs_baseline_pct":-10.6,
+"quality":"COMMON",
+"quality_color":"#ffffff",
+"sparkline":[
 {
 "buy20_c":118,
 "qty":2096,
@@ -1586,38 +1602,38 @@
 "buy20_c":129,
 "qty":2014,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":122,
+"qty":2290,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"관망",
-"z_score":-0.11
+"z_score":-0.3
 },
 {
-"baseline_c":5522,
-"baseline_mode":"최근 79개 스냅샷",
-"cur_price_c":5456,
-"cur_price_fmt":"54실 56코",
+"baseline_c":5489,
+"baseline_mode":"최근 80개 스냅샷",
+"cur_price_c":5068,
+"cur_price_fmt":"50실 68코",
 "cur_qty":339,
 "driver_tag":"일반 시장",
 "group":"기타",
 "icon_url":"api/icon/249424.jpg",
 "item_id":249424,
-"listings":143,
-"median_c":5819,
-"min_c":5075,
+"listings":145,
+"median_c":5800,
+"min_c":5050,
 "name_ko":"장미갓",
-"pct_vs_baseline":-1.2,
-"pct_window":66.7,
+"pct_vs_baseline":-7.7,
+"pct_window":54.9,
 "protected":false,
 "protection_note":null,
-"qty_vs_baseline_pct":26.5,
+"qty_vs_baseline_pct":25.6,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "sparkline":[
-{
-"buy20_c":7094,
-"qty":291,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":6710,
 "qty":330,
@@ -1682,38 +1698,38 @@
 "buy20_c":5456,
 "qty":339,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":5068,
+"qty":339,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"관망",
-"z_score":-0.04
+"z_score":-0.28
 },
 {
 "baseline_c":332,
-"baseline_mode":"최근 91개 스냅샷",
-"cur_price_c":330,
-"cur_price_fmt":"3실 30코",
-"cur_qty":833,
+"baseline_mode":"최근 92개 스냅샷",
+"cur_price_c":329,
+"cur_price_fmt":"3실 29코",
+"cur_qty":689,
 "driver_tag":"마법부여 숙련 병목 · 장비 추출",
 "group":"마법부여",
 "icon_url":"api/icon/10938.jpg",
 "item_id":10938,
-"listings":30,
-"median_c":338,
-"min_c":330,
+"listings":29,
+"median_c":330,
+"min_c":329,
 "name_ko":"하급 마법의 정수",
-"pct_vs_baseline":-0.6,
-"pct_window":40.4,
+"pct_vs_baseline":-0.9,
+"pct_window":40.0,
 "protected":true,
 "protection_note":"한뼘 곁 마부 147→175 숙련용 (최소 50개 보유 후 초과분만 판매)",
-"qty_vs_baseline_pct":103.7,
+"qty_vs_baseline_pct":67.8,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "sparkline":[
-{
-"buy20_c":340,
-"qty":201,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":344,
 "qty":230,
@@ -1778,22 +1794,27 @@
 "buy20_c":330,
 "qty":833,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":329,
+"qty":689,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"보유·쟁이기 (50개 목표)",
-"z_score":-0.01
+"z_score":-0.02
 },
 {
 "baseline_c":12896,
-"baseline_mode":"최근 79개 스냅샷",
+"baseline_mode":"최근 80개 스냅샷",
 "cur_price_c":12887,
 "cur_price_fmt":"1골 28실 87코",
-"cur_qty":101,
+"cur_qty":100,
 "driver_tag":"일반 시장",
 "group":"기타",
 "icon_url":"api/icon/249430.jpg",
 "item_id":249430,
-"listings":20,
+"listings":21,
 "median_c":16000,
 "min_c":12887,
 "name_ko":"자홍색 염료",
@@ -1801,15 +1822,10 @@
 "pct_window":46.9,
 "protected":false,
 "protection_note":null,
-"qty_vs_baseline_pct":-39.2,
+"qty_vs_baseline_pct":-39.4,
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "sparkline":[
-{
-"buy20_c":17487,
-"qty":208,
-"ts":"2026-12-05"
-},
 {
 "buy20_c":16999,
 "qty":217,
@@ -1874,12 +1890,17 @@
 "buy20_c":12887,
 "qty":101,
 "ts":"2026-12-06"
+},
+{
+"buy20_c":12887,
+"qty":100,
+"ts":"2026-12-06"
 }
 ],
 "verdict":"관망",
 "z_score":-0.0
 }
 ],
-"snapshot_kst":"2026-12-06T05:44:07+09:00",
+"snapshot_kst":"2026-12-06T06:44:10+09:00",
 "snapshot_source":"live"
 }
