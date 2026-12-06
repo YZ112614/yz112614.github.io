@@ -560,7 +560,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":32499,
-"ah_listings":4,
+"ah_listings":3,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -593,8 +593,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":438897,
-"ah_listings":9,
+"ah_buyout_c":400000,
+"ah_listings":8,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -628,7 +628,7 @@
 },
 {
 "ah_buyout_c":2370000,
-"ah_listings":3,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -645,7 +645,7 @@
 },
 {
 "ah_buyout_c":2405000,
-"ah_listings":4,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -1253,7 +1253,7 @@
 },
 {
 "ah_buyout_c":46000,
-"ah_listings":24,
+"ah_listings":23,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2948,8 +2948,8 @@
 ]
 },
 {
-"ah_buyout_c":438897,
-"ah_listings":9,
+"ah_buyout_c":400000,
+"ah_listings":8,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -3924,8 +3924,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":497777,
-"ah_listings":2,
+"ah_buyout_c":527755,
+"ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -3941,7 +3941,7 @@
 "ep":33.0,
 "ep_pct_of_bis":84.0,
 "ep_vs_bis":-6.3,
-"ep_vs_cur":null,
+"ep_vs_cur":17.5,
 "forever_verified":true,
 "icon_url":"api/icon/18407.jpg",
 "ilvl":62,
@@ -3979,7 +3979,7 @@
 "armor_ko":"방어도 55",
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":null,
+"ep_delta":17.5,
 "item_id":18407,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -3993,7 +3993,38 @@
 "required_level":57,
 "set_bonuses_ko":[],
 "set_name_ko":null,
-"stat_deltas_ko":[],
+"stat_deltas_ko":[
+{
+"delta":-15.0,
+"delta_str":"-15",
+"stat_ko":"치유량"
+},
+{
+"delta":-15.0,
+"delta_str":"-15",
+"stat_ko":"주문력"
+},
+{
+"delta":33.0,
+"delta_str":"+33",
+"stat_ko":"암흑 주문력"
+},
+{
+"delta":9.0,
+"delta_str":"+9",
+"stat_ko":"체력"
+},
+{
+"delta":-12.0,
+"delta_str":"-12",
+"stat_ko":"정신력"
+},
+{
+"delta":15.0,
+"delta_str":"+15",
+"stat_ko":"방어도"
+}
+],
 "stats_ko":[
 "체력 +9",
 "암흑 공격력 +33"
@@ -4020,7 +4051,7 @@
 "ep":25.7,
 "ep_pct_of_bis":65.4,
 "ep_vs_bis":-13.6,
-"ep_vs_cur":null,
+"ep_vs_cur":10.2,
 "forever_verified":true,
 "icon_url":"api/icon/13253.jpg",
 "ilvl":60,
@@ -4070,7 +4101,7 @@
 "effects_ko":[
 "착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 26만큼 증가합니다."
 ],
-"ep_delta":null,
+"ep_delta":10.2,
 "item_id":13253,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -4088,7 +4119,33 @@
 "required_level":55,
 "set_bonuses_ko":[],
 "set_name_ko":null,
-"stat_deltas_ko":[],
+"stat_deltas_ko":[
+{
+"delta":8.0,
+"delta_str":"+8",
+"stat_ko":"치유량"
+},
+{
+"delta":8.0,
+"delta_str":"+8",
+"stat_ko":"주문력"
+},
+{
+"delta":9.0,
+"delta_str":"+9",
+"stat_ko":"지능"
+},
+{
+"delta":-4.0,
+"delta_str":"-4",
+"stat_ko":"정신력"
+},
+{
+"delta":13.0,
+"delta_str":"+13",
+"stat_ko":"방어도"
+}
+],
 "stats_ko":[
 "지능 +6",
 "정신력 +6"
@@ -4128,7 +4185,7 @@
 "ep":23.0,
 "ep_pct_of_bis":58.5,
 "ep_vs_bis":-16.3,
-"ep_vs_cur":null,
+"ep_vs_cur":7.5,
 "forever_verified":false,
 "icon_url":"api/icon/287018.jpg",
 "ilvl":52,
@@ -4170,7 +4227,7 @@
 "armor_ko":"방어도 47",
 "binding_ko":null,
 "effects_ko":[],
-"ep_delta":null,
+"ep_delta":7.5,
 "item_id":287018,
 "provenance":{
 "content_tag":"월드 드랍",
@@ -4185,7 +4242,38 @@
 "required_level":47,
 "set_bonuses_ko":[],
 "set_name_ko":null,
-"stat_deltas_ko":[],
+"stat_deltas_ko":[
+{
+"delta":10.0,
+"delta_str":"+10",
+"stat_ko":"적중도"
+},
+{
+"delta":-4.0,
+"delta_str":"-4",
+"stat_ko":"치유량"
+},
+{
+"delta":-4.0,
+"delta_str":"-4",
+"stat_ko":"주문력"
+},
+{
+"delta":15.0,
+"delta_str":"+15",
+"stat_ko":"체력"
+},
+{
+"delta":-12.0,
+"delta_str":"-12",
+"stat_ko":"정신력"
+},
+{
+"delta":7.0,
+"delta_str":"+7",
+"stat_ko":"방어도"
+}
+],
 "stats_ko":[
 "체력 +15",
 "치유량 +11",
@@ -4215,7 +4303,7 @@
 "armor_ko":"방어도 60",
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":null,
+"ep_delta":23.8,
 "item_id":14146,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -4229,7 +4317,38 @@
 "required_level":57,
 "set_bonuses_ko":[],
 "set_name_ko":null,
-"stat_deltas_ko":[],
+"stat_deltas_ko":[
+{
+"delta":-6.0,
+"delta_str":"-6",
+"stat_ko":"치유량"
+},
+{
+"delta":-6.0,
+"delta_str":"-6",
+"stat_ko":"주문력"
+},
+{
+"delta":28.0,
+"delta_str":"+28",
+"stat_ko":"치명타/극대화"
+},
+{
+"delta":10.0,
+"delta_str":"+10",
+"stat_ko":"지능"
+},
+{
+"delta":-12.0,
+"delta_str":"-12",
+"stat_ko":"정신력"
+},
+{
+"delta":20.0,
+"delta_str":"+20",
+"stat_ko":"방어도"
+}
+],
 "stats_ko":[
 "지능 +10",
 "치명타 및 극대화 +28",
@@ -4239,16 +4358,16 @@
 "weapon_line_ko":null
 },
 "cap_warning":null,
-"cur_ep":null,
+"cur_ep":15.5,
 "current":{
 "enchant":null,
-"icon_url":"api/icon/7433.jpg",
-"item_id":7433,
+"icon_url":"api/icon/275021.jpg",
+"item_id":275021,
 "item_level":0,
-"name_ko":"장로의 황혼 장갑",
-"quality":"UNCOMMON"
+"name_ko":"수감자의 손등싸개",
+"quality":"RARE"
 },
-"ep_delta":null,
+"ep_delta":23.8,
 "expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
@@ -5276,7 +5395,7 @@
 },
 {
 "ah_buyout_c":32499,
-"ah_listings":4,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -8477,12 +8596,12 @@
 "spirit":0.04
 },
 "equipped_stat_totals":{
-"armor":243.0,
-"healing_power":199.0,
-"intellect":89.0,
+"armor":283.0,
+"healing_power":210.0,
+"intellect":81.0,
 "mp5":5.0,
-"spell_damage":104.0,
-"spirit":88.0,
+"spell_damage":115.0,
+"spirit":95.0,
 "stamina":28.0
 },
 "fight_mode":"short",
@@ -10606,11 +10725,11 @@
 },
 {
 "ah_buyout_c":2405000,
-"ah_listings":4,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":3750000,
-"ah_listings":6,
+"ah_listings":7,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -20830,7 +20949,7 @@
 },
 {
 "ah_buyout_c":2370000,
-"ah_listings":3,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
