@@ -576,7 +576,7 @@
 },
 {
 "ah_buyout_c":109800,
-"ah_listings":11,
+"ah_listings":10,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -626,7 +626,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2850000,
+"ah_buyout_c":2820000,
 "ah_listings":5,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
@@ -660,7 +660,7 @@
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
 },
 {
-"ah_buyout_c":7100000,
+"ah_buyout_c":7000000,
 "ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -10567,12 +10567,12 @@
 ]
 },
 {
-"ah_buyout_c":2850000,
+"ah_buyout_c":2820000,
 "ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":3980000,
-"ah_listings":5,
+"ah_listings":8,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -12370,7 +12370,7 @@
 },
 {
 "ah_buyout_c":109800,
-"ah_listings":11,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16100,7 +16100,7 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7100000,
+"ah_buyout_c":7000000,
 "ah_listings":2,
 "alternatives":[
 {

@@ -331,7 +331,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":19609,
-"ah_listings":11,
+"ah_listings":10,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10148.jpg",
@@ -364,8 +364,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (2골 57실 0코)"
 },
 {
-"ah_buyout_c":40000,
-"ah_listings":47,
+"ah_buyout_c":30099,
+"ah_listings":43,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/16735.jpg",
@@ -382,7 +382,7 @@
 },
 {
 "ah_buyout_c":50000,
-"ah_listings":13,
+"ah_listings":12,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/13070.jpg",
@@ -399,7 +399,7 @@
 },
 {
 "ah_buyout_c":109800,
-"ah_listings":11,
+"ah_listings":10,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -415,8 +415,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":161000,
-"ah_listings":28,
+"ah_buyout_c":150000,
+"ah_listings":33,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/16737.jpg",
@@ -433,7 +433,7 @@
 },
 {
 "ah_buyout_c":230000,
-"ah_listings":6,
+"ah_listings":5,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -466,7 +466,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2850000,
+"ah_buyout_c":2820000,
 "ah_listings":5,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
@@ -1307,8 +1307,8 @@
 }
 },
 {
-"ah_buyout_c":757776,
-"ah_listings":6,
+"ah_buyout_c":750000,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1332,13 +1332,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 77실 76코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1348,9 +1348,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 77실 76코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1371,9 +1371,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 77실 76코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -3839,7 +3839,7 @@
 },
 {
 "ah_buyout_c":230000,
-"ah_listings":6,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6342,8 +6342,8 @@
 }
 },
 {
-"ah_buyout_c":889090,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6367,28 +6367,28 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (88골 90실 90코)",
+"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (88골 90실 90코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 88골 90실 90코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (88골 90실 90코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 88골 90실 90코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 }
 ],
 "stats_vec":{
@@ -6404,14 +6404,14 @@
 "ep_delta":null,
 "item_id":11302,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (88골 90실 90코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 88골 90실 90코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "required_level":47,
 "set_bonuses_ko":[],
@@ -6699,8 +6699,8 @@
 }
 },
 {
-"ah_buyout_c":889090,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6724,28 +6724,28 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (88골 90실 90코)",
+"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (88골 90실 90코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 88골 90실 90코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (88골 90실 90코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 88골 90실 90코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 }
 ],
 "stats_vec":{
@@ -6761,14 +6761,14 @@
 "ep_delta":null,
 "item_id":11302,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (88골 90실 90코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 88골 90실 90코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "required_level":47,
 "set_bonuses_ko":[],
@@ -10040,12 +10040,12 @@
 ]
 },
 {
-"ah_buyout_c":2850000,
+"ah_buyout_c":2820000,
 "ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":3980000,
-"ah_listings":5,
+"ah_listings":8,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11843,7 +11843,7 @@
 },
 {
 "ah_buyout_c":109800,
-"ah_listings":11,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -17047,7 +17047,7 @@
 },
 {
 "ah_buyout_c":19609,
-"ah_listings":11,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -18020,8 +18020,8 @@
 ]
 },
 {
-"ah_buyout_c":40000,
-"ah_listings":47,
+"ah_buyout_c":30099,
+"ah_listings":43,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -18521,8 +18521,8 @@
 ]
 },
 {
-"ah_buyout_c":161000,
-"ah_listings":28,
+"ah_buyout_c":150000,
+"ah_listings":33,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -20020,7 +20020,7 @@
 },
 {
 "ah_buyout_c":50000,
-"ah_listings":13,
+"ah_listings":12,
 "alternatives":[
 {
 "ah_buyout_c":null,
