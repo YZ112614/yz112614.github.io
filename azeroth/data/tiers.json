@@ -1,0 +1,7071 @@
+{
+"characters":[
+{
+"active_preset_id":"priest_healer_preraid",
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/210/1283026-avatar.jpg",
+"class_color":"#FFFFFF",
+"class_en":"PRIEST",
+"class_ko":"사제",
+"future_roadmap":[
+{
+"how_ko":"잔달라 부족 평판 + 줄구룹 우두머리 원시 학카리 토큰 교환 (5부위)",
+"piece_count":5,
+"raid_ko":"줄구룹 (20인)",
+"set_bonuses_ko":[],
+"set_id":480,
+"set_name_en":"Confessor's Raiment",
+"set_name_ko":"고해사제의 의복",
+"status_ko":"추후 레이드 예정",
+"tier_key":"zg",
+"tier_label":"줄구룹 20인 세트"
+},
+{
+"how_ko":"노즈도르무 혈족 평판 + 안퀴라즈 우두머리 껍질/우상 퀘스트 교환 (5부위)",
+"piece_count":5,
+"raid_ko":"안퀴라즈 사원 (40인)",
+"set_bonuses_ko":[],
+"set_id":507,
+"set_name_en":"Garments of the Oracle",
+"set_name_ko":"신탁의 의복",
+"status_ko":"추후 레이드 예정",
+"tier_key":"t2_5",
+"tier_label":"티어 2.5 (안퀴라즈 사원)"
+},
+{
+"how_ko":"은빛 여명회 희망의 빛 예배당 · 모독된 토큰 퀘스트 교환 (9부위 · 반지 포함)",
+"piece_count":9,
+"raid_ko":"낙스라마스 (40인)",
+"set_bonuses_ko":[],
+"set_id":525,
+"set_name_en":"Vestments of Faith",
+"set_name_ko":"신념의 의복",
+"status_ko":"추후 레이드 예정",
+"tier_key":"t3",
+"tier_label":"티어 3 (낙스라마스)"
+}
+],
+"level":46,
+"name":"한뼘 곁",
+"owner":"유집",
+"slug":"한뼘-곁",
+"tiers":[
+{
+"content_ko":"만렙 5인 인던 (스칼로맨스 · 스트라솔름 · 검은바위 첨탑)",
+"how_to_get_ko":"스칼로맨스·스트라솔름·검은바위 첨탑 우두머리 드랍 (손목·허리는 인던 일반몹 착귀로 경매장 거래 가능). 티어 0.5 업그레이드 선행 재료입니다.",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/16693.jpg",
+"ilvl":62,
+"item_id":16693,
+"name_ko":"기원의 관",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 71",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16693,
+"required_level":57,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 착용자를 보호막으로 감싸 350의 피해를 흡수하도록 만듭니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"기원의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +13",
+"지능 +24",
+"정신력 +15"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"화염고리 솔라카르",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/16695.jpg",
+"ilvl":60,
+"item_id":16695,
+"name_ko":"기원의 어깨보호대",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 64",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16695,
+"required_level":55,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 착용자를 보호막으로 감싸 350의 피해를 흡수하도록 만듭니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"기원의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +4",
+"지능 +21",
+"정신력 +9"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/16690.jpg",
+"ilvl":63,
+"item_id":16690,
+"name_ko":"기원의 로브",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 89",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16690,
+"required_level":58,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 착용자를 보호막으로 감싸 350의 피해를 흡수하도록 만듭니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"기원의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +13",
+"지능 +24",
+"정신력 +15"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"인던 일반몹 · 착귀",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/16697.jpg",
+"ilvl":57,
+"item_id":16697,
+"name_ko":"기원의 팔보호구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 35",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16697,
+"required_level":52,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 착용자를 보호막으로 감싸 350의 피해를 흡수하도록 만듭니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"기원의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +7",
+"지능 +10",
+"정신력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"기록관 갈포드",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/16692.jpg",
+"ilvl":59,
+"item_id":16692,
+"name_ko":"기원의 장갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 52",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16692,
+"required_level":54,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 착용자를 보호막으로 감싸 350의 피해를 흡수하도록 만듭니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"기원의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +9",
+"지능 +10",
+"정신력 +17"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"인던 일반몹 · 착귀",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/16696.jpg",
+"ilvl":58,
+"item_id":16696,
+"name_ko":"기원의 허리띠",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 46",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16696,
+"required_level":53,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 착용자를 보호막으로 감싸 350의 피해를 흡수하도록 만듭니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"기원의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +4",
+"지능 +20",
+"정신력 +9"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/16694.jpg",
+"ilvl":61,
+"item_id":16694,
+"name_ko":"기원의 스커트",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 76",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16694,
+"required_level":56,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 착용자를 보호막으로 감싸 350의 피해를 흡수하도록 만듭니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"기원의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +15",
+"정신력 +23"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"냉혈한 말레키",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/16691.jpg",
+"ilvl":59,
+"item_id":16691,
+"name_ko":"기원의 덧신",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 58",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16691,
+"required_level":54,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 착용자를 보호막으로 감싸 350의 피해를 흡수하도록 만듭니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"기원의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +9",
+"지능 +10",
+"정신력 +17"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+}
+],
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 착용자를 보호막으로 감싸 350의 피해를 흡수하도록 만듭니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"기원의 의복",
+"status":"available",
+"status_ko":"현재 파밍 가능",
+"tier_key":"t0",
+"tier_label":"티어 0 (던전 1)",
+"total_pieces":8
+},
+{
+"active_variant_key":"healer",
+"active_variant_label_ko":"신성 · 수양 힐러",
+"content_ko":"선행 0티어 획득 → 아이언포지 델리아나 1~4단계 연계 퀘스트 업그레이드",
+"how_to_get_ko":"각 부위의 선행 티어 0 아이템을 5인 인던에서 획득한 뒤, 아이언포지 델리아나 1~4단계 연계 퀘스트(혈액 견본→가젯잔→안시온→군주 발타라크)로 업그레이드합니다. WoW Forever에서는 전문화별 변형 선택 가능!",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226947.jpg",
+"ilvl":60,
+"item_id":226947,
+"name_ko":"고결의 관",
+"owned":false,
+"prereq_item_id":16693,
+"prereq_item_ko":"기원의 관",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 75",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 51만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226947,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +14",
+"지능 +16",
+"정신력 +13"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"화염고리 솔라카르",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226951.jpg",
+"ilvl":65,
+"item_id":226951,
+"name_ko":"고결의 어깨보호대",
+"owned":false,
+"prereq_item_id":16695,
+"prereq_item_ko":"기원의 어깨보호대",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 69",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 24만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226951,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +13",
+"정신력 +12"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226945.jpg",
+"ilvl":60,
+"item_id":226945,
+"name_ko":"고결의 로브",
+"owned":false,
+"prereq_item_id":16690,
+"prereq_item_ko":"기원의 로브",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 93",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 66만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226945,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +15",
+"지능 +15",
+"정신력 +14"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226949.jpg",
+"ilvl":65,
+"item_id":226949,
+"name_ko":"고결의 팔보호구",
+"owned":false,
+"prereq_item_id":16697,
+"prereq_item_ko":"기원의 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 40",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 24만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226949,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +8",
+"지능 +9",
+"정신력 +9"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"기록관 갈포드",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226950.jpg",
+"ilvl":55,
+"item_id":226950,
+"name_ko":"고결의 반장갑",
+"owned":false,
+"prereq_item_id":16692,
+"prereq_item_ko":"기원의 장갑",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 54",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 35만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226950,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +11",
+"지능 +12",
+"정신력 +11"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226948.jpg",
+"ilvl":65,
+"item_id":226948,
+"name_ko":"고결의 허리띠",
+"owned":false,
+"prereq_item_id":16696,
+"prereq_item_ko":"기원의 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 52",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 29만큼 증가합니다.",
+"착용 효과: 매 5초마다 4의 마나가 회복됩니다."
+],
+"ep_delta":null,
+"item_id":226948,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +9",
+"지능 +10",
+"정신력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226946.jpg",
+"ilvl":66,
+"item_id":226946,
+"name_ko":"고결의 스커트",
+"owned":false,
+"prereq_item_id":16694,
+"prereq_item_ko":"기원의 스커트",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 81",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 42만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226946,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +15",
+"지능 +18",
+"정신력 +13"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"냉혈한 말레키",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226952.jpg",
+"ilvl":60,
+"item_id":226952,
+"name_ko":"고결의 덧신",
+"owned":false,
+"prereq_item_id":16691,
+"prereq_item_ko":"기원의 덧신",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 64",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 29만큼 증가합니다.",
+"착용 효과: 매 5초마다 4의 마나가 회복됩니다."
+],
+"ep_delta":null,
+"item_id":226952,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +13",
+"정신력 +12"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복 (신성 · 수양 힐러)",
+"spec_variants":[
+{
+"is_active":true,
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226947.jpg",
+"ilvl":60,
+"item_id":226947,
+"name_ko":"고결의 관",
+"owned":false,
+"prereq_item_id":16693,
+"prereq_item_ko":"기원의 관",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 75",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 51만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226947,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +14",
+"지능 +16",
+"정신력 +13"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"화염고리 솔라카르",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226951.jpg",
+"ilvl":65,
+"item_id":226951,
+"name_ko":"고결의 어깨보호대",
+"owned":false,
+"prereq_item_id":16695,
+"prereq_item_ko":"기원의 어깨보호대",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 69",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 24만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226951,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +13",
+"정신력 +12"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226945.jpg",
+"ilvl":60,
+"item_id":226945,
+"name_ko":"고결의 로브",
+"owned":false,
+"prereq_item_id":16690,
+"prereq_item_ko":"기원의 로브",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 93",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 66만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226945,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +15",
+"지능 +15",
+"정신력 +14"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226949.jpg",
+"ilvl":65,
+"item_id":226949,
+"name_ko":"고결의 팔보호구",
+"owned":false,
+"prereq_item_id":16697,
+"prereq_item_ko":"기원의 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 40",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 24만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226949,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +8",
+"지능 +9",
+"정신력 +9"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"기록관 갈포드",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226950.jpg",
+"ilvl":55,
+"item_id":226950,
+"name_ko":"고결의 반장갑",
+"owned":false,
+"prereq_item_id":16692,
+"prereq_item_ko":"기원의 장갑",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 54",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 35만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226950,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +11",
+"지능 +12",
+"정신력 +11"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226948.jpg",
+"ilvl":65,
+"item_id":226948,
+"name_ko":"고결의 허리띠",
+"owned":false,
+"prereq_item_id":16696,
+"prereq_item_ko":"기원의 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 52",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 29만큼 증가합니다.",
+"착용 효과: 매 5초마다 4의 마나가 회복됩니다."
+],
+"ep_delta":null,
+"item_id":226948,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +9",
+"지능 +10",
+"정신력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226946.jpg",
+"ilvl":66,
+"item_id":226946,
+"name_ko":"고결의 스커트",
+"owned":false,
+"prereq_item_id":16694,
+"prereq_item_ko":"기원의 스커트",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 81",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 42만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226946,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +15",
+"지능 +18",
+"정신력 +13"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"냉혈한 말레키",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226952.jpg",
+"ilvl":60,
+"item_id":226952,
+"name_ko":"고결의 덧신",
+"owned":false,
+"prereq_item_id":16691,
+"prereq_item_ko":"기원의 덧신",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 64",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 29만큼 증가합니다.",
+"착용 효과: 매 5초마다 4의 마나가 회복됩니다."
+],
+"ep_delta":null,
+"item_id":226952,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +13",
+"정신력 +12"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"total_pieces":8,
+"variant_key":"healer",
+"variant_label_ko":"신성 · 수양 힐러"
+},
+{
+"is_active":false,
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226957.jpg",
+"ilvl":60,
+"item_id":226957,
+"name_ko":"고결의 수도두건",
+"owned":false,
+"prereq_item_id":16693,
+"prereq_item_ko":"기원의 관",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 75",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 암흑 계열의 주문과 효과의 공격력이 최대 43만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226957,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +13",
+"지능 +19"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"화염고리 솔라카르",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226955.jpg",
+"ilvl":65,
+"item_id":226955,
+"name_ko":"고결의 견장",
+"owned":false,
+"prereq_item_id":16695,
+"prereq_item_ko":"기원의 어깨보호대",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 69",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 암흑 계열의 주문과 효과의 공격력이 최대 26만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226955,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +13",
+"지능 +12"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226960.jpg",
+"ilvl":60,
+"item_id":226960,
+"name_ko":"고결의 화장복",
+"owned":false,
+"prereq_item_id":16690,
+"prereq_item_ko":"기원의 로브",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 93",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 암흑 계열의 주문과 효과의 공격력이 최대 43만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226960,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +16",
+"지능 +20"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226953.jpg",
+"ilvl":65,
+"item_id":226953,
+"name_ko":"고결의 손목싸개",
+"owned":false,
+"prereq_item_id":16697,
+"prereq_item_ko":"기원의 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 40",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 암흑 계열의 주문과 효과의 공격력이 최대 23만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226953,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +8",
+"지능 +7"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"기록관 갈포드",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226958.jpg",
+"ilvl":55,
+"item_id":226958,
+"name_ko":"고결의 손보호구",
+"owned":false,
+"prereq_item_id":16692,
+"prereq_item_ko":"기원의 장갑",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 54",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 암흑 계열의 주문과 효과의 공격력이 최대 36만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226958,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +8",
+"지능 +6"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226954.jpg",
+"ilvl":65,
+"item_id":226954,
+"name_ko":"고결의 장식끈",
+"owned":false,
+"prereq_item_id":16696,
+"prereq_item_ko":"기원의 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 52",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 암흑 계열의 주문과 효과의 공격력이 최대 31만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226954,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226956.jpg",
+"ilvl":66,
+"item_id":226956,
+"name_ko":"고결의 다리보호구",
+"owned":false,
+"prereq_item_id":16694,
+"prereq_item_ko":"기원의 스커트",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 81",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 암흑 계열의 주문과 효과의 공격력이 최대 36만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226956,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +14",
+"지능 +14",
+"정신력 +13"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"냉혈한 말레키",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226959.jpg",
+"ilvl":60,
+"item_id":226959,
+"name_ko":"고결의 끌신",
+"owned":false,
+"prereq_item_id":16691,
+"prereq_item_ko":"기원의 덧신",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 64",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 암흑 계열의 주문과 효과의 공격력이 최대 29만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226959,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 6%의 확률로 300의 마나를 회복합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"고결의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +14",
+"정신력 +11"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"total_pieces":8,
+"variant_key":"shadow",
+"variant_label_ko":"암흑 딜러"
+}
+],
+"status":"available",
+"status_ko":"현재 파밍 가능",
+"tier_key":"t0_5",
+"tier_label":"티어 0.5 (던전 2 업그레이드)",
+"total_pieces":8
+},
+{
+"content_ko":"화산 심장부 40인 레이드",
+"how_to_get_ko":"화산 심장부 우두머리 드랍 6부위 + 화심 일반 몬스터 드랍 2부위(손목·허리, 착용 시 귀속으로 경매장 거래 가능).",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"가르",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16813.jpg",
+"ilvl":66,
+"item_id":16813,
+"name_ko":"계시의 머리장식",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 83",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 12만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16813,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 순간 치유의 시전 시간이 0.1초만큼 단축됩니다.",
+"(5) 세트 효과: 신성 주문으로 극대화 효과를 발휘할 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 치유의 기원의 극대화 확률이 25%만큼 증가합니다."
+],
+"set_name_ko":"계시의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +17",
+"지능 +27",
+"정신력 +20",
+"화염 저항력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"남작 게돈",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16816.jpg",
+"ilvl":66,
+"item_id":16816,
+"name_ko":"계시의 어깨보호대",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 76",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 9만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16816,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 순간 치유의 시전 시간이 0.1초만큼 단축됩니다.",
+"(5) 세트 효과: 신성 주문으로 극대화 효과를 발휘할 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 치유의 기원의 극대화 확률이 25%만큼 증가합니다."
+],
+"set_name_ko":"계시의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +13",
+"지능 +23",
+"정신력 +10",
+"암흑 저항력 +7"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"초열의 골레마그",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16815.jpg",
+"ilvl":66,
+"item_id":16815,
+"name_ko":"계시의 로브",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 102",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 22만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16815,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 순간 치유의 시전 시간이 0.1초만큼 단축됩니다.",
+"(5) 세트 효과: 신성 주문으로 극대화 효과를 발휘할 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 치유의 기원의 극대화 확률이 25%만큼 증가합니다."
+],
+"set_name_ko":"계시의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +20",
+"지능 +27",
+"정신력 +17",
+"화염 저항력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"레이드 일반몹 · 착귀",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16819.jpg",
+"ilvl":66,
+"item_id":16819,
+"name_ko":"계시의 완갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 44",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[
+"착용 효과: 매 5초마다 2의 마나가 회복됩니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 24만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16819,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 순간 치유의 시전 시간이 0.1초만큼 단축됩니다.",
+"(5) 세트 효과: 신성 주문으로 극대화 효과를 발휘할 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 치유의 기원의 극대화 확률이 25%만큼 증가합니다."
+],
+"set_name_ko":"계시의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +8",
+"지능 +14",
+"정신력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"게헨나스",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16812.jpg",
+"ilvl":66,
+"item_id":16812,
+"name_ko":"계시의 장갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 63",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 매 5초마다 6의 마나가 회복됩니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 18만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16812,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 순간 치유의 시전 시간이 0.1초만큼 단축됩니다.",
+"(5) 세트 효과: 신성 주문으로 극대화 효과를 발휘할 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 치유의 기원의 극대화 확률이 25%만큼 증가합니다."
+],
+"set_name_ko":"계시의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +10",
+"지능 +15",
+"정신력 +15",
+"화염 저항력 +7"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"레이드 일반몹 · 착귀",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16817.jpg",
+"ilvl":66,
+"item_id":16817,
+"name_ko":"계시의 벨트",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 57",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[
+"착용 효과: 매 5초마다 4의 마나가 회복됩니다.",
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 9만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16817,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 순간 치유의 시전 시간이 0.1초만큼 단축됩니다.",
+"(5) 세트 효과: 신성 주문으로 극대화 효과를 발휘할 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 치유의 기원의 극대화 확률이 25%만큼 증가합니다."
+],
+"set_name_ko":"계시의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +10",
+"지능 +22",
+"정신력 +10",
+"화염 저항력 +7"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"마그마다르",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16814.jpg",
+"ilvl":66,
+"item_id":16814,
+"name_ko":"계시의 바지",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 89",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 매 5초마다 6의 마나가 회복됩니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 22만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16814,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 순간 치유의 시전 시간이 0.1초만큼 단축됩니다.",
+"(5) 세트 효과: 신성 주문으로 극대화 효과를 발휘할 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 치유의 기원의 극대화 확률이 25%만큼 증가합니다."
+],
+"set_name_ko":"계시의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +18",
+"지능 +24",
+"정신력 +20",
+"암흑 저항력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"샤즈라",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16811.jpg",
+"ilvl":66,
+"item_id":16811,
+"name_ko":"계시의 장화",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 70",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 18만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16811,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 순간 치유의 시전 시간이 0.1초만큼 단축됩니다.",
+"(5) 세트 효과: 신성 주문으로 극대화 효과를 발휘할 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 치유의 기원의 극대화 확률이 25%만큼 증가합니다."
+],
+"set_name_ko":"계시의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +17",
+"지능 +18",
+"정신력 +15",
+"암흑 저항력 +7"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+}
+],
+"set_bonuses_ko":[
+"(3) 세트 효과: 순간 치유의 시전 시간이 0.1초만큼 단축됩니다.",
+"(5) 세트 효과: 신성 주문으로 극대화 효과를 발휘할 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 치유의 기원의 극대화 확률이 25%만큼 증가합니다."
+],
+"set_name_ko":"계시의 의복",
+"status":"upcoming",
+"status_ko":"출시 예정 (클래식 기준 우두머리)",
+"tier_key":"t1",
+"tier_label":"티어 1 (화산 심장부)",
+"total_pieces":8
+},
+{
+"content_ko":"오닉시아의 둥지 (머리 · 12/10 예정) · 화산 심장부 (다리) · 검은날개 둥지 (6부위)",
+"how_to_get_ko":"12월 10일 오닉시아의 둥지 오픈 시 티어 2 투구(머리)가 가장 먼저 해금됩니다! 다리는 화산 심장부 라그나로스, 나머지 6부위는 추후 검은날개 둥지 우두머리 드랍.",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"오닉시아 (12/10 예정)",
+"content_tag":"12/10 오닉시아 예정",
+"dungeon_ko":"오닉시아의 둥지",
+"icon_url":"api/icon/16921.jpg",
+"ilvl":76,
+"item_id":16921,
+"name_ko":"초월의 머리띠",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 94",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 48만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16921,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 근접 공격을 받았을 때 50%의 확률로 4초 동안 몸을 희미하게 만듭니다.",
+"(8) 세트 효과: 상급 치유 주문 시전 시 대상은 5레벨 소생 효과를 추가로 얻습니다."
+],
+"set_name_ko":"초월의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +17",
+"지능 +27",
+"정신력 +22",
+"화염 저항력 +10",
+"냉기 저항력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"크로마구스",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16924.jpg",
+"ilvl":76,
+"item_id":16924,
+"name_ko":"초월의 어깨갑옷",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 87",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 26만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16924,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 근접 공격을 받았을 때 50%의 확률로 4초 동안 몸을 희미하게 만듭니다.",
+"(8) 세트 효과: 상급 치유 주문 시전 시 대상은 5레벨 소생 효과를 추가로 얻습니다."
+],
+"set_name_ko":"초월의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +25",
+"정신력 +13",
+"화염 저항력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"네파리안",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16923.jpg",
+"ilvl":76,
+"item_id":16923,
+"name_ko":"초월의 로브",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 116",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 57만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16923,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 근접 공격을 받았을 때 50%의 확률로 4초 동안 몸을 희미하게 만듭니다.",
+"(8) 세트 효과: 상급 치유 주문 시전 시 대상은 5레벨 소생 효과를 추가로 얻습니다."
+],
+"set_name_ko":"초월의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +17",
+"지능 +27",
+"정신력 +16",
+"화염 저항력 +10",
+"자연 저항력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"폭군 서슬송곳니",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16926.jpg",
+"ilvl":76,
+"item_id":16926,
+"name_ko":"초월의 손목띠",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 51",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 33만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16926,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 근접 공격을 받았을 때 50%의 확률로 4초 동안 몸을 희미하게 만듭니다.",
+"(8) 세트 효과: 상급 치유 주문 시전 시 대상은 5레벨 소생 효과를 추가로 얻습니다."
+],
+"set_name_ko":"초월의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +9",
+"지능 +13",
+"정신력 +16"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"화염아귀 · 에본로크 · 플레임고르",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16920.jpg",
+"ilvl":76,
+"item_id":16920,
+"name_ko":"초월의 장갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 72",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 주문이 극대화 효과를 낼 확률이 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 29만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16920,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 근접 공격을 받았을 때 50%의 확률로 4초 동안 몸을 희미하게 만듭니다.",
+"(8) 세트 효과: 상급 치유 주문 시전 시 대상은 5레벨 소생 효과를 추가로 얻습니다."
+],
+"set_name_ko":"초월의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +20",
+"정신력 +13",
+"암흑 저항력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"타락한 밸라스트라즈",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16925.jpg",
+"ilvl":76,
+"item_id":16925,
+"name_ko":"초월의 허리띠",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 65",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 26만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16925,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 근접 공격을 받았을 때 50%의 확률로 4초 동안 몸을 희미하게 만듭니다.",
+"(8) 세트 효과: 상급 치유 주문 시전 시 대상은 5레벨 소생 효과를 추가로 얻습니다."
+],
+"set_name_ko":"초월의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +14",
+"지능 +26",
+"정신력 +9",
+"암흑 저항력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"라그나로스",
+"content_tag":"화심 추후 예정",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16922.jpg",
+"ilvl":76,
+"item_id":16922,
+"name_ko":"초월의 다리보호구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 101",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 46만큼 증가합니다.",
+"착용 효과: 매 5초마다 7의 마나가 회복됩니다."
+],
+"ep_delta":null,
+"item_id":16922,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 근접 공격을 받았을 때 50%의 확률로 4초 동안 몸을 희미하게 만듭니다.",
+"(8) 세트 효과: 상급 치유 주문 시전 시 대상은 5레벨 소생 효과를 추가로 얻습니다."
+],
+"set_name_ko":"초월의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +16",
+"지능 +21",
+"정신력 +21",
+"암흑 저항력 +10",
+"비전 저항력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"용기대장 래쉬레이어",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16919.jpg",
+"ilvl":76,
+"item_id":16919,
+"name_ko":"초월의 장화",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 80",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 35만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16919,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 근접 공격을 받았을 때 50%의 확률로 4초 동안 몸을 희미하게 만듭니다.",
+"(8) 세트 효과: 상급 치유 주문 시전 시 대상은 5레벨 소생 효과를 추가로 얻습니다."
+],
+"set_name_ko":"초월의 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +17",
+"지능 +17",
+"정신력 +17",
+"화염 저항력 +10"
+],
+"subclass_ko":"천",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+}
+],
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 근접 공격을 받았을 때 50%의 확률로 4초 동안 몸을 희미하게 만듭니다.",
+"(8) 세트 효과: 상급 치유 주문 시전 시 대상은 5레벨 소생 효과를 추가로 얻습니다."
+],
+"set_name_ko":"초월의 의복",
+"status":"upcoming_soon",
+"status_ko":"12/10 오닉시아(머리) 예정 · 검둥 추후",
+"tier_key":"t2",
+"tier_label":"티어 2 (오닉시아 · 검은날개 둥지)",
+"total_pieces":8
+}
+]
+},
+{
+"active_preset_id":"druid_feralcat_preraid",
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/249/1282809-avatar.jpg",
+"class_color":"#FF7C0A",
+"class_en":"DRUID",
+"class_ko":"드루이드",
+"future_roadmap":[
+{
+"how_ko":"잔달라 부족 평판 + 줄구룹 우두머리 원시 학카리 토큰 교환 (5부위)",
+"piece_count":5,
+"raid_ko":"줄구룹 (20인)",
+"set_bonuses_ko":[],
+"set_id":479,
+"set_name_en":"Haruspex's Garb",
+"set_name_ko":"점술사의 의복",
+"status_ko":"추후 레이드 예정",
+"tier_key":"zg",
+"tier_label":"줄구룹 20인 세트"
+},
+{
+"how_ko":"노즈도르무 혈족 평판 + 안퀴라즈 우두머리 껍질/우상 퀘스트 교환 (5부위)",
+"piece_count":5,
+"raid_ko":"안퀴라즈 사원 (40인)",
+"set_bonuses_ko":[],
+"set_id":493,
+"set_name_en":"Genesis Raiment",
+"set_name_ko":"태초의 의복",
+"status_ko":"추후 레이드 예정",
+"tier_key":"t2_5",
+"tier_label":"티어 2.5 (안퀴라즈 사원)"
+},
+{
+"how_ko":"은빛 여명회 희망의 빛 예배당 · 모독된 토큰 퀘스트 교환 (9부위 · 반지 포함)",
+"piece_count":9,
+"raid_ko":"낙스라마스 (40인)",
+"set_bonuses_ko":[],
+"set_id":521,
+"set_name_en":"Dreamwalker Raiment",
+"set_name_ko":"꿈의 나그네 의복",
+"status_ko":"추후 레이드 예정",
+"tier_key":"t3",
+"tier_label":"티어 3 (낙스라마스)"
+}
+],
+"level":46,
+"name":"돌아온 여니누",
+"owner":"주연",
+"slug":"돌아온-여니누",
+"tiers":[
+{
+"content_ko":"만렙 5인 인던 (스칼로맨스 · 스트라솔름 · 검은바위 첨탑)",
+"how_to_get_ko":"스칼로맨스·스트라솔름·검은바위 첨탑 우두머리 드랍 (손목·허리는 인던 일반몹 착귀로 경매장 거래 가능). 티어 0.5 업그레이드 선행 재료입니다.",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/16720.jpg",
+"ilvl":62,
+"item_id":16720,
+"name_ko":"자연의정수 두건",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 141",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16720,
+"required_level":57,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +26",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 15만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 10의 분노나 300의 마나, 40의 기력을 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"자연의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +6",
+"체력 +10",
+"지능 +20",
+"정신력 +20"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"기즈룰",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/16718.jpg",
+"ilvl":60,
+"item_id":16718,
+"name_ko":"자연의정수 어깨갑옷",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 127",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16718,
+"required_level":55,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +26",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 15만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 10의 분노나 300의 마나, 40의 기력을 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"자연의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +9",
+"지능 +18",
+"정신력 +8"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/16706.jpg",
+"ilvl":63,
+"item_id":16706,
+"name_ko":"자연의정수 조끼",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 176",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16706,
+"required_level":58,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +26",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 15만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 10의 분노나 300의 마나, 40의 기력을 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"자연의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +13",
+"지능 +20",
+"정신력 +20"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"인던 일반몹 · 착귀",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/16714.jpg",
+"ilvl":57,
+"item_id":16714,
+"name_ko":"자연의정수 팔보호구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 71",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16714,
+"required_level":52,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +26",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 15만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 10의 분노나 300의 마나, 40의 기력을 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"자연의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +7",
+"지능 +15"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"용서받지 못한 자",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/16717.jpg",
+"ilvl":59,
+"item_id":16717,
+"name_ko":"자연의정수 장갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 105",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16717,
+"required_level":54,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +26",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 15만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 10의 분노나 300의 마나, 40의 기력을 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"자연의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"지능 +9",
+"정신력 +21"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"라베니안",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/16716.jpg",
+"ilvl":58,
+"item_id":16716,
+"name_ko":"자연의정수 허리띠",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 93",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16716,
+"required_level":53,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +26",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 15만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 10의 분노나 300의 마나, 40의 기력을 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"자연의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +9",
+"지능 +17",
+"정신력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/16719.jpg",
+"ilvl":61,
+"item_id":16719,
+"name_ko":"자연의정수 킬트",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 150",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16719,
+"required_level":56,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +26",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 15만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 10의 분노나 300의 마나, 40의 기력을 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"자연의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +13",
+"민첩성 +12",
+"체력 +14",
+"지능 +14",
+"정신력 +14"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"여왕 불그물거미",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/16715.jpg",
+"ilvl":59,
+"item_id":16715,
+"name_ko":"자연의정수 장화",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 115",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16715,
+"required_level":54,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +26",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 15만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 10의 분노나 300의 마나, 40의 기력을 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"자연의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +10",
+"지능 +9",
+"정신력 +17"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+}
+],
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +26",
+"(4) 세트 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 15만큼 증가합니다.",
+"(6) 세트 효과: 가격 당했을 때 일정 확률로 10의 분노나 300의 마나, 40의 기력을 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"자연의정수 의복",
+"status":"available",
+"status_ko":"현재 파밍 가능",
+"tier_key":"t0",
+"tier_label":"티어 0 (던전 1)",
+"total_pieces":8
+},
+{
+"active_variant_key":"feralcat",
+"active_variant_label_ko":"야성 표범 딜러",
+"content_ko":"선행 0티어 획득 → 아이언포지 델리아나 1~4단계 연계 퀘스트 업그레이드",
+"how_to_get_ko":"각 부위의 선행 티어 0 아이템을 5인 인던에서 획득한 뒤, 아이언포지 델리아나 1~4단계 연계 퀘스트(혈액 견본→가젯잔→안시온→군주 발타라크)로 업그레이드합니다. WoW Forever에서는 전문화별 변형 선택 가능!",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226792.jpg",
+"ilvl":60,
+"item_id":226792,
+"name_ko":"야생의정수 모자",
+"owned":false,
+"prereq_item_id":16720,
+"prereq_item_ko":"자연의정수 두건",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 150",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226792,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +20",
+"민첩성 +16",
+"체력 +14",
+"지능 +14"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"기즈룰",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226790.jpg",
+"ilvl":65,
+"item_id":226790,
+"name_ko":"야생의정수 견장",
+"owned":false,
+"prereq_item_id":16718,
+"prereq_item_ko":"자연의정수 어깨갑옷",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 136",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226790,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +15",
+"민첩성 +10",
+"체력 +8",
+"지능 +6"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226795.jpg",
+"ilvl":60,
+"item_id":226795,
+"name_ko":"야생의정수 튜닉",
+"owned":false,
+"prereq_item_id":16706,
+"prereq_item_ko":"자연의정수 조끼",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 185",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226795,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +25",
+"민첩성 +14",
+"체력 +14",
+"지능 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226788.jpg",
+"ilvl":65,
+"item_id":226788,
+"name_ko":"야생의정수 손목매듭",
+"owned":false,
+"prereq_item_id":16714,
+"prereq_item_ko":"자연의정수 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 79",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226788,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +14",
+"민첩성 +10",
+"체력 +8"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"용서받지 못한 자",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226793.jpg",
+"ilvl":55,
+"item_id":226793,
+"name_ko":"야생의정수 철권",
+"owned":false,
+"prereq_item_id":16717,
+"prereq_item_ko":"자연의정수 장갑",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 108",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226793,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +20",
+"민첩성 +10",
+"체력 +8"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"라베니안",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226789.jpg",
+"ilvl":65,
+"item_id":226789,
+"name_ko":"야생의정수 요대",
+"owned":false,
+"prereq_item_id":16716,
+"prereq_item_ko":"자연의정수 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 102",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":226789,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +17",
+"민첩성 +13",
+"체력 +10",
+"지능 +8"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226791.jpg",
+"ilvl":66,
+"item_id":226791,
+"name_ko":"야생의정수 긴바지",
+"owned":false,
+"prereq_item_id":16719,
+"prereq_item_ko":"자연의정수 킬트",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 160",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226791,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +24",
+"민첩성 +17",
+"체력 +13",
+"지능 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"여왕 불그물거미",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226794.jpg",
+"ilvl":60,
+"item_id":226794,
+"name_ko":"야생의정수 보행화",
+"owned":false,
+"prereq_item_id":16715,
+"prereq_item_ko":"자연의정수 장화",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 127",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":226794,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +20",
+"민첩성 +12",
+"체력 +12",
+"지능 +12"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복 (야성 표범 딜러)",
+"spec_variants":[
+{
+"is_active":true,
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226792.jpg",
+"ilvl":60,
+"item_id":226792,
+"name_ko":"야생의정수 모자",
+"owned":false,
+"prereq_item_id":16720,
+"prereq_item_ko":"자연의정수 두건",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 150",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226792,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +20",
+"민첩성 +16",
+"체력 +14",
+"지능 +14"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"기즈룰",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226790.jpg",
+"ilvl":65,
+"item_id":226790,
+"name_ko":"야생의정수 견장",
+"owned":false,
+"prereq_item_id":16718,
+"prereq_item_ko":"자연의정수 어깨갑옷",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 136",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226790,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +15",
+"민첩성 +10",
+"체력 +8",
+"지능 +6"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226795.jpg",
+"ilvl":60,
+"item_id":226795,
+"name_ko":"야생의정수 튜닉",
+"owned":false,
+"prereq_item_id":16706,
+"prereq_item_ko":"자연의정수 조끼",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 185",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226795,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +25",
+"민첩성 +14",
+"체력 +14",
+"지능 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226788.jpg",
+"ilvl":65,
+"item_id":226788,
+"name_ko":"야생의정수 손목매듭",
+"owned":false,
+"prereq_item_id":16714,
+"prereq_item_ko":"자연의정수 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 79",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226788,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +14",
+"민첩성 +10",
+"체력 +8"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"용서받지 못한 자",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226793.jpg",
+"ilvl":55,
+"item_id":226793,
+"name_ko":"야생의정수 철권",
+"owned":false,
+"prereq_item_id":16717,
+"prereq_item_ko":"자연의정수 장갑",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 108",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226793,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +20",
+"민첩성 +10",
+"체력 +8"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"라베니안",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226789.jpg",
+"ilvl":65,
+"item_id":226789,
+"name_ko":"야생의정수 요대",
+"owned":false,
+"prereq_item_id":16716,
+"prereq_item_ko":"자연의정수 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 102",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":226789,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +17",
+"민첩성 +13",
+"체력 +10",
+"지능 +8"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226791.jpg",
+"ilvl":66,
+"item_id":226791,
+"name_ko":"야생의정수 긴바지",
+"owned":false,
+"prereq_item_id":16719,
+"prereq_item_ko":"자연의정수 킬트",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 160",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226791,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +24",
+"민첩성 +17",
+"체력 +13",
+"지능 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"여왕 불그물거미",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226794.jpg",
+"ilvl":60,
+"item_id":226794,
+"name_ko":"야생의정수 보행화",
+"owned":false,
+"prereq_item_id":16715,
+"prereq_item_ko":"자연의정수 장화",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 127",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":226794,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +20",
+"민첩성 +12",
+"체력 +12",
+"지능 +12"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"total_pieces":8,
+"variant_key":"feralcat",
+"variant_label_ko":"야성 표범 딜러"
+},
+{
+"is_active":false,
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226801.jpg",
+"ilvl":60,
+"item_id":226801,
+"name_ko":"야생의정수 얼굴보호대",
+"owned":false,
+"prereq_item_id":16720,
+"prereq_item_ko":"자연의정수 두건",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 270",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +11"
+],
+"ep_delta":null,
+"item_id":226801,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +15",
+"체력 +30"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"기즈룰",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226798.jpg",
+"ilvl":65,
+"item_id":226798,
+"name_ko":"야생의정수 견갑",
+"owned":false,
+"prereq_item_id":16718,
+"prereq_item_ko":"자연의정수 어깨갑옷",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 136",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":226798,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +8",
+"체력 +18"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226804.jpg",
+"ilvl":60,
+"item_id":226804,
+"name_ko":"야생의정수 방어구",
+"owned":false,
+"prereq_item_id":16706,
+"prereq_item_ko":"자연의정수 조끼",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 185",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 2%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":226804,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +10",
+"체력 +30"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226796.jpg",
+"ilvl":65,
+"item_id":226796,
+"name_ko":"야생의정수 손목보호구",
+"owned":false,
+"prereq_item_id":16714,
+"prereq_item_ko":"자연의정수 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 129",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +6"
+],
+"ep_delta":null,
+"item_id":226796,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +16"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"용서받지 못한 자",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226802.jpg",
+"ilvl":55,
+"item_id":226802,
+"name_ko":"야생의정수 손장갑",
+"owned":false,
+"prereq_item_id":16717,
+"prereq_item_ko":"자연의정수 장갑",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 108",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +5"
+],
+"ep_delta":null,
+"item_id":226802,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +14",
+"체력 +22"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"라베니안",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226797.jpg",
+"ilvl":65,
+"item_id":226797,
+"name_ko":"야생의정수 허리보호대",
+"owned":false,
+"prereq_item_id":16716,
+"prereq_item_ko":"자연의정수 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 102",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +9"
+],
+"ep_delta":null,
+"item_id":226797,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +10",
+"체력 +19"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226799.jpg",
+"ilvl":66,
+"item_id":226799,
+"name_ko":"야생의정수 다리보호대",
+"owned":false,
+"prereq_item_id":16719,
+"prereq_item_ko":"자연의정수 킬트",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 160",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +9"
+],
+"ep_delta":null,
+"item_id":226799,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +13",
+"체력 +25"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"여왕 불그물거미",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226803.jpg",
+"ilvl":60,
+"item_id":226803,
+"name_ko":"야생의정수 발보호대",
+"owned":false,
+"prereq_item_id":16715,
+"prereq_item_ko":"자연의정수 장화",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 127",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 공격을 회피할 확률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +9"
+],
+"ep_delta":null,
+"item_id":226803,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +9",
+"체력 +22"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"total_pieces":8,
+"variant_key":"feralbear",
+"variant_label_ko":"야성 곰 탱커"
+},
+{
+"is_active":false,
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226773.jpg",
+"ilvl":60,
+"item_id":226773,
+"name_ko":"야생의정수 두건",
+"owned":false,
+"prereq_item_id":16720,
+"prereq_item_ko":"자연의정수 두건",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 150",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 33만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226773,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +16",
+"지능 +20"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"기즈룰",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226778.jpg",
+"ilvl":65,
+"item_id":226778,
+"name_ko":"야생의정수 어깨갑옷",
+"owned":false,
+"prereq_item_id":16718,
+"prereq_item_ko":"자연의정수 어깨갑옷",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 136",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 21만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226778,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +9",
+"지능 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226776.jpg",
+"ilvl":60,
+"item_id":226776,
+"name_ko":"야생의정수 조끼",
+"owned":false,
+"prereq_item_id":16706,
+"prereq_item_ko":"자연의정수 조끼",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 185",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 32만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226776,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +15",
+"지능 +20"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226775.jpg",
+"ilvl":65,
+"item_id":226775,
+"name_ko":"야생의정수 손목싸개",
+"owned":false,
+"prereq_item_id":16714,
+"prereq_item_ko":"자연의정수 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 79",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 13만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226775,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +7",
+"지능 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"용서받지 못한 자",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226777.jpg",
+"ilvl":55,
+"item_id":226777,
+"name_ko":"야생의정수 손보호구",
+"owned":false,
+"prereq_item_id":16717,
+"prereq_item_ko":"자연의정수 장갑",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 108",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226777,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +10",
+"지능 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"라베니안",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226772.jpg",
+"ilvl":65,
+"item_id":226772,
+"name_ko":"야생의정수 장식띠",
+"owned":false,
+"prereq_item_id":16716,
+"prereq_item_ko":"자연의정수 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 102",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 18만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226772,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +8",
+"지능 +8"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226779.jpg",
+"ilvl":66,
+"item_id":226779,
+"name_ko":"야생의정수 킬트",
+"owned":false,
+"prereq_item_id":16719,
+"prereq_item_ko":"자연의정수 킬트",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 160",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 28만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226779,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +13"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"여왕 불그물거미",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226774.jpg",
+"ilvl":60,
+"item_id":226774,
+"name_ko":"야생의정수 덧장화",
+"owned":false,
+"prereq_item_id":16715,
+"prereq_item_ko":"자연의정수 장화",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 127",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 23만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226774,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +11",
+"지능 +14"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"total_pieces":8,
+"variant_key":"balance",
+"variant_label_ko":"조화 딜러"
+},
+{
+"is_active":false,
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226786.jpg",
+"ilvl":60,
+"item_id":226786,
+"name_ko":"야생의정수 머리장식",
+"owned":false,
+"prereq_item_id":16720,
+"prereq_item_ko":"자연의정수 두건",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 150",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 37만큼 증가합니다.",
+"착용 효과: 매 5초마다 6의 마나가 회복됩니다."
+],
+"ep_delta":null,
+"item_id":226786,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +19",
+"지능 +21"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"기즈룰",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226785.jpg",
+"ilvl":65,
+"item_id":226785,
+"name_ko":"야생의정수 어깨덧옷",
+"owned":false,
+"prereq_item_id":16718,
+"prereq_item_ko":"자연의정수 어깨갑옷",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 136",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 35만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226785,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +11",
+"지능 +12",
+"정신력 +8"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226783.jpg",
+"ilvl":60,
+"item_id":226783,
+"name_ko":"야생의정수 포옹",
+"owned":false,
+"prereq_item_id":16706,
+"prereq_item_ko":"자연의정수 조끼",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 185",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 55만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226783,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +11",
+"지능 +20",
+"정신력 +17"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226782.jpg",
+"ilvl":65,
+"item_id":226782,
+"name_ko":"야생의정수 손목띠",
+"owned":false,
+"prereq_item_id":16714,
+"prereq_item_ko":"자연의정수 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 79",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 24만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226782,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +7",
+"지능 +11",
+"정신력 +9"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"용서받지 못한 자",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226784.jpg",
+"ilvl":55,
+"item_id":226784,
+"name_ko":"야생의정수 건틀릿",
+"owned":false,
+"prereq_item_id":16717,
+"prereq_item_ko":"자연의정수 장갑",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 108",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 40만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226784,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +15"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"라베니안",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226780.jpg",
+"ilvl":65,
+"item_id":226780,
+"name_ko":"야생의정수 장식끈",
+"owned":false,
+"prereq_item_id":16716,
+"prereq_item_ko":"자연의정수 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 102",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 35만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226780,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +11",
+"지능 +15"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226787.jpg",
+"ilvl":66,
+"item_id":226787,
+"name_ko":"야생의정수 바지",
+"owned":false,
+"prereq_item_id":16719,
+"prereq_item_ko":"자연의정수 킬트",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 160",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 42만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226787,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +18",
+"지능 +23",
+"정신력 +14"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"여왕 불그물거미",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226781.jpg",
+"ilvl":60,
+"item_id":226781,
+"name_ko":"야생의정수 덧신",
+"owned":false,
+"prereq_item_id":16715,
+"prereq_item_ko":"자연의정수 장화",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 127",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 31만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226781,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력이 40 만큼, 주문으로 입히는 피해가 최대 23만큼, 주문의 치유량이 최대 44만큼 증가합니다.",
+"(4) 세트 효과: 주문 시전 시 2%의 확률로 300의 마나를 회복합니다. 근접 자동 공격으로 피해를 입히면 6%의 확률로 40의 기력을 회복합니다. 근접 공격에 적중당하면 3%의 확률로 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"야생의정수 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +13",
+"지능 +16",
+"정신력 +13"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"total_pieces":8,
+"variant_key":"resto",
+"variant_label_ko":"회복 힐러"
+}
+],
+"status":"available",
+"status_ko":"현재 파밍 가능",
+"tier_key":"t0_5",
+"tier_label":"티어 0.5 (던전 2 업그레이드)",
+"total_pieces":8
+},
+{
+"content_ko":"화산 심장부 40인 레이드",
+"how_to_get_ko":"화산 심장부 우두머리 드랍 6부위 + 화심 일반 몬스터 드랍 2부위(손목·허리, 착용 시 귀속으로 경매장 거래 가능).",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"가르",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16834.jpg",
+"ilvl":66,
+"item_id":16834,
+"name_ko":"세나리온 투구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 163",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 12만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16834,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 가시로 인한 피해가 4만큼 증가하고 지속시간이 50%만큼 증가합니다.",
+"(5) 세트 효과: 주문이 극대화 효과를 낼 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 평온과 허리케인의 재사용 대기시간이 50%만큼 단축됩니다."
+],
+"set_name_ko":"세나리온 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +26",
+"지능 +28",
+"정신력 +13",
+"화염 저항력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"남작 게돈",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16836.jpg",
+"ilvl":66,
+"item_id":16836,
+"name_ko":"세나리온 어깨갑옷",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 150",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 매 5초마다 4의 마나가 회복됩니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 18만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16836,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 가시로 인한 피해가 4만큼 증가하고 지속시간이 50%만큼 증가합니다.",
+"(5) 세트 효과: 주문이 극대화 효과를 낼 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 평온과 허리케인의 재사용 대기시간이 50%만큼 단축됩니다."
+],
+"set_name_ko":"세나리온 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +13",
+"지능 +20",
+"정신력 +10",
+"암흑 저항력 +7"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"초열의 골레마그",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16833.jpg",
+"ilvl":66,
+"item_id":16833,
+"name_ko":"세나리온 예복",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 200",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 매 5초마다 3의 마나가 회복됩니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 22만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16833,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 가시로 인한 피해가 4만큼 증가하고 지속시간이 50%만큼 증가합니다.",
+"(5) 세트 효과: 주문이 극대화 효과를 낼 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 평온과 허리케인의 재사용 대기시간이 50%만큼 단축됩니다."
+],
+"set_name_ko":"세나리온 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +23",
+"지능 +24",
+"정신력 +16",
+"화염 저항력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"레이드 일반몹 · 착귀",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16830.jpg",
+"ilvl":66,
+"item_id":16830,
+"name_ko":"세나리온 팔보호구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 88",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 6만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16830,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 가시로 인한 피해가 4만큼 증가하고 지속시간이 50%만큼 증가합니다.",
+"(5) 세트 효과: 주문이 극대화 효과를 낼 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 평온과 허리케인의 재사용 대기시간이 50%만큼 단축됩니다."
+],
+"set_name_ko":"세나리온 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +13",
+"지능 +14",
+"정신력 +13"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"게헨나스",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16831.jpg",
+"ilvl":66,
+"item_id":16831,
+"name_ko":"세나리온 장갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 125",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 18만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16831,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 가시로 인한 피해가 4만큼 증가하고 지속시간이 50%만큼 증가합니다.",
+"(5) 세트 효과: 주문이 극대화 효과를 낼 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 평온과 허리케인의 재사용 대기시간이 50%만큼 단축됩니다."
+],
+"set_name_ko":"세나리온 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +17",
+"지능 +18",
+"정신력 +15",
+"화염 저항력 +7"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"레이드 일반몹 · 착귀",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16828.jpg",
+"ilvl":66,
+"item_id":16828,
+"name_ko":"세나리온 허리띠",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 113",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[
+"착용 효과: 매 5초마다 4의 마나가 회복됩니다.",
+"착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 9만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16828,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 가시로 인한 피해가 4만큼 증가하고 지속시간이 50%만큼 증가합니다.",
+"(5) 세트 효과: 주문이 극대화 효과를 낼 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 평온과 허리케인의 재사용 대기시간이 50%만큼 단축됩니다."
+],
+"set_name_ko":"세나리온 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +10",
+"지능 +22",
+"정신력 +10",
+"화염 저항력 +7"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"마그마다르",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16835.jpg",
+"ilvl":66,
+"item_id":16835,
+"name_ko":"세나리온 다리보호구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 175",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 주문이 극대화 효과를 낼 확률이 1%만큼 증가합니다.",
+"착용 효과: 매 5초마다 4의 마나가 회복됩니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 22만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16835,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 가시로 인한 피해가 4만큼 증가하고 지속시간이 50%만큼 증가합니다.",
+"(5) 세트 효과: 주문이 극대화 효과를 낼 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 평온과 허리케인의 재사용 대기시간이 50%만큼 단축됩니다."
+],
+"set_name_ko":"세나리온 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +18",
+"지능 +19",
+"정신력 +20",
+"암흑 저항력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"루시프론",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16829.jpg",
+"ilvl":66,
+"item_id":16829,
+"name_ko":"세나리온 장화",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 138",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 매 5초마다 3의 마나가 회복됩니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 18만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16829,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 가시로 인한 피해가 4만큼 증가하고 지속시간이 50%만큼 증가합니다.",
+"(5) 세트 효과: 주문이 극대화 효과를 낼 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 평온과 허리케인의 재사용 대기시간이 50%만큼 단축됩니다."
+],
+"set_name_ko":"세나리온 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +16",
+"지능 +13",
+"정신력 +15",
+"암흑 저항력 +7"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+}
+],
+"set_bonuses_ko":[
+"(3) 세트 효과: 가시로 인한 피해가 4만큼 증가하고 지속시간이 50%만큼 증가합니다.",
+"(5) 세트 효과: 주문이 극대화 효과를 낼 확률이 2%만큼 증가합니다.",
+"(8) 세트 효과: 평온과 허리케인의 재사용 대기시간이 50%만큼 단축됩니다."
+],
+"set_name_ko":"세나리온 의복",
+"status":"upcoming",
+"status_ko":"출시 예정 (클래식 기준 우두머리)",
+"tier_key":"t1",
+"tier_label":"티어 1 (화산 심장부)",
+"total_pieces":8
+},
+{
+"content_ko":"오닉시아의 둥지 (머리 · 12/10 예정) · 화산 심장부 (다리) · 검은날개 둥지 (6부위)",
+"how_to_get_ko":"12월 10일 오닉시아의 둥지 오픈 시 티어 2 투구(머리)가 가장 먼저 해금됩니다! 다리는 화산 심장부 라그나로스, 나머지 6부위는 추후 검은날개 둥지 우두머리 드랍.",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"오닉시아 (12/10 예정)",
+"content_tag":"12/10 오닉시아 예정",
+"dungeon_ko":"오닉시아의 둥지",
+"icon_url":"api/icon/16900.jpg",
+"ilvl":76,
+"item_id":16900,
+"name_ko":"성난폭풍 투구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 183",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 매 5초마다 6의 마나가 회복됩니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 29만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16900,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 재생의 시전 시간이 0.2초만큼 단축됩니다.",
+"(8) 세트 효과: 회복의 지속시간이 3만큼 증가합니다."
+],
+"set_name_ko":"성난폭풍 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +20",
+"지능 +31",
+"정신력 +12",
+"냉기 저항력 +10",
+"암흑 저항력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"크로마구스",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16902.jpg",
+"ilvl":76,
+"item_id":16902,
+"name_ko":"성난폭풍 어깨갑옷",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 169",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 29만큼 증가합니다.",
+"착용 효과: 매 5초마다 4의 마나가 회복됩니다."
+],
+"ep_delta":null,
+"item_id":16902,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 재생의 시전 시간이 0.2초만큼 단축됩니다.",
+"(8) 세트 효과: 회복의 지속시간이 3만큼 증가합니다."
+],
+"set_name_ko":"성난폭풍 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +14",
+"지능 +21",
+"정신력 +10",
+"화염 저항력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"네파리안",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16897.jpg",
+"ilvl":76,
+"item_id":16897,
+"name_ko":"성난폭풍 흉갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 225",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 주문이 극대화 효과를 낼 확률이 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 42만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16897,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 재생의 시전 시간이 0.2초만큼 단축됩니다.",
+"(8) 세트 효과: 회복의 지속시간이 3만큼 증가합니다."
+],
+"set_name_ko":"성난폭풍 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +20",
+"지능 +25",
+"정신력 +17",
+"화염 저항력 +10",
+"자연 저항력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"폭군 서슬송곳니",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16904.jpg",
+"ilvl":76,
+"item_id":16904,
+"name_ko":"성난폭풍 팔보호구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 98",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 33만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16904,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 재생의 시전 시간이 0.2초만큼 단축됩니다.",
+"(8) 세트 효과: 회복의 지속시간이 3만큼 증가합니다."
+],
+"set_name_ko":"성난폭풍 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +11",
+"지능 +15",
+"정신력 +12"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"화염아귀 · 에본로크 · 플레임고르",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16899.jpg",
+"ilvl":76,
+"item_id":16899,
+"name_ko":"성난폭풍 장갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 140",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 42만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16899,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 재생의 시전 시간이 0.2초만큼 단축됩니다.",
+"(8) 세트 효과: 회복의 지속시간이 3만큼 증가합니다."
+],
+"set_name_ko":"성난폭풍 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +13",
+"지능 +19",
+"정신력 +15",
+"암흑 저항력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"타락한 밸라스트라즈",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16903.jpg",
+"ilvl":76,
+"item_id":16903,
+"name_ko":"성난폭풍 허리띠",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 126",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 26만큼 증가합니다.",
+"착용 효과: 매 5초마다 4의 마나가 회복됩니다."
+],
+"ep_delta":null,
+"item_id":16903,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 재생의 시전 시간이 0.2초만큼 단축됩니다.",
+"(8) 세트 효과: 회복의 지속시간이 3만큼 증가합니다."
+],
+"set_name_ko":"성난폭풍 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +12",
+"지능 +23",
+"정신력 +10",
+"암흑 저항력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"라그나로스",
+"content_tag":"화심 추후 예정",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16901.jpg",
+"ilvl":76,
+"item_id":16901,
+"name_ko":"성난폭풍 다리보호대",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 197",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 48만큼 증가합니다.",
+"착용 효과: 매 5초마다 6의 마나가 회복됩니다."
+],
+"ep_delta":null,
+"item_id":16901,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 재생의 시전 시간이 0.2초만큼 단축됩니다.",
+"(8) 세트 효과: 회복의 지속시간이 3만큼 증가합니다."
+],
+"set_name_ko":"성난폭풍 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +17",
+"지능 +26",
+"정신력 +16",
+"화염 저항력 +10",
+"비전 저항력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"용기대장 래쉬레이어",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16898.jpg",
+"ilvl":76,
+"item_id":16898,
+"name_ko":"성난폭풍 장화",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 154",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 주문이 극대화 효과를 낼 확률이 1%만큼 증가합니다.",
+"착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 26만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":16898,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 재생의 시전 시간이 0.2초만큼 단축됩니다.",
+"(8) 세트 효과: 회복의 지속시간이 3만큼 증가합니다."
+],
+"set_name_ko":"성난폭풍 의복",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +15",
+"지능 +17",
+"정신력 +11",
+"화염 저항력 +10"
+],
+"subclass_ko":"가죽",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+}
+],
+"set_bonuses_ko":[
+"(3) 세트 효과: 시전 중에도 평소의 15%에 달하는 속도로 마나가 회복됩니다.",
+"(5) 세트 효과: 재생의 시전 시간이 0.2초만큼 단축됩니다.",
+"(8) 세트 효과: 회복의 지속시간이 3만큼 증가합니다."
+],
+"set_name_ko":"성난폭풍 의복",
+"status":"upcoming_soon",
+"status_ko":"12/10 오닉시아(머리) 예정 · 검둥 추후",
+"tier_key":"t2",
+"tier_label":"티어 2 (오닉시아 · 검은날개 둥지)",
+"total_pieces":8
+}
+]
+},
+{
+"active_preset_id":"warrior_prot_balanced",
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/202/1063370-avatar.jpg",
+"class_color":"#C69B6D",
+"class_en":"WARRIOR",
+"class_ko":"전사",
+"future_roadmap":[
+{
+"how_ko":"잔달라 부족 평판 + 줄구룹 우두머리 원시 학카리 토큰 교환 (5부위)",
+"piece_count":5,
+"raid_ko":"줄구룹 (20인)",
+"set_bonuses_ko":[],
+"set_id":474,
+"set_name_en":"Vindicator's Battlegear",
+"set_name_ko":"구원자의 전투장비",
+"status_ko":"추후 레이드 예정",
+"tier_key":"zg",
+"tier_label":"줄구룹 20인 세트"
+},
+{
+"how_ko":"노즈도르무 혈족 평판 + 안퀴라즈 우두머리 껍질/우상 퀘스트 교환 (5부위)",
+"piece_count":5,
+"raid_ko":"안퀴라즈 사원 (40인)",
+"set_bonuses_ko":[],
+"set_id":496,
+"set_name_en":"Conqueror's Battlegear",
+"set_name_ko":"정복자의 전투장비",
+"status_ko":"추후 레이드 예정",
+"tier_key":"t2_5",
+"tier_label":"티어 2.5 (안퀴라즈 사원)"
+},
+{
+"how_ko":"은빛 여명회 희망의 빛 예배당 · 모독된 토큰 퀘스트 교환 (9부위 · 반지 포함)",
+"piece_count":9,
+"raid_ko":"낙스라마스 (40인)",
+"set_bonuses_ko":[],
+"set_id":523,
+"set_name_en":"Dreadnaught's Battlegear",
+"set_name_ko":"무쌍의 전투장비",
+"status_ko":"추후 레이드 예정",
+"tier_key":"t3",
+"tier_label":"티어 3 (낙스라마스)"
+}
+],
+"level":48,
+"name":"용 구리",
+"owner":"진규",
+"slug":"용-구리",
+"tiers":[
+{
+"content_ko":"만렙 5인 인던 (스칼로맨스 · 스트라솔름 · 검은바위 첨탑)",
+"how_to_get_ko":"스칼로맨스·스트라솔름·검은바위 첨탑 우두머리 드랍 (손목·허리는 인던 일반몹 착귀로 경매장 거래 가능). 티어 0.5 업그레이드 선행 재료입니다.",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/16731.jpg",
+"ilvl":62,
+"item_id":16731,
+"name_ko":"용맹의 투구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 526",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16731,
+"required_level":57,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +40",
+"(6) 세트 효과: 타격 시 일정 확률로 생명력을 88~132만큼 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"용맹의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +15",
+"민첩성 +9",
+"체력 +23",
+"정신력 +8"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"대족장 렌드 블랙핸드",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/16733.jpg",
+"ilvl":60,
+"item_id":16733,
+"name_ko":"용맹의 어깨갑옷",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 470",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16733,
+"required_level":55,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +40",
+"(6) 세트 효과: 타격 시 일정 확률로 생명력을 88~132만큼 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"용맹의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +11",
+"민첩성 +9",
+"체력 +17"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/16730.jpg",
+"ilvl":63,
+"item_id":16730,
+"name_ko":"용맹의 흉갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 657",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16730,
+"required_level":58,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +40",
+"(6) 세트 효과: 타격 시 일정 확률로 생명력을 88~132만큼 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"용맹의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +15",
+"민첩성 +10",
+"체력 +24",
+"정신력 +6"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"인던 일반몹 · 착귀",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/16735.jpg",
+"ilvl":57,
+"item_id":16735,
+"name_ko":"용맹의 팔보호구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 261",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16735,
+"required_level":52,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +40",
+"(6) 세트 효과: 타격 시 일정 확률로 생명력을 88~132만큼 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"용맹의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +7",
+"민첩성 +3",
+"체력 +14",
+"정신력 +2"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"람스타인",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/16737.jpg",
+"ilvl":59,
+"item_id":16737,
+"name_ko":"용맹의 건틀릿",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 386",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16737,
+"required_level":54,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +40",
+"(6) 세트 효과: 타격 시 일정 확률로 생명력을 88~132만큼 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"용맹의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +17",
+"민첩성 +3",
+"체력 +10",
+"정신력 +8"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"인던 일반몹 · 착귀",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/16736.jpg",
+"ilvl":58,
+"item_id":16736,
+"name_ko":"용맹의 허리띠",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 341",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16736,
+"required_level":53,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +40",
+"(6) 세트 효과: 타격 시 일정 확률로 생명력을 88~132만큼 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"용맹의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +14",
+"민첩성 +7",
+"체력 +8",
+"정신력 +4"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/16732.jpg",
+"ilvl":61,
+"item_id":16732,
+"name_ko":"용맹의 다리갑옷",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 557",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16732,
+"required_level":56,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +40",
+"(6) 세트 효과: 타격 시 일정 확률로 생명력을 88~132만큼 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"용맹의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +23",
+"민첩성 +11",
+"체력 +15",
+"정신력 +4"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"키르토노스",
+"content_tag":"5인 인던 드랍",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/16734.jpg",
+"ilvl":59,
+"item_id":16734,
+"name_ko":"용맹의 장화",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"RARE",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 424",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16734,
+"required_level":54,
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +40",
+"(6) 세트 효과: 타격 시 일정 확률로 생명력을 88~132만큼 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"용맹의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +8",
+"민첩성 +4",
+"체력 +20",
+"정신력 +3"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+}
+],
+"set_bonuses_ko":[
+"(2) 세트 효과: 방어도 +200",
+"(4) 세트 효과: 전투력 +40",
+"(6) 세트 효과: 타격 시 일정 확률로 생명력을 88~132만큼 회복합니다.",
+"(8) 세트 효과: 모든 저항력 +8"
+],
+"set_name_ko":"용맹의 전투장비",
+"status":"available",
+"status_ko":"현재 파밍 가능",
+"tier_key":"t0",
+"tier_label":"티어 0 (던전 1)",
+"total_pieces":8
+},
+{
+"active_variant_key":"prot",
+"active_variant_label_ko":"방어 탱커",
+"content_ko":"선행 0티어 획득 → 아이언포지 델리아나 1~4단계 연계 퀘스트 업그레이드",
+"how_to_get_ko":"각 부위의 선행 티어 0 아이템을 5인 인던에서 획득한 뒤, 아이언포지 델리아나 1~4단계 연계 퀘스트(혈액 견본→가젯잔→안시온→군주 발타라크)로 업그레이드합니다. WoW Forever에서는 전문화별 변형 선택 가능!",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226869.jpg",
+"ilvl":60,
+"item_id":226869,
+"name_ko":"무용의 얼굴보호대",
+"owned":false,
+"prereq_item_id":16731,
+"prereq_item_ko":"용맹의 투구",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 656",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +10"
+],
+"ep_delta":null,
+"item_id":226869,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +13",
+"체력 +30"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"대족장 렌드 블랙핸드",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226867.jpg",
+"ilvl":65,
+"item_id":226867,
+"name_ko":"무용의 견갑",
+"owned":false,
+"prereq_item_id":16733,
+"prereq_item_ko":"용맹의 어깨갑옷",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 507",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +9"
+],
+"ep_delta":null,
+"item_id":226867,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +18"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226872.jpg",
+"ilvl":60,
+"item_id":226872,
+"name_ko":"무용의 가슴보호대",
+"owned":false,
+"prereq_item_id":16730,
+"prereq_item_ko":"용맹의 흉갑",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 684",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방패의 피해 방어량이 15만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +10"
+],
+"ep_delta":null,
+"item_id":226872,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +15",
+"체력 +29"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226865.jpg",
+"ilvl":65,
+"item_id":226865,
+"name_ko":"무용의 손목보호구",
+"owned":false,
+"prereq_item_id":16735,
+"prereq_item_ko":"용맹의 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 296",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +8"
+],
+"ep_delta":null,
+"item_id":226865,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +5",
+"체력 +14"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"람스타인",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226870.jpg",
+"ilvl":55,
+"item_id":226870,
+"name_ko":"무용의 손보호대",
+"owned":false,
+"prereq_item_id":16737,
+"prereq_item_ko":"용맹의 건틀릿",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 393",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방패로 적의 공격을 방어할 확률이 3%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +9"
+],
+"ep_delta":null,
+"item_id":226870,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +20"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226866.jpg",
+"ilvl":65,
+"item_id":226866,
+"name_ko":"무용의 허리보호대",
+"owned":false,
+"prereq_item_id":16736,
+"prereq_item_ko":"용맹의 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 380",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":226866,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +20"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226868.jpg",
+"ilvl":66,
+"item_id":226868,
+"name_ko":"무용의 다리보호대",
+"owned":false,
+"prereq_item_id":16732,
+"prereq_item_ko":"용맹의 다리갑옷",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 701",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +9",
+"착용 효과: 방패의 피해 방어량이 21만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226868,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +25"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"키르토노스",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226871.jpg",
+"ilvl":60,
+"item_id":226871,
+"name_ko":"무용의 발덮개",
+"owned":false,
+"prereq_item_id":16734,
+"prereq_item_ko":"용맹의 장화",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 470",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +9"
+],
+"ep_delta":null,
+"item_id":226871,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +25"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비 (방어 탱커)",
+"spec_variants":[
+{
+"is_active":true,
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226869.jpg",
+"ilvl":60,
+"item_id":226869,
+"name_ko":"무용의 얼굴보호대",
+"owned":false,
+"prereq_item_id":16731,
+"prereq_item_ko":"용맹의 투구",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 656",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +10"
+],
+"ep_delta":null,
+"item_id":226869,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +13",
+"체력 +30"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"대족장 렌드 블랙핸드",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226867.jpg",
+"ilvl":65,
+"item_id":226867,
+"name_ko":"무용의 견갑",
+"owned":false,
+"prereq_item_id":16733,
+"prereq_item_ko":"용맹의 어깨갑옷",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 507",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +9"
+],
+"ep_delta":null,
+"item_id":226867,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +18"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226872.jpg",
+"ilvl":60,
+"item_id":226872,
+"name_ko":"무용의 가슴보호대",
+"owned":false,
+"prereq_item_id":16730,
+"prereq_item_ko":"용맹의 흉갑",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 684",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방패의 피해 방어량이 15만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +10"
+],
+"ep_delta":null,
+"item_id":226872,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +15",
+"체력 +29"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226865.jpg",
+"ilvl":65,
+"item_id":226865,
+"name_ko":"무용의 손목보호구",
+"owned":false,
+"prereq_item_id":16735,
+"prereq_item_ko":"용맹의 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 296",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +8"
+],
+"ep_delta":null,
+"item_id":226865,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"민첩성 +5",
+"체력 +14"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"람스타인",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226870.jpg",
+"ilvl":55,
+"item_id":226870,
+"name_ko":"무용의 손보호대",
+"owned":false,
+"prereq_item_id":16737,
+"prereq_item_ko":"용맹의 건틀릿",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 393",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방패로 적의 공격을 방어할 확률이 3%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +9"
+],
+"ep_delta":null,
+"item_id":226870,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +20"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226866.jpg",
+"ilvl":65,
+"item_id":226866,
+"name_ko":"무용의 허리보호대",
+"owned":false,
+"prereq_item_id":16736,
+"prereq_item_ko":"용맹의 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 380",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":226866,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +20"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226868.jpg",
+"ilvl":66,
+"item_id":226868,
+"name_ko":"무용의 다리보호대",
+"owned":false,
+"prereq_item_id":16732,
+"prereq_item_ko":"용맹의 다리갑옷",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 701",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +9",
+"착용 효과: 방패의 피해 방어량이 21만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226868,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +25"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"키르토노스",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226871.jpg",
+"ilvl":60,
+"item_id":226871,
+"name_ko":"무용의 발덮개",
+"owned":false,
+"prereq_item_id":16734,
+"prereq_item_ko":"용맹의 장화",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 470",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +9"
+],
+"ep_delta":null,
+"item_id":226871,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"체력 +25"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"total_pieces":8,
+"variant_key":"prot",
+"variant_label_ko":"방어 탱커"
+},
+{
+"is_active":false,
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"암흑스승 간들링",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226860.jpg",
+"ilvl":60,
+"item_id":226860,
+"name_ko":"무용의 관",
+"owned":false,
+"prereq_item_id":16731,
+"prereq_item_ko":"용맹의 투구",
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 556",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226860,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +27",
+"체력 +24"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"대족장 렌드 블랙핸드",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226858.jpg",
+"ilvl":65,
+"item_id":226858,
+"name_ko":"무용의 어깨갑옷",
+"owned":false,
+"prereq_item_id":16733,
+"prereq_item_ko":"용맹의 어깨갑옷",
+"quality":"RARE",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 507",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226858,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +18",
+"민첩성 +10",
+"체력 +7"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"사령관 드라키사스",
+"content_tag":"0.5티어 · 4단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226862.jpg",
+"ilvl":60,
+"item_id":226862,
+"name_ko":"무용의 흉갑",
+"owned":false,
+"prereq_item_id":16730,
+"prereq_item_ko":"용맹의 흉갑",
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 684",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226862,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +25",
+"민첩성 +13",
+"체력 +24"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 4단계 연계 (군주 발타라크 처치 최종 연계)",
+"upgrade_stage_ko":"4단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 1단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226863.jpg",
+"ilvl":65,
+"item_id":226863,
+"name_ko":"무용의 팔보호구",
+"owned":false,
+"prereq_item_id":16735,
+"prereq_item_ko":"용맹의 팔보호구",
+"quality":"RARE",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 296",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":226863,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +15",
+"민첩성 +8",
+"체력 +6"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 1단계 연계 (여명의 설원 혈액 견본 15개 + 20골)",
+"upgrade_stage_ko":"1단계"
+},
+{
+"boss_ko":"람스타인",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226861.jpg",
+"ilvl":55,
+"item_id":226861,
+"name_ko":"무용의 건틀릿",
+"owned":false,
+"prereq_item_id":16737,
+"prereq_item_ko":"용맹의 건틀릿",
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 393",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226861,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +19",
+"체력 +14"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"0.5티어 · 2단계",
+"dungeon_ko":"검은바위 첨탑",
+"icon_url":"api/icon/226864.jpg",
+"ilvl":65,
+"item_id":226864,
+"name_ko":"무용의 허리띠",
+"owned":false,
+"prereq_item_id":16736,
+"prereq_item_ko":"용맹의 허리띠",
+"quality":"RARE",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 380",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 주문 극대화 확률과 치명타 적중도가 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226864,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +17",
+"체력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 2단계 연계 (가젯잔 심령체 추출기 연계)",
+"upgrade_stage_ko":"2단계"
+},
+{
+"boss_ko":"남작 리븐데어",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스트라솔름",
+"icon_url":"api/icon/226859.jpg",
+"ilvl":66,
+"item_id":226859,
+"name_ko":"무용의 다리갑옷",
+"owned":false,
+"prereq_item_id":16732,
+"prereq_item_ko":"용맹의 다리갑옷",
+"quality":"RARE",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 601",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226859,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +28",
+"민첩성 +14",
+"체력 +8"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+},
+{
+"boss_ko":"키르토노스",
+"content_tag":"0.5티어 · 3단계",
+"dungeon_ko":"스칼로맨스",
+"icon_url":"api/icon/226857.jpg",
+"ilvl":60,
+"item_id":226857,
+"name_ko":"무용의 전투장화",
+"owned":false,
+"prereq_item_id":16734,
+"prereq_item_ko":"용맹의 장화",
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 470",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
+],
+"ep_delta":null,
+"item_id":226857,
+"required_level":null,
+"set_bonuses_ko":[
+"(2) 세트 효과: 전투력 +40",
+"(4) 세트 효과: 근접 공격 시 일정 확률로 88~132의 생명력을 회복하고 10의 분노를 생성합니다.",
+"(6) 세트 효과: 모든 저항력 +8",
+"(8) 세트 효과: 방어도 +200"
+],
+"set_name_ko":"무용의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +23",
+"체력 +16"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_note_ko":"아이언포지 델리아나 3단계 연계 (스트라솔름·혈투·나락 안시온 연계)",
+"upgrade_stage_ko":"3단계"
+}
+],
+"total_pieces":8,
+"variant_key":"dps",
+"variant_label_ko":"분노 · 무기 딜러"
+}
+],
+"status":"available",
+"status_ko":"현재 파밍 가능",
+"tier_key":"t0_5",
+"tier_label":"티어 0.5 (던전 2 업그레이드)",
+"total_pieces":8
+},
+{
+"content_ko":"화산 심장부 40인 레이드",
+"how_to_get_ko":"화산 심장부 우두머리 드랍 6부위 + 화심 일반 몬스터 드랍 2부위(손목·허리, 착용 시 귀속으로 경매장 거래 가능).",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"가르",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16866.jpg",
+"ilvl":66,
+"item_id":16866,
+"name_ko":"투지의 투구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 608",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 공격을 회피할 확률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":16866,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 방패의 피해 방어량이 30만큼 증가합니다.",
+"(5) 세트 효과: 피해를 입을 때마다 20%의 확률로 추가 분노를 생성합니다.",
+"(8) 세트 효과: 방어구 가르기로 인해 증가되는 위협 수준이 15%만큼 증가합니다."
+],
+"set_name_ko":"투지의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +15",
+"체력 +35",
+"화염 저항력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"설퍼론 사자",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16868.jpg",
+"ilvl":66,
+"item_id":16868,
+"name_ko":"투지의 어깨갑옷",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 562",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방패로 적의 공격을 방어할 확률이 2%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +5"
+],
+"ep_delta":null,
+"item_id":16868,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 방패의 피해 방어량이 30만큼 증가합니다.",
+"(5) 세트 효과: 피해를 입을 때마다 20%의 확률로 추가 분노를 생성합니다.",
+"(8) 세트 효과: 방어구 가르기로 인해 증가되는 위협 수준이 15%만큼 증가합니다."
+],
+"set_name_ko":"투지의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +15",
+"체력 +22",
+"암흑 저항력 +7"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"초열의 골레마그",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16865.jpg",
+"ilvl":66,
+"item_id":16865,
+"name_ko":"투지의 흉갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 749",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방패로 적의 공격을 방어할 확률이 3%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":16865,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 방패의 피해 방어량이 30만큼 증가합니다.",
+"(5) 세트 효과: 피해를 입을 때마다 20%의 확률로 추가 분노를 생성합니다.",
+"(8) 세트 효과: 방어구 가르기로 인해 증가되는 위협 수준이 15%만큼 증가합니다."
+],
+"set_name_ko":"투지의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +20",
+"체력 +28",
+"화염 저항력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"레이드 일반몹 · 착귀",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16861.jpg",
+"ilvl":66,
+"item_id":16861,
+"name_ko":"투지의 팔보호구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 328",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16861,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 방패의 피해 방어량이 30만큼 증가합니다.",
+"(5) 세트 효과: 피해를 입을 때마다 20%의 확률로 추가 분노를 생성합니다.",
+"(8) 세트 효과: 방어구 가르기로 인해 증가되는 위협 수준이 15%만큼 증가합니다."
+],
+"set_name_ko":"투지의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +11",
+"체력 +23"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"루시프론",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16863.jpg",
+"ilvl":66,
+"item_id":16863,
+"name_ko":"투지의 건틀릿",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 468",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 무기의 적중률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +5"
+],
+"ep_delta":null,
+"item_id":16863,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 방패의 피해 방어량이 30만큼 증가합니다.",
+"(5) 세트 효과: 피해를 입을 때마다 20%의 확률로 추가 분노를 생성합니다.",
+"(8) 세트 효과: 방어구 가르기로 인해 증가되는 위협 수준이 15%만큼 증가합니다."
+],
+"set_name_ko":"투지의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +22",
+"체력 +17",
+"화염 저항력 +7"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"일반 몬스터 (착용 시 귀속)",
+"content_tag":"레이드 일반몹 · 착귀",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16864.jpg",
+"ilvl":66,
+"item_id":16864,
+"name_ko":"투지의 허리띠",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 421",
+"binding_ko":"착용 시 귀속",
+"effects_ko":[
+"착용 효과: 공격을 회피할 확률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +5"
+],
+"ep_delta":null,
+"item_id":16864,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 방패의 피해 방어량이 30만큼 증가합니다.",
+"(5) 세트 효과: 피해를 입을 때마다 20%의 확률로 추가 분노를 생성합니다.",
+"(8) 세트 효과: 방어구 가르기로 인해 증가되는 위협 수준이 15%만큼 증가합니다."
+],
+"set_name_ko":"투지의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +21",
+"체력 +15",
+"화염 저항력 +7"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"마그마다르",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16867.jpg",
+"ilvl":66,
+"item_id":16867,
+"name_ko":"투지의 다리갑옷",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 655",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 무기 막기 확률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":16867,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 방패의 피해 방어량이 30만큼 증가합니다.",
+"(5) 세트 효과: 피해를 입을 때마다 20%의 확률로 추가 분노를 생성합니다.",
+"(8) 세트 효과: 방어구 가르기로 인해 증가되는 위협 수준이 15%만큼 증가합니다."
+],
+"set_name_ko":"투지의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +24",
+"체력 +23",
+"암흑 저항력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"게헨나스",
+"content_tag":"레이드 우두머리",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16862.jpg",
+"ilvl":66,
+"item_id":16862,
+"name_ko":"투지의 발덮개",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 515",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +5"
+],
+"ep_delta":null,
+"item_id":16862,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 방패의 피해 방어량이 30만큼 증가합니다.",
+"(5) 세트 효과: 피해를 입을 때마다 20%의 확률로 추가 분노를 생성합니다.",
+"(8) 세트 효과: 방어구 가르기로 인해 증가되는 위협 수준이 15%만큼 증가합니다."
+],
+"set_name_ko":"투지의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +15",
+"체력 +26",
+"암흑 저항력 +7"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+}
+],
+"set_bonuses_ko":[
+"(3) 세트 효과: 방패의 피해 방어량이 30만큼 증가합니다.",
+"(5) 세트 효과: 피해를 입을 때마다 20%의 확률로 추가 분노를 생성합니다.",
+"(8) 세트 효과: 방어구 가르기로 인해 증가되는 위협 수준이 15%만큼 증가합니다."
+],
+"set_name_ko":"투지의 전투장비",
+"status":"upcoming",
+"status_ko":"출시 예정 (클래식 기준 우두머리)",
+"tier_key":"t1",
+"tier_label":"티어 1 (화산 심장부)",
+"total_pieces":8
+},
+{
+"content_ko":"오닉시아의 둥지 (머리 · 12/10 예정) · 화산 심장부 (다리) · 검은날개 둥지 (6부위)",
+"how_to_get_ko":"12월 10일 오닉시아의 둥지 오픈 시 티어 2 투구(머리)가 가장 먼저 해금됩니다! 다리는 화산 심장부 라그나로스, 나머지 6부위는 추후 검은날개 둥지 우두머리 드랍.",
+"owned_count":0,
+"pieces":[
+{
+"boss_ko":"오닉시아 (12/10 예정)",
+"content_tag":"12/10 오닉시아 예정",
+"dungeon_ko":"오닉시아의 둥지",
+"icon_url":"api/icon/16963.jpg",
+"ilvl":76,
+"item_id":16963,
+"name_ko":"격노의 투구",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HEAD",
+"slot_ko":"머리",
+"tooltip":{
+"armor_ko":"방어도 696",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +11"
+],
+"ep_delta":null,
+"item_id":16963,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 전투의 외침으로 향상되는 전투력이 30만큼 증가합니다.",
+"(5) 세트 효과: 분노를 소비하는 공격 기술을 사용할 때마다 20%의 확률로 다음 기술에 소비되는 분노가 5만큼 감소합니다.",
+"(8) 세트 효과: 방어 이후 4%의 확률로 다음 공격을 무기로 막아냅니다."
+],
+"set_name_ko":"격노의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +17",
+"체력 +40",
+"냉기 저항력 +10",
+"암흑 저항력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"크로마구스",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16961.jpg",
+"ilvl":76,
+"item_id":16961,
+"name_ko":"격노의 어깨갑옷",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"SHOULDER",
+"slot_ko":"어깨",
+"tooltip":{
+"armor_ko":"방어도 642",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방패의 피해 방어량이 27만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":16961,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 전투의 외침으로 향상되는 전투력이 30만큼 증가합니다.",
+"(5) 세트 효과: 분노를 소비하는 공격 기술을 사용할 때마다 20%의 확률로 다음 기술에 소비되는 분노가 5만큼 감소합니다.",
+"(8) 세트 효과: 방어 이후 4%의 확률로 다음 공격을 무기로 막아냅니다."
+],
+"set_name_ko":"격노의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +13",
+"체력 +27",
+"화염 저항력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"네파리안",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16966.jpg",
+"ilvl":76,
+"item_id":16966,
+"name_ko":"격노의 흉갑",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"CHEST",
+"slot_ko":"가슴",
+"tooltip":{
+"armor_ko":"방어도 857",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방어 숙련도 +11"
+],
+"ep_delta":null,
+"item_id":16966,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 전투의 외침으로 향상되는 전투력이 30만큼 증가합니다.",
+"(5) 세트 효과: 분노를 소비하는 공격 기술을 사용할 때마다 20%의 확률로 다음 기술에 소비되는 분노가 5만큼 감소합니다.",
+"(8) 세트 효과: 방어 이후 4%의 확률로 다음 공격을 무기로 막아냅니다."
+],
+"set_name_ko":"격노의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +17",
+"체력 +40",
+"화염 저항력 +10",
+"자연 저항력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"폭군 서슬송곳니",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16959.jpg",
+"ilvl":76,
+"item_id":16959,
+"name_ko":"격노의 팔찌",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WRIST",
+"slot_ko":"손목",
+"tooltip":{
+"armor_ko":"방어도 375",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[],
+"ep_delta":null,
+"item_id":16959,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 전투의 외침으로 향상되는 전투력이 30만큼 증가합니다.",
+"(5) 세트 효과: 분노를 소비하는 공격 기술을 사용할 때마다 20%의 확률로 다음 기술에 소비되는 분노가 5만큼 감소합니다.",
+"(8) 세트 효과: 방어 이후 4%의 확률로 다음 공격을 무기로 막아냅니다."
+],
+"set_name_ko":"격노의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +13",
+"체력 +27"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"화염아귀 · 에본로크 · 플레임고르",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16964.jpg",
+"ilvl":76,
+"item_id":16964,
+"name_ko":"격노의 건틀릿",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"HANDS",
+"slot_ko":"손",
+"tooltip":{
+"armor_ko":"방어도 535",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 무기 막기 확률이 1%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":16964,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 전투의 외침으로 향상되는 전투력이 30만큼 증가합니다.",
+"(5) 세트 효과: 분노를 소비하는 공격 기술을 사용할 때마다 20%의 확률로 다음 기술에 소비되는 분노가 5만큼 감소합니다.",
+"(8) 세트 효과: 방어 이후 4%의 확률로 다음 공격을 무기로 막아냅니다."
+],
+"set_name_ko":"격노의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +15",
+"체력 +20",
+"암흑 저항력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"타락한 밸라스트라즈",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16960.jpg",
+"ilvl":76,
+"item_id":16960,
+"name_ko":"격노의 허리띠",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"WAIST",
+"slot_ko":"허리",
+"tooltip":{
+"armor_ko":"방어도 482",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방패로 적의 공격을 방어할 확률이 3%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":16960,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 전투의 외침으로 향상되는 전투력이 30만큼 증가합니다.",
+"(5) 세트 효과: 분노를 소비하는 공격 기술을 사용할 때마다 20%의 확률로 다음 기술에 소비되는 분노가 5만큼 감소합니다.",
+"(8) 세트 효과: 방어 이후 4%의 확률로 다음 공격을 무기로 막아냅니다."
+],
+"set_name_ko":"격노의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +20",
+"체력 +20",
+"암흑 저항력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"라그나로스",
+"content_tag":"화심 추후 예정",
+"dungeon_ko":"화산 심장부",
+"icon_url":"api/icon/16962.jpg",
+"ilvl":76,
+"item_id":16962,
+"name_ko":"격노의 다리갑옷",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"LEGS",
+"slot_ko":"다리",
+"tooltip":{
+"armor_ko":"방어도 749",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 공격을 회피할 확률이 2%만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +11"
+],
+"ep_delta":null,
+"item_id":16962,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 전투의 외침으로 향상되는 전투력이 30만큼 증가합니다.",
+"(5) 세트 효과: 분노를 소비하는 공격 기술을 사용할 때마다 20%의 확률로 다음 기술에 소비되는 분노가 5만큼 감소합니다.",
+"(8) 세트 효과: 방어 이후 4%의 확률로 다음 공격을 무기로 막아냅니다."
+],
+"set_name_ko":"격노의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +19",
+"체력 +27",
+"화염 저항력 +10",
+"비전 저항력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+},
+{
+"boss_ko":"용기대장 래쉬레이어",
+"content_tag":"검둥 추후 예정",
+"dungeon_ko":"검은날개 둥지",
+"icon_url":"api/icon/16965.jpg",
+"ilvl":76,
+"item_id":16965,
+"name_ko":"격노의 발덮개",
+"owned":false,
+"prereq_item_id":null,
+"prereq_item_ko":null,
+"quality":"EPIC",
+"slot":"FEET",
+"slot_ko":"발",
+"tooltip":{
+"armor_ko":"방어도 589",
+"binding_ko":"획득 시 귀속",
+"effects_ko":[
+"착용 효과: 방패의 피해 방어량이 14만큼 증가합니다.",
+"착용 효과: 방어 숙련도 +7"
+],
+"ep_delta":null,
+"item_id":16965,
+"required_level":60,
+"set_bonuses_ko":[
+"(3) 세트 효과: 전투의 외침으로 향상되는 전투력이 30만큼 증가합니다.",
+"(5) 세트 효과: 분노를 소비하는 공격 기술을 사용할 때마다 20%의 확률로 다음 기술에 소비되는 분노가 5만큼 감소합니다.",
+"(8) 세트 효과: 방어 이후 4%의 확률로 다음 공격을 무기로 막아냅니다."
+],
+"set_name_ko":"격노의 전투장비",
+"stat_deltas_ko":[],
+"stats_ko":[
+"힘 +13",
+"체력 +30",
+"화염 저항력 +10"
+],
+"subclass_ko":"판금",
+"weapon_line_ko":null
+},
+"upgrade_stage_ko":null
+}
+],
+"set_bonuses_ko":[
+"(3) 세트 효과: 전투의 외침으로 향상되는 전투력이 30만큼 증가합니다.",
+"(5) 세트 효과: 분노를 소비하는 공격 기술을 사용할 때마다 20%의 확률로 다음 기술에 소비되는 분노가 5만큼 감소합니다.",
+"(8) 세트 효과: 방어 이후 4%의 확률로 다음 공격을 무기로 막아냅니다."
+],
+"set_name_ko":"격노의 전투장비",
+"status":"upcoming_soon",
+"status_ko":"12/10 오닉시아(머리) 예정 · 검둥 추후",
+"tier_key":"t2",
+"tier_label":"티어 2 (오닉시아 · 검은날개 둥지)",
+"total_pieces":8
+}
+]
+}
+],
+"synced_kst":"2026-12-06T11:23:43+09:00"
+}

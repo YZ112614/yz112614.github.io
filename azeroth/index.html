@@ -52,6 +52,13 @@
 
     <div class="party-strip-wrap">
       <div id="party-frames" class="party-frames" aria-label="3인 파티 유닛 프레임"></div>
+      <div id="alt-drawer-wrap" class="alt-drawer-wrap" hidden>
+        <button id="btn-alt-drawer" type="button" class="alt-drawer-toggle" aria-expanded="false" aria-controls="alt-drawer-panel">
+          <span id="alt-drawer-summary" class="alt-drawer-summary"></span>
+          <span id="alt-drawer-chevron" class="alt-drawer-chevron" aria-hidden="true">▾ 펼치기</span>
+        </button>
+        <div id="alt-drawer-panel" class="alt-drawer-panel" hidden></div>
+      </div>
     </div>
 
     <nav class="wow-tabs-wrap" aria-label="공방 메뉴">
@@ -241,7 +248,8 @@
                 <label class="wow-field inline-field">
                   <span>전투 길이</span>
                   <select id="bis-fight-mode" aria-label="전투 길이 선택">
-                    <option value="short" selected>3분 단기전</option>
+                    <option value="auto" selected>자동 (힐러 장기전 · 딜/탱 단기전)</option>
+                    <option value="short">3분 단기전</option>
                     <option value="long">4~5분 장기전</option>
                   </select>
                 </label>

@@ -7902,7 +7902,136 @@
 ],
 "slug":"한뼘-곁",
 "stat_guide":{
-"cap_gauges":[],
+"archetype_builds":[
+{
+"build_id":"priest_healer_holy",
+"ep_weights":{
+"crit_rating":0.3,
+"haste_rating":0.5,
+"healing_power":1.0,
+"intellect":0.35,
+"mana":0.02,
+"mp5":0.6,
+"spirit":0.3,
+"stamina":0.08
+},
+"is_selected":true,
+"key_talents_ko":[
+"명상 3/3",
+"신성한 집중",
+"영혼의 인도",
+"치유의 마법진/광역 시너지"
+],
+"name_ko":"신성 (35) · 장기전 가속·MP5형",
+"recommended_preset_id":"priest_healer_preraid",
+"source":"ui/specs/priest/healer/presets.ts:39-64",
+"stat_shift_ko":"치유량(1.0) > MP5(0.60) > 가속(0.50) > 지능(0.35) > 치명(0.30)",
+"summary_ko":"4~5분 장기전과 광역 치유에서 MP5·가속 효율이 압도적입니다. 5인 인던·레이드 범용 1순위.",
+"talents_string":"00500502103-33505003030121531",
+"tree_split_ko":"수양 16 / 신성 35 / 암흑 0"
+},
+{
+"build_id":"priest_healer_disc",
+"ep_weights":{
+"crit_rating":0.7,
+"haste_rating":0.15,
+"healing_power":1.0,
+"intellect":0.2,
+"mana":0.02,
+"mp5":0.4,
+"spirit":0.15,
+"stamina":0.08
+},
+"is_selected":false,
+"key_talents_ko":[
+"마력 주입(PI)",
+"명상 3/3",
+"내면의 집중력",
+"영감(방어도 +25%)"
+],
+"name_ko":"수양 (32) · 단일 치명·보호막형",
+"recommended_preset_id":"priest_healer_preraid",
+"source":"ui/specs/priest/healer/presets.ts:65-91",
+"stat_shift_ko":"치유량(1.0) > 치명(0.70) > MP5(0.40) > 지능(0.20) > 가속(0.15)",
+"summary_ko":"단일 탱커 케어와 마력 주입 시너지 특화. 치명타(EP 0.70)가 가속(0.15)보다 4.6배 높게 작동합니다.",
+"talents_string":"005005031330011531-335020030301",
+"tree_split_ko":"수양 32 / 신성 19 / 암흑 0"
+}
+],
+"armory_talent_summary":"수양 19 / 신성 18",
+"cap_gauges":[
+{
+"current_pct":88.0,
+"diff_pct":38.0,
+"fill_pct":100,
+"gauge_kind":"breakpoint",
+"gear_pct":88.0,
+"gear_rating":88,
+"key":"spirit_halving",
+"label_ko":"정신력 효율 반감선 (50 초과 시 절반)",
+"needed_rating":0,
+"post_cap_ep":0.63,
+"pre_cap_ep":1.25,
+"source":"sim/core/mana.go:15-18",
+"stat_key":"spirit",
+"status":"over",
+"status_ko":"50 초과 (+38) · 추가 정신력 효율 절반 → MP5·지능 우선",
+"talent_note_ko":"50 이하 정신력/4(초당), 50 초과 6.25+정신력/8(초당) — 50 초과 시 효율 절반 감소",
+"talent_pct":0.0,
+"target_pct":50.0,
+"target_rating":50,
+"unit":""
+},
+{
+"breakdown":{
+"gear_mp5":5.0,
+"intellect_amortized_mp5":26.0,
+"spirit_combat_mp5":12.9
+},
+"current_pct":43.9,
+"diff_pct":-11.1,
+"fill_pct":80,
+"gauge_kind":"benchmark",
+"gear_pct":5.0,
+"gear_rating":5,
+"key":"long_fight_mp5",
+"label_ko":"4~5분 장기전 실효 마나 지속력 (MP5 환산)",
+"needed_rating":11,
+"post_cap_ep":0.84,
+"pre_cap_ep":0.84,
+"source":"sim/core/mana.go:15-18, ui/specs/priest/healer/presets.ts:45-91",
+"stat_key":"mp5",
+"status":"under",
+"status_ko":"목표 55 MP5 대비 +11.1 부족",
+"talent_note_ko":"장비 MP5(5) + 명상 전투 정신력(12.9) + 지능·노움+5% 270초 환산(26.0)",
+"talent_pct":38.9,
+"target_pct":55.0,
+"target_rating":55,
+"unit":" MP5"
+},
+{
+"current_pct":199.0,
+"diff_pct":-151.0,
+"fill_pct":57,
+"gauge_kind":"benchmark",
+"gear_pct":199.0,
+"gear_rating":199,
+"key":"healing_power",
+"label_ko":"핵심 치유량 (+Healing · 거거익선)",
+"needed_rating":151,
+"post_cap_ep":1.0,
+"pre_cap_ep":1.0,
+"source":"ui/specs/priest/healer/presets.ts:45-91",
+"stat_key":"healing_power",
+"status":"under",
+"status_ko":"상한 없음 · 높을수록 유리 (기준 350 대비 +151)",
+"talent_note_ko":"상한 없음 · 높을수록 유리 (Pre-Raid 권장 +350 치유량 · 적중 캡 불필요)",
+"talent_pct":0.0,
+"target_pct":350.0,
+"target_rating":350,
+"unit":""
+}
+],
 "effective_ep_weights":{
 "crit_rating":0.3,
 "haste_rating":0.408,
@@ -7915,15 +8044,16 @@
 },
 "equipped_stat_totals":{
 "armor":243.0,
-"healing_power":181.0,
-"intellect":58.0,
+"healing_power":199.0,
+"intellect":89.0,
 "mp5":5.0,
-"spell_damage":86.0,
-"spirit":73.0,
+"spell_damage":104.0,
+"spirit":88.0,
 "stamina":28.0
 },
 "fight_mode":"long",
 "fight_mode_ko":"4~5분 장기전",
+"fight_mode_requested":"long",
 "forever_vs_classic_traps":[
 {
 "detail":"WoW Forever는 평점제(적중도 10=1%, 숙련도 10=1%)입니다. 양손·야성·원거리·탱커는 8.0%(적중도 80) 초과 즉시 적중 효율이 0으로 떨어집니다.",
@@ -8004,6 +8134,7 @@
 "weight":0.08
 }
 ],
+"selected_build_id":"priest_healer_holy",
 "source":"ui/specs/priest/healer/presets.ts:45-91, sim/core/mana.go:15-18",
 "spec_ko":"신성 · 수양 사제 힐러",
 "target_env":"raid",
@@ -15193,11 +15324,80 @@
 ],
 "slug":"돌아온-여니누",
 "stat_guide":{
+"archetype_builds":[
+{
+"build_id":"druid_feral_cat",
+"ep_weights":{
+"agility":0.68,
+"armor_penetration":0.08,
+"attack_power":0.24,
+"crit_rating":0.53,
+"expertise_rating":0.55,
+"feral_attack_power":0.24,
+"haste_rating":0.21,
+"hit_rating":0.58,
+"intellect":0.05,
+"mh_dps":2.17,
+"mp5":0.07,
+"physical_damage":1.88,
+"spirit":0.02,
+"strength":0.6
+},
+"is_selected":true,
+"key_talents_ko":[
+"격노(변신 기력)",
+"청명의 전조",
+"야성의 본능/무리 우두머리"
+],
+"name_ko":"순수 표범 딜러 (파워시프트)",
+"recommended_preset_id":"druid_feralcat_preraid",
+"source":"ui/specs/druid/feralcat/presets.ts:15-30",
+"stat_shift_ko":"적중 8%·숙련 6.5% → 민첩/힘/치명 극대화",
+"summary_ko":"파워시프트 기력 순환으로 단일 DPS를 극대화하는 순수 표범 빌드. 적중 8%·숙련 6.5% 후 민첩·힘이 최우선입니다.",
+"talents_string":"050021-53200032123012125001-055",
+"tree_split_ko":"조화 8 / 야성 33 / 회복 10"
+},
+{
+"build_id":"druid_feral_hybrid",
+"ep_weights":{
+"agility":0.51,
+"armor":0.1,
+"armor_penetration":0.08,
+"attack_power":0.22,
+"bonus_armor":0.1,
+"crit_rating":0.43,
+"defense_rating":0.22,
+"expertise_rating":1.02,
+"feral_attack_power":0.22,
+"haste_rating":0.25,
+"hit_rating":0.67,
+"mh_dps":2.43,
+"physical_damage":1.53,
+"stamina":0.51,
+"strength":0.51
+},
+"is_selected":false,
+"key_talents_ko":[
+"두꺼운 가죽",
+"야성적 공격성",
+"곰/표범 즉각 전환"
+],
+"name_ko":"표범·곰 하이브리드 (오프탱 겸용)",
+"recommended_preset_id":"druid_feralcat_hybrid",
+"source":"ui/specs/druid/feralcat/presets.ts:15-30, ui/specs/druid/feralbear/presets.ts:12-28",
+"stat_shift_ko":"적중 8%·숙련 6.5% → 체력·방어도·민첩 균형",
+"summary_ko":"표범 딜과 곰 오프탱을 즉각 오가는 하이브리드. 숙련(1.02)과 체력·방어도·민첩 균형이 핵심입니다.",
+"talents_string":"050012-50230302123110125011-055",
+"tree_split_ko":"조화 8 / 야성 33 / 회복 10"
+}
+],
+"armory_talent_summary":"조화 5 / 야성 24 / 회복 8",
 "cap_gauges":[
 {
 "current_pct":0.0,
 "diff_pct":-8.0,
 "fill_pct":0,
+"gauge_kind":"hard_cap",
 "gear_pct":0.0,
 "gear_rating":0,
 "key":"melee_hit",
@@ -15219,6 +15419,7 @@
 "current_pct":0.0,
 "diff_pct":-6.5,
 "fill_pct":0,
+"gauge_kind":"hard_cap",
 "gear_pct":0.0,
 "gear_rating":0,
 "key":"expertise",
@@ -15254,9 +15455,9 @@
 "strength":0.6
 },
 "equipped_stat_totals":{
-"agility":38.0,
+"agility":49.0,
 "armor":528.0,
-"attack_power":46.0,
+"attack_power":68.0,
 "crit_rating":7.0,
 "defense_rating":4.0,
 "healing_power":123.0,
@@ -15265,11 +15466,12 @@
 "ranged_attack_power":46.0,
 "spell_damage":40.0,
 "spirit":30.0,
-"stamina":58.0,
-"strength":23.0
+"stamina":85.0,
+"strength":47.0
 },
 "fight_mode":"long",
 "fight_mode_ko":"4~5분 장기전",
+"fight_mode_requested":"long",
 "forever_vs_classic_traps":[
 {
 "detail":"WoW Forever는 평점제(적중도 10=1%, 숙련도 10=1%)입니다. 양손·야성·원거리·탱커는 8.0%(적중도 80) 초과 즉시 적중 효율이 0으로 떨어집니다.",
@@ -15355,6 +15557,7 @@
 "weight":0.24
 }
 ],
+"selected_build_id":"druid_feral_cat",
 "source":"ui/specs/druid/feral_ep.ts:8-25, ui/specs/druid/feralcat/spec.ts:75",
 "spec_ko":"야성 드루이드 (표범 딜러)",
 "target_env":"raid",
@@ -23794,11 +23997,82 @@
 ],
 "slug":"용-구리",
 "stat_guide":{
+"archetype_builds":[
+{
+"build_id":"warrior_prot_balanced_build",
+"ep_weights":{
+"agility":0.58,
+"armor":0.07,
+"armor_penetration":0.11,
+"attack_power":0.27,
+"block_value":0.8,
+"bonus_armor":0.07,
+"crit_rating":0.43,
+"defense_rating":0.41,
+"dodge_rating":0.11,
+"expertise_rating":2.06,
+"haste_rating":0.26,
+"hit_rating":0.65,
+"mh_dps":1.38,
+"parry_rating":0.13,
+"stamina":1.15,
+"strength":0.63
+},
+"is_selected":true,
+"key_talents_ko":[
+"방패 밀쳐내기",
+"최후의 저항",
+"직감/강인함"
+],
+"name_ko":"방어 균형 · 생존 메인탱",
+"recommended_preset_id":"warrior_prot_balanced",
+"source":"ui/specs/warrior/protection/presets.ts:68-95",
+"stat_shift_ko":"치명타 면역 5.6% → 숙련 6.5%(2.06) > 체력(1.15) > 방패 방어량(0.80)",
+"summary_ko":"치명타 면역 5.6%와 생존력을 탄탄히 지키면서 숙련 6.5%로 안정적인 어글을 고정하는 메인 탱커 표준입니다.",
+"talents_string":"05-05050005-150531120300001351",
+"tree_split_ko":"무기 5 / 분노 15 / 방어 31"
+},
+{
+"build_id":"warrior_prot_offensive_build",
+"ep_weights":{
+"agility":0.6,
+"armor":0.09,
+"armor_penetration":0.11,
+"block_value":0.78,
+"bonus_armor":0.09,
+"crit_rating":0.48,
+"defense_rating":0.54,
+"dodge_rating":0.11,
+"expertise_rating":3.55,
+"haste_rating":0.27,
+"hit_rating":0.75,
+"mh_dps":1.41,
+"parry_rating":0.17,
+"stamina":0.95,
+"strength":0.72
+},
+"is_selected":false,
+"key_talents_ko":[
+"숙련·어글 극대화",
+"분노 16(잔혹함·격노)",
+"방패 밀쳐내기"
+],
+"name_ko":"방어 공격 · 숙련·어글 극대화",
+"recommended_preset_id":"warrior_prot_offensive",
+"source":"ui/specs/warrior/protection/presets.ts:28-66",
+"stat_shift_ko":"숙련 6.5%(3.55!) > 체력(0.95) > 방패 방어량(0.78) > 힘(0.72)",
+"summary_ko":"강력한 파티 화력에서도 어글을 잠그는 공격형 탱커 빌드. 숙련도(EP 3.55)와 적중(0.75) 비중이 크게 뜁니다.",
+"talents_string":"3-0505000501-050032120331021351",
+"tree_split_ko":"무기 3 / 분노 16 / 방어 32"
+}
+],
+"armory_talent_summary":"무기 2 / 분노 5 / 방어 32",
 "cap_gauges":[
 {
 "current_pct":1.52,
 "diff_pct":-4.08,
 "fill_pct":27,
+"gauge_kind":"hard_cap",
 "gear_pct":1.2,
 "gear_rating":30,
 "key":"crit_immunity",
@@ -23820,6 +24094,7 @@
 "current_pct":0.0,
 "diff_pct":-6.5,
 "fill_pct":0,
+"gauge_kind":"hard_cap",
 "gear_pct":0.0,
 "gear_rating":0,
 "key":"expertise",
@@ -23841,6 +24116,7 @@
 "current_pct":0.5,
 "diff_pct":-7.5,
 "fill_pct":6,
+"gauge_kind":"hard_cap",
 "gear_pct":0.5,
 "gear_rating":5,
 "key":"melee_hit",
@@ -23892,6 +24168,7 @@
 },
 "fight_mode":"long",
 "fight_mode_ko":"4~5분 장기전",
+"fight_mode_requested":"long",
 "forever_vs_classic_traps":[
 {
 "detail":"WoW Forever는 평점제(적중도 10=1%, 숙련도 10=1%)입니다. 양손·야성·원거리·탱커는 8.0%(적중도 80) 초과 즉시 적중 효율이 0으로 떨어집니다.",
@@ -23977,6 +24254,7 @@
 "weight":0.41
 }
 ],
+"selected_build_id":"warrior_prot_balanced_build",
 "source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:68-95",
 "spec_ko":"방어 전사 탱커 (균형)",
 "target_env":"raid",

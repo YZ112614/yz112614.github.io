@@ -53,15 +53,18 @@
       }
       if (u.pathname === '/api/bis') {
         const env = u.searchParams.get('target_env') || 'raid';
-        const mode = u.searchParams.get('fight_mode') || 'short';
+        const mode = u.searchParams.get('fight_mode') || 'auto';
         const map = m.bis || {};
         const bits = [env + '|' + mode];
-        for (const k of ['preset_yujip', 'preset_juyeon', 'preset_jingyu']) {
+        for (const k of ['preset_yujip', 'preset_juyeon', 'preset_jingyu', 'build_yujip', 'build_juyeon', 'build_jingyu']) {
           const v = u.searchParams.get(k);
           if (v) bits.push(k + '=' + v);
         }
-        const file = map[bits.join('|')] || map[env + '|' + mode] || map[''] || 'bis_raid_short.json';
+        const file = map[bits.join('|')] || map[env + '|' + mode] || map[''] || 'bis_raid_auto.json';
         return jsonRes(await getData(file));
+      }
+      if (u.pathname === '/api/tiers') {
+        return jsonRes(await getData(m.tiers || 'tiers.json'));
       }
     } catch (e) {
       return jsonRes({ detail: String(e && e.message || e) }, 502);

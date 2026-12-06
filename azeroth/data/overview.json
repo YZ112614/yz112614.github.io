@@ -1,4 +1,76 @@
 {
+"alt_corner":[
+{
+"alt_of":"돌아온-여니누",
+"avatar_fallback_url":"api/avatar/c4.svg",
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/72/1283144-avatar.jpg",
+"class_color":"#F48CBA",
+"class_en":"PALADIN",
+"class_ko":"성기사",
+"division_of_labor_ko":"채광·대장 보조 · 진규(채광 214/대장 140)와 광석·제련·숫돌 분업 및 Lv.35 전문가(300) 승급 가능",
+"level":35,
+"leveling_guide_ko":"가시덤불·황야의 땅 (35~42) · 붉은십자군 수도원/울다만",
+"name":"망치든 여니누",
+"owner":"주연",
+"professions":[
+{
+"cliff_alert_ko":"Lv.35 전문가(300) 승급 가능!",
+"id":186,
+"max":225,
+"name_en":"Mining",
+"name_ko":"채광",
+"skill":140
+},
+{
+"cliff_alert_ko":"Lv.35 전문가(300) 승급 가능!",
+"id":164,
+"max":150,
+"name_en":"Blacksmithing",
+"name_ko":"대장기술",
+"skill":112
+}
+],
+"race_ko":"인간",
+"slug":"망치든-여니누",
+"talents_summary":"신성 5 / 보호 8 / 징벌 13",
+"updated_kst":"2026-12-06T11:04:10+09:00"
+},
+{
+"alt_of":"한뼘-곁",
+"avatar_fallback_url":"api/avatar/c5.svg",
+"avatar_url":"https://render.worldofwarcraft.com/forever-kr/character/6785/61/12623421-avatar.jpg",
+"class_color":"#AAD372",
+"class_en":"HUNTER",
+"class_ko":"사냥꾼",
+"division_of_labor_ko":"본캐 3인 공백인 무두질·가죽세공 전담 · 주연(드루이드) 가죽 방어구 및 경매장 가죽 공급",
+"level":10,
+"leveling_guide_ko":"서부 몰락지대·어둠해안 (10~18) · 죽음의 폐광(17+) 목표",
+"name":"하늬 곁",
+"owner":"유집",
+"professions":[
+{
+"cliff_alert_ko":null,
+"id":165,
+"max":75,
+"name_en":"Leatherworking",
+"name_ko":"가죽세공",
+"skill":25
+},
+{
+"cliff_alert_ko":"63/75 → 곧 수습(150) 승급 필요",
+"id":393,
+"max":75,
+"name_en":"Skinning",
+"name_ko":"무두질",
+"skill":63
+}
+],
+"race_ko":"고등 마법원 스카이본",
+"slug":"하늬-곁",
+"talents_summary":"야수 1",
+"updated_kst":"2026-12-06T11:04:10+09:00"
+}
+],
 "env_status":{
 "blizzard_api_ready":true,
 "gemini_ai_ready":false
@@ -1800,7 +1872,7 @@
 "role":"탱커 · 채광/대장",
 "slug":"용-구리",
 "source":"live",
-"updated_kst":"2026-12-06T10:28:32+09:00"
+"updated_kst":"2026-12-06T11:04:10+09:00"
 },
 {
 "avatar_fallback_url":"api/avatar/c2.svg",
@@ -1859,7 +1931,7 @@
 "role":"딜러 · 연금/약초",
 "slug":"돌아온-여니누",
 "source":"live",
-"updated_kst":"2026-12-06T10:28:32+09:00"
+"updated_kst":"2026-12-06T11:04:10+09:00"
 },
 {
 "avatar_fallback_url":"api/avatar/c3.svg",
@@ -1910,7 +1982,7 @@
 "role":"신성 던전 힐러 (21/30/0 목표)",
 "slug":"한뼘-곁",
 "source":"live",
-"updated_kst":"2026-12-06T10:28:32+09:00"
+"updated_kst":"2026-12-06T11:04:10+09:00"
 },
 {
 "avatar_fallback_url":"api/avatar/c4.svg",
@@ -1961,7 +2033,50 @@
 "role":"성기사 부캐",
 "slug":"망치든-여니누",
 "source":"live",
-"updated_kst":"2026-12-06T10:28:32+09:00"
+"updated_kst":"2026-12-06T11:04:10+09:00"
+},
+{
+"avatar_fallback_url":"api/avatar/c5.svg",
+"avatar_url":"api/avatar/c5.svg",
+"class_color":"#AAD372",
+"class_en":"HUNTER",
+"class_ko":"사냥꾼",
+"is_alt":true,
+"known_recipe_count":15,
+"level":10,
+"name":"하늬 곁",
+"owner":"유집",
+"professions":[
+{
+"icon_url":"api/prof-icon/165.jpg",
+"id":165,
+"max":75,
+"name_en":"Leatherworking",
+"recipe_count":8,
+"skill":25
+},
+{
+"icon_url":"api/prof-icon/393.jpg",
+"id":393,
+"max":75,
+"name_en":"Skinning",
+"recipe_count":2,
+"skill":63
+},
+{
+"icon_url":"api/prof-icon/185.jpg",
+"id":185,
+"max":75,
+"name_en":"Cooking",
+"recipe_count":5,
+"skill":10
+}
+],
+"race_ko":"고등 마법원 스카이본",
+"role":"사냥꾼 부캐 · 무두/가죽세공",
+"slug":"하늬-곁",
+"source":"live",
+"updated_kst":"2026-12-06T11:04:10+09:00"
 }
 ],
 "scorecard":{
