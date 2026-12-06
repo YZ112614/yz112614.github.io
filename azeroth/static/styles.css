@@ -3043,6 +3043,13 @@ html, body {
   color: var(--ink-light);
 }
 
+.sg-cap-meta {
+  font-size: var(--text-sm);
+  font-weight: 400;
+  color: var(--ink-muted);
+  margin-left: 0.45rem;
+}
+
 .sg-cap-status {
   font-weight: 700;
   font-variant-numeric: tabular-nums;
@@ -3051,7 +3058,8 @@ html, body {
 .sg-cap-status.is-under { color: var(--warn); }
 .sg-cap-status.is-met { color: var(--ok); }
 .sg-cap-status.is-over { color: var(--bad); }
-.sg-cap-status.is-breakpoint { color: var(--warn); }
+.sg-cap-status.is-info { color: var(--gold-soft); }
+.sg-cap-status.is-progress { color: var(--gold-soft); }
 
 .sg-bar-track {
   width: 100%;
@@ -3070,7 +3078,8 @@ html, body {
 .sg-bar-fill.is-under { background: var(--warn); }
 .sg-bar-fill.is-met { background: var(--ok); }
 .sg-bar-fill.is-over { background: var(--bad); }
-.sg-bar-fill.is-breakpoint { background: var(--warn); }
+.sg-bar-fill.is-info { background: var(--gold-soft); }
+.sg-bar-fill.is-progress { background: linear-gradient(90deg, var(--gold), var(--ok)); }
 
 .sg-cap-foot {
   display: flex;
@@ -3113,6 +3122,36 @@ html, body {
 .sg-weight-val {
   color: var(--gold);
   font-weight: 700;
+}
+
+.sg-seesaw-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1.05rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--line-subtle);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.sg-seesaw-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.26rem;
+  white-space: nowrap;
+  color: var(--ink-light);
+}
+
+.sg-seesaw-ratio {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.sg-seesaw-inv {
+  color: var(--ink-muted);
 }
 
 .sg-race-box {

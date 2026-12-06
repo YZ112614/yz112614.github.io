@@ -397,14 +397,14 @@
 "title":"주문 적중 16%가 아니라 17.0%"
 },
 {
-"detail":"50 이하 정신력/4(초당), 50 초과 6.25+정신력/8(초당) 공식이므로 힐러는 정신력보다 MP5·지능 효율이 크게 높습니다.",
-"source":"sim/core/mana.go:15-18",
-"title":"정신력은 50 초과 시 재생 효율이 절반으로 감소"
+"detail":"WoW Forever 명상은 2004 클래식(15%)이 아니라 전투 중 정신력 회복 50%를 유지합니다. 정신력 50 초과 후에도 초당 정신력/8(전투 중 0.3125 MP5/정신력)로 계속 작동하므로 정신력을 버릴 필요 없이 시소 교환비(MP5 1 ≈ 정신력 2.2~3.0)로 MP5·지능과 저울질합니다.",
+"source":"sim/core/mana.go:15-18, static-forever-kr talent #135370",
+"title":"힐러 명상(Meditation) 3/3 = 전투 중 정신력 회복 50% (클래식 15% 아님)"
 },
 {
-"detail":"방어 숙련도 +140으로 치명타 면역(5.6%)을 넘기면 방숙 효율이 급락하며, 우두머리 회피·무막 가속을 막는 숙련도(EP 2.06~3.55)와 체력이 최우선이 됩니다.",
+"detail":"레이드 우두머리 치명타 면역 이론 한계는 방어 숙련도 +140(5.6%)이지만, wowsims/forever 프리레이드 공식 균형 세트도 +140을 억지로 채우지 않고 체력·숙련도(EP 2.06~3.55)·적중과 균형을 맞춥니다.",
 "source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:50-95",
-"title":"탱커 치명타 면역 5.6% 달성 후에는 방숙 대신 숙련도 6.5%"
+"title":"탱커 치명타 면역 +140은 이론 한계 · 프리레이드에선 체력·숙련 시소 균형"
 }
 ],
 "has_mirror":true,
@@ -421,6 +421,7 @@
 "expertise_rating_per_pct":10.0,
 "haste_rating_per_pct":10.0,
 "hit_rating_per_pct":10.0,
+"meditation_in_combat_pct":50.0,
 "parry_rating_per_pct":15.0,
 "raid_boss_level":63,
 "source":"github.com/wowsims/forever/ui/sim/constants/mechanics.ts:8-20",
@@ -429,7 +430,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":100000,
-"ah_listings":3,
+"ah_listings":5,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -445,8 +446,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":189999,
-"ah_listings":35,
+"ah_buyout_c":189998,
+"ah_listings":40,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -462,8 +463,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":2420000,
-"ah_listings":3,
+"ah_buyout_c":2410000,
+"ah_listings":4,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -494,6 +495,23 @@
 "slot_ko":"발",
 "slug":"용-구리",
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
+},
+{
+"ah_buyout_c":7200000,
+"ah_listings":1,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/12640.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":12640,
+"name_ko":"사자심장 투구",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"머리",
+"slug":"용-구리",
+"source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -749,23 +767,6 @@
 "slot_ko":"다리",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 재봉술 제작"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/275740.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":275740,
-"name_ko":"자연의 순환 반지",
-"owner":"유집",
-"path_kind":"quest",
-"quality":"RARE",
-"slot_ko":"손가락 1",
-"slug":"한뼘-곁",
-"source_ko":"[필드 퀘스트] 하이잘 산 · 하이잘 산 마무리 임무"
 }
 ],
 "party_bis":[
@@ -1075,8 +1076,8 @@
 }
 },
 {
-"ah_buyout_c":450000,
-"ah_listings":3,
+"ah_buyout_c":445000,
+"ah_listings":2,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1100,13 +1101,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (45골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (44골 50실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (45골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (44골 50실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 45골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 44골 50실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1116,9 +1117,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (45골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (44골 50실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 45골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 44골 50실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1141,9 +1142,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (45골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (44골 50실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 45골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 44골 50실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1405,8 +1406,8 @@
 }
 },
 {
-"ah_buyout_c":730000,
-"ah_listings":10,
+"ah_buyout_c":740000,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1430,13 +1431,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (73골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (74골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (73골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (74골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 73골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 74골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1446,9 +1447,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (73골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (74골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 73골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 74골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1469,9 +1470,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (73골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (74골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 73골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 74골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -2117,7 +2118,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2401400,
-"ah_listings":2,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -3936,8 +3937,8 @@
 ]
 },
 {
-"ah_buyout_c":189999,
-"ah_listings":35,
+"ah_buyout_c":189998,
+"ah_listings":40,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6441,7 +6442,7 @@
 },
 {
 "ah_buyout_c":1000000,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6798,7 +6799,7 @@
 },
 {
 "ah_buyout_c":1000000,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7961,74 +7962,84 @@
 "armory_talent_summary":"수양 19 / 신성 18",
 "cap_gauges":[
 {
-"current_pct":88.0,
-"diff_pct":38.0,
-"fill_pct":100,
-"gauge_kind":"breakpoint",
-"gear_pct":88.0,
-"gear_rating":88,
-"key":"spirit_halving",
-"label_ko":"정신력 효율 반감선 (50 초과 시 절반)",
-"needed_rating":0,
-"post_cap_ep":0.63,
-"pre_cap_ep":1.25,
-"source":"sim/core/mana.go:15-18",
-"stat_key":"spirit",
-"status":"over",
-"status_ko":"50 초과 (+38) · 추가 정신력 효율 절반 → MP5·지능 우선",
-"talent_note_ko":"50 이하 정신력/4(초당), 50 초과 6.25+정신력/8(초당) — 50 초과 시 효율 절반 감소",
-"talent_pct":0.0,
-"target_pct":50.0,
-"target_rating":50,
-"unit":""
-},
-{
-"breakdown":{
-"gear_mp5":5.0,
-"intellect_amortized_mp5":26.0,
-"spirit_combat_mp5":12.9
-},
-"current_pct":43.9,
-"diff_pct":-11.1,
-"fill_pct":80,
-"gauge_kind":"benchmark",
-"gear_pct":5.0,
-"gear_rating":5,
-"key":"long_fight_mp5",
-"label_ko":"4~5분 장기전 실효 마나 지속력 (MP5 환산)",
-"needed_rating":11,
-"post_cap_ep":0.84,
-"pre_cap_ep":0.84,
-"source":"sim/core/mana.go:15-18, ui/specs/priest/healer/presets.ts:45-91",
-"stat_key":"mp5",
-"status":"under",
-"status_ko":"목표 55 MP5 대비 +11.1 부족",
-"talent_note_ko":"장비 MP5(5) + 명상 전투 정신력(12.9) + 지능·노움+5% 270초 환산(26.0)",
-"talent_pct":38.9,
-"target_pct":55.0,
-"target_rating":55,
-"unit":" MP5"
-},
-{
+"bis_preset_pct":505.0,
+"bis_preset_rating":505,
 "current_pct":199.0,
-"diff_pct":-151.0,
-"fill_pct":57,
-"gauge_kind":"benchmark",
+"diff_pct":-306.0,
+"fill_pct":39,
+"gauge_kind":"seesaw_progress",
 "gear_pct":199.0,
 "gear_rating":199,
 "key":"healing_power",
 "label_ko":"핵심 치유량 (+Healing · 거거익선)",
-"needed_rating":151,
+"needed_rating":306,
 "post_cap_ep":1.0,
 "pre_cap_ep":1.0,
 "source":"ui/specs/priest/healer/presets.ts:45-91",
+"source_tag_ko":"서버 실측",
 "stat_key":"healing_power",
-"status":"under",
-"status_ko":"상한 없음 · 높을수록 유리 (기준 350 대비 +151)",
-"talent_note_ko":"상한 없음 · 높을수록 유리 (Pre-Raid 권장 +350 치유량 · 적중 캡 불필요)",
+"status":"progress",
+"status_ko":"Pre-BiS 합산 +505 대비 39% (상한 없음 · 거거익선)",
+"talent_note_ko":"상한 없음 · 높을수록 유리 (선택된 공식 Pre-BiS 17부위 치유량 합산 +505 기준 · 적중 캡 불필요)",
 "talent_pct":0.0,
-"target_pct":350.0,
-"target_rating":350,
+"target_pct":505.0,
+"target_rating":505,
+"target_tag_ko":"Pre-BiS 합산",
+"unit":""
+},
+{
+"bis_preset_pct":99.1,
+"bis_preset_rating":99,
+"current_pct":77.0,
+"diff_pct":-22.1,
+"fill_pct":78,
+"gauge_kind":"seesaw_progress",
+"gear_pct":5.0,
+"gear_rating":77,
+"key":"combat_mana_regen",
+"label_ko":"전투 중 마나 회복 (MP5 · 명상 50%)",
+"needed_rating":22,
+"out_of_combat_mp5":149.0,
+"post_cap_ep":0.84,
+"pre_cap_ep":0.84,
+"source":"sim/core/mana.go:15-18, static-forever-kr talent #135370",
+"source_tag_ko":"서버 실측",
+"stat_key":"mp5",
+"status":"progress",
+"status_ko":"Pre-BiS Lv.60 추정 99.1 MP5 대비 78%",
+"talent_note_ko":"비전투 149.0 → 전투 중 77.0 MP5 · WoW Forever 명상 3/3 = 전투 중 정신력 회복 50% 유지 (Lv.60 Pre-BiS 추정 정신력 248 + 장비 MP5 6 기준)",
+"talent_pct":72.0,
+"target_pct":99.1,
+"target_rating":99,
+"target_tag_ko":"Pre-BiS 추정",
+"unit":" MP5"
+},
+{
+"base_value":93,
+"bis_preset_pct":248.0,
+"bis_preset_rating":248,
+"current_pct":181.0,
+"diff_pct":-67.0,
+"fill_pct":73,
+"gauge_kind":"seesaw_progress",
+"gear_pct":88.0,
+"gear_rating":181,
+"gear_value":88,
+"key":"total_spirit",
+"label_ko":"총 정신력 (기본 + 장비 · 시소 스탯)",
+"needed_rating":67,
+"post_cap_ep":0.35,
+"pre_cap_ep":0.35,
+"source":"sim/core/mana.go:15-18, ui/specs/priest/healer/presets.ts:45-91",
+"source_tag_ko":"서버 실측",
+"stat_key":"spirit",
+"status":"progress",
+"status_ko":"기본 93 + 장비 88 · Pre-BiS 추정 248 대비 73%",
+"talent_note_ko":"정신력은 빼는 스탯이 아닙니다. 50 초과 이후 일정 비율(전투 중 0.31 MP5 + 신성 영혼의 인도 치유량)로 계속 작동하며 아래 시소 교환비로 MP5·지능과 저울질합니다.",
+"talent_pct":93.0,
+"target_pct":248.0,
+"target_rating":248,
+"target_tag_ko":"Pre-BiS 추정",
 "unit":""
 }
 ],
@@ -8066,14 +8077,14 @@
 "title":"주문 적중 16%가 아니라 17.0%"
 },
 {
-"detail":"50 이하 정신력/4(초당), 50 초과 6.25+정신력/8(초당) 공식이므로 힐러는 정신력보다 MP5·지능 효율이 크게 높습니다.",
-"source":"sim/core/mana.go:15-18",
-"title":"정신력은 50 초과 시 재생 효율이 절반으로 감소"
+"detail":"WoW Forever 명상은 2004 클래식(15%)이 아니라 전투 중 정신력 회복 50%를 유지합니다. 정신력 50 초과 후에도 초당 정신력/8(전투 중 0.3125 MP5/정신력)로 계속 작동하므로 정신력을 버릴 필요 없이 시소 교환비(MP5 1 ≈ 정신력 2.2~3.0)로 MP5·지능과 저울질합니다.",
+"source":"sim/core/mana.go:15-18, static-forever-kr talent #135370",
+"title":"힐러 명상(Meditation) 3/3 = 전투 중 정신력 회복 50% (클래식 15% 아님)"
 },
 {
-"detail":"방어 숙련도 +140으로 치명타 면역(5.6%)을 넘기면 방숙 효율이 급락하며, 우두머리 회피·무막 가속을 막는 숙련도(EP 2.06~3.55)와 체력이 최우선이 됩니다.",
+"detail":"레이드 우두머리 치명타 면역 이론 한계는 방어 숙련도 +140(5.6%)이지만, wowsims/forever 프리레이드 공식 균형 세트도 +140을 억지로 채우지 않고 체력·숙련도(EP 2.06~3.55)·적중과 균형을 맞춥니다.",
 "source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:50-95",
-"title":"탱커 치명타 면역 5.6% 달성 후에는 방숙 대신 숙련도 6.5%"
+"title":"탱커 치명타 면역 +140은 이론 한계 · 프리레이드에선 체력·숙련 시소 균형"
 }
 ],
 "preset_id":"priest_healer_preraid",
@@ -8083,8 +8094,8 @@
 "rule":"치유량(+Healing, EP 1.00)이 모든 상황에서 1순위입니다. 힐러는 적중 캡이 필요 없습니다."
 },
 {
-"phase":"2순위 · 마나 지속력 (MP5 > 지능 > 정신력)",
-"rule":"WoW Forever 정신력 재생은 50 초과 시 절반(정신력/8)으로 꺾입니다. 장기전(4~5분)일수록 정신력보다 MP5(EP 0.60)와 지능(노움 마나 +5% 시너지) 효율이 압도적입니다."
+"phase":"2순위 · 마나 지속력 (MP5 · 지능 · 정신력 시소 균형)",
+"rule":"WoW Forever 명상 3/3은 전투 중 정신력 회복 50%를 유지합니다. 정신력은 50 초과 이후에도 일정 비율(전투 중 0.31 MP5 + 신성 영혼의 인도 치유량)로 계속 작동하며, 장비 비교 시 MP5·지능(노움 마나 +5% 시너지)·정신력을 시소 교환비로 저울질합니다."
 },
 {
 "phase":"3순위 · 특성에 따른 가속 vs 치명 분기",
@@ -8134,14 +8145,57 @@
 "weight":0.08
 }
 ],
+"seesaw_ratios":[
+{
+"inverse_ratio":0.42,
+"label_a_ko":"MP5",
+"label_b_ko":"정신력",
+"pair_ko":"MP5 1 ↔ 정신력",
+"ratio":2.4,
+"stat_a":"mp5",
+"stat_b":"spirit",
+"summary_ko":"MP5 1 ≈ 정신력 2.40 (정신력 1 = MP5 0.42 상당)"
+},
+{
+"inverse_ratio":0.56,
+"label_a_ko":"MP5",
+"label_b_ko":"지능",
+"pair_ko":"MP5 1 ↔ 지능",
+"ratio":1.78,
+"stat_a":"mp5",
+"stat_b":"intellect",
+"summary_ko":"MP5 1 ≈ 지능 1.78 (지능 1 = MP5 0.56 상당)"
+},
+{
+"inverse_ratio":0.84,
+"label_a_ko":"치유량",
+"label_b_ko":"MP5",
+"pair_ko":"치유량 1 ↔ MP5",
+"ratio":1.19,
+"stat_a":"healing_power",
+"stat_b":"mp5",
+"summary_ko":"치유량 1 ≈ MP5 1.19 (MP5 1 = 치유량 0.84 상당)"
+},
+{
+"inverse_ratio":0.74,
+"label_a_ko":"가속도",
+"label_b_ko":"치명타",
+"pair_ko":"가속도 1 ↔ 치명타",
+"ratio":1.36,
+"stat_a":"haste_rating",
+"stat_b":"crit_rating",
+"summary_ko":"가속도 1 ≈ 치명타 1.36 (치명타 1 = 가속도 0.74 상당)"
+}
+],
 "selected_build_id":"priest_healer_holy",
 "source":"ui/specs/priest/healer/presets.ts:45-91, sim/core/mana.go:15-18",
 "spec_ko":"신성 · 수양 사제 힐러",
+"stats_source_tag_ko":"서버 실측",
 "target_env":"raid",
 "target_env_ko":"60 레이드 (+3 우두머리)",
 "traps":[
-"정신력만 높고 치유량/MP5가 비어 있는 고레벨 천 장비는 실제 힐량·마나 효율이 크게 떨어집니다.",
-"3분 단기전에서는 치유량·가속이 앞서지만, 4~5분 장기전에서는 MP5·지능이 최우선으로 올라옵니다."
+"치유량(+Healing) 없이 정신력만 높은 장비는 총 힐량이 부족해집니다. 정신력을 버릴 필요는 없으나 반드시 치유량·MP5·지능과 시소 교환비(EP 합산)로 비교하세요.",
+"3분 단기전에서는 치유량·가속이 앞서지만, 4~5분 장기전에서는 MP5·지능·정신력 마나 지속 스탯 비중이 크게 올라옵니다."
 ]
 },
 "total_slots":16
@@ -10138,8 +10192,8 @@
 ]
 },
 {
-"ah_buyout_c":2420000,
-"ah_listings":3,
+"ah_buyout_c":2410000,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":3980000,
@@ -11941,7 +11995,7 @@
 },
 {
 "ah_buyout_c":100000,
-"ah_listings":3,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -15394,6 +15448,8 @@
 "armory_talent_summary":"조화 5 / 야성 24 / 회복 8",
 "cap_gauges":[
 {
+"bis_preset_pct":2.0,
+"bis_preset_rating":20,
 "current_pct":0.0,
 "diff_pct":-8.0,
 "fill_pct":0,
@@ -15406,6 +15462,7 @@
 "post_cap_ep":0.0,
 "pre_cap_ep":0.58,
 "source":"ui/specs/druid/feralcat/spec.ts:75",
+"source_tag_ko":"서버 실측",
 "stat_key":"hit_rating",
 "status":"under",
 "status_ko":"부족 8.0% (평점 +80 필요)",
@@ -15413,9 +15470,12 @@
 "talent_pct":0.0,
 "target_pct":8.0,
 "target_rating":80,
+"target_tag_ko":"이론 하드캡",
 "unit":"%"
 },
 {
+"bis_preset_pct":0.0,
+"bis_preset_rating":0,
 "current_pct":0.0,
 "diff_pct":-6.5,
 "fill_pct":0,
@@ -15428,6 +15488,7 @@
 "post_cap_ep":0.0,
 "pre_cap_ep":0.55,
 "source":"ui/specs/druid/feralcat/spec.ts:75",
+"source_tag_ko":"서버 실측",
 "stat_key":"expertise_rating",
 "status":"under",
 "status_ko":"부족 6.5% (평점 +65 필요)",
@@ -15435,6 +15496,7 @@
 "talent_pct":0.0,
 "target_pct":6.5,
 "target_rating":65,
+"target_tag_ko":"이론 하드캡",
 "unit":"%"
 }
 ],
@@ -15484,14 +15546,14 @@
 "title":"주문 적중 16%가 아니라 17.0%"
 },
 {
-"detail":"50 이하 정신력/4(초당), 50 초과 6.25+정신력/8(초당) 공식이므로 힐러는 정신력보다 MP5·지능 효율이 크게 높습니다.",
-"source":"sim/core/mana.go:15-18",
-"title":"정신력은 50 초과 시 재생 효율이 절반으로 감소"
+"detail":"WoW Forever 명상은 2004 클래식(15%)이 아니라 전투 중 정신력 회복 50%를 유지합니다. 정신력 50 초과 후에도 초당 정신력/8(전투 중 0.3125 MP5/정신력)로 계속 작동하므로 정신력을 버릴 필요 없이 시소 교환비(MP5 1 ≈ 정신력 2.2~3.0)로 MP5·지능과 저울질합니다.",
+"source":"sim/core/mana.go:15-18, static-forever-kr talent #135370",
+"title":"힐러 명상(Meditation) 3/3 = 전투 중 정신력 회복 50% (클래식 15% 아님)"
 },
 {
-"detail":"방어 숙련도 +140으로 치명타 면역(5.6%)을 넘기면 방숙 효율이 급락하며, 우두머리 회피·무막 가속을 막는 숙련도(EP 2.06~3.55)와 체력이 최우선이 됩니다.",
+"detail":"레이드 우두머리 치명타 면역 이론 한계는 방어 숙련도 +140(5.6%)이지만, wowsims/forever 프리레이드 공식 균형 세트도 +140을 억지로 채우지 않고 체력·숙련도(EP 2.06~3.55)·적중과 균형을 맞춥니다.",
 "source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:50-95",
-"title":"탱커 치명타 면역 5.6% 달성 후에는 방숙 대신 숙련도 6.5%"
+"title":"탱커 치명타 면역 +140은 이론 한계 · 프리레이드에선 체력·숙련 시소 균형"
 }
 ],
 "preset_id":"druid_feralcat_preraid",
@@ -15557,9 +15619,42 @@
 "weight":0.24
 }
 ],
+"seesaw_ratios":[
+{
+"inverse_ratio":0.88,
+"label_a_ko":"민첩",
+"label_b_ko":"힘",
+"pair_ko":"민첩 1 ↔ 힘",
+"ratio":1.13,
+"stat_a":"agility",
+"stat_b":"strength",
+"summary_ko":"민첩 1 ≈ 힘 1.13 (힘 1 = 민첩 0.88 상당)"
+},
+{
+"inverse_ratio":0.78,
+"label_a_ko":"민첩",
+"label_b_ko":"치명타",
+"pair_ko":"민첩 1 ↔ 치명타",
+"ratio":1.28,
+"stat_a":"agility",
+"stat_b":"crit_rating",
+"summary_ko":"민첩 1 ≈ 치명타 1.28 (치명타 1 = 민첩 0.78 상당)"
+},
+{
+"inverse_ratio":0.4,
+"label_a_ko":"힘",
+"label_b_ko":"전투력",
+"pair_ko":"힘 1 ↔ 전투력",
+"ratio":2.5,
+"stat_a":"strength",
+"stat_b":"attack_power",
+"summary_ko":"힘 1 ≈ 전투력 2.50 (전투력 1 = 힘 0.40 상당)"
+}
+],
 "selected_build_id":"druid_feral_cat",
 "source":"ui/specs/druid/feral_ep.ts:8-25, ui/specs/druid/feralcat/spec.ts:75",
 "spec_ko":"야성 드루이드 (표범 딜러)",
+"stats_source_tag_ko":"서버 실측",
 "target_env":"raid",
 "target_env_ko":"60 레이드 (+3 우두머리)",
 "traps":[
@@ -15620,12 +15715,12 @@
 {
 "bis_gear_pct":0.72,
 "bis_gear_rating":18,
-"bis_total_pct":1.04,
+"bis_total_pct":0.72,
 "key":"crit_immunity",
 "label_ko":"치명타 면역 (피치명 감소)",
 "rating_per_pct":25.0,
 "stat_key":"defense_rating",
-"talent_pct":0.32,
+"talent_pct":0.0,
 "target_pct":5.6,
 "target_rating":140,
 "unit":"%"
@@ -15671,8 +15766,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":7200000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16175,7 +16270,7 @@
 "quality":"RARE"
 },
 "ep_delta":24.6,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -18230,7 +18325,7 @@
 "subclass_ko":"판금",
 "weapon_line_ko":null
 },
-"cap_warning":"치명타 면역 (피치명 감소) -13 감소 (캡 이탈 주의)",
+"cap_warning":null,
 "cur_ep":57.4,
 "current":{
 "enchant":null,
@@ -18731,7 +18826,7 @@
 "subclass_ko":"판금",
 "weapon_line_ko":null
 },
-"cap_warning":"치명타 면역 (피치명 감소) -3 감소 (캡 이탈 주의)",
+"cap_warning":null,
 "cur_ep":14.5,
 "current":{
 "enchant":null,
@@ -20283,7 +20378,7 @@
 "subclass_ko":"판금",
 "weapon_line_ko":null
 },
-"cap_warning":"치명타 면역 (피치명 감소) -6 감소 (캡 이탈 주의)",
+"cap_warning":null,
 "cur_ep":46.4,
 "current":{
 "enchant":null,
@@ -23459,7 +23554,7 @@
 "subclass_ko":"방패",
 "weapon_line_ko":null
 },
-"cap_warning":"치명타 면역 (피치명 감소) -5 감소 (캡 이탈 주의)",
+"cap_warning":null,
 "cur_ep":158.5,
 "current":{
 "enchant":null,
@@ -24084,28 +24179,34 @@
 "armory_talent_summary":"무기 2 / 분노 5 / 방어 32",
 "cap_gauges":[
 {
-"current_pct":1.52,
-"diff_pct":-4.08,
-"fill_pct":27,
-"gauge_kind":"hard_cap",
-"gear_pct":1.2,
-"gear_rating":30,
+"bis_preset_pct":0.72,
+"bis_preset_rating":18,
+"current_pct":1.72,
+"diff_pct":-3.88,
+"fill_pct":31,
+"gauge_kind":"theory_limit",
+"gear_pct":1.72,
+"gear_rating":43,
 "key":"crit_immunity",
 "label_ko":"치명타 면역 (피치명 감소)",
-"needed_rating":102,
+"needed_rating":97,
 "post_cap_ep":0.08,
 "pre_cap_ep":0.41,
 "source":"ui/specs/warrior/protection/spec.ts:94",
+"source_tag_ko":"서버 실측",
 "stat_key":"defense_rating",
-"status":"under",
-"status_ko":"부족 4.08% (평점 +102 필요)",
-"talent_note_ko":"방어숙련 1 = 0.04% · 레이드 5.6%(+140 방숙) 달성 시 치명타 면역 완료, 이후 효율 급락",
-"talent_pct":0.32,
+"status":"info",
+"status_ko":"현재 +43 (1.72%) · 이론 한계 +140 (5.6%)",
+"talent_note_ko":"방어숙련 1 = 0.04% · 이론 레이드 한계 +140(5.6%). 단, wowsims/forever Pre-BiS 균형 세트는 생존·어글 시소 균형상 프리레이드에서 +140보다 훨씬 낮게 세팅합니다.",
+"talent_pct":0.0,
 "target_pct":5.6,
 "target_rating":140,
+"target_tag_ko":"이론 레이드 한계",
 "unit":"%"
 },
 {
+"bis_preset_pct":3.1,
+"bis_preset_rating":31,
 "current_pct":0.0,
 "diff_pct":-6.5,
 "fill_pct":0,
@@ -24118,6 +24219,7 @@
 "post_cap_ep":0.35,
 "pre_cap_ep":2.06,
 "source":"ui/specs/warrior/protection/presets.ts:80",
+"source_tag_ko":"서버 실측",
 "stat_key":"expertise_rating",
 "status":"under",
 "status_ko":"부족 6.5% (평점 +65 필요)",
@@ -24125,9 +24227,12 @@
 "talent_pct":0.0,
 "target_pct":6.5,
 "target_rating":65,
+"target_tag_ko":"이론 하드캡",
 "unit":"%"
 },
 {
+"bis_preset_pct":8.3,
+"bis_preset_rating":83,
 "current_pct":0.5,
 "diff_pct":-7.5,
 "fill_pct":6,
@@ -24140,6 +24245,7 @@
 "post_cap_ep":0.04,
 "pre_cap_ep":0.65,
 "source":"ui/specs/warrior/protection/spec.ts:92, presets.ts:77",
+"source_tag_ko":"서버 실측",
 "stat_key":"hit_rating",
 "status":"under",
 "status_ko":"부족 7.5% (평점 +75 필요)",
@@ -24147,6 +24253,7 @@
 "talent_pct":0.0,
 "target_pct":8.0,
 "target_rating":80,
+"target_tag_ko":"이론 하드캡",
 "unit":"%"
 }
 ],
@@ -24196,21 +24303,21 @@
 "title":"주문 적중 16%가 아니라 17.0%"
 },
 {
-"detail":"50 이하 정신력/4(초당), 50 초과 6.25+정신력/8(초당) 공식이므로 힐러는 정신력보다 MP5·지능 효율이 크게 높습니다.",
-"source":"sim/core/mana.go:15-18",
-"title":"정신력은 50 초과 시 재생 효율이 절반으로 감소"
+"detail":"WoW Forever 명상은 2004 클래식(15%)이 아니라 전투 중 정신력 회복 50%를 유지합니다. 정신력 50 초과 후에도 초당 정신력/8(전투 중 0.3125 MP5/정신력)로 계속 작동하므로 정신력을 버릴 필요 없이 시소 교환비(MP5 1 ≈ 정신력 2.2~3.0)로 MP5·지능과 저울질합니다.",
+"source":"sim/core/mana.go:15-18, static-forever-kr talent #135370",
+"title":"힐러 명상(Meditation) 3/3 = 전투 중 정신력 회복 50% (클래식 15% 아님)"
 },
 {
-"detail":"방어 숙련도 +140으로 치명타 면역(5.6%)을 넘기면 방숙 효율이 급락하며, 우두머리 회피·무막 가속을 막는 숙련도(EP 2.06~3.55)와 체력이 최우선이 됩니다.",
+"detail":"레이드 우두머리 치명타 면역 이론 한계는 방어 숙련도 +140(5.6%)이지만, wowsims/forever 프리레이드 공식 균형 세트도 +140을 억지로 채우지 않고 체력·숙련도(EP 2.06~3.55)·적중과 균형을 맞춥니다.",
 "source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:50-95",
-"title":"탱커 치명타 면역 5.6% 달성 후에는 방숙 대신 숙련도 6.5%"
+"title":"탱커 치명타 면역 +140은 이론 한계 · 프리레이드에선 체력·숙련 시소 균형"
 }
 ],
 "preset_id":"warrior_prot_balanced",
 "priority_steps":[
 {
-"phase":"1순위 · 치명타 면역 5.6% (장비 방어숙련 +140)",
-"rule":"레이드 우두머리 급사 방지의 필수선입니다. 단, 5.6%를 달성한 직후부터는 추가 방어숙련의 효율이 급격히 떨어집니다."
+"phase":"1순위 · 치명타 면역 이론 한계 (+140 방숙) & 프리레이드 시소 균형",
+"rule":"레이드 우두머리 치명타 면역 이론 한계는 방어 숙련도 +140(5.6%)이지만, wowsims/forever Pre-BiS 균형 세트는 프리레이드 단계에서 체력·숙련도·적중과 시소 균형을 맞추며 점진적으로 방어도를 높입니다."
 },
 {
 "phase":"2순위 · 숙련 6.5% (EP 2.06) + 적중 8.0%",
@@ -24269,9 +24376,42 @@
 "weight":0.41
 }
 ],
+"seesaw_ratios":[
+{
+"inverse_ratio":0.56,
+"label_a_ko":"숙련도",
+"label_b_ko":"체력",
+"pair_ko":"숙련도 1 ↔ 체력",
+"ratio":1.79,
+"stat_a":"expertise_rating",
+"stat_b":"stamina",
+"summary_ko":"숙련도 1 ≈ 체력 1.79 (체력 1 = 숙련도 0.56 상당)"
+},
+{
+"inverse_ratio":0.36,
+"label_a_ko":"체력",
+"label_b_ko":"방어 숙련도",
+"pair_ko":"체력 1 ↔ 방어 숙련도",
+"ratio":2.8,
+"stat_a":"stamina",
+"stat_b":"defense_rating",
+"summary_ko":"체력 1 ≈ 방어 숙련도 2.80 (방어 숙련도 1 = 체력 0.36 상당)"
+},
+{
+"inverse_ratio":0.7,
+"label_a_ko":"체력",
+"label_b_ko":"방패 피해 방어량",
+"pair_ko":"체력 1 ↔ 방패 피해 방어량",
+"ratio":1.44,
+"stat_a":"stamina",
+"stat_b":"block_value",
+"summary_ko":"체력 1 ≈ 방패 피해 방어량 1.44 (방패 피해 방어량 1 = 체력 0.70 상당)"
+}
+],
 "selected_build_id":"warrior_prot_balanced_build",
 "source":"ui/specs/warrior/protection/spec.ts:91-97, presets.ts:68-95",
 "spec_ko":"방어 전사 탱커 (균형)",
+"stats_source_tag_ko":"서버 실측",
 "target_env":"raid",
 "target_env_ko":"60 레이드 (+3 우두머리)",
 "traps":[
