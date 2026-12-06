@@ -184,6 +184,34 @@
             </div>
           </div>
         </div>
+
+        <!-- 5. Visual 3-Person Reputation Board (Collapsed Reference at Bottom) -->
+        <details id="wr-reputation-details" class="section-block surface-section wr-rep-details">
+          <summary class="wr-rep-summary">
+            <div class="wr-rep-summary-title">
+              <h3>3인 평판 현황판</h3>
+              <span class="muted">만렙·보상용 참고 정보 (우선순위 하단 배치)</span>
+            </div>
+            <div class="wr-rep-summary-right">
+              <span id="wr-rep-summary-meta" class="wr-rep-summary-meta">평판 불러오는 중…</span>
+              <span class="wr-rep-chevron" aria-hidden="true">▾</span>
+            </div>
+          </summary>
+
+          <div class="wr-rep-body">
+            <div class="wr-rep-toolbar">
+              <div class="wr-rep-filters" role="group" aria-label="평판 세력 분류">
+                <button type="button" class="wr-rep-filter-btn" data-rep-filter="endgame" aria-pressed="true">핵심 · 엔드게임</button>
+                <button type="button" class="wr-rep-filter-btn" data-rep-filter="alliance_cities" aria-pressed="false">얼라이언스 대도시</button>
+                <button type="button" class="wr-rep-filter-btn" data-rep-filter="all" aria-pressed="false">전체 (필드 포함)</button>
+              </div>
+              <span class="muted wr-rep-legend">금색 <strong>+N</strong> 표시는 다음 평판 단계까지 250점 이내</span>
+            </div>
+            <div id="wr-rep-board" class="wr-rep-board" aria-live="polite">
+              <div class="empty-state">평판 현황을 불러오는 중…</div>
+            </div>
+          </div>
+        </details>
       </div>
     </section>
 

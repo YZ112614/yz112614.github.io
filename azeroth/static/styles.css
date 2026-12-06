@@ -1485,6 +1485,293 @@ html, body {
   border: 1px solid var(--line-strong);
 }
 
+/* 5. Visual 3-Person Reputation Board (Collapsed Reference at Bottom) */
+.wr-rep-details {
+  gap: 0;
+}
+
+.wr-rep-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  flex-wrap: wrap;
+  cursor: pointer;
+  user-select: none;
+}
+
+.wr-rep-summary::-webkit-details-marker {
+  display: none;
+}
+
+.wr-rep-summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+  border-radius: 5px;
+}
+
+.wr-rep-summary-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem 0.75rem;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.wr-rep-summary-right {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-left: auto;
+}
+
+.wr-rep-summary-meta {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--gold-soft);
+  font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+}
+
+.wr-rep-chevron {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 5px;
+  border: 1px solid var(--line-subtle);
+  background: var(--surface-recessed);
+  color: var(--gold-soft);
+  font-size: var(--text-sm);
+  transition: transform var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+
+.wr-rep-summary:hover .wr-rep-chevron {
+  border-color: var(--line-brass);
+  color: var(--gold);
+}
+
+.wr-rep-details[open] .wr-rep-chevron {
+  transform: rotate(180deg);
+}
+
+.wr-rep-body {
+  margin-top: 0.95rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.wr-rep-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  flex-wrap: wrap;
+}
+
+.wr-rep-filters {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 7px;
+  background: var(--surface-recessed);
+  border: 1px solid var(--line-subtle);
+  flex-wrap: wrap;
+}
+
+.wr-rep-filter-btn {
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  padding: 0.38rem 0.8rem;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: background-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+
+.wr-rep-filter-btn:hover {
+  color: var(--ink-light);
+}
+
+.wr-rep-filter-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+
+.wr-rep-filter-btn[aria-pressed="true"] {
+  background: var(--surface-3);
+  color: var(--gold);
+}
+
+.rep-filter-cnt {
+  font-size: var(--text-micro);
+  font-weight: 700;
+  opacity: 0.78;
+  font-variant-numeric: tabular-nums;
+}
+
+.wr-rep-legend strong {
+  color: var(--gold);
+}
+
+.wr-rep-board {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.rep-head-row,
+.rep-row {
+  display: grid;
+  grid-template-columns: minmax(210px, 1.35fr) repeat(3, minmax(0, 1fr));
+  gap: 0.6rem 1.05rem;
+  align-items: center;
+}
+
+.rep-head-row {
+  padding: 0 0 0.55rem;
+  border-bottom: 1px solid var(--line-strong);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--gold-soft);
+}
+
+.rep-head-member {
+  transition: opacity var(--t-fast) var(--ease-out);
+}
+
+.rep-head-member.is-dimmed,
+.rep-member-cell.is-dimmed {
+  opacity: 0.38;
+}
+
+.rep-row {
+  padding: 0.68rem 0;
+  border-bottom: 1px solid var(--line-subtle);
+  transition: background-color var(--t-fast) var(--ease-out);
+}
+
+.rep-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0.1rem;
+}
+
+.rep-faction-col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+.rep-faction-name {
+  font-size: var(--text-body);
+  font-weight: 700;
+  color: var(--ink-light);
+  line-height: 1.3;
+  word-break: keep-all;
+}
+
+.rep-faction-note {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.rep-member-cell {
+  min-width: 0;
+  transition: opacity var(--t-fast) var(--ease-out);
+}
+
+.rep-mobile-owner {
+  display: none;
+}
+
+.rep-cell-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  min-width: 0;
+}
+
+.rep-cell-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem;
+  font-size: var(--text-micro);
+  line-height: 1.25;
+}
+
+.rep-standing {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.rep-nums {
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.rep-near-tag {
+  color: var(--gold);
+  font-weight: 800;
+  margin-left: 0.3rem;
+}
+
+.rep-undiscovered {
+  color: rgba(158, 166, 184, 0.42);
+  font-size: var(--text-sm);
+  display: inline-block;
+}
+
+.rep-bar-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--surface-recessed);
+  border: 1px solid var(--line-subtle);
+  overflow: hidden;
+}
+
+.rep-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  min-width: 2px;
+}
+
+/* WoW Standing Tier Colors (0=Hated .. 7=Exalted) */
+.rep-standing.tier-0 { color: #c94040; }
+.rep-standing.tier-1 { color: #df5858; }
+.rep-standing.tier-2 { color: #e5844a; }
+.rep-standing.tier-3 { color: #d9a441; }
+.rep-standing.tier-4 { color: #7cc453; }
+.rep-standing.tier-5 { color: #45e38c; }
+.rep-standing.tier-6 { color: #38c9b4; }
+.rep-standing.tier-7 { color: #f0c351; }
+
+.rep-bar-fill.tier-0 { background: #c94040; }
+.rep-bar-fill.tier-1 { background: #df5858; }
+.rep-bar-fill.tier-2 { background: #e5844a; }
+.rep-bar-fill.tier-3 { background: #d9a441; }
+.rep-bar-fill.tier-4 { background: #7cc453; }
+.rep-bar-fill.tier-5 { background: #45e38c; }
+.rep-bar-fill.tier-6 { background: #38c9b4; }
+.rep-bar-fill.tier-7 { background: #f0c351; }
+
 /* ── TAB 2: TradeSkillFrame Split Workbench ── */
 .tradeskill-split {
   display: grid;
@@ -4491,6 +4778,30 @@ html, body {
   }
   .workbench-pane {
     position: static;
+  }
+  .rep-head-row {
+    display: none;
+  }
+  .rep-row {
+    grid-template-columns: 1fr;
+    gap: 0.48rem;
+    padding: 0.78rem 0;
+  }
+  .rep-member-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+  .rep-mobile-owner {
+    display: inline-block;
+    min-width: 2.3rem;
+    font-size: var(--text-sm);
+    font-weight: 700;
+    flex: none;
+  }
+  .rep-cell-body {
+    flex: 1;
+    min-width: 0;
   }
 }
 

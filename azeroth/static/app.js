@@ -45,6 +45,7 @@ const AZ_SPELL_FALLBACK='jpg';
     batchSize: 5,
     charFilter: '',
     warroomDungeonArea: null,
+    repFilter: 'endgame',
     itemsById: new Map(),
     itemsByName: new Map(),
     party: [],
@@ -1082,7 +1083,7 @@ const AZ_SPELL_FALLBACK='jpg';
       noticeEl.hidden = true;
     }
 
-    // 1. Compact Activity Ticker & Priority Radar
+    // 1. Compact Activity Ticker & Priority Radar (hidden cleanly when 0 urgent alerts & 0 deltas)
     const radarEl = $('#warroom-radar');
     const alerts = (data.cliff_radar?.alerts || []).filter((a) => !filterSlug || a.slug === filterSlug);
     const deltas = (data.party_deltas || []).filter((d) => !filterSlug || d.slug === filterSlug);
@@ -1097,46 +1098,51 @@ const AZ_SPELL_FALLBACK='jpg';
         deltaItems.push(`<span class="ticker-entry"><strong style="color:${esc(d.class_color)}">${esc(d.owner)}</strong> ${esc(parts.join(', '))}</span>`);
       }
     }
-    const tickerHtml = deltaItems.length
-      ? `<div class="wr-activity-ticker"><span class="ticker-label">최근 변화</span><div class="ticker-items">${deltaItems.join('<span class="ticker-sep" aria-hidden="true">·</span>')}</div></div>`
-      : '';
 
-    const renderAlertCard = (a) => {
-      const sevCls = a.severity === 'high' ? 'sev-high' : 'sev-warn';
-      const kindLbl = a.kind === 'prof_cap' ? '숙련 상한' : a.kind === 'rep_cliff' ? '평판 임박' : a.kind === 'talent_unspent' ? '특성 미배분' : '빈 슬롯';
-      let synHtml = '';
-      if (a.synergy) {
-        synHtml = `<div class="radar-synergy-line">
-          <span>진규 #${a.synergy.recipe_id} ${esc(a.synergy.item_name_ko)} 제작 원가</span>
-          ${renderCoins(a.synergy.craft_cost_c, 'gold')}
-          ${a.synergy.ah_buyout_c ? `<span class="muted">(경매장 ${copperLabel(a.synergy.ah_buyout_c)})</span>` : ''}
-        </div>`;
-      }
-      return `<article class="radar-pill ${sevCls}">
-        <div class="radar-pill-top">
-          <span class="radar-owner" style="color:${esc(a.class_color)}">${esc(a.owner)} · ${esc(a.title)}</span>
-          <span class="radar-kind ${sevCls}">${kindLbl}</span>
-        </div>
-        <div class="radar-pill-msg">${esc(a.message)}</div>
-        ${synHtml}
-      </article>`;
-    };
+    if (alerts.length === 0 && deltaItems.length === 0) {
+      radarEl.hidden = true;
+      radarEl.innerHTML = '';
+    } else {
+      radarEl.hidden = false;
+      const tickerHtml = deltaItems.length
+        ? `<div class="wr-activity-ticker"><span class="ticker-label">최근 변화</span><div class="ticker-items">${deltaItems.join('<span class="ticker-sep" aria-hidden="true">·</span>')}</div></div>`
+        : '';
 
-    const primaryAlerts = alerts.slice(0, 3);
-    const overflowAlerts = alerts.slice(3, 10);
-    let alertsHtml = '';
-    if (primaryAlerts.length) {
-      alertsHtml = `<div class="warroom-radar">${primaryAlerts.map(renderAlertCard).join('')}</div>`;
-      if (overflowAlerts.length) {
-        alertsHtml += `<details class="radar-more">
-          <summary>추가 절벽 알림 ${overflowAlerts.length}건 더 보기</summary>
-          <div class="warroom-radar">${overflowAlerts.map(renderAlertCard).join('')}</div>
-        </details>`;
+      const renderAlertCard = (a) => {
+        const sevCls = a.severity === 'high' ? 'sev-high' : 'sev-warn';
+        const kindLbl = a.kind === 'prof_cap' ? '숙련 상한' : a.kind === 'talent_unspent' ? '특성 미배분' : '빈 슬롯';
+        let synHtml = '';
+        if (a.synergy) {
+          synHtml = `<div class="radar-synergy-line">
+            <span>진규 #${a.synergy.recipe_id} ${esc(a.synergy.item_name_ko)} 제작 원가</span>
+            ${renderCoins(a.synergy.craft_cost_c, 'gold')}
+            ${a.synergy.ah_buyout_c ? `<span class="muted">(경매장 ${copperLabel(a.synergy.ah_buyout_c)})</span>` : ''}
+          </div>`;
+        }
+        return `<article class="radar-pill ${sevCls}">
+          <div class="radar-pill-top">
+            <span class="radar-owner" style="color:${esc(a.class_color)}">${esc(a.owner)} · ${esc(a.title)}</span>
+            <span class="radar-kind ${sevCls}">${kindLbl}</span>
+          </div>
+          <div class="radar-pill-msg">${esc(a.message)}</div>
+          ${synHtml}
+        </article>`;
+      };
+
+      const primaryAlerts = alerts.slice(0, 3);
+      const overflowAlerts = alerts.slice(3, 10);
+      let alertsHtml = '';
+      if (primaryAlerts.length) {
+        alertsHtml = `<div class="warroom-radar">${primaryAlerts.map(renderAlertCard).join('')}</div>`;
+        if (overflowAlerts.length) {
+          alertsHtml += `<details class="radar-more">
+            <summary>추가 절벽 알림 ${overflowAlerts.length}건 더 보기</summary>
+            <div class="warroom-radar">${overflowAlerts.map(renderAlertCard).join('')}</div>
+          </details>`;
+        }
       }
-    } else if (!tickerHtml) {
-      alertsHtml = '<div class="wr-activity-ticker"><span class="ticker-label">절벽 레이더</span><span class="muted">현재 임박한 숙련 상한, 미배분 특성, 평판 절벽 경보가 없습니다.</span></div>';
+      radarEl.innerHTML = tickerHtml + alertsHtml;
     }
-    radarEl.innerHTML = tickerHtml + alertsHtml;
 
     // 2. 3-Person Character War Cards
     const cardsEl = $('#warroom-cards');
@@ -1414,6 +1420,128 @@ const AZ_SPELL_FALLBACK='jpg';
         </article>`)
         .join('');
     }
+
+    // 5. Visual 3-Person Reputation Board (collapsed reference at bottom)
+    renderReputationBoard(data.reputation_board, data.party_cards || [], filterSlug);
+  }
+
+  function renderReputationBoard(board, partyCards, filterSlug) {
+    const metaEl = $('#wr-rep-summary-meta');
+    const boardEl = $('#wr-rep-board');
+    if (!boardEl) return;
+
+    const counts = board?.counts || { endgame: 0, alliance_cities: 0, neutral_misc: 0 };
+    const total = Number(board?.total_factions || 0);
+    const nearCnt = Number(board?.near_next_count || 0);
+
+    if (metaEl) {
+      if (!total) {
+        metaEl.textContent = '아머리 동기화 대기';
+      } else {
+        const parts = [
+          `핵심 ${counts.endgame || 0}`,
+          `대도시 ${counts.alliance_cities || 0}`,
+          `기타 ${counts.neutral_misc || 0}`,
+        ];
+        if (nearCnt > 0) parts.push(`승급 임박 ${nearCnt}건`);
+        metaEl.textContent = parts.join(' · ');
+      }
+    }
+
+    const activeFilter = state.repFilter || 'endgame';
+    const filterCounts = {
+      endgame: counts.endgame || 0,
+      alliance_cities: counts.alliance_cities || 0,
+      all: total,
+    };
+    const filterLabels = {
+      endgame: '핵심 · 엔드게임',
+      alliance_cities: '얼라이언스 대도시',
+      all: '전체 (필드 포함)',
+    };
+    $$('[data-rep-filter]').forEach((btn) => {
+      const fk = btn.dataset.repFilter;
+      btn.setAttribute('aria-pressed', String(fk === activeFilter));
+      const base = filterLabels[fk] || btn.textContent;
+      const cnt = filterCounts[fk];
+      btn.innerHTML = `${esc(base)} <span class="rep-filter-cnt">${cnt}</span>`;
+    });
+
+    const allFactions = board?.factions || [];
+    const filtered = activeFilter === 'all'
+      ? allFactions
+      : allFactions.filter((f) => f.group === activeFilter);
+
+    if (!filtered.length) {
+      boardEl.innerHTML = `<div class="empty-state">${total ? '선택한 분류에 해당하는 평판이 없습니다.' : '아머리 동기화 후 3인 평판 현황판이 표시됩니다.'}</div>`;
+      return;
+    }
+
+    const cardBySlug = new Map((partyCards || []).map((c) => [c.slug, c]));
+    const members = [
+      { slug: '한뼘-곁', owner: '유집', classColor: cardBySlug.get('한뼘-곁')?.class_color || '#FFFFFF' },
+      { slug: '돌아온-여니누', owner: '주연', classColor: cardBySlug.get('돌아온-여니누')?.class_color || '#FF7C0A' },
+      { slug: '용-구리', owner: '진규', classColor: cardBySlug.get('용-구리')?.class_color || '#C69B6D' },
+    ];
+
+    const headerHtml = `<div class="rep-head-row" aria-hidden="true">
+      <div class="rep-head-faction">세력 · 핵심 보상</div>
+      ${members
+        .map((m) => {
+          const dim = filterSlug && filterSlug !== m.slug ? ' is-dimmed' : '';
+          return `<div class="rep-head-member${dim}" style="color:${esc(m.classColor)}">${esc(m.owner)}</div>`;
+        })
+        .join('')}
+    </div>`;
+
+    const rowsHtml = filtered
+      .map((f) => {
+        const noteText = f.reward_note_ko || (f.group === 'neutral_misc' ? '중립 · 필드 세력' : '');
+        const cellsHtml = members
+          .map((m) => {
+            const rec = f.members?.[m.slug] || null;
+            const dim = filterSlug && filterSlug !== m.slug ? ' is-dimmed' : '';
+            const foc = filterSlug && filterSlug === m.slug ? ' is-focused' : '';
+            const mobileOwner = `<span class="rep-mobile-owner" style="color:${esc(m.classColor)}">${esc(m.owner)}</span>`;
+
+            if (!rec) {
+              return `<div class="rep-member-cell is-empty${dim}${foc}">
+                ${mobileOwner}
+                <span class="rep-undiscovered" aria-label="${esc(m.owner)} 미발견">-</span>
+              </div>`;
+            }
+
+            const tier = Math.max(0, Math.min(7, Number(rec.tier ?? 3)));
+            const pct = Math.max(0, Math.min(100, Number(rec.pct ?? 0)));
+            const nearTag = rec.near_next
+              ? `<span class="rep-near-tag" title="다음 평판 단계까지 ${rec.remaining}점 남음">+${rec.remaining}</span>`
+              : '';
+            return `<div class="rep-member-cell${dim}${foc}">
+              ${mobileOwner}
+              <div class="rep-cell-body">
+                <div class="rep-cell-top">
+                  <span class="rep-standing tier-${tier}">${esc(rec.standing_ko)}</span>
+                  <span class="rep-nums">${Number(rec.value).toLocaleString()}/${Number(rec.max).toLocaleString()}${nearTag}</span>
+                </div>
+                <div class="rep-bar-track" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="${esc(m.owner)} ${esc(f.name_ko)} ${esc(rec.standing_ko)} ${rec.value}/${rec.max}">
+                  <div class="rep-bar-fill tier-${tier}" style="width:${pct}%"></div>
+                </div>
+              </div>
+            </div>`;
+          })
+          .join('');
+
+        return `<div class="rep-row">
+          <div class="rep-faction-col">
+            <div class="rep-faction-name">${esc(f.name_ko)}</div>
+            ${noteText ? `<div class="rep-faction-note">${esc(noteText)}</div>` : ''}
+          </div>
+          ${cellsHtml}
+        </div>`;
+      })
+      .join('');
+
+    boardEl.innerHTML = headerHtml + rowsHtml;
   }
 
   // ── TAB 1.5: Personalized BiS & Dungeon Farming Map ──
@@ -3578,6 +3706,18 @@ const AZ_SPELL_FALLBACK='jpg';
     playSfx('click');
     renderPartyFrames();
     renderWarroom();
+  });
+
+  $$('[data-rep-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const next = btn.dataset.repFilter || 'endgame';
+      if (state.repFilter === next) return;
+      state.repFilter = next;
+      playSfx('click');
+      if (state.warroomData) {
+        renderReputationBoard(state.warroomData.reputation_board, state.warroomData.party_cards || [], state.charFilter || '');
+      }
+    });
   });
 
   $('#btn-sync-profile').addEventListener('click', async () => {
