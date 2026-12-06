@@ -559,7 +559,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":39899,
-"ah_listings":4,
+"ah_listings":5,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -575,8 +575,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (3골 98실 99코)"
 },
 {
-"ah_buyout_c":80000,
-"ah_listings":14,
+"ah_buyout_c":100000,
+"ah_listings":9,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -592,8 +592,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":459452,
-"ah_listings":6,
+"ah_buyout_c":459443,
+"ah_listings":5,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -609,8 +609,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":2400000,
-"ah_listings":2,
+"ah_buyout_c":2450000,
+"ah_listings":4,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -644,7 +644,7 @@
 },
 {
 "ah_buyout_c":6950000,
-"ah_listings":2,
+"ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -658,6 +658,23 @@
 "slot_ko":"머리",
 "slug":"용-구리",
 "source_ko":"[전문기술 제작] 대장기술 제작"
+},
+{
+"ah_buyout_c":7990000,
+"ah_listings":1,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/18405.jpg",
+"ilvl":62,
+"ilvl_gain":null,
+"item_id":18405,
+"name_ko":"대마법사의 허리띠",
+"owner":"유집",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"허리",
+"slug":"한뼘-곁",
+"source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -792,23 +809,6 @@
 "path_kind":"crafted",
 "quality":"EPIC",
 "slot_ko":"손",
-"slug":"한뼘-곁",
-"source_ko":"[전문기술 제작] 재봉술 제작"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/18405.jpg",
-"ilvl":62,
-"ilvl_gain":null,
-"item_id":18405,
-"name_ko":"대마법사의 허리띠",
-"owner":"유집",
-"path_kind":"crafted",
-"quality":"EPIC",
-"slot_ko":"허리",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
@@ -1251,8 +1251,8 @@
 }
 },
 {
-"ah_buyout_c":106100,
-"ah_listings":22,
+"ah_buyout_c":46100,
+"ah_listings":24,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2947,8 +2947,8 @@
 ]
 },
 {
-"ah_buyout_c":459452,
-"ah_listings":6,
+"ah_buyout_c":459443,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4290,8 +4290,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":7990000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4779,7 +4779,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":38.0,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -5275,7 +5275,7 @@
 },
 {
 "ah_buyout_c":39899,
-"ah_listings":4,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -10567,8 +10567,8 @@
 ]
 },
 {
-"ah_buyout_c":2400000,
-"ah_listings":2,
+"ah_buyout_c":2450000,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":3980000,
@@ -12369,8 +12369,8 @@
 ]
 },
 {
-"ah_buyout_c":80000,
-"ah_listings":14,
+"ah_buyout_c":100000,
+"ah_listings":9,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16101,7 +16101,7 @@
 "slots":[
 {
 "ah_buyout_c":6950000,
-"ah_listings":2,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
