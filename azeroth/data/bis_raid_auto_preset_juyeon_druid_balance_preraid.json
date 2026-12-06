@@ -1090,8 +1090,8 @@
 }
 },
 {
-"ah_buyout_c":340000,
-"ah_listings":4,
+"ah_buyout_c":350000,
+"ah_listings":2,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1115,13 +1115,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (34골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (35골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (34골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (35골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 34골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 35골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1131,9 +1131,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (34골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (35골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 34골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 35골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1156,9 +1156,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (34골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (35골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 34골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 35골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1421,7 +1421,7 @@
 },
 {
 "ah_buyout_c":729900,
-"ah_listings":4,
+"ah_listings":2,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2131,8 +2131,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2401400,
-"ah_listings":2,
+"ah_buyout_c":2400000,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -9984,8 +9984,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2401400,
-"ah_listings":2,
+"ah_buyout_c":2400000,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
