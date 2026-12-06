@@ -66,6 +66,14 @@
       if (u.pathname === '/api/tiers') {
         return jsonRes(await getData(m.tiers || 'tiers.json'));
       }
+      if (u.pathname === '/api/talents') {
+        const slug = u.searchParams.get('char_slug') || '';
+        const build = u.searchParams.get('build_id') || '';
+        const map = m.talents || {};
+        const file = (build && map[slug + '|' + build]) || map[slug] || map[''];
+        if (!file) return jsonRes({ detail: RO_MSG }, 404);
+        return jsonRes(await getData(file));
+      }
     } catch (e) {
       return jsonRes({ detail: String(e && e.message || e) }, 502);
     }
