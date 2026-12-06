@@ -484,7 +484,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":209999,
-"ah_listings":26,
+"ah_listings":25,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -500,8 +500,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":2500000,
-"ah_listings":2,
+"ah_buyout_c":2370000,
+"ah_listings":3,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -3992,7 +3992,7 @@
 },
 {
 "ah_buyout_c":209999,
-"ah_listings":26,
+"ah_listings":25,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6496,7 +6496,7 @@
 },
 {
 "ah_buyout_c":745000,
-"ah_listings":10,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6853,7 +6853,7 @@
 },
 {
 "ah_buyout_c":745000,
-"ah_listings":10,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -8596,7 +8596,7 @@
 },
 {
 "ah_buyout_c":283999,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -10594,8 +10594,8 @@
 }
 },
 {
-"ah_buyout_c":44500,
-"ah_listings":7,
+"ah_buyout_c":44800,
+"ah_listings":6,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -20480,8 +20480,8 @@
 ]
 },
 {
-"ah_buyout_c":2500000,
-"ah_listings":2,
+"ah_buyout_c":2370000,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,

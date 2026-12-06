@@ -444,7 +444,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":90000,
-"ah_listings":8,
+"ah_listings":7,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10256.jpg",
@@ -461,7 +461,7 @@
 },
 {
 "ah_buyout_c":209999,
-"ah_listings":26,
+"ah_listings":25,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -477,8 +477,25 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":2500000,
-"ah_listings":2,
+"ah_buyout_c":1239555,
+"ah_listings":5,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/252486.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":252486,
+"name_ko":"무쇠깃털 다리보호구",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"다리",
+"slug":"돌아온-여니누",
+"source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":2370000,
+"ah_listings":3,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -764,23 +781,6 @@
 "slot_ko":"손가락 2",
 "slug":"한뼘-곁",
 "source_ko":"[필드 퀘스트] 하이잘 산 · 제레만에게 보고"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/272439.jpg",
-"ilvl":65,
-"ilvl_gain":null,
-"item_id":272439,
-"name_ko":"평온의 지대",
-"owner":"유집",
-"path_kind":"vendor",
-"quality":"RARE",
-"slot_ko":"장신구 2",
-"slug":"한뼘-곁",
-"source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환"
 }
 ],
 "party_bis":[
@@ -3952,7 +3952,7 @@
 },
 {
 "ah_buyout_c":209999,
-"ah_listings":26,
+"ah_listings":25,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6456,7 +6456,7 @@
 },
 {
 "ah_buyout_c":745000,
-"ah_listings":10,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6813,7 +6813,7 @@
 },
 {
 "ah_buyout_c":745000,
-"ah_listings":10,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -9255,7 +9255,7 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":4508200,
+"ah_buyout_c":4300000,
 "ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
@@ -10781,7 +10781,7 @@
 },
 {
 "ah_buyout_c":90000,
-"ah_listings":8,
+"ah_listings":7,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12316,8 +12316,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":1239555,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12787,7 +12787,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":52.2,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -20911,8 +20911,8 @@
 ]
 },
 {
-"ah_buyout_c":2500000,
-"ah_listings":2,
+"ah_buyout_c":2370000,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
