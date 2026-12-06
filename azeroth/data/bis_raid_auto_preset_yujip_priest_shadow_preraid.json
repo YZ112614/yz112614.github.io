@@ -560,7 +560,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":32499,
-"ah_listings":3,
+"ah_listings":4,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -577,7 +577,7 @@
 },
 {
 "ah_buyout_c":129800,
-"ah_listings":15,
+"ah_listings":13,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -594,7 +594,7 @@
 },
 {
 "ah_buyout_c":400000,
-"ah_listings":8,
+"ah_listings":6,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -627,25 +627,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2370000,
-"ah_listings":2,
-"class_color":"#C69B6D",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/287033.jpg",
-"ilvl":58,
-"ilvl_gain":null,
-"item_id":287033,
-"name_ko":"Furbolg Berserker's Boots",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"RARE",
-"slot_ko":"발",
-"slug":"용-구리",
-"source_ko":"아즈샤라 · 필드 몬스터 드랍"
-},
-{
 "ah_buyout_c":2405000,
-"ah_listings":2,
+"ah_listings":3,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -897,6 +880,23 @@
 "slot_ko":"주장비",
 "slug":"돌아온-여니누",
 "source_ko":"[알터랙 계곡 평판] 전장 평판(우호~확고) → 스톰파이크 병참장교"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#C69B6D",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/275736.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":275736,
+"name_ko":"베한의 뿔",
+"owner":"진규",
+"path_kind":"quest",
+"quality":"RARE",
+"slot_ko":"목",
+"slug":"용-구리",
+"source_ko":"[필드 퀘스트] 하이잘 산 · 하이잘 산 마무리 임무"
 }
 ],
 "party_bis":[
@@ -1252,7 +1252,7 @@
 }
 },
 {
-"ah_buyout_c":46000,
+"ah_buyout_c":45900,
 "ah_listings":23,
 "alt_role_ko":"차선",
 "coupled_swap":{
@@ -2703,7 +2703,7 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":3,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2949,7 +2949,7 @@
 },
 {
 "ah_buyout_c":400000,
-"ah_listings":8,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -5395,7 +5395,7 @@
 },
 {
 "ah_buyout_c":32499,
-"ah_listings":3,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -10725,7 +10725,7 @@
 },
 {
 "ah_buyout_c":2405000,
-"ah_listings":2,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":3750000,
@@ -12527,7 +12527,7 @@
 },
 {
 "ah_buyout_c":129800,
-"ah_listings":15,
+"ah_listings":13,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -20948,8 +20948,8 @@
 ]
 },
 {
-"ah_buyout_c":2370000,
-"ah_listings":2,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -21411,7 +21411,7 @@
 "quality":"RARE"
 },
 "ep_delta":26.1,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":false,
 "ilvl_gain":null,
 "owned":false,
