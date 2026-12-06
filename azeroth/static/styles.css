@@ -3953,6 +3953,505 @@ html, body {
   line-height: 1.45;
 }
 
+.sg-arch-head-right {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.sg-arch-open-btn,
+.sg-arch-tree-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.34rem 0.72rem;
+  border-radius: 5px;
+  border: 1px solid var(--line-brass);
+  background: rgba(186, 148, 72, 0.1);
+  color: var(--gold);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.25;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color var(--t-fast) var(--ease-out), background-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+
+.sg-arch-open-btn:hover,
+.sg-arch-open-btn:focus-visible,
+.sg-arch-tree-btn:hover,
+.sg-arch-tree-btn:focus-visible {
+  border-color: var(--gold);
+  background: rgba(240, 195, 81, 0.2);
+  color: #fff6d6;
+  outline: none;
+}
+
+.sg-arch-foot {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 0.35rem;
+  margin-top: auto;
+  border-top: 1px solid var(--line-subtle);
+}
+
+/* ── Rating & EP Help Disclosure Strip (Inside #bis-stat-guide) ── */
+.sg-help-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.sg-ep-help-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 6px;
+  background: var(--surface-recessed);
+  border: 1px solid var(--line-subtle);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--ink-light);
+  word-break: keep-all;
+}
+
+.sg-ep-help-list strong {
+  color: var(--gold);
+}
+
+.sg-ep-help-note {
+  color: var(--ink-muted);
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--line-subtle);
+}
+
+/* ── Authentic 3-Tree Official Korean Talent Viewer Modal ── */
+.talent-dialog {
+  width: min(1020px, calc(100vw - 24px));
+  max-height: calc(100vh - 28px);
+  background: var(--surface-1);
+  border: 1px solid var(--line-brass);
+  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.88);
+}
+
+.talent-dialog-inner {
+  padding: 1rem 1.2rem 1.1rem;
+  gap: 0.75rem;
+}
+
+.talent-dialog-head {
+  padding-bottom: 0.65rem;
+}
+
+.talent-head-title h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-heading);
+  color: var(--ink-light);
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.talent-head-lvl {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.talent-head-build {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 600;
+  color: var(--gold-soft);
+}
+
+.talent-head-title p {
+  margin: 0.2rem 0 0;
+  font-size: 0.875rem;
+}
+
+.talent-switcher {
+  display: flex;
+  align-items: stretch;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.talent-switch-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.12rem;
+  padding: 0.46rem 0.76rem;
+  border-radius: 6px;
+  border: 1px solid var(--line-subtle);
+  background: var(--surface-2);
+  color: var(--ink-light);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: border-color var(--t-fast) var(--ease-out), background-color var(--t-fast) var(--ease-out);
+}
+
+.talent-switch-btn:hover,
+.talent-switch-btn:focus-visible {
+  border-color: var(--line-brass);
+  background: var(--surface-3);
+  outline: none;
+}
+
+.talent-switch-btn.is-active {
+  border-color: var(--gold);
+  background: rgba(240, 195, 81, 0.12);
+}
+
+.talent-switch-name {
+  font-weight: 700;
+  color: var(--ink-light);
+}
+
+.talent-switch-btn.is-active .talent-switch-name {
+  color: var(--gold);
+}
+
+.talent-switch-split {
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.talent-summary-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem 1rem;
+  flex-wrap: wrap;
+  padding: 0.6rem 0.85rem;
+  border-radius: 6px;
+  background: var(--surface-recessed);
+  border: 1px solid var(--line-subtle);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.talent-summary-stats {
+  color: var(--ink-light);
+  line-height: 1.4;
+}
+
+.talent-summary-stats strong {
+  color: var(--gold);
+}
+
+.talent-summary-need {
+  color: #45e38c;
+  font-weight: 700;
+}
+
+.talent-summary-extra {
+  color: #f3a847;
+  font-weight: 700;
+}
+
+.talent-legend {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.talent-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.34rem;
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.talent-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.talent-dot.is-match { background: #f0c351; }
+.talent-dot.is-need { background: #45e38c; }
+.talent-dot.is-extra { background: #f3a847; }
+.talent-dot.is-unused { background: #64748b; }
+
+.talent-trees-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.talent-tree-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.72rem 0.68rem 0.82rem;
+  border-radius: 8px;
+  background: linear-gradient(180deg, rgba(20, 25, 36, 0.96) 0%, rgba(10, 13, 19, 0.98) 100%);
+  border: 1px solid var(--line-subtle);
+  min-width: 0;
+}
+
+.talent-tree-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.45rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.talent-tree-name {
+  font-family: var(--font-serif);
+  font-size: var(--text-body);
+  font-weight: 700;
+  color: var(--ink-light);
+}
+
+.talent-tree-pts {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.talent-tree-target {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.talent-tree-cur {
+  color: var(--ink-muted);
+}
+
+.talent-grid-stage {
+  position: relative;
+  width: 248px;
+  margin: 0 auto;
+  flex: none;
+}
+
+.talent-arrows-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.talent-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(4, 62px);
+  grid-auto-rows: 58px;
+  place-items: center;
+}
+
+.talent-node {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 5px;
+  border: 2px solid #475569;
+  background: var(--surface-recessed);
+  cursor: pointer;
+  overflow: visible;
+  transition: transform var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out), box-shadow var(--t-fast) var(--ease-out);
+}
+
+.talent-node img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 3px;
+  object-fit: cover;
+}
+
+.talent-node:hover,
+.talent-node:focus-visible {
+  transform: scale(1.06);
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+  z-index: 4;
+}
+
+.talent-node.is-match {
+  border-color: #f0c351;
+  box-shadow: 0 0 0 1px rgba(240, 195, 81, 0.32), 0 0 10px rgba(240, 195, 81, 0.22);
+}
+
+.talent-node.is-need {
+  border-color: #45e38c;
+  box-shadow: 0 0 0 1px rgba(69, 227, 140, 0.3), 0 0 10px rgba(69, 227, 140, 0.18);
+}
+
+.talent-node.is-extra {
+  border-color: #f3a847;
+  box-shadow: 0 0 0 1px rgba(243, 168, 71, 0.28);
+}
+
+.talent-node.is-unused {
+  border-color: rgba(148, 163, 184, 0.26);
+}
+
+.talent-node.is-unused img {
+  filter: grayscale(100%) brightness(0.42);
+}
+
+.talent-node.is-unused:hover img,
+.talent-node.is-unused:focus-visible img {
+  filter: grayscale(40%) brightness(0.75);
+}
+
+.talent-rank-pill {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  min-width: 22px;
+  padding: 0 3px;
+  border-radius: 3px;
+  background: rgba(8, 10, 15, 0.94);
+  border: 1px solid rgba(148, 163, 184, 0.38);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.talent-node.is-match .talent-rank-pill {
+  color: #f0c351;
+  border-color: rgba(240, 195, 81, 0.65);
+}
+
+.talent-node.is-need .talent-rank-pill {
+  color: #45e38c;
+  border-color: rgba(69, 227, 140, 0.65);
+}
+
+.talent-node.is-extra .talent-rank-pill {
+  color: #f3a847;
+  border-color: rgba(243, 168, 71, 0.65);
+}
+
+.talent-diff-badge {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  padding: 0 4px;
+  border-radius: 3px;
+  background: rgba(8, 10, 15, 0.95);
+  border: 1px solid currentColor;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.talent-diff-badge.is-match { color: #f0c351; }
+.talent-diff-badge.is-need { color: #45e38c; }
+.talent-diff-badge.is-extra { color: #f3a847; }
+
+.talent-dialog-actions {
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--line-subtle);
+}
+
+.talent-footer-hint {
+  font-size: 0.875rem;
+}
+
+.talent-footer-btns {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+/* Top-layer Talent Tooltip inside <dialog id="talent-modal"> */
+.talent-tooltip {
+  z-index: 20;
+  max-width: min(380px, calc(100vw - 20px));
+}
+
+.tt-talent-section {
+  margin-top: 0.42rem;
+}
+
+.tt-talent-label {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  margin-bottom: 0.14rem;
+}
+
+.tt-talent-desc {
+  color: #f8f4e8;
+  font-size: 0.875rem;
+  line-height: 1.48;
+}
+
+.tt-talent-desc.is-gold {
+  color: #ffe38f;
+}
+
+.tt-talent-desc.is-cur {
+  color: #cbd5e1;
+}
+
+.tt-talent-desc.is-next {
+  color: #7ee8ad;
+}
+
+.tt-talent-status {
+  margin-top: 0.5rem;
+  padding-top: 0.42rem;
+  border-top: 1px solid var(--line-subtle);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.tt-talent-status.is-match { color: #f0c351; }
+.tt-talent-status.is-need { color: #45e38c; }
+.tt-talent-status.is-extra { color: #f3a847; }
+.tt-talent-status.is-unused { color: var(--ink-muted); }
+
+@media (max-width: 880px) {
+  .talent-trees-grid {
+    grid-template-columns: 1fr;
+  }
+  .talent-dialog-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .talent-footer-btns {
+    justify-content: flex-end;
+  }
+}
+
 /* ── Responsive Breakpoints (390px mobile to 1280px+ desktop) ── */
 @media (max-width: 960px) {
   .wow-header {

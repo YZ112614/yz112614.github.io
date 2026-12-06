@@ -442,8 +442,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":230000,
-"ah_listings":5,
+"ah_buyout_c":210000,
+"ah_listings":6,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -460,7 +460,7 @@
 },
 {
 "ah_buyout_c":1259999,
-"ah_listings":3,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252486.jpg",
@@ -1089,8 +1089,8 @@
 }
 },
 {
-"ah_buyout_c":550000,
-"ah_listings":1,
+"ah_buyout_c":490000,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1114,13 +1114,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (49골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (49골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 55골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 49골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1130,9 +1130,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (49골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 55골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 49골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1155,9 +1155,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (49골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 55골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 49골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1419,8 +1419,8 @@
 }
 },
 {
-"ah_buyout_c":750000,
-"ah_listings":5,
+"ah_buyout_c":757776,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1444,13 +1444,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 75골 77실 76코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1460,9 +1460,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 75골 77실 76코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1483,9 +1483,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 75골 77실 76코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -3950,8 +3950,8 @@
 ]
 },
 {
-"ah_buyout_c":230000,
-"ah_listings":5,
+"ah_buyout_c":210000,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -7963,13 +7963,13 @@
 "내면의 집중력",
 "영감(방어도 +25%)"
 ],
-"name_ko":"수양 (32) · 단일 치명·보호막형",
+"name_ko":"수양 (31) · 단일 치명·보호막형",
 "recommended_preset_id":"priest_healer_preraid",
 "source":"ui/specs/priest/healer/presets.ts:65-91",
 "stat_shift_ko":"치유량(1.0) > 치명(0.70) > MP5(0.40) > 지능(0.20) > 가속(0.15)",
 "summary_ko":"단일 탱커 케어와 마력 주입 시너지 특화. 치명타(EP 0.70)가 가속(0.15)보다 4.6배 높게 작동합니다.",
 "talents_string":"005005031330011531-335020030301",
-"tree_split_ko":"수양 32 / 신성 19 / 암흑 0"
+"tree_split_ko":"수양 31 / 신성 20 / 암흑 0"
 }
 ],
 "armory_talent_summary":"수양 19 / 신성 18",
@@ -9201,8 +9201,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":4958200,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11453,8 +11453,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":59400,
+"ah_listings":1,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":{
@@ -11491,28 +11491,28 @@
 "name_en":"Compound Gloves",
 "name_ko":"Compound Gloves",
 "owned":false,
-"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (5골 94실 0코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (5골 94실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 5골 94실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (5골 94실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 5골 94실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 }
 ],
 "stats_vec":{
@@ -11528,14 +11528,14 @@
 "ep_delta":22.5,
 "item_id":287018,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (5골 94실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 5골 94실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "required_level":47,
 "set_bonuses_ko":[],
@@ -12263,7 +12263,7 @@
 },
 {
 "ah_buyout_c":1259999,
-"ah_listings":3,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -15891,8 +15891,8 @@
 "source":"ui/specs/druid/balance/presets.ts:24-37",
 "stat_shift_ko":"주문 적중 17% → 주문력 > 치명 > 가속",
 "summary_ko":"파티 주문 치명타 오라와 별빛섬광 폭딜을 담당하는 조화 빌드. 적중 17% 후 주문력·가속·치명이 핵심입니다.",
-"talents_string":"5100503002501351--5005031003",
-"tree_split_ko":"조화 31 / 야성 0 / 회복 20"
+"talents_string":"5532220115001321--5553",
+"tree_split_ko":"조화 33 / 야성 0 / 회복 18"
 },
 {
 "build_id":"druid_resto_swiftmend",
@@ -15913,13 +15913,13 @@
 "정신 자극",
 "치유의 손길 연마"
 ],
-"name_ko":"신속한 치유 회복 힐러",
+"name_ko":"급속 성장 · 신속 치유 회복 힐러",
 "recommended_preset_id":"druid_resto_preraid",
 "source":"sim/core/mana.go:15-18, ui/specs/druid/balance/presets.ts:24-37",
 "stat_shift_ko":"치유량 > MP5 > 가속 > 지능",
 "summary_ko":"HoT 지속 치유와 신속한 치유 즉시 세이브를 겸비한 4~5분 장기전 회복 힐러 빌드입니다.",
-"talents_string":"50005001--550533105015051",
-"tree_split_ko":"조화 11 / 야성 0 / 회복 40"
+"talents_string":"05302--5553035123113031",
+"tree_split_ko":"조화 10 / 야성 0 / 회복 41"
 }
 ],
 "armory_talent_summary":"조화 5 / 야성 24 / 회복 8",

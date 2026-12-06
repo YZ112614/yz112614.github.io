@@ -428,8 +428,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":109800,
-"ah_listings":10,
+"ah_buyout_c":100000,
+"ah_listings":12,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -445,8 +445,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":230000,
-"ah_listings":5,
+"ah_buyout_c":210000,
+"ah_listings":6,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -479,8 +479,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2820000,
-"ah_listings":5,
+"ah_buyout_c":2750000,
+"ah_listings":4,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -1075,8 +1075,8 @@
 }
 },
 {
-"ah_buyout_c":550000,
-"ah_listings":1,
+"ah_buyout_c":490000,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1100,13 +1100,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (49골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (49골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 55골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 49골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1116,9 +1116,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (49골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 55골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 49골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1141,9 +1141,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (49골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 55골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 49골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1405,8 +1405,8 @@
 }
 },
 {
-"ah_buyout_c":750000,
-"ah_listings":5,
+"ah_buyout_c":757776,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1430,13 +1430,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 75골 77실 76코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1446,9 +1446,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 75골 77실 76코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1469,9 +1469,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 77실 76코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 75골 77실 76코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -3936,8 +3936,8 @@
 ]
 },
 {
-"ah_buyout_c":230000,
-"ah_listings":5,
+"ah_buyout_c":210000,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -7938,13 +7938,13 @@
 "내면의 집중력",
 "영감(방어도 +25%)"
 ],
-"name_ko":"수양 (32) · 단일 치명·보호막형",
+"name_ko":"수양 (31) · 단일 치명·보호막형",
 "recommended_preset_id":"priest_healer_preraid",
 "source":"ui/specs/priest/healer/presets.ts:65-91",
 "stat_shift_ko":"치유량(1.0) > 치명(0.70) > MP5(0.40) > 지능(0.20) > 가속(0.15)",
 "summary_ko":"단일 탱커 케어와 마력 주입 시너지 특화. 치명타(EP 0.70)가 가속(0.15)보다 4.6배 높게 작동합니다.",
 "talents_string":"005005031330011531-335020030301",
-"tree_split_ko":"수양 32 / 신성 19 / 암흑 0"
+"tree_split_ko":"수양 31 / 신성 20 / 암흑 0"
 }
 ],
 "armory_talent_summary":"수양 19 / 신성 18",
@@ -10127,12 +10127,12 @@
 ]
 },
 {
-"ah_buyout_c":2820000,
-"ah_listings":5,
+"ah_buyout_c":2750000,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":3980000,
-"ah_listings":8,
+"ah_listings":9,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11929,8 +11929,8 @@
 ]
 },
 {
-"ah_buyout_c":109800,
-"ah_listings":10,
+"ah_buyout_c":100000,
+"ah_listings":12,
 "alternatives":[
 {
 "ah_buyout_c":null,

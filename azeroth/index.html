@@ -43,7 +43,7 @@
           </span>
           <span class="sfx-label">음소거</span>
         </button>
-        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 10:44 KST (12/06)</div>
+        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 11:44 KST (12/06)</div>
         <button id="btn-refresh" type="button" class="wow-btn wow-btn-iron" title="Blizzard API로 최신 경매장·아머리 갱신">
           시세 갱신
         </button>
@@ -608,6 +608,36 @@
         <button type="submit" class="wow-btn wow-btn-gold">장부에 저장</button>
       </div>
     </form>
+  </dialog>
+
+  <!-- Authentic 3-Tree Official Korean Talent Viewer Modal -->
+  <dialog id="talent-modal" class="wow-dialog talent-dialog" aria-labelledby="talent-modal-title">
+    <div class="wow-dialog-inner talent-dialog-inner">
+      <div class="dialog-head talent-dialog-head">
+        <div class="talent-head-title">
+          <h3 id="talent-modal-title">특성 트리 비교</h3>
+          <p id="tm-subtitle" class="muted">공식 한국어 특성 트리를 불러오는 중…</p>
+        </div>
+        <button type="button" id="tm-close" class="dialog-close" aria-label="닫기">✕</button>
+      </div>
+
+      <div id="tm-switcher" class="talent-switcher" role="group" aria-label="특성 빌드 전환"></div>
+      <div id="tm-summary" class="talent-summary-bar" aria-live="polite"></div>
+      <div id="tm-trees" class="talent-trees-grid" aria-label="3계열 공식 특성 트리">
+        <div class="empty-state">특성 트리를 불러오는 중…</div>
+      </div>
+
+      <div class="dialog-actions talent-dialog-actions">
+        <span class="muted talent-footer-hint">아이콘에 마우스를 올리거나 누르면 공식 한국어 툴팁이 표시됩니다</span>
+        <div class="talent-footer-btns">
+          <button type="button" id="tm-cancel" class="wow-btn wow-btn-iron">닫기</button>
+          <button type="button" id="tm-apply" class="wow-btn wow-btn-gold">적용하기 (BiS · EP에 반영)</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top-layer Talent Tooltip (inside <dialog> so it stays above showModal top-layer) -->
+    <div id="talent-tooltip" class="wow-tooltip talent-tooltip" role="tooltip" hidden></div>
   </dialog>
 
   <!-- Floating Authentic WoW GameTooltip -->

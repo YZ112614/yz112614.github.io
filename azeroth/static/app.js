@@ -1,4 +1,4 @@
-const AZ_ICON_EXT={"10003":"jpg","10018":"jpg","10020":"jpg","10045":"jpg","10047":"jpg","10148":"jpg","1015":"jpg","1017":"jpg","10247":"jpg","10252":"jpg","10256":"jpg","10329":"jpg","10333":"jpg","10418":"jpg","10421":"jpg","10423":"jpg","10659":"jpg","10779":"jpg","1080":"jpg","1081":"jpg","1082":"jpg","10841":"jpg","10938":"jpg","10939":"jpg","10940":"jpg","10978":"jpg","10998":"jpg","11083":"jpg","11084":"jpg","11128":"jpg","11262":"jpg","11287":"jpg","11288":"jpg","11302":"jpg","11604":"jpg","11623":"jpg","11626":"jpg","11662":"jpg","11684":"jpg","11726":"jpg","1179":"jpg","118":"jpg","11821":"jpg","11822":"jpg","11841":"jpg","12040":"jpg","1205":"jpg","12082":"jpg","1210":"jpg","12103":"jpg","12184":"jpg","12202":"jpg","12206":"jpg","12208":"jpg","12210":"jpg","12212":"jpg","1251":"jpg","12543":"jpg","12551":"jpg","12553":"jpg","12557":"jpg","12587":"jpg","12590":"jpg","12602":"jpg","12619":"jpg","12620":"jpg","12625":"jpg","12640":"jpg","12651":"jpg","1275":"jpg","12774":"jpg","1282":"jpg","12895":"jpg","12927":"jpg","12930":"jpg","12936":"jpg","12966":"jpg","13070":"jpg","13074":"jpg","13077":"jpg","13102":"jpg","13129":"jpg","13141":"jpg","13142":"jpg","13170":"jpg","13178":"jpg","13211":"jpg","13213":"jpg","13252":"jpg","13253":"jpg","13258":"jpg","13259":"jpg","13282":"jpg","13314":"jpg","13340":"jpg","13346":"jpg","13373":"jpg","13378":"jpg","13396":"jpg","13397":"jpg","13400":"jpg","13404":"jpg","13409":"jpg","13498":"jpg","13502":"jpg","13754":"jpg","13758":"jpg","13856":"jpg","13868":"jpg","13927":"jpg","13930":"jpg","13937":"jpg","13938":"jpg","13951":"jpg","13956":"jpg","13958":"jpg","13963":"jpg","13965":"jpg","13967":"jpg","13968":"jpg","14103":"jpg","14106":"jpg","14111":"jpg","14136":"jpg","14137":"jpg","14139":"jpg","14140":"jpg","14146":"jpg","14154":"jpg","1422":"jpg","1443":"jpg","14503":"jpg","14525":"jpg","14539":"jpg","14557":"jpg","14616":"jpg","14640":"jpg","14641":"jpg","1468":"jpg","1475":"jpg","15062":"jpg","15063":"jpg","15065":"jpg","15083":"jpg","15084":"jpg","15104":"jpg","15411":"jpg","15855":"jpg","15869":"jpg","15870":"jpg","159":"jpg","16058":"jpg","16481":"jpg","16482":"jpg","16690":"jpg","16691":"jpg","16692":"jpg","16693":"jpg","16694":"jpg","16695":"jpg","16696":"jpg","16697":"jpg","16706":"jpg","16711":"jpg","16714":"jpg","16715":"jpg","16716":"jpg","16717":"jpg","16718":"jpg","16719":"jpg","16720":"jpg","16721":"jpg","16730":"jpg","16731":"jpg","16732":"jpg","16733":"jpg","16734":"jpg","16735":"jpg","16736":"jpg","16737":"jpg","16766":"jpg","16811":"jpg","16812":"jpg","16813":"jpg","16814":"jpg","16815":"jpg","16816":"jpg","16817":"jpg","16819":"jpg","16828":"jpg","16829":"jpg","16830":"jpg","16831":"jpg","16833":"jpg","16834":"jpg","16835":"jpg","16836":"jpg","16861":"jpg","16862":"jpg","16863":"jpg","16864":"jpg","16865":"jpg","16866":"jpg","16867":"jpg","16868":"jpg","16897":"jpg","16898":"jpg","16899":"jpg","16900":"jpg","16901":"jpg","16902":"jpg","16903":"jpg","16904":"jpg","16919":"jpg","16920":"jpg","16921":"jpg","16922":"jpg","16923":"jpg","16924":"jpg","16925":"jpg","16926":"jpg","16959":"jpg","16960":"jpg","16961":"jpg","16962":"jpg","16963":"jpg","16964":"jpg","16965":"jpg","16966":"jpg","16996":"jpg","16998":"jpg","17034":"jpg","1710":"jpg","17705":"jpg","17713":"jpg","17774":"jpg","17779":"jpg","18045":"jpg","18322":"jpg","18323":"jpg","18327":"jpg","18349":"jpg","18376":"jpg","18385":"jpg","18386":"jpg","18389":"jpg","18404":"jpg","18405":"jpg","18407":"jpg","18409":"jpg","18413":"jpg","18466":"jpg","18469":"jpg","18496":"jpg","18497":"jpg","18500":"jpg","18507":"jpg","18510":"jpg","18531":"jpg","18537":"jpg","18538":"jpg","18681":"jpg","18689":"jpg","18691":"jpg","18696":"jpg","18700":"jpg","18717":"jpg","18720":"jpg","18723":"jpg","18727":"jpg","18736":"jpg","18738":"jpg","18879":"jpg","19044":"jpg","19047":"jpg","19049":"jpg","19050":"jpg","19107":"jpg","19321":"jpg","19323":"jpg","19325":"jpg","19426":"jpg","19491":"jpg","19508":"jpg","19509":"jpg","19514":"jpg","19527":"jpg","19562":"jpg","19587":"jpg","19589":"jpg","19595":"jpg","19596":"jpg","20047":"jpg","20057":"jpg","20059":"jpg","20069":"jpg","20071":"jpg","20073":"jpg","20082":"jpg","20521":"jpg","20717":"jpg","20744":"jpg","21071":"jpg","21072":"jpg","21117":"jpg","21153":"jpg","21217":"jpg","21278":"jpg","21563":"jpg","220606":"jpg","22149":"jpg","22150":"jpg","22231":"jpg","22232":"jpg","22234":"jpg","22241":"jpg","22254":"jpg","22267":"jpg","22321":"jpg","22335":"jpg","22339":"jpg","22340":"jpg","22342":"jpg","22384":"jpg","22385":"jpg","22397":"jpg","22398":"jpg","22403":"jpg","22406":"jpg","22408":"jpg","22409":"jpg","22411":"jpg","22433":"jpg","2251":"jpg","22672":"jpg","226772":"jpg","226773":"jpg","226774":"jpg","226775":"jpg","226776":"jpg","226777":"jpg","226778":"jpg","226779":"jpg","226780":"jpg","226781":"jpg","226782":"jpg","226783":"jpg","226784":"jpg","226785":"jpg","226786":"jpg","226787":"jpg","226788":"jpg","226789":"jpg","226790":"jpg","226791":"jpg","226792":"jpg","226793":"jpg","226794":"jpg","226795":"jpg","226796":"jpg","226797":"jpg","226798":"jpg","226799":"jpg","226801":"jpg","226802":"jpg","226803":"jpg","226804":"jpg","226857":"jpg","226858":"jpg","226859":"jpg","226860":"jpg","226861":"jpg","226862":"jpg","226863":"jpg","226864":"jpg","226865":"jpg","226866":"jpg","226867":"jpg","226868":"jpg","226869":"jpg","226870":"jpg","226871":"jpg","226872":"jpg","226945":"jpg","226946":"jpg","226947":"jpg","226948":"jpg","226949":"jpg","226950":"jpg","226951":"jpg","226952":"jpg","226953":"jpg","226954":"jpg","226955":"jpg","226956":"jpg","226957":"jpg","226958":"jpg","226959":"jpg","226960":"jpg","22748":"jpg","22749":"jpg","22750":"jpg","22752":"jpg","2302":"jpg","2303":"jpg","2318":"jpg","2319":"jpg","23198":"jpg","2320":"jpg","2321":"jpg","2325":"jpg","2447":"jpg","2449":"jpg","2450":"jpg","2452":"jpg","2453":"jpg","2454":"jpg","2455":"jpg","2456":"jpg","2458":"jpg","247754":"jpg","247755":"jpg","247786":"jpg","247789":"jpg","249385":"jpg","249391":"jpg","249399":"jpg","249409":"jpg","249410":"jpg","249424":"jpg","249430":"jpg","249454":"jpg","249469":"jpg","249865":"jpg","249867":"jpg","250079":"jpg","250080":"jpg","250599":"jpg","250619":"jpg","252467":"jpg","252483":"jpg","252484":"jpg","252486":"jpg","252574":"jpg","253664":"jpg","253667":"jpg","254061":"jpg","254081":"jpg","254095":"jpg","254107":"jpg","255716":"jpg","255718":"jpg","255720":"jpg","2570":"jpg","2572":"jpg","257943":"jpg","2580":"jpg","2581":"jpg","2584":"jpg","2589":"jpg","2592":"jpg","2596":"jpg","260211":"jpg","260212":"jpg","260216":"jpg","2604":"jpg","2605":"jpg","263411":"jpg","263424":"jpg","263509":"jpg","263512":"jpg","264908":"jpg","2672":"jpg","2673":"jpg","2674":"jpg","2675":"jpg","2677":"jpg","2678":"jpg","2679":"jpg","2680":"jpg","2681":"jpg","2682":"jpg","2683":"jpg","2684":"jpg","2685":"jpg","2687":"jpg","2692":"jpg","270053":"jpg","270066":"jpg","270123":"jpg","270124":"jpg","270275":"jpg","270276":"jpg","271948":"jpg","271949":"jpg","271955":"jpg","2723":"jpg","272396":"jpg","272403":"jpg","272406":"jpg","272408":"jpg","272409":"jpg","272411":"jpg","272413":"jpg","272414":"jpg","272415":"jpg","272430":"jpg","272437":"jpg","272438":"jpg","272439":"jpg","272693":"jpg","272754":"jpg","272756":"jpg","272757":"jpg","272760":"jpg","272761":"jpg","272768":"jpg","272786":"jpg","272787":"jpg","272791":"jpg","272792":"jpg","272838":"jpg","272840":"jpg","272841":"jpg","272848":"jpg","272857":"jpg","273031":"jpg","273423":"jpg","273877":"jpg","273885":"jpg","273887":"jpg","273891":"jpg","273896":"jpg","273897":"jpg","273898":"jpg","273899":"jpg","273920":"jpg","273922":"jpg","273923":"jpg","273924":"jpg","273925":"jpg","273926":"jpg","273945":"jpg","273946":"jpg","273947":"jpg","273949":"jpg","273950":"jpg","273951":"jpg","274160":"jpg","274600":"jpg","274612":"jpg","274613":"jpg","274615":"jpg","274971":"jpg","274976":"jpg","275000":"jpg","275002":"jpg","275005":"jpg","275006":"jpg","275009":"jpg","275010":"jpg","275609":"jpg","275736":"jpg","275737":"jpg","275738":"jpg","275740":"jpg","275864":"jpg","275975":"jpg","275976":"jpg","275980":"jpg","275981":"jpg","275982":"jpg","275983":"jpg","275984":"jpg","276737":"jpg","276740":"jpg","276742":"jpg","276746":"jpg","276899":"jpg","2770":"jpg","2771":"jpg","2772":"jpg","277202":"jpg","277256":"jpg","2775":"jpg","277559":"jpg","2776":"jpg","279246":"jpg","279250":"jpg","279251":"jpg","279253":"jpg","279259":"jpg","279261":"jpg","279264":"jpg","279269":"jpg","279850":"jpg","279853":"jpg","279854":"jpg","279878":"jpg","279879":"jpg","279883":"jpg","279910":"jpg","279944":"jpg","279956":"jpg","279960":"jpg","279962":"jpg","279967":"jpg","279968":"jpg","279973":"jpg","279976":"jpg","279981":"jpg","279988":"jpg","280010":"jpg","280020":"jpg","280022":"jpg","280023":"jpg","280057":"jpg","280059":"jpg","280061":"jpg","280065":"jpg","280082":"jpg","280505":"jpg","280766":"jpg","281305":"jpg","281313":"jpg","281319":"jpg","281321":"jpg","2835":"jpg","2836":"jpg","2838":"jpg","2840":"jpg","284086":"jpg","284097":"jpg","2841":"jpg","2842":"jpg","2844":"jpg","2845":"jpg","2847":"jpg","284866":"jpg","2851":"jpg","2852":"jpg","2853":"jpg","2854":"jpg","2857":"jpg","2862":"jpg","2863":"jpg","286428":"jpg","2865":"jpg","2866":"jpg","2868":"jpg","287012":"jpg","287018":"jpg","287019":"jpg","287022":"jpg","287033":"jpg","287040":"jpg","2871":"jpg","2880":"jpg","2886":"jpg","2888":"jpg","2894":"jpg","2933":"jpg","2996":"jpg","2997":"jpg","3047":"jpg","3172":"jpg","3173":"jpg","3174":"jpg","3182":"jpg","3220":"jpg","3239":"jpg","3240":"jpg","3241":"jpg","3355":"jpg","3356":"jpg","3357":"jpg","3369":"jpg","3371":"jpg","3372":"jpg","3382":"jpg","3383":"jpg","3385":"jpg","3388":"jpg","3389":"jpg","3391":"jpg","3469":"jpg","3470":"jpg","3472":"jpg","3473":"jpg","3475":"jpg","3478":"jpg","3480":"jpg","3482":"jpg","3483":"jpg","3486":"jpg","3487":"jpg","3489":"jpg","3530":"jpg","3531":"jpg","3575":"jpg","3576":"jpg","3577":"jpg","3663":"jpg","3664":"jpg","3665":"jpg","3666":"jpg","3667":"jpg","3685":"jpg","3712":"jpg","3713":"jpg","3726":"jpg","3728":"jpg","3729":"jpg","3730":"jpg","3731":"jpg","3818":"jpg","3819":"jpg","3820":"jpg","3821":"jpg","3824":"jpg","3842":"jpg","3857":"jpg","3858":"jpg","3859":"jpg","3860":"jpg","4120":"jpg","4234":"jpg","4238":"jpg","4240":"jpg","4245":"jpg","4291":"jpg","4305":"jpg","4306":"jpg","4312":"jpg","4313":"jpg","4314":"jpg","4318":"jpg","4320":"jpg","4321":"jpg","4325":"jpg","4337":"jpg","4338":"jpg","4339":"jpg","4340":"jpg","4344":"jpg","4470":"jpg","4509":"jpg","4536":"jpg","4549":"jpg","4592":"jpg","4593":"jpg","4594":"jpg","4655":"jpg","5095":"jpg","5468":"jpg","5469":"jpg","5471":"jpg","5476":"jpg","5477":"jpg","5480":"jpg","5500":"jpg","5503":"jpg","5504":"jpg","5525":"jpg","5527":"jpg","5631":"jpg","5634":"jpg","5635":"jpg","5762":"jpg","5763":"jpg","5764":"jpg","5765":"jpg","5766":"jpg","5957":"jpg","5996":"jpg","5997":"jpg","6038":"jpg","6048":"jpg","6050":"jpg","6051":"jpg","6052":"jpg","6214":"jpg","6217":"jpg","6260":"jpg","6263":"jpg","6289":"jpg","6290":"jpg","6291":"jpg","6303":"jpg","6308":"jpg","6338":"jpg","6350":"jpg","6358":"jpg","6359":"jpg","6361":"jpg","6362":"jpg","6370":"jpg","6371":"jpg","6372":"jpg","6373":"jpg","6384":"jpg","6450":"jpg","6451":"jpg","6452":"jpg","647":"jpg","6731":"jpg","6888":"jpg","6889":"jpg","7057":"jpg","7058":"jpg","7070":"jpg","7071":"jpg","7107":"jpg","7166":"jpg","723":"jpg","724":"jpg","7277":"jpg","729":"jpg","730":"jpg","731":"jpg","733":"jpg","7424":"jpg","7433":"jpg","7476":"jpg","7478":"jpg","765":"jpg","769":"jpg","7721":"jpg","7746":"jpg","785":"jpg","787":"jpg","7937":"jpg","7955":"jpg","7974":"jpg","818":"jpg","8193":"jpg","8195":"jpg","8198":"jpg","8364":"jpg","8365":"jpg","8544":"jpg","858":"jpg","871":"jpg","929":"jpg","943":"jpg"};
+const AZ_ICON_EXT={"10003":"jpg","10018":"jpg","10020":"jpg","10045":"jpg","10047":"jpg","10148":"jpg","1015":"jpg","1017":"jpg","10247":"jpg","10252":"jpg","10256":"jpg","10329":"jpg","10333":"jpg","10418":"jpg","10421":"jpg","10423":"jpg","10659":"jpg","10779":"jpg","1080":"jpg","1081":"jpg","1082":"jpg","10841":"jpg","10938":"jpg","10939":"jpg","10940":"jpg","10978":"jpg","10998":"jpg","11083":"jpg","11084":"jpg","11128":"jpg","11262":"jpg","11287":"jpg","11288":"jpg","11302":"jpg","11604":"jpg","11623":"jpg","11626":"jpg","11662":"jpg","11684":"jpg","11726":"jpg","1179":"jpg","118":"jpg","11821":"jpg","11822":"jpg","11841":"jpg","12040":"jpg","1205":"jpg","12082":"jpg","1210":"jpg","12103":"jpg","12184":"jpg","12202":"jpg","12206":"jpg","12208":"jpg","12210":"jpg","12212":"jpg","12425":"jpg","1251":"jpg","12543":"jpg","12551":"jpg","12553":"jpg","12557":"jpg","12587":"jpg","12590":"jpg","12602":"jpg","12619":"jpg","12620":"jpg","12625":"jpg","12640":"jpg","12651":"jpg","1275":"jpg","12774":"jpg","1282":"jpg","12895":"jpg","12927":"jpg","12930":"jpg","12936":"jpg","12966":"jpg","13070":"jpg","13074":"jpg","13077":"jpg","13102":"jpg","13129":"jpg","13141":"jpg","13142":"jpg","13170":"jpg","13178":"jpg","13211":"jpg","13213":"jpg","13252":"jpg","13253":"jpg","13258":"jpg","13259":"jpg","13282":"jpg","13314":"jpg","13340":"jpg","13346":"jpg","13373":"jpg","13378":"jpg","13396":"jpg","13397":"jpg","13400":"jpg","13404":"jpg","13409":"jpg","13498":"jpg","13502":"jpg","13754":"jpg","13758":"jpg","13856":"jpg","13868":"jpg","13927":"jpg","13930":"jpg","13937":"jpg","13938":"jpg","13951":"jpg","13956":"jpg","13958":"jpg","13963":"jpg","13965":"jpg","13967":"jpg","13968":"jpg","14103":"jpg","14106":"jpg","14111":"jpg","14136":"jpg","14137":"jpg","14139":"jpg","14140":"jpg","14146":"jpg","14154":"jpg","1422":"jpg","1443":"jpg","14503":"jpg","14525":"jpg","14539":"jpg","14557":"jpg","14616":"jpg","14640":"jpg","14641":"jpg","1468":"jpg","1475":"jpg","15062":"jpg","15063":"jpg","15065":"jpg","15083":"jpg","15084":"jpg","15104":"jpg","15411":"jpg","15855":"jpg","15869":"jpg","15870":"jpg","159":"jpg","16058":"jpg","16481":"jpg","16482":"jpg","16690":"jpg","16691":"jpg","16692":"jpg","16693":"jpg","16694":"jpg","16695":"jpg","16696":"jpg","16697":"jpg","16706":"jpg","16711":"jpg","16714":"jpg","16715":"jpg","16716":"jpg","16717":"jpg","16718":"jpg","16719":"jpg","16720":"jpg","16721":"jpg","16730":"jpg","16731":"jpg","16732":"jpg","16733":"jpg","16734":"jpg","16735":"jpg","16736":"jpg","16737":"jpg","16766":"jpg","16811":"jpg","16812":"jpg","16813":"jpg","16814":"jpg","16815":"jpg","16816":"jpg","16817":"jpg","16819":"jpg","16828":"jpg","16829":"jpg","16830":"jpg","16831":"jpg","16833":"jpg","16834":"jpg","16835":"jpg","16836":"jpg","16861":"jpg","16862":"jpg","16863":"jpg","16864":"jpg","16865":"jpg","16866":"jpg","16867":"jpg","16868":"jpg","16897":"jpg","16898":"jpg","16899":"jpg","16900":"jpg","16901":"jpg","16902":"jpg","16903":"jpg","16904":"jpg","16919":"jpg","16920":"jpg","16921":"jpg","16922":"jpg","16923":"jpg","16924":"jpg","16925":"jpg","16926":"jpg","16959":"jpg","16960":"jpg","16961":"jpg","16962":"jpg","16963":"jpg","16964":"jpg","16965":"jpg","16966":"jpg","16996":"jpg","16998":"jpg","17034":"jpg","1710":"jpg","17705":"jpg","17713":"jpg","17774":"jpg","17779":"jpg","18045":"jpg","18322":"jpg","18323":"jpg","18327":"jpg","18349":"jpg","18376":"jpg","18385":"jpg","18386":"jpg","18389":"jpg","18404":"jpg","18405":"jpg","18407":"jpg","18409":"jpg","18413":"jpg","18466":"jpg","18469":"jpg","18496":"jpg","18497":"jpg","18500":"jpg","18507":"jpg","18510":"jpg","18531":"jpg","18537":"jpg","18538":"jpg","18681":"jpg","18689":"jpg","18691":"jpg","18696":"jpg","18700":"jpg","18717":"jpg","18720":"jpg","18723":"jpg","18727":"jpg","18736":"jpg","18738":"jpg","18879":"jpg","19044":"jpg","19047":"jpg","19049":"jpg","19050":"jpg","19107":"jpg","19321":"jpg","19323":"jpg","19325":"jpg","19426":"jpg","19491":"jpg","19508":"jpg","19509":"jpg","19514":"jpg","19527":"jpg","19562":"jpg","19587":"jpg","19589":"jpg","19595":"jpg","19596":"jpg","20047":"jpg","20057":"jpg","20059":"jpg","20069":"jpg","20071":"jpg","20073":"jpg","20082":"jpg","20521":"jpg","20717":"jpg","20744":"jpg","21071":"jpg","21072":"jpg","21117":"jpg","21153":"jpg","21217":"jpg","21278":"jpg","21563":"jpg","220606":"jpg","22149":"jpg","22150":"jpg","22231":"jpg","22232":"jpg","22234":"jpg","22241":"jpg","22254":"jpg","22267":"jpg","22321":"jpg","22335":"jpg","22339":"jpg","22340":"jpg","22342":"jpg","22384":"jpg","22385":"jpg","22397":"jpg","22398":"jpg","22403":"jpg","22406":"jpg","22408":"jpg","22409":"jpg","22411":"jpg","22433":"jpg","2251":"jpg","22672":"jpg","226772":"jpg","226773":"jpg","226774":"jpg","226775":"jpg","226776":"jpg","226777":"jpg","226778":"jpg","226779":"jpg","226780":"jpg","226781":"jpg","226782":"jpg","226783":"jpg","226784":"jpg","226785":"jpg","226786":"jpg","226787":"jpg","226788":"jpg","226789":"jpg","226790":"jpg","226791":"jpg","226792":"jpg","226793":"jpg","226794":"jpg","226795":"jpg","226796":"jpg","226797":"jpg","226798":"jpg","226799":"jpg","226801":"jpg","226802":"jpg","226803":"jpg","226804":"jpg","226857":"jpg","226858":"jpg","226859":"jpg","226860":"jpg","226861":"jpg","226862":"jpg","226863":"jpg","226864":"jpg","226865":"jpg","226866":"jpg","226867":"jpg","226868":"jpg","226869":"jpg","226870":"jpg","226871":"jpg","226872":"jpg","226945":"jpg","226946":"jpg","226947":"jpg","226948":"jpg","226949":"jpg","226950":"jpg","226951":"jpg","226952":"jpg","226953":"jpg","226954":"jpg","226955":"jpg","226956":"jpg","226957":"jpg","226958":"jpg","226959":"jpg","226960":"jpg","22748":"jpg","22749":"jpg","22750":"jpg","22752":"jpg","2302":"jpg","2303":"jpg","2318":"jpg","2319":"jpg","23198":"jpg","2320":"jpg","2321":"jpg","2325":"jpg","2447":"jpg","2449":"jpg","2450":"jpg","2452":"jpg","2453":"jpg","2454":"jpg","2455":"jpg","2456":"jpg","2458":"jpg","247754":"jpg","247755":"jpg","247786":"jpg","247789":"jpg","249385":"jpg","249391":"jpg","249399":"jpg","249409":"jpg","249410":"jpg","249424":"jpg","249430":"jpg","249454":"jpg","249469":"jpg","249865":"jpg","249867":"jpg","250079":"jpg","250080":"jpg","250599":"jpg","250619":"jpg","252467":"jpg","252483":"jpg","252484":"jpg","252486":"jpg","252574":"jpg","253664":"jpg","253667":"jpg","254061":"jpg","254081":"jpg","254095":"jpg","254107":"jpg","255716":"jpg","255718":"jpg","255720":"jpg","2570":"jpg","2572":"jpg","257943":"jpg","2580":"jpg","2581":"jpg","2584":"jpg","2589":"jpg","2592":"jpg","2596":"jpg","260211":"jpg","260212":"jpg","260216":"jpg","2604":"jpg","2605":"jpg","263411":"jpg","263424":"jpg","263509":"jpg","263512":"jpg","264908":"jpg","2672":"jpg","2673":"jpg","2674":"jpg","2675":"jpg","2677":"jpg","2678":"jpg","2679":"jpg","2680":"jpg","2681":"jpg","2682":"jpg","2683":"jpg","2684":"jpg","2685":"jpg","2687":"jpg","2692":"jpg","270053":"jpg","270066":"jpg","270123":"jpg","270124":"jpg","270275":"jpg","270276":"jpg","271948":"jpg","271949":"jpg","271955":"jpg","2723":"jpg","272396":"jpg","272403":"jpg","272406":"jpg","272408":"jpg","272409":"jpg","272411":"jpg","272413":"jpg","272414":"jpg","272415":"jpg","272430":"jpg","272437":"jpg","272438":"jpg","272439":"jpg","272693":"jpg","272754":"jpg","272756":"jpg","272757":"jpg","272760":"jpg","272761":"jpg","272768":"jpg","272786":"jpg","272787":"jpg","272791":"jpg","272792":"jpg","272838":"jpg","272840":"jpg","272841":"jpg","272848":"jpg","272857":"jpg","273031":"jpg","273423":"jpg","273877":"jpg","273885":"jpg","273887":"jpg","273891":"jpg","273896":"jpg","273897":"jpg","273898":"jpg","273899":"jpg","273920":"jpg","273922":"jpg","273923":"jpg","273924":"jpg","273925":"jpg","273926":"jpg","273945":"jpg","273946":"jpg","273947":"jpg","273949":"jpg","273950":"jpg","273951":"jpg","274160":"jpg","274600":"jpg","274612":"jpg","274613":"jpg","274615":"jpg","274971":"jpg","274976":"jpg","275000":"jpg","275002":"jpg","275005":"jpg","275006":"jpg","275009":"jpg","275010":"jpg","275609":"jpg","275736":"jpg","275737":"jpg","275738":"jpg","275740":"jpg","275864":"jpg","275975":"jpg","275976":"jpg","275980":"jpg","275981":"jpg","275982":"jpg","275983":"jpg","275984":"jpg","276737":"jpg","276740":"jpg","276742":"jpg","276746":"jpg","276899":"jpg","2770":"jpg","2771":"jpg","2772":"jpg","277202":"jpg","277256":"jpg","2775":"jpg","277559":"jpg","2776":"jpg","279246":"jpg","279250":"jpg","279251":"jpg","279253":"jpg","279259":"jpg","279261":"jpg","279264":"jpg","279269":"jpg","279850":"jpg","279853":"jpg","279854":"jpg","279878":"jpg","279879":"jpg","279883":"jpg","279910":"jpg","279944":"jpg","279956":"jpg","279960":"jpg","279962":"jpg","279967":"jpg","279968":"jpg","279973":"jpg","279976":"jpg","279981":"jpg","279988":"jpg","280010":"jpg","280020":"jpg","280022":"jpg","280023":"jpg","280057":"jpg","280059":"jpg","280061":"jpg","280065":"jpg","280082":"jpg","280505":"jpg","280766":"jpg","281305":"jpg","281313":"jpg","281319":"jpg","281321":"jpg","2835":"jpg","2836":"jpg","2838":"jpg","2840":"jpg","284086":"jpg","284097":"jpg","2841":"jpg","2842":"jpg","2844":"jpg","2845":"jpg","2847":"jpg","284866":"jpg","2851":"jpg","2852":"jpg","2853":"jpg","2854":"jpg","2857":"jpg","2862":"jpg","2863":"jpg","286428":"jpg","2865":"jpg","2866":"jpg","2868":"jpg","287012":"jpg","287018":"jpg","287019":"jpg","287022":"jpg","287033":"jpg","287040":"jpg","2871":"jpg","2880":"jpg","2886":"jpg","2888":"jpg","2894":"jpg","2933":"jpg","2996":"jpg","2997":"jpg","3047":"jpg","3172":"jpg","3173":"jpg","3174":"jpg","3182":"jpg","3220":"jpg","3239":"jpg","3240":"jpg","3241":"jpg","3355":"jpg","3356":"jpg","3357":"jpg","3369":"jpg","3371":"jpg","3372":"jpg","3382":"jpg","3383":"jpg","3385":"jpg","3388":"jpg","3389":"jpg","3391":"jpg","3469":"jpg","3470":"jpg","3472":"jpg","3473":"jpg","3475":"jpg","3478":"jpg","3480":"jpg","3482":"jpg","3483":"jpg","3486":"jpg","3487":"jpg","3489":"jpg","3530":"jpg","3531":"jpg","3575":"jpg","3576":"jpg","3577":"jpg","3663":"jpg","3664":"jpg","3665":"jpg","3666":"jpg","3667":"jpg","3685":"jpg","3712":"jpg","3713":"jpg","3726":"jpg","3728":"jpg","3729":"jpg","3730":"jpg","3731":"jpg","3818":"jpg","3819":"jpg","3820":"jpg","3821":"jpg","3824":"jpg","3842":"jpg","3857":"jpg","3858":"jpg","3859":"jpg","3860":"jpg","4120":"jpg","4234":"jpg","4238":"jpg","4240":"jpg","4245":"jpg","4291":"jpg","4305":"jpg","4306":"jpg","4312":"jpg","4313":"jpg","4314":"jpg","4318":"jpg","4320":"jpg","4321":"jpg","4325":"jpg","4337":"jpg","4338":"jpg","4339":"jpg","4340":"jpg","4344":"jpg","4470":"jpg","4509":"jpg","4536":"jpg","4549":"jpg","4592":"jpg","4593":"jpg","4594":"jpg","4655":"jpg","5095":"jpg","5468":"jpg","5469":"jpg","5471":"jpg","5476":"jpg","5477":"jpg","5480":"jpg","5500":"jpg","5503":"jpg","5504":"jpg","5525":"jpg","5527":"jpg","5631":"jpg","5634":"jpg","5635":"jpg","5762":"jpg","5763":"jpg","5764":"jpg","5765":"jpg","5766":"jpg","5957":"jpg","5996":"jpg","5997":"jpg","6038":"jpg","6048":"jpg","6050":"jpg","6051":"jpg","6052":"jpg","6214":"jpg","6217":"jpg","6260":"jpg","6263":"jpg","6289":"jpg","6290":"jpg","6291":"jpg","6303":"jpg","6308":"jpg","6338":"jpg","6350":"jpg","6358":"jpg","6359":"jpg","6361":"jpg","6362":"jpg","6370":"jpg","6371":"jpg","6372":"jpg","6373":"jpg","6384":"jpg","6450":"jpg","6451":"jpg","6452":"jpg","647":"jpg","6731":"jpg","6888":"jpg","6889":"jpg","7057":"jpg","7058":"jpg","7070":"jpg","7071":"jpg","7107":"jpg","7166":"jpg","723":"jpg","724":"jpg","7277":"jpg","729":"jpg","730":"jpg","731":"jpg","733":"jpg","7424":"jpg","7433":"jpg","7476":"jpg","7478":"jpg","765":"jpg","769":"jpg","7721":"jpg","7746":"jpg","785":"jpg","787":"jpg","7955":"jpg","7974":"jpg","818":"jpg","8193":"jpg","8195":"jpg","8198":"jpg","8364":"jpg","8365":"jpg","8544":"jpg","858":"jpg","871":"jpg","929":"jpg","943":"jpg"};
 const AZ_PROF_EXT={"129":"jpg","164":"jpg","165":"jpg","171":"jpg","182":"jpg","185":"jpg","186":"jpg","197":"jpg","333":"jpg","356":"jpg","393":"jpg"};
 const AZ_ICON_FALLBACK='jpg';
 const AZ_PROF_FALLBACK='jpg';
@@ -60,6 +60,11 @@ const AZ_PROF_FALLBACK='jpg';
     bisCompanionMeta: {},
     bisTargetEnv: 'raid',
     bisFightMode: 'auto',
+    talentCache: new Map(),
+    talentModalSlug: null,
+    talentModalBuildId: null,
+    talentModalData: null,
+    activeTalentKey: null,
     workshopData: null,
     trendsData: null,
     ledgerData: null,
@@ -2320,18 +2325,22 @@ const AZ_PROF_FALLBACK='jpg';
       .join('');
 
     const archBuilds = sg.archetype_builds || [];
+    const selectedArchBuildId = (archBuilds.find((b) => b.is_selected) || archBuilds[0])?.build_id || '';
     const archHtml = archBuilds.length
       ? `<div class="sg-arch-section">
           <div class="sg-arch-head">
             <div class="sg-subhead">BiS 시너지 양대산맥 특성 빌드</div>
-            ${sg.armory_talent_summary ? `<span class="sg-arch-armory">현재 아머리: <strong>${esc(sg.armory_talent_summary)}</strong></span>` : ''}
+            <div class="sg-arch-head-right">
+              ${sg.armory_talent_summary ? `<span class="sg-arch-armory">현재 아머리: <strong>${esc(sg.armory_talent_summary)}</strong></span>` : ''}
+              <button type="button" class="sg-arch-open-btn" data-open-talent-slug="${esc(activeChar.slug)}" data-open-talent-build="${esc(selectedArchBuildId)}">특성 트리 열기</button>
+            </div>
           </div>
           <div class="sg-arch-grid">
             ${archBuilds
               .map((b) => {
                 const title = b.name_ko || b.label_ko || b.build_id;
                 const talentsTxt = (b.key_talents_ko || []).join(' · ');
-                return `<button type="button" class="sg-arch-card ${b.is_selected ? 'is-selected' : ''}" data-build-id="${esc(b.build_id)}" data-rec-preset="${esc(b.recommended_preset_id || '')}" aria-pressed="${Boolean(b.is_selected)}">
+                return `<div class="sg-arch-card ${b.is_selected ? 'is-selected' : ''}" role="button" tabindex="0" data-build-id="${esc(b.build_id)}" data-rec-preset="${esc(b.recommended_preset_id || '')}" aria-pressed="${Boolean(b.is_selected)}">
                   <div class="sg-arch-top">
                     <span class="sg-arch-title">${esc(title)}</span>
                     <span class="sg-arch-state">${b.is_selected ? '적용 중' : '선택'}</span>
@@ -2340,7 +2349,10 @@ const AZ_PROF_FALLBACK='jpg';
                   <div class="sg-arch-shift">${esc(b.stat_shift_ko || '')}</div>
                   ${talentsTxt ? `<div class="sg-arch-talents">${esc(talentsTxt)}</div>` : ''}
                   ${b.summary_ko ? `<div class="sg-arch-summary">${esc(b.summary_ko)}</div>` : ''}
-                </button>`;
+                  <div class="sg-arch-foot">
+                    <button type="button" class="sg-arch-tree-btn" data-open-talent-slug="${esc(activeChar.slug)}" data-open-talent-build="${esc(b.build_id)}">특성 트리 보기</button>
+                  </div>
+                </div>`;
               })
               .join('')}
           </div>
@@ -2389,6 +2401,15 @@ const AZ_PROF_FALLBACK='jpg';
         </details>`
       : '';
 
+    const epHelpHtml = `<details class="radar-more sg-ep-help">
+      <summary>평점 · EP 도움말</summary>
+      <div class="sg-ep-help-list">
+        <div><strong>평점(Rating)</strong> = 아이템에 적힌 60레벨 원시 수치(적중·숙련·가속 10=1%, 치명 14=1%, 방숙 25=피치명 1%)</div>
+        <div><strong>EP(Equivalence Points)</strong> = 기준 스탯(힐러 치유량 1 / 딜러 전투력 1) 대비 환산 총점</div>
+        <div class="sg-ep-help-note">대체제 EP가 BiS보다 높더라도 17부위 적중·숙련·방숙 캡 조화, PvP 12~13계급 제외 기준, 특수 발동·세트 효과 때문에 공식 BiS가 우선될 수 있습니다.</div>
+      </div>
+    </details>`;
+
     el.innerHTML = `
       <div class="sg-head">
         <h4 class="sg-title">${esc(activeChar.owner)} · ${esc(sg.spec_ko)} 스탯 우선순위 · 캡 지침</h4>
@@ -2415,24 +2436,44 @@ const AZ_PROF_FALLBACK='jpg';
         </div>
       </div>
       ${archHtml}
-      ${classicDetailsHtml}
+      <div class="sg-help-row">
+        ${epHelpHtml}
+        ${classicDetailsHtml}
+      </div>
     `;
 
-    el.querySelectorAll('.sg-arch-card[data-build-id]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const buildId = btn.dataset.buildId;
-        const recPreset = btn.dataset.recPreset;
-        if (!buildId) return;
-        state.bisBuildOverrides[activeChar.slug] = buildId;
-        if (
-          recPreset &&
-          recPreset !== activeChar.selected_preset_id &&
-          (activeChar.available_presets || []).some((p) => p.preset_id === recPreset)
-        ) {
-          state.bisPresetOverrides[activeChar.slug] = recPreset;
+    const applyArchCard = (card) => {
+      const buildId = card.dataset.buildId;
+      const recPreset = card.dataset.recPreset;
+      if (!buildId) return;
+      state.bisBuildOverrides[activeChar.slug] = buildId;
+      if (
+        recPreset &&
+        recPreset !== activeChar.selected_preset_id &&
+        (activeChar.available_presets || []).some((p) => p.preset_id === recPreset)
+      ) {
+        state.bisPresetOverrides[activeChar.slug] = recPreset;
+      }
+      playSfx('click');
+      loadBis();
+    };
+
+    el.querySelectorAll('.sg-arch-card[data-build-id]').forEach((card) => {
+      card.addEventListener('click', () => applyArchCard(card));
+      card.addEventListener('keydown', (e) => {
+        if (e.target !== card) return;
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          applyArchCard(card);
         }
+      });
+    });
+
+    el.querySelectorAll('[data-open-talent-slug]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
         playSfx('click');
-        loadBis();
+        openTalentModal(btn.dataset.openTalentSlug, btn.dataset.openTalentBuild || '');
       });
     });
   }
@@ -2728,6 +2769,419 @@ const AZ_PROF_FALLBACK='jpg';
       showToast('저장에 실패했습니다. 입력 값을 확인해 주세요.');
     }
   });
+
+  // ── Authentic 3-Tree Official Korean Talent Viewer Modal (<dialog id="talent-modal">) ──
+  const TALENT_CELL_W = 62;
+  const TALENT_CELL_H = 58;
+  const TALENT_NODE_HALF = 21;
+
+  function buildTalentArrowsSvg(tree, numRows) {
+    const width = 4 * TALENT_CELL_W;
+    const height = numRows * TALENT_CELL_H;
+    const cx = (col) => col * TALENT_CELL_W + TALENT_CELL_W / 2;
+    const cy = (row) => row * TALENT_CELL_H + TALENT_CELL_H / 2;
+
+    const shapes = [];
+    for (const n of tree.talents || []) {
+      if (n.prereq_row == null || n.prereq_col == null) continue;
+      const pr = Number(n.prereq_row);
+      const pc = Number(n.prereq_col);
+      const r = Number(n.row);
+      const c = Number(n.col);
+      const color = n.target_rank > 0
+        ? '#f0c351'
+        : n.current_rank > 0
+        ? 'rgba(243, 168, 71, 0.58)'
+        : 'rgba(148, 163, 184, 0.34)';
+
+      if (pc === c && r > pr) {
+        const x = cx(c);
+        const y1 = cy(pr) + TALENT_NODE_HALF;
+        const y2 = cy(r) - TALENT_NODE_HALF;
+        shapes.push(
+          `<line x1="${x}" y1="${y1}" x2="${x}" y2="${Math.max(y1, y2 - 5)}" stroke="${color}" stroke-width="2.2" stroke-linecap="round" />` +
+          `<polygon points="${x},${y2 - 1} ${x - 4.5},${y2 - 8} ${x + 4.5},${y2 - 8}" fill="${color}" />`
+        );
+      } else if (pr === r && c !== pc) {
+        const dir = c > pc ? 1 : -1;
+        const y = cy(r);
+        const x1 = cx(pc) + dir * TALENT_NODE_HALF;
+        const x2 = cx(c) - dir * TALENT_NODE_HALF;
+        shapes.push(
+          `<line x1="${x1}" y1="${y}" x2="${x2 - dir * 5}" y2="${y}" stroke="${color}" stroke-width="2.2" stroke-linecap="round" />` +
+          `<polygon points="${x2 - dir},${y} ${x2 - dir * 8},${y - 4.5} ${x2 - dir * 8},${y + 4.5}" fill="${color}" />`
+        );
+      } else {
+        const dir = c >= pc ? 1 : -1;
+        const x1 = cx(pc) + dir * TALENT_NODE_HALF;
+        const y1 = cy(pr);
+        const xMid = cx(c);
+        const y2 = cy(r) - TALENT_NODE_HALF;
+        shapes.push(
+          `<polyline points="${x1},${y1} ${xMid},${y1} ${xMid},${Math.max(y1, y2 - 5)}" fill="none" stroke="${color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />` +
+          `<polygon points="${xMid},${y2 - 1} ${xMid - 4.5},${y2 - 8} ${xMid + 4.5},${y2 - 8}" fill="${color}" />`
+        );
+      }
+    }
+
+    return `<svg class="talent-arrows-svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" aria-hidden="true">${shapes.join('')}</svg>`;
+  }
+
+  function findTalentNodeByKey(key) {
+    const trees = state.talentModalData?.decoded?.trees || [];
+    const [tIdxStr, nIdxStr] = String(key || '').split(':');
+    const t = trees[Number(tIdxStr)];
+    if (!t) return null;
+    const node = (t.talents || [])[Number(nIdxStr)];
+    return node ? { tree: t, node } : null;
+  }
+
+  function positionTalentTooltip(clientX, clientY, anchorEl) {
+    const tt = $('#talent-tooltip');
+    if (!tt || tt.hidden) return;
+    const margin = 12;
+    let x = clientX != null ? clientX + 16 : margin;
+    let y = clientY != null ? clientY + 16 : margin;
+    if (clientX == null && anchorEl) {
+      const rect = anchorEl.getBoundingClientRect();
+      x = rect.right + 10;
+      y = rect.top;
+    }
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const tw = tt.offsetWidth || 320;
+    const th = tt.offsetHeight || 160;
+    if (x + tw + margin > vw) {
+      if (clientX == null && anchorEl) {
+        const rect = anchorEl.getBoundingClientRect();
+        x = Math.max(margin, rect.left - tw - 10);
+      } else {
+        x = Math.max(margin, vw - tw - margin);
+      }
+    }
+    if (x < margin) x = margin;
+    if (y + th + margin > vh) {
+      y = clientY != null ? Math.max(margin, clientY - th - 14) : Math.max(margin, vh - th - margin);
+    }
+    if (y < margin) y = margin;
+    tt.style.left = `${Math.round(x)}px`;
+    tt.style.top = `${Math.round(y)}px`;
+  }
+
+  function hideTalentTooltip() {
+    const tt = $('#talent-tooltip');
+    if (tt) tt.hidden = true;
+    state.activeTalentKey = null;
+  }
+
+  function showTalentTooltip(talentKey, anchorEl, mouseEvent = null) {
+    const found = findTalentNodeByKey(talentKey);
+    const tt = $('#talent-tooltip');
+    if (!found || !tt) return;
+    const { tree, node: n } = found;
+
+    const targetLabel = n.target_rank > 0 ? `목표 랭크(${n.target_rank}) 효과` : '1포인트 효과';
+    const targetDescHtml = n.target_desc_ko
+      ? `<div class="tt-talent-section">
+          <div class="tt-talent-label">${esc(targetLabel)}</div>
+          <div class="tt-talent-desc ${n.target_rank > 0 ? 'is-gold' : ''}">${esc(n.target_desc_ko)}</div>
+        </div>`
+      : '';
+
+    const curDescHtml = n.current_rank > 0 && n.current_rank !== n.target_rank && n.current_desc_ko
+      ? `<div class="tt-talent-section">
+          <div class="tt-talent-label">현재 랭크(${n.current_rank}) 효과</div>
+          <div class="tt-talent-desc is-cur">${esc(n.current_desc_ko)}</div>
+        </div>`
+      : '';
+
+    const nextDescHtml = n.next_desc_ko && n.current_rank < n.target_rank
+      ? `<div class="tt-talent-section">
+          <div class="tt-talent-label">다음 포인트(${n.current_rank + 1}) 효과</div>
+          <div class="tt-talent-desc is-next">${esc(n.next_desc_ko)}</div>
+        </div>`
+      : '';
+
+    let statusText = '미투자 특성';
+    if (n.diff_status === 'match') {
+      statusText = '목표 완료';
+    } else if (n.diff_status === 'need') {
+      statusText = `앞으로 +${n.target_rank - n.current_rank}pt 투자 필요`;
+    } else if (n.diff_status === 'extra') {
+      statusText = `만렙 초기화 시 -${n.current_rank - n.target_rank}pt 조정`;
+    }
+
+    const iconBorderCls = n.diff_status === 'match'
+      ? 'q-border-RARE'
+      : n.diff_status === 'need'
+      ? 'q-border-UNCOMMON'
+      : 'q-border-COMMON';
+
+    tt.innerHTML = `
+      <div class="tt-head">
+        <span class="wow-icon-box tt-icon sz-32 ${iconBorderCls}">
+          <img src="${esc(n.icon_url)}" alt="" />
+        </span>
+        <div>
+          <div class="tt-name">${esc(n.name_ko)}</div>
+          <div class="tt-sub">${esc(tree.name_ko)} · 목표 ${n.target_rank}/${n.max_points} · 현재 아머리 ${n.current_rank}/${n.max_points}</div>
+        </div>
+      </div>
+      ${targetDescHtml}
+      ${curDescHtml}
+      ${nextDescHtml}
+      <div class="tt-talent-status is-${esc(n.diff_status)}">${esc(statusText)}</div>
+    `;
+    tt.hidden = false;
+    state.activeTalentKey = talentKey;
+    positionTalentTooltip(mouseEvent?.clientX, mouseEvent?.clientY, anchorEl);
+  }
+
+  function renderTalentModal(data) {
+    state.talentModalData = data;
+    hideTalentTooltip();
+
+    const ch = data.char || {};
+    const selBuild = data.selected_build || {};
+    const dec = data.decoded || {};
+    const clsColor = ch.class_color || CLASS_COLORS[ch.class_ko] || '#ffd100';
+
+    const titleEl = $('#talent-modal-title');
+    if (titleEl) {
+      titleEl.innerHTML = `
+        <span style="color:${esc(clsColor)}">${esc(ch.name || ch.slug || '')}</span>
+        <span class="talent-head-lvl">Lv.${ch.level ?? '-'}</span>
+        <span class="talent-head-build">${esc(selBuild.name_ko || data.selected_build_id || '')}</span>
+      `;
+    }
+
+    const subEl = $('#tm-subtitle');
+    if (subEl) {
+      subEl.textContent = `${ch.owner || ''} · ${ch.class_ko || ''} · 목표 배분 ${dec.target_split_ko || selBuild.tree_split_ko || ''}`;
+    }
+
+    const switcherEl = $('#tm-switcher');
+    if (switcherEl) {
+      const builds = data.available_builds || [];
+      switcherEl.innerHTML = builds
+        .map((b) => {
+          const active = b.build_id === data.selected_build_id;
+          return `<button type="button" class="talent-switch-btn ${active ? 'is-active' : ''}" data-tm-build="${esc(b.build_id)}" aria-pressed="${active}">
+            <span class="talent-switch-name">${esc(b.name_ko || b.build_id)}</span>
+            <span class="talent-switch-split">${esc(b.tree_split_ko || '')}</span>
+          </button>`;
+        })
+        .join('');
+      switcherEl.querySelectorAll('[data-tm-build]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const nextBuild = btn.dataset.tmBuild;
+          if (!nextBuild || nextBuild === state.talentModalBuildId) return;
+          playSfx('click');
+          loadTalentModal(state.talentModalSlug, nextBuild);
+        });
+      });
+    }
+
+    const summaryEl = $('#tm-summary');
+    if (summaryEl) {
+      summaryEl.innerHTML = `
+        <div class="talent-summary-stats">
+          목표 <strong>${dec.total_target_points ?? 51}pt</strong> · 현재 아머리 <strong>${dec.total_current_points ?? 0}pt</strong>
+          (일치 <strong>${dec.matched_points ?? 0}</strong> ·
+          추가 투자 필요 <span class="talent-summary-need">${dec.need_points ?? 0}</span> ·
+          초기화 시 조정 <span class="talent-summary-extra">${dec.extra_points ?? 0}</span>)
+        </div>
+        <div class="talent-legend" aria-label="특성 상태 범례">
+          <span class="talent-legend-item"><i class="talent-dot is-match" aria-hidden="true"></i>목표 일치</span>
+          <span class="talent-legend-item"><i class="talent-dot is-need" aria-hidden="true"></i>추가 투자 필요</span>
+          <span class="talent-legend-item"><i class="talent-dot is-extra" aria-hidden="true"></i>현재만 찍힘</span>
+          <span class="talent-legend-item"><i class="talent-dot is-unused" aria-hidden="true"></i>미투자</span>
+        </div>
+      `;
+    }
+
+    const treesEl = $('#tm-trees');
+    if (treesEl) {
+      const trees = dec.trees || [];
+      if (!data.has_catalog || !trees.length) {
+        treesEl.innerHTML = '<div class="empty-state">특성 트리 카탈로그가 아직 동기화되지 않았습니다.</div>';
+        return;
+      }
+      treesEl.innerHTML = trees
+        .map((tree, treeIdx) => {
+          const numRows = Math.max(7, Number(tree.max_row ?? 6) + 1);
+          const stageH = numRows * TALENT_CELL_H;
+          const arrowsSvg = buildTalentArrowsSvg(tree, numRows);
+          const nodesHtml = (tree.talents || [])
+            .map((n, nodeIdx) => {
+              const showRank = n.target_rank > 0 || n.current_rank > 0;
+              const rankText = n.target_rank > 0
+                ? `${n.target_rank}/${n.max_points}`
+                : `0/${n.max_points}`;
+              const rankPillHtml = showRank
+                ? `<span class="talent-rank-pill">${esc(rankText)}</span>`
+                : '';
+
+              let diffBadgeHtml = '';
+              if (n.diff_status === 'match') {
+                diffBadgeHtml = '<span class="talent-diff-badge is-match" aria-hidden="true">✓</span>';
+              } else if (n.current_rank > 0 && n.current_rank !== n.target_rank) {
+                const badgeCls = n.diff_status === 'need' ? 'is-need' : 'is-extra';
+                diffBadgeHtml = `<span class="talent-diff-badge ${badgeCls}" aria-hidden="true">현${n.current_rank}</span>`;
+              }
+
+              return `<button type="button" class="talent-node is-${esc(n.diff_status)}" data-talent-key="${treeIdx}:${nodeIdx}" style="grid-row:${Number(n.row) + 1};grid-column:${Number(n.col) + 1}" aria-label="${esc(n.name_ko)} 목표 ${n.target_rank}/${n.max_points} 현재 ${n.current_rank}/${n.max_points}">
+                <img src="${esc(n.icon_url)}" alt="${esc(n.name_ko)}" loading="lazy" />
+                ${diffBadgeHtml}
+                ${rankPillHtml}
+              </button>`;
+            })
+            .join('');
+
+          return `<section class="talent-tree-col" aria-label="${esc(tree.name_ko)} 특성 트리">
+            <div class="talent-tree-head">
+              <span class="talent-tree-name">${esc(tree.name_ko)}</span>
+              <span class="talent-tree-pts">
+                <span class="talent-tree-target">목표 ${tree.target_points}pt</span>
+                <span class="talent-tree-cur">현재 ${tree.current_points}pt</span>
+              </span>
+            </div>
+            <div class="talent-grid-stage" style="height:${stageH}px">
+              ${arrowsSvg}
+              <div class="talent-grid" style="grid-template-rows:repeat(${numRows}, ${TALENT_CELL_H}px)">
+                ${nodesHtml}
+              </div>
+            </div>
+          </section>`;
+        })
+        .join('');
+    }
+  }
+
+  async function loadTalentModal(slug, buildId = '') {
+    state.talentModalSlug = slug;
+    state.talentModalBuildId = buildId || null;
+    const cacheKey = `${slug}:${buildId || 'default'}`;
+
+    if (state.talentCache.has(cacheKey)) {
+      const cached = state.talentCache.get(cacheKey);
+      state.talentModalBuildId = cached.selected_build_id || buildId || null;
+      renderTalentModal(cached);
+      return;
+    }
+
+    const treesEl = $('#tm-trees');
+    if (treesEl && !state.talentModalData) {
+      treesEl.innerHTML = '<div class="empty-state">특성 트리를 불러오는 중…</div>';
+    }
+
+    try {
+      const params = new URLSearchParams({ char_slug: slug });
+      if (buildId) params.set('build_id', buildId);
+      const res = await fetch(`/api/talents?${params.toString()}`);
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        if (treesEl) treesEl.innerHTML = `<div class="empty-state">특성 조회 실패: ${esc(err.detail || res.status)}</div>`;
+        return;
+      }
+      const data = await res.json();
+      state.talentCache.set(cacheKey, data);
+      if (data.selected_build_id) {
+        state.talentCache.set(`${slug}:${data.selected_build_id}`, data);
+      }
+      if (state.talentModalSlug !== slug) return;
+      state.talentModalBuildId = data.selected_build_id || buildId || null;
+      renderTalentModal(data);
+    } catch (err) {
+      if (treesEl) treesEl.innerHTML = `<div class="empty-state">특성 트리 연결 오류: ${esc(err.message)}</div>`;
+    }
+  }
+
+  function openTalentModal(slug, buildId = '') {
+    const dlg = $('#talent-modal');
+    if (!dlg || !slug) return;
+    hideTooltip();
+    hideTalentTooltip();
+    state.talentModalData = null;
+    if (!dlg.open) dlg.showModal();
+    loadTalentModal(slug, buildId);
+  }
+
+  const talentDialog = $('#talent-modal');
+  if (talentDialog) {
+    $('#tm-close')?.addEventListener('click', () => talentDialog.close());
+    $('#tm-cancel')?.addEventListener('click', () => talentDialog.close());
+    talentDialog.addEventListener('click', (e) => {
+      if (e.target === talentDialog) {
+        talentDialog.close();
+        return;
+      }
+      const nodeBtn = e.target.closest('.talent-node[data-talent-key]');
+      if (nodeBtn) {
+        e.stopPropagation();
+        const key = nodeBtn.dataset.talentKey;
+        if (state.activeTalentKey === key && !$('#talent-tooltip').hidden) {
+          hideTalentTooltip();
+        } else {
+          showTalentTooltip(key, nodeBtn, null);
+          playSfx('click');
+        }
+        return;
+      }
+      hideTalentTooltip();
+    });
+    talentDialog.addEventListener('close', () => {
+      hideTalentTooltip();
+    });
+    talentDialog.addEventListener('mouseover', (e) => {
+      const nodeBtn = e.target.closest('.talent-node[data-talent-key]');
+      if (nodeBtn) showTalentTooltip(nodeBtn.dataset.talentKey, nodeBtn, e);
+    });
+    talentDialog.addEventListener('mousemove', (e) => {
+      if (!state.activeTalentKey) return;
+      const nodeBtn = e.target.closest('.talent-node[data-talent-key]');
+      if (nodeBtn) positionTalentTooltip(e.clientX, e.clientY, nodeBtn);
+    });
+    talentDialog.addEventListener('mouseout', (e) => {
+      const nodeBtn = e.target.closest('.talent-node[data-talent-key]');
+      if (nodeBtn && !nodeBtn.contains(e.relatedTarget)) hideTalentTooltip();
+    });
+    talentDialog.addEventListener('focusin', (e) => {
+      const nodeBtn = e.target.closest('.talent-node[data-talent-key]');
+      if (nodeBtn) showTalentTooltip(nodeBtn.dataset.talentKey, nodeBtn, null);
+    });
+    talentDialog.addEventListener('focusout', (e) => {
+      if (e.target.closest('.talent-node[data-talent-key]')) hideTalentTooltip();
+    });
+
+    $('#tm-apply')?.addEventListener('click', () => {
+      const data = state.talentModalData;
+      const slug = data?.char?.slug || state.talentModalSlug;
+      const buildId = data?.selected_build_id || state.talentModalBuildId;
+      if (!slug || !buildId) {
+        talentDialog.close();
+        return;
+      }
+      state.bisActiveSlug = slug;
+      state.bisBuildOverrides[slug] = buildId;
+      const recPreset = data?.selected_build?.recommended_preset_id;
+      const bisChar = (state.bisData?.party_bis || []).find((c) => c.slug === slug);
+      if (
+        recPreset &&
+        bisChar &&
+        recPreset !== bisChar.selected_preset_id &&
+        (bisChar.available_presets || []).some((p) => p.preset_id === recPreset)
+      ) {
+        state.bisPresetOverrides[slug] = recPreset;
+      }
+      talentDialog.close();
+      playSfx('coin');
+      const ownerLabel = data?.char?.owner || slug;
+      const buildLabel = data?.selected_build?.name_ko || buildId;
+      showToast(`${ownerLabel} 특성 빌드 적용: ${buildLabel}`);
+      loadBis();
+    });
+  }
 
   // ── TAB 2: AuctionFrame Trend Board ──
   function renderTrends() {
@@ -3099,6 +3553,7 @@ const AZ_PROF_FALLBACK='jpg';
         showToast(data.detail || '읽기 전용 스냅샷입니다.');
       } else {
         playSfx('coin');
+        state.talentCache.clear();
         showToast(`WoWSims Forever BiS 미러 완료 (${data.preset_count || 0}종 프리셋 · 공식 한국어 ${data.static_verified || 0}/${data.unique_bis_items || 0})`);
         await Promise.all([loadBis(), loadTiers()]);
       }
@@ -3134,6 +3589,7 @@ const AZ_PROF_FALLBACK='jpg';
         showToast(data.detail || '읽기 전용 스냅샷입니다.');
       } else {
         playSfx('coin');
+        state.talentCache.clear();
         showToast(`3인 아머리 동기화 완료 (${data.synced_chars || 0}명 · 장비 ${data.equipped_items_seen || 0}점)`);
         await Promise.all([loadWarroom(), loadBis(), loadTiers(), loadOverview(), loadWorkshop()]);
       }
