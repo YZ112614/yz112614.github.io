@@ -430,7 +430,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":110000,
-"ah_listings":16,
+"ah_listings":8,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -447,7 +447,7 @@
 },
 {
 "ah_buyout_c":209998,
-"ah_listings":27,
+"ah_listings":19,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -495,6 +495,23 @@
 "slot_ko":"가슴",
 "slug":"돌아온-여니누",
 "source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":3330000,
+"ah_listings":1,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/287033.jpg",
+"ilvl":58,
+"ilvl_gain":null,
+"item_id":287033,
+"name_ko":"Furbolg Berserker's Boots",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"발",
+"slug":"용-구리",
+"source_ko":"아즈샤라 · 필드 몬스터 드랍"
 },
 {
 "ah_buyout_c":7350000,
@@ -750,23 +767,6 @@
 "slot_ko":"손가락 1",
 "slug":"한뼘-곁",
 "source_ko":"[필드 퀘스트] 하이잘 산 · 하이잘 산 마무리 임무"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/275738.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":275738,
-"name_ko":"제레만의 장신구",
-"owner":"유집",
-"path_kind":"quest",
-"quality":"RARE",
-"slot_ko":"손가락 2",
-"slug":"한뼘-곁",
-"source_ko":"[필드 퀘스트] 하이잘 산 · 제레만에게 보고"
 }
 ],
 "party_bis":[
@@ -2118,7 +2118,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2400000,
-"ah_listings":2,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4062,7 +4062,7 @@
 },
 {
 "ah_buyout_c":209998,
-"ah_listings":27,
+"ah_listings":19,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12108,7 +12108,7 @@
 },
 {
 "ah_buyout_c":110000,
-"ah_listings":16,
+"ah_listings":8,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -20529,8 +20529,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":3330000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -20992,7 +20992,7 @@
 "quality":"RARE"
 },
 "ep_delta":26.1,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":false,
 "ilvl_gain":null,
 "owned":false,
