@@ -429,8 +429,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":105000,
-"ah_listings":17,
+"ah_buyout_c":90000,
+"ah_listings":22,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -446,8 +446,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":209998,
-"ah_listings":17,
+"ah_buyout_c":209999,
+"ah_listings":15,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -463,7 +463,24 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":2405000,
+"ah_buyout_c":1253400,
+"ah_listings":1,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/19049.jpg",
+"ilvl":61,
+"ilvl_gain":21,
+"item_id":19049,
+"name_ko":"나무구렁일족 장갑",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"손",
+"slug":"돌아온-여니누",
+"source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":2885000,
 "ah_listings":1,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
@@ -563,23 +580,6 @@
 "slot_ko":"장신구 1",
 "slug":"한뼘-곁",
 "source_ko":"[필드 퀘스트] 저주받은 땅 · 옛 영웅들"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/19049.jpg",
-"ilvl":61,
-"ilvl_gain":21,
-"item_id":19049,
-"name_ko":"나무구렁일족 장갑",
-"owner":"주연",
-"path_kind":"crafted",
-"quality":"RARE",
-"slot_ko":"손",
-"slug":"돌아온-여니누",
-"source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
 "ah_buyout_c":null,
@@ -1077,7 +1077,7 @@
 },
 {
 "ah_buyout_c":350000,
-"ah_listings":2,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1407,7 +1407,7 @@
 },
 {
 "ah_buyout_c":740000,
-"ah_listings":3,
+"ah_listings":2,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4061,8 +4061,8 @@
 ]
 },
 {
-"ah_buyout_c":209998,
-"ah_listings":17,
+"ah_buyout_c":209999,
+"ah_listings":15,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6555,7 +6555,7 @@
 },
 {
 "ah_buyout_c":740000,
-"ah_listings":6,
+"ah_listings":7,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6912,7 +6912,7 @@
 },
 {
 "ah_buyout_c":740000,
-"ah_listings":6,
+"ah_listings":7,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -10305,12 +10305,12 @@
 ]
 },
 {
-"ah_buyout_c":2405000,
+"ah_buyout_c":2885000,
 "ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":3909999,
-"ah_listings":3,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11204,8 +11204,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":1253400,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -11593,7 +11593,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":13.5,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":21,
 "owned":false,
@@ -12107,8 +12107,8 @@
 ]
 },
 {
-"ah_buyout_c":105000,
-"ah_listings":17,
+"ah_buyout_c":90000,
+"ah_listings":22,
 "alternatives":[
 {
 "ah_buyout_c":null,
