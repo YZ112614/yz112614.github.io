@@ -43,7 +43,7 @@
           </span>
           <span class="sfx-label">음소거</span>
         </button>
-        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 19:44 KST (12/07)</div>
+        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 20:44 KST (12/07)</div>
         <button id="btn-refresh" type="button" class="wow-btn wow-btn-iron" title="Blizzard API로 최신 경매장·아머리 갱신">
           시세 갱신
         </button>
@@ -84,7 +84,7 @@
       </div>
     </nav>
   </header>
-  <div class="ro-banner" role="note">읽기 전용 스냅샷입니다. 시세는 약 1시간마다 새로 올라와요. 시세 갱신 · 아머리 동기화 · WoWSims DB 갱신 · 경매장 등록 기록 · 거래 장부 쓰기 · 아제로스 서기관 채팅은 맥미니 앱에서만 쓸 수 있어요.</div>
+  <div class="ro-banner" role="note">읽기 전용 스냅샷입니다. 시세는 약 1시간마다 새로 올라와요. 시세 갱신 · 아머리 동기화 · WoWSims DB 갱신 · 숙련 도감 갱신 · 경매장 등록 기록 · 거래 장부 쓰기 · 아제로스 서기관 채팅은 맥미니 앱에서만 쓸 수 있어요.</div>
 
   <main class="main-shell">
     <!-- TAB 1: Party War Room -->
@@ -344,47 +344,90 @@
           <div id="workshop-count" class="frame-meta">도안 계산 중…</div>
         </div>
 
-        <form id="workshop-filters" class="filter-strip" aria-label="제작 조건 필터">
-          <label class="wow-field">
-            <span>제작 캐릭터</span>
-            <select id="f-char" name="char_slug">
-              <option value="">3인 파티 전체</option>
-              <option value="한뼘-곁">유집 · 한뼘 곁 (재봉/마부)</option>
-              <option value="돌아온-여니누">주연 · 돌아온 여니누 (연금/약초)</option>
-              <option value="용-구리">진규 · 용 구리 (채광/대장)</option>
-            </select>
-          </label>
-          <label class="wow-field">
-            <span>예산 상한 (골드)</span>
-            <input id="f-budget" name="budget_gold" type="number" min="0" step="0.5" placeholder="제한 없음" />
-          </label>
-          <label class="wow-field">
-            <span>플레이 시간 (분)</span>
-            <input id="f-minutes" name="session_minutes" type="number" min="5" max="240" step="5" placeholder="예: 30" />
-          </label>
-          <label class="wow-field compact">
-            <span>배치 상한</span>
-            <input id="f-batch" name="batch_size" type="number" min="1" max="30" value="5" />
-          </label>
-          <button type="submit" class="wow-btn wow-btn-gold">재계산</button>
-        </form>
+        <div class="bis-subview-bar" role="group" aria-label="전문기술 공방 하위 보기">
+          <div class="bis-subview-switch">
+            <button type="button" id="btn-ws-view-profit" class="bis-subview-btn" aria-pressed="true" data-ws-view="profit">
+              수익 공방
+            </button>
+            <button type="button" id="btn-ws-view-skillup" class="bis-subview-btn" aria-pressed="false" data-ws-view="skillup">
+              숙련 올리기
+            </button>
+          </div>
+          <span id="ws-subview-hint" class="muted">3인 보유 도안 호가창·협업 DAG 순이익 계산</span>
+        </div>
 
-        <div id="workshop-alert" class="wow-notice" hidden></div>
+        <div id="ws-view-profit" class="ws-view-pane">
+          <form id="workshop-filters" class="filter-strip" aria-label="제작 조건 필터">
+            <label class="wow-field">
+              <span>제작 캐릭터</span>
+              <select id="f-char" name="char_slug">
+                <option value="">3인 파티 전체</option>
+                <option value="한뼘-곁">유집 · 한뼘 곁 (재봉/마부)</option>
+                <option value="돌아온-여니누">주연 · 돌아온 여니누 (연금/약초)</option>
+                <option value="용-구리">진규 · 용 구리 (채광/대장)</option>
+              </select>
+            </label>
+            <label class="wow-field">
+              <span>예산 상한 (골드)</span>
+              <input id="f-budget" name="budget_gold" type="number" min="0" step="0.5" placeholder="제한 없음" />
+            </label>
+            <label class="wow-field">
+              <span>플레이 시간 (분)</span>
+              <input id="f-minutes" name="session_minutes" type="number" min="5" max="240" step="5" placeholder="예: 30" />
+            </label>
+            <label class="wow-field compact">
+              <span>배치 상한</span>
+              <input id="f-batch" name="batch_size" type="number" min="1" max="30" value="5" />
+            </label>
+            <button type="submit" class="wow-btn wow-btn-gold">재계산</button>
+          </form>
 
-        <div class="tradeskill-split">
-          <div class="recipe-list-pane" aria-label="제작 가능 도안 목록">
-            <div class="pane-label">
-              <span>검증 도안 목록</span>
-              <span class="pane-hint">항목 선택 시 우측 상세 표시</span>
+          <div id="workshop-alert" class="wow-notice" hidden></div>
+
+          <div class="tradeskill-split">
+            <div class="recipe-list-pane" aria-label="제작 가능 도안 목록">
+              <div class="pane-label">
+                <span>검증 도안 목록</span>
+                <span class="pane-hint">항목 선택 시 우측 상세 표시</span>
+              </div>
+              <div id="recipe-list" class="recipe-list" role="listbox" aria-label="제작 도안 선택">
+                <div class="empty-state">도안을 불러오는 중…</div>
+              </div>
             </div>
-            <div id="recipe-list" class="recipe-list" role="listbox" aria-label="제작 도안 선택">
-              <div class="empty-state">도안을 불러오는 중…</div>
+
+            <aside id="recipe-detail" class="workbench-pane" aria-live="polite" aria-label="선택 도안 제작 공방">
+              <div class="empty-state">좌측 목록에서 제작 도안을 선택하세요.</div>
+            </aside>
+          </div>
+        </div>
+
+        <div id="ws-view-skillup" class="ws-view-pane" hidden>
+          <div class="su-toolbar">
+            <div id="su-char-picker" class="su-char-picker" role="group" aria-label="캐릭터 선택"></div>
+            <div class="su-controls">
+              <label class="su-toggle">
+                <input type="checkbox" id="su-include-unlearned" checked />
+                <span>미습득 도안 포함</span>
+              </label>
+              <label class="wow-field inline-field">
+                <span>목표 구간</span>
+                <select id="su-target-delta">
+                  <option value="15">+15점</option>
+                  <option value="25" selected>+25점 (또는 다음 승급)</option>
+                  <option value="45">+45점</option>
+                </select>
+              </label>
+              <button type="button" id="btn-su-sync" class="wow-btn wow-btn-ghost" title="Blizzard Forever 최신 도안·임계값 재동기화">
+                도감 갱신
+              </button>
             </div>
           </div>
 
-          <aside id="recipe-detail" class="workbench-pane" aria-live="polite" aria-label="선택 도안 제작 공방">
-            <div class="empty-state">좌측 목록에서 제작 도안을 선택하세요.</div>
-          </aside>
+          <div id="su-prof-picker" class="su-prof-picker" role="group" aria-label="전문기술 선택"></div>
+
+          <div id="su-detail" class="su-detail" aria-live="polite">
+            <div class="empty-state">숙련 올리기 최적화 데이터를 불러오는 중…</div>
+          </div>
         </div>
       </div>
     </section>
@@ -549,6 +592,7 @@
             <button type="button" class="quest-chip" data-q="우리 3인 특성별 스탯 우선순위와 적중·숙련·방숙 캡 알려줘">3인 스탯 우선순위 · 캡 지침</button>
             <button type="button" class="quest-chip" data-q="작전실 브리핑: 울다만 선행 퀘스트, 파티 마부, BoE 스나이퍼 요약해 줘">작전실 · 울다만 · 마부 · BoE</button>
             <button type="button" class="quest-chip" data-q="오늘 30분, 5골 예산으로 우리 셋이 같이 만들어 팔 만한 것 추천해 줘">30분 · 5골 3인 제작 추천</button>
+            <button type="button" class="quest-chip" data-q="우리 5캐릭 지금 전문기술 숙련 올리기 최적 도안 알려줘">5캐릭 숙련 올리기 최적 도안</button>
             <button type="button" class="quest-chip" data-q="지금 경매장 110 트렌드 급등락 요약해 줘. 영혼 가루 팔아도 돼?">경매장 트렌드 · 영혼 가루</button>
             <button type="button" class="quest-chip" data-q="붉은십자군 수도원 던전 정보랑 선행 퀘스트 알려줘">수도원 던전 · 선행 퀘스트</button>
             <button type="button" class="quest-chip" data-q="상급 마술봉 5개 올려서 4개 팔림 27실 50코">채팅으로 장부 기록</button>

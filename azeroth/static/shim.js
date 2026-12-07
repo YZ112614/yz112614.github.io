@@ -74,6 +74,14 @@
         if (!file) return jsonRes({ detail: RO_MSG }, 404);
         return jsonRes(await getData(file));
       }
+      if (u.pathname === '/api/skillup') {
+        const unl = u.searchParams.get('include_unlearned');
+        const flag = (unl == null || unl === '' || unl === 'true' || unl === '1') ? 'true' : 'false';
+        const delta = u.searchParams.get('target_delta') || '25';
+        const map = m.skillup || {};
+        const file = map[flag + '|' + delta] || map['true|25'] || map[''] || 'skillup_true_25.json';
+        return jsonRes(await getData(file));
+      }
     } catch (e) {
       return jsonRes({ detail: String(e && e.message || e) }, 502);
     }
