@@ -82,6 +82,9 @@
         const file = map[flag + '|' + delta] || map['true|25'] || map[''] || 'skillup_true_25.json';
         return jsonRes(await getData(file));
       }
+      if (u.pathname === '/api/writs') {
+        return jsonRes(await getData(m.writs || 'writs.json'));
+      }
     } catch (e) {
       return jsonRes({ detail: String(e && e.message || e) }, 502);
     }
