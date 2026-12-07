@@ -559,8 +559,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":90000,
-"ah_listings":13,
+"ah_buyout_c":80000,
+"ah_listings":12,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -593,6 +593,23 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (10골 12실 0코)"
 },
 {
+"ah_buyout_c":600000,
+"ah_listings":1,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/14136.jpg",
+"ilvl":57,
+"ilvl_gain":17,
+"item_id":14136,
+"name_ko":"겨울밤의 로브",
+"owner":"유집",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"가슴",
+"slug":"한뼘-곁",
+"source_ko":"[전문기술 제작] 재봉술 제작"
+},
+{
 "ah_buyout_c":1253400,
 "ah_listings":1,
 "class_color":"#FF7C0A",
@@ -610,8 +627,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2885000,
-"ah_listings":2,
+"ah_buyout_c":2705000,
+"ah_listings":3,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -627,8 +644,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":7350000,
-"ah_listings":1,
+"ah_buyout_c":7250000,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -710,23 +727,6 @@
 "slot_ko":"손가락 2",
 "slug":"돌아온-여니누",
 "source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/14136.jpg",
-"ilvl":57,
-"ilvl_gain":17,
-"item_id":14136,
-"name_ko":"겨울밤의 로브",
-"owner":"유집",
-"path_kind":"crafted",
-"quality":"RARE",
-"slot_ko":"가슴",
-"slug":"한뼘-곁",
-"source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -1253,7 +1253,7 @@
 },
 {
 "ah_buyout_c":45700,
-"ah_listings":16,
+"ah_listings":15,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2948,8 +2948,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":600000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -10724,12 +10724,12 @@
 ]
 },
 {
-"ah_buyout_c":2885000,
-"ah_listings":2,
+"ah_buyout_c":2705000,
+"ah_listings":3,
 "alternatives":[
 {
-"ah_buyout_c":3909999,
-"ah_listings":5,
+"ah_buyout_c":3859999,
+"ah_listings":7,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -12526,8 +12526,8 @@
 ]
 },
 {
-"ah_buyout_c":90000,
-"ah_listings":13,
+"ah_buyout_c":80000,
+"ah_listings":12,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16298,8 +16298,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7350000,
-"ah_listings":1,
+"ah_buyout_c":7250000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
