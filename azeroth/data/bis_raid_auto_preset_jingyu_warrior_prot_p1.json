@@ -309,25 +309,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":23499,
-"ah_listings":61,
-"class_color":"#C69B6D",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/16737.jpg",
-"ilvl":59,
-"ilvl_gain":null,
-"item_id":16737,
-"name_ko":"용맹의 건틀릿",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"RARE",
-"slot_ko":"손",
-"slug":"용-구리",
-"source_ko":"스트라솔름 · 람스타인"
-},
-{
-"ah_buyout_c":26400,
-"ah_listings":51,
+"ah_buyout_c":22000,
+"ah_listings":49,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/16735.jpg",
@@ -341,6 +324,23 @@
 "slot_ko":"손목",
 "slug":"용-구리",
 "source_ko":"검은바위 첨탑 · 일반 몬스터 (착용 시 귀속)"
+},
+{
+"ah_buyout_c":23301,
+"ah_listings":59,
+"class_color":"#C69B6D",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/16737.jpg",
+"ilvl":59,
+"ilvl_gain":null,
+"item_id":16737,
+"name_ko":"용맹의 건틀릿",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"손",
+"slug":"용-구리",
+"source_ko":"스트라솔름 · 람스타인"
 },
 {
 "ah_buyout_c":27000,
@@ -360,8 +360,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (2골 70실 0코)"
 },
 {
-"ah_buyout_c":42000,
-"ah_listings":7,
+"ah_buyout_c":40000,
+"ah_listings":10,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/13077.jpg",
@@ -374,11 +374,11 @@
 "quality":"RARE",
 "slot_ko":"허리",
 "slug":"용-구리",
-"source_ko":"[경매장 · 착귀] 경매장 #110 (4골 20실 0코)"
+"source_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)"
 },
 {
 "ah_buyout_c":54400,
-"ah_listings":6,
+"ah_listings":5,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/13070.jpg",
@@ -395,7 +395,7 @@
 },
 {
 "ah_buyout_c":104500,
-"ah_listings":7,
+"ah_listings":6,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -411,8 +411,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":239999,
-"ah_listings":1,
+"ah_buyout_c":219999,
+"ah_listings":10,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -428,7 +428,7 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":1253400,
+"ah_buyout_c":1203400,
 "ah_listings":1,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
@@ -446,7 +446,7 @@
 },
 {
 "ah_buyout_c":2405000,
-"ah_listings":1,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -956,8 +956,8 @@
 }
 },
 {
-"ah_buyout_c":235000,
-"ah_listings":5,
+"ah_buyout_c":230000,
+"ah_listings":7,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -981,13 +981,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (23골 50실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (23골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 23골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 23골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -997,9 +997,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 23골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 23골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1022,9 +1022,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 23골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 23골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1286,7 +1286,7 @@
 }
 },
 {
-"ah_buyout_c":905000,
+"ah_buyout_c":1000000,
 "ah_listings":1,
 "alt_role_ko":"차선",
 "coupled_swap":{
@@ -1311,13 +1311,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (90골 50실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (90골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 90골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 100골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1327,9 +1327,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (90골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 90골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 100골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1350,9 +1350,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (90골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 90골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 100골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -3941,8 +3941,8 @@
 ]
 },
 {
-"ah_buyout_c":239999,
-"ah_listings":1,
+"ah_buyout_c":219999,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -9952,8 +9952,8 @@
 }
 },
 {
-"ah_buyout_c":101700,
-"ah_listings":1,
+"ah_buyout_c":99000,
+"ah_listings":2,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -10197,11 +10197,11 @@
 },
 {
 "ah_buyout_c":2405000,
-"ah_listings":1,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":3709999,
-"ah_listings":2,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11095,7 +11095,7 @@
 ]
 },
 {
-"ah_buyout_c":1253400,
+"ah_buyout_c":1203400,
 "ah_listings":1,
 "alternatives":[
 {
@@ -11999,7 +11999,7 @@
 },
 {
 "ah_buyout_c":104500,
-"ah_listings":7,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -18220,8 +18220,8 @@
 ]
 },
 {
-"ah_buyout_c":26400,
-"ah_listings":51,
+"ah_buyout_c":22000,
+"ah_listings":49,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -18726,8 +18726,8 @@
 ]
 },
 {
-"ah_buyout_c":23499,
-"ah_listings":61,
+"ah_buyout_c":23301,
+"ah_listings":59,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -19209,8 +19209,8 @@
 ]
 },
 {
-"ah_buyout_c":42000,
-"ah_listings":7,
+"ah_buyout_c":40000,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -19608,9 +19608,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (4골 20실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 4골 20실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 4골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -19670,13 +19670,13 @@
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (4골 20실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (4골 20실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 4골 20실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 4골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -19687,9 +19687,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (4골 20실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 4골 20실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 4골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -20215,7 +20215,7 @@
 },
 {
 "ah_buyout_c":54400,
-"ah_listings":6,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
