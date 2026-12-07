@@ -500,8 +500,8 @@
 "source_ko":"[월드 드랍] 월드 드랍 (착용 시 귀속)"
 },
 {
-"ah_buyout_c":7150000,
-"ah_listings":2,
+"ah_buyout_c":7200000,
+"ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -1130,8 +1130,8 @@
 }
 },
 {
-"ah_buyout_c":190000,
-"ah_listings":7,
+"ah_buyout_c":130000,
+"ah_listings":10,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1155,13 +1155,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (19골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (13골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (19골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (13골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 19골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 13골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1171,9 +1171,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (19골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (13골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 19골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 13골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1196,9 +1196,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (19골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (13골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 19골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 13골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1460,8 +1460,8 @@
 }
 },
 {
-"ah_buyout_c":790000,
-"ah_listings":3,
+"ah_buyout_c":1000000,
+"ah_listings":2,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1485,13 +1485,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (79골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (79골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 79골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 100골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1501,9 +1501,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (79골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 79골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 100골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1524,9 +1524,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (79골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 79골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 100골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -16053,8 +16053,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7150000,
-"ah_listings":2,
+"ah_buyout_c":7200000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
