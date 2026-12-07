@@ -43,7 +43,7 @@
           </span>
           <span class="sfx-label">음소거</span>
         </button>
-        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 23:44 KST (12/07)</div>
+        <div id="snapshot-stamp" class="status-pill ok snapshot-stamp" title="읽기 전용 스냅샷 · 약 1시간마다 갱신">마지막 갱신 00:44 KST (12/08)</div>
         <button id="btn-refresh" type="button" class="wow-btn wow-btn-iron" title="Blizzard API로 최신 경매장·아머리 갱신">
           시세 갱신
         </button>
@@ -352,6 +352,7 @@
             <button type="button" id="btn-ws-view-skillup" class="bis-subview-btn" aria-pressed="false" data-ws-view="skillup">
               숙련 올리기
             </button>
+            <button type="button" id="btn-ws-view-writs" class="bis-subview-btn" aria-pressed="false" data-ws-view="writs">장인의 계약서</button>
           </div>
           <span id="ws-subview-hint" class="muted">3인 보유 도안 호가창·협업 DAG 순이익 계산</span>
         </div>
@@ -428,6 +429,151 @@
           <div id="su-detail" class="su-detail" aria-live="polite">
             <div class="empty-state">숙련 올리기 최적화 데이터를 불러오는 중…</div>
           </div>
+        </div>
+
+        <div id="ws-view-writs" class="ws-view-pane" hidden>
+          <!-- Header & Telemetry Strip -->
+          <div class="writs-head-bar">
+            <div id="writs-telemetry" class="writs-telemetry" aria-live="polite">
+              <div class="empty-state">장인의 계약서 150종 경제 데이터를 불러오는 중…</div>
+            </div>
+            <div class="writs-head-actions">
+              <button type="button" id="btn-writs-sync" class="wow-btn wow-btn-gold" title="Quest.json · WritDB · wago DB2 · Blizzard Forever 공식 한국어 및 도안 재동기화">
+                계약서 DB 갱신
+              </button>
+            </div>
+          </div>
+
+          <!-- Top Priority 1: BOM Where-Used Bottleneck Raw Materials -->
+          <section class="section-block surface-section" aria-labelledby="writs-bottlenecks-title">
+            <div class="wr-col-head">
+              <div>
+                <h3 id="writs-bottlenecks-title">공통 병목 원자재 선점표 (BOM 역전개 · 지연 차별화)</h3>
+                <p class="muted">완제품을 미리 만들어 48시간 경매장 보증금을 잠식당하기보다, 효율 상위 계약서 여러 종이 공유하는 상류 원자재를 선점·보유해 수요가 붙는 시점에 즉시 분기 제작하는 지연 차별화 전략입니다.</p>
+              </div>
+              <span id="writs-bottlenecks-meta" class="muted"></span>
+            </div>
+            <div id="writs-bottlenecks" aria-live="polite">
+              <div class="empty-state">공통 병목 원자재를 계산하는 중…</div>
+            </div>
+          </section>
+
+          <!-- Top Priority 2: Supply Moat & Skill-Up Overlap + Crowding/Ignition Radar -->
+          <div class="writs-split-grid">
+            <section class="surface-section" aria-labelledby="writs-moat-title">
+              <div class="wr-col-head">
+                <div>
+                  <h3 id="writs-moat-title">공급 해자 · 숙련 겸용 제작 기회</h3>
+                  <p class="muted">숙련+계약서 일석이조 · 5캐릭 보유 도안 · 드랍/상인 해자 · 48h 보증금 반영 순이익</p>
+                </div>
+                <span id="writs-moat-meta" class="muted"></span>
+              </div>
+              <div id="writs-moat" class="writs-list" aria-live="polite">
+                <div class="empty-state">공급 해자 기회를 분석하는 중…</div>
+              </div>
+            </section>
+
+            <section class="surface-section" aria-labelledby="writs-radar-title">
+              <div class="wr-col-head">
+                <div>
+                  <h3 id="writs-radar-title">쏠림 · 수요 점화 레이더</h3>
+                  <p class="muted">14일 매물 중앙값 대비 급증(쏠림 주의) vs 24h 소화 속도 급등(수요 점화)</p>
+                </div>
+                <span id="writs-radar-meta" class="muted"></span>
+              </div>
+              <div id="writs-radar" class="writs-list" aria-live="polite">
+                <div class="empty-state">시장 체제를 스캔하는 중…</div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Top Priority 3 (Collapsed by Default): Party Self-Rep Daily Plan -->
+          <details id="writs-selfrep-details" class="section-block surface-section wr-rep-details">
+            <summary class="wr-rep-summary">
+              <div class="wr-rep-summary-title">
+                <h3>3인 파티 자체 평판 최소비용 일일 동선</h3>
+                <span class="muted">자체 제작 우대(×0.92) · 대륙별 묶음 동선 · Top 10 최저 평판당 순비용</span>
+              </div>
+              <div class="wr-rep-summary-right">
+                <span id="writs-selfrep-summary" class="wr-rep-summary-meta">동선 계산 중…</span>
+                <span class="wr-rep-chevron" aria-hidden="true">▾</span>
+              </div>
+            </summary>
+            <div id="writs-selfrep-body" class="wr-rep-body" aria-live="polite">
+              <div class="empty-state">자체 평판 동선을 계산하는 중…</div>
+            </div>
+          </details>
+
+          <!-- Bottom Section: Complete 150-Writ Database -->
+          <section class="section-block surface-section" aria-labelledby="writs-db-title">
+            <div class="wr-col-head">
+              <div>
+                <h3 id="writs-db-title">장인의 계약서 150종 전체 DB · 평판당 순비용</h3>
+                <p class="muted">효율 상위(Frontier) 우선 정렬 · 아이콘에 마우스를 올리거나 누르면 상세 툴팁 표시</p>
+              </div>
+              <span id="writs-db-count" class="frame-meta">불러오는 중…</span>
+            </div>
+
+            <div class="writs-filter-bar" role="region" aria-label="장인의 계약서 필터">
+              <div id="writs-tier-filters" class="wr-rep-filters" role="group" aria-label="계약서 등급 필터">
+                <button type="button" class="wr-rep-filter-btn" data-writ-tier="" aria-pressed="true">전체</button>
+                <button type="button" class="wr-rep-filter-btn" data-writ-tier="Journeyman" aria-pressed="false">숙련 +75</button>
+                <button type="button" class="wr-rep-filter-btn" data-writ-tier="Expert" aria-pressed="false">전문 +125</button>
+                <button type="button" class="wr-rep-filter-btn" data-writ-tier="Artisan" aria-pressed="false">대가 +200</button>
+              </div>
+
+              <label class="wow-field inline-field writs-prof-field">
+                <span>전문기술</span>
+                <select id="writs-prof-filter" aria-label="전문기술 필터">
+                  <option value="">전체 전문기술</option>
+                  <option value="171">연금술</option>
+                  <option value="164">대장기술</option>
+                  <option value="202">기계공학</option>
+                  <option value="165">가죽세공</option>
+                  <option value="197">재봉술</option>
+                </select>
+              </label>
+
+              <div class="writs-chk-group">
+                <label class="su-toggle">
+                  <input type="checkbox" id="writs-only-frontier" />
+                  <span>효율 상위만</span>
+                </label>
+                <label class="su-toggle">
+                  <input type="checkbox" id="writs-only-known" />
+                  <span>보유 도안만</span>
+                </label>
+                <label class="su-toggle">
+                  <input type="checkbox" id="writs-only-skillup" />
+                  <span>숙련 겸용만</span>
+                </label>
+              </div>
+
+              <label class="wow-field writs-search-field">
+                <span class="sr-only">계약서 검색</span>
+                <input type="search" id="writs-search" placeholder="계약서·완제품·재료·지역 검색…" autocomplete="off" />
+              </label>
+            </div>
+
+            <div tabindex="0" role="region" aria-labelledby="writs-db-cap" class="table-wrapper">
+              <table class="wow-table writs-db-table">
+                <caption id="writs-db-cap" class="sr-only">장인의 계약서 150종 전체 데이터베이스 및 평판당 순비용</caption>
+                <thead>
+                  <tr>
+                    <th>계약서 · 요구 완제품</th>
+                    <th>등급 · 전문기술 · 해자</th>
+                    <th>계약서 vs 완제품 원가 (보완재 비중)</th>
+                    <th>평판당 순비용 · 총 납품가</th>
+                    <th>납품 NPC · 지역</th>
+                    <th>시장 체제</th>
+                  </tr>
+                </thead>
+                <tbody id="writs-db-tbody">
+                  <tr><td colspan="6" class="empty-cell">장인의 계약서 DB를 불러오는 중…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
         </div>
       </div>
     </section>
@@ -593,6 +739,7 @@
             <button type="button" class="quest-chip" data-q="작전실 브리핑: 울다만 선행 퀘스트, 파티 마부, BoE 스나이퍼 요약해 줘">작전실 · 울다만 · 마부 · BoE</button>
             <button type="button" class="quest-chip" data-q="오늘 30분, 5골 예산으로 우리 셋이 같이 만들어 팔 만한 것 추천해 줘">30분 · 5골 3인 제작 추천</button>
             <button type="button" class="quest-chip" data-q="우리 5캐릭 지금 전문기술 숙련 올리기 최적 도안 알려줘">5캐릭 숙련 올리기 최적 도안</button>
+            <button type="button" class="quest-chip" data-q="장인의 계약서 병목 원자재랑 선점할 품목 알려줘">장인의 계약서 병목·선점</button>
             <button type="button" class="quest-chip" data-q="지금 경매장 110 트렌드 급등락 요약해 줘. 영혼 가루 팔아도 돼?">경매장 트렌드 · 영혼 가루</button>
             <button type="button" class="quest-chip" data-q="붉은십자군 수도원 던전 정보랑 선행 퀘스트 알려줘">수도원 던전 · 선행 퀘스트</button>
             <button type="button" class="quest-chip" data-q="상급 마술봉 5개 올려서 4개 팔림 27실 50코">채팅으로 장부 기록</button>

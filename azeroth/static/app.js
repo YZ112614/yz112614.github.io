@@ -1,4 +1,4 @@
-const AZ_ICON_EXT={"10020":"jpg","10029":"jpg","10045":"jpg","10047":"jpg","10051":"jpg","10148":"jpg","1015":"jpg","1017":"jpg","10247":"jpg","10252":"jpg","10256":"jpg","10329":"jpg","10333":"jpg","10418":"jpg","10421":"jpg","10423":"jpg","10424":"jpg","10592":"jpg","10659":"jpg","10728":"jpg","10779":"jpg","1080":"jpg","1081":"jpg","1082":"jpg","10841":"jpg","10938":"jpg","10939":"jpg","10940":"jpg","10978":"jpg","10998":"jpg","11083":"jpg","11084":"jpg","11101":"jpg","11118":"jpg","11128":"jpg","11150":"jpg","11152":"jpg","11262":"jpg","11287":"jpg","11288":"jpg","11302":"jpg","11604":"jpg","11623":"jpg","11626":"jpg","11662":"jpg","11684":"jpg","11726":"jpg","1179":"jpg","118":"jpg","11821":"jpg","11822":"jpg","11841":"jpg","12037":"jpg","12040":"jpg","1205":"jpg","12082":"jpg","1210":"jpg","12103":"jpg","12162":"jpg","12184":"jpg","12190":"jpg","12202":"jpg","12203":"jpg","12206":"jpg","12208":"jpg","12210":"jpg","12212":"jpg","12213":"jpg","12223":"jpg","12224":"jpg","12226":"jpg","12228":"jpg","12229":"jpg","12231":"jpg","12232":"jpg","12359":"jpg","12360":"jpg","12363":"jpg","12425":"jpg","1251":"jpg","12543":"jpg","12551":"jpg","12553":"jpg","12557":"jpg","12587":"jpg","12590":"jpg","12602":"jpg","12619":"jpg","12620":"jpg","12625":"jpg","12640":"jpg","12651":"jpg","12774":"jpg","1282":"jpg","1288":"jpg","12895":"jpg","12927":"jpg","12930":"jpg","12936":"jpg","12958":"jpg","12966":"jpg","13070":"jpg","13077":"jpg","13102":"jpg","13129":"jpg","13141":"jpg","13142":"jpg","13170":"jpg","13178":"jpg","13211":"jpg","13213":"jpg","13252":"jpg","13253":"jpg","13258":"jpg","13259":"jpg","13282":"jpg","13314":"jpg","13340":"jpg","13346":"jpg","13373":"jpg","13378":"jpg","13396":"jpg","13397":"jpg","13400":"jpg","13404":"jpg","13409":"jpg","13464":"jpg","13498":"jpg","13502":"jpg","13754":"jpg","13758":"jpg","13851":"jpg","13856":"jpg","13860":"jpg","13927":"jpg","13930":"jpg","13937":"jpg","13938":"jpg","13939":"jpg","13940":"jpg","13941":"jpg","13951":"jpg","13956":"jpg","13958":"jpg","13963":"jpg","13965":"jpg","13967":"jpg","13968":"jpg","14047":"jpg","14048":"jpg","14100":"jpg","14101":"jpg","14103":"jpg","14106":"jpg","14111":"jpg","14136":"jpg","14137":"jpg","14139":"jpg","14140":"jpg","14146":"jpg","14154":"jpg","1422":"jpg","14341":"jpg","1443":"jpg","14503":"jpg","14525":"jpg","14529":"jpg","14539":"jpg","14557":"jpg","14616":"jpg","14634":"jpg","14640":"jpg","14641":"jpg","1468":"jpg","1475":"jpg","15062":"jpg","15063":"jpg","15065":"jpg","15083":"jpg","15084":"jpg","15104":"jpg","15411":"jpg","15855":"jpg","15869":"jpg","15870":"jpg","159":"jpg","16058":"jpg","16112":"jpg","16113":"jpg","16481":"jpg","16482":"jpg","16690":"jpg","16691":"jpg","16692":"jpg","16693":"jpg","16694":"jpg","16695":"jpg","16696":"jpg","16697":"jpg","16706":"jpg","16711":"jpg","16714":"jpg","16715":"jpg","16716":"jpg","16717":"jpg","16718":"jpg","16719":"jpg","16720":"jpg","16721":"jpg","16730":"jpg","16731":"jpg","16732":"jpg","16733":"jpg","16734":"jpg","16735":"jpg","16736":"jpg","16737":"jpg","16766":"jpg","16767":"jpg","16811":"jpg","16812":"jpg","16813":"jpg","16814":"jpg","16815":"jpg","16816":"jpg","16817":"jpg","16819":"jpg","16828":"jpg","16829":"jpg","16830":"jpg","16831":"jpg","16833":"jpg","16834":"jpg","16835":"jpg","16836":"jpg","16861":"jpg","16862":"jpg","16863":"jpg","16864":"jpg","16865":"jpg","16866":"jpg","16867":"jpg","16868":"jpg","16897":"jpg","16898":"jpg","16899":"jpg","16900":"jpg","16901":"jpg","16902":"jpg","16903":"jpg","16904":"jpg","16919":"jpg","16920":"jpg","16921":"jpg","16922":"jpg","16923":"jpg","16924":"jpg","16925":"jpg","16926":"jpg","16959":"jpg","16960":"jpg","16961":"jpg","16962":"jpg","16963":"jpg","16964":"jpg","16965":"jpg","16966":"jpg","16996":"jpg","16998":"jpg","17034":"jpg","1705":"jpg","17062":"jpg","1710":"jpg","17194":"jpg","17197":"jpg","17200":"jpg","17705":"jpg","17711":"jpg","17713":"jpg","17774":"jpg","17779":"jpg","18045":"jpg","18046":"jpg","18294":"jpg","18322":"jpg","18323":"jpg","18327":"jpg","18349":"jpg","18376":"jpg","18385":"jpg","18386":"jpg","18389":"jpg","18404":"jpg","18405":"jpg","18407":"jpg","18409":"jpg","18413":"jpg","18466":"jpg","18469":"jpg","18496":"jpg","18497":"jpg","18500":"jpg","18507":"jpg","18510":"jpg","18531":"jpg","18537":"jpg","18538":"jpg","18681":"jpg","18689":"jpg","18691":"jpg","18696":"jpg","18700":"jpg","18717":"jpg","18720":"jpg","18723":"jpg","18727":"jpg","18736":"jpg","18738":"jpg","18879":"jpg","19044":"jpg","19047":"jpg","19049":"jpg","19050":"jpg","19107":"jpg","19321":"jpg","19323":"jpg","19325":"jpg","19426":"jpg","19491":"jpg","19508":"jpg","19509":"jpg","19514":"jpg","19527":"jpg","19562":"jpg","19587":"jpg","19589":"jpg","19595":"jpg","19596":"jpg","20047":"jpg","20057":"jpg","20059":"jpg","20069":"jpg","20071":"jpg","20073":"jpg","20074":"jpg","20075":"jpg","20082":"jpg","20521":"jpg","20717":"jpg","20744":"jpg","20745":"jpg","20752":"jpg","21071":"jpg","21072":"jpg","21117":"jpg","21153":"jpg","21217":"jpg","21278":"jpg","215366":"jpg","215369":"jpg","21563":"jpg","220606":"jpg","22149":"jpg","22150":"jpg","22231":"jpg","22232":"jpg","22234":"jpg","22241":"jpg","22254":"jpg","22267":"jpg","22321":"jpg","22335":"jpg","22339":"jpg","22340":"jpg","22342":"jpg","22384":"jpg","22385":"jpg","22397":"jpg","22398":"jpg","22403":"jpg","22406":"jpg","22408":"jpg","22409":"jpg","22411":"jpg","22433":"jpg","2251":"jpg","22672":"jpg","226772":"jpg","226773":"jpg","226774":"jpg","226775":"jpg","226776":"jpg","226777":"jpg","226778":"jpg","226779":"jpg","226780":"jpg","226781":"jpg","226782":"jpg","226783":"jpg","226784":"jpg","226785":"jpg","226786":"jpg","226787":"jpg","226788":"jpg","226789":"jpg","226790":"jpg","226791":"jpg","226792":"jpg","226793":"jpg","226794":"jpg","226795":"jpg","226796":"jpg","226797":"jpg","226798":"jpg","226799":"jpg","226801":"jpg","226802":"jpg","226803":"jpg","226804":"jpg","226857":"jpg","226858":"jpg","226859":"jpg","226860":"jpg","226861":"jpg","226862":"jpg","226863":"jpg","226864":"jpg","226865":"jpg","226866":"jpg","226867":"jpg","226868":"jpg","226869":"jpg","226870":"jpg","226871":"jpg","226872":"jpg","226945":"jpg","226946":"jpg","226947":"jpg","226948":"jpg","226949":"jpg","226950":"jpg","226951":"jpg","226952":"jpg","226953":"jpg","226954":"jpg","226955":"jpg","226956":"jpg","226957":"jpg","226958":"jpg","226959":"jpg","226960":"jpg","22748":"jpg","22749":"jpg","22750":"jpg","22752":"jpg","2302":"jpg","2303":"jpg","2304":"jpg","2318":"jpg","2319":"jpg","23198":"jpg","2320":"jpg","2321":"jpg","2325":"jpg","2447":"jpg","2449":"jpg","2450":"jpg","2452":"jpg","2453":"jpg","2454":"jpg","2455":"jpg","2456":"jpg","2458":"jpg","247754":"jpg","247755":"jpg","247786":"jpg","247789":"jpg","249274":"jpg","249385":"jpg","249391":"jpg","249399":"jpg","249409":"jpg","249410":"jpg","249424":"jpg","249430":"jpg","249431":"jpg","249454":"jpg","249469":"jpg","249865":"jpg","249867":"jpg","250065":"jpg","250079":"jpg","250080":"jpg","250173":"jpg","250329":"jpg","250365":"jpg","250599":"jpg","250619":"jpg","252467":"jpg","252483":"jpg","252484":"jpg","252486":"jpg","253664":"jpg","253667":"jpg","254061":"jpg","254079":"jpg","254080":"jpg","254081":"jpg","254095":"jpg","254107":"jpg","255645":"jpg","255715":"jpg","255716":"jpg","255717":"jpg","255718":"jpg","255720":"jpg","255721":"jpg","255723":"jpg","255724":"jpg","255725":"jpg","255726":"jpg","255727":"jpg","255728":"jpg","2570":"jpg","2572":"jpg","257943":"jpg","2580":"jpg","2581":"jpg","2584":"jpg","2589":"jpg","2592":"jpg","2596":"jpg","260211":"jpg","260212":"jpg","260216":"jpg","2604":"jpg","2605":"jpg","263411":"jpg","263424":"jpg","263509":"jpg","263512":"jpg","264908":"jpg","2672":"jpg","2673":"jpg","2674":"jpg","2675":"jpg","2677":"jpg","2678":"jpg","2679":"jpg","2680":"jpg","2681":"jpg","2682":"jpg","2683":"jpg","2684":"jpg","2685":"jpg","2686":"jpg","2687":"jpg","2692":"jpg","2697":"jpg","270053":"jpg","270066":"jpg","270123":"jpg","270124":"jpg","270275":"jpg","270276":"jpg","271948":"jpg","271949":"jpg","271955":"jpg","2723":"jpg","272396":"jpg","272403":"jpg","272406":"jpg","272408":"jpg","272409":"jpg","272411":"jpg","272413":"jpg","272414":"jpg","272415":"jpg","272430":"jpg","272437":"jpg","272438":"jpg","272439":"jpg","272693":"jpg","272754":"jpg","272756":"jpg","272757":"jpg","272760":"jpg","272761":"jpg","272768":"jpg","272786":"jpg","272787":"jpg","272791":"jpg","272792":"jpg","272838":"jpg","272840":"jpg","272841":"jpg","272848":"jpg","272857":"jpg","273031":"jpg","273423":"jpg","273877":"jpg","273885":"jpg","273887":"jpg","273891":"jpg","273896":"jpg","273897":"jpg","273898":"jpg","273899":"jpg","273920":"jpg","273922":"jpg","273923":"jpg","273924":"jpg","273925":"jpg","273926":"jpg","273945":"jpg","273946":"jpg","273947":"jpg","273949":"jpg","273950":"jpg","273951":"jpg","274160":"jpg","274612":"jpg","274613":"jpg","274615":"jpg","274971":"jpg","274972":"jpg","274976":"jpg","274977":"jpg","275000":"jpg","275002":"jpg","275005":"jpg","275006":"jpg","275009":"jpg","275010":"jpg","275021":"jpg","275609":"jpg","275736":"jpg","275737":"jpg","275738":"jpg","275740":"jpg","275864":"jpg","275975":"jpg","275976":"jpg","275980":"jpg","275981":"jpg","275982":"jpg","275983":"jpg","275984":"jpg","276737":"jpg","276740":"jpg","276742":"jpg","276746":"jpg","2770":"jpg","2771":"jpg","2772":"jpg","277202":"jpg","277256":"jpg","2775":"jpg","277559":"jpg","2776":"jpg","279246":"jpg","279250":"jpg","279251":"jpg","279253":"jpg","279259":"jpg","279261":"jpg","279264":"jpg","279269":"jpg","279850":"jpg","279853":"jpg","279854":"jpg","279878":"jpg","279879":"jpg","279883":"jpg","279910":"jpg","279944":"jpg","279956":"jpg","279960":"jpg","279962":"jpg","279967":"jpg","279968":"jpg","279973":"jpg","279976":"jpg","279981":"jpg","279988":"jpg","280010":"jpg","280020":"jpg","280022":"jpg","280023":"jpg","280057":"jpg","280059":"jpg","280061":"jpg","280065":"jpg","280082":"jpg","280505":"jpg","280766":"jpg","281305":"jpg","281313":"jpg","281319":"jpg","281321":"jpg","2835":"jpg","2836":"jpg","2838":"jpg","2840":"jpg","284086":"jpg","284097":"jpg","2841":"jpg","2842":"jpg","2844":"jpg","2845":"jpg","2847":"jpg","2848":"jpg","284866":"jpg","2849":"jpg","2850":"jpg","2851":"jpg","2852":"jpg","2853":"jpg","2854":"jpg","2857":"jpg","2862":"jpg","2863":"jpg","286428":"jpg","2865":"jpg","2866":"jpg","2868":"jpg","2870":"jpg","287012":"jpg","287018":"jpg","287019":"jpg","287022":"jpg","287033":"jpg","287040":"jpg","2871":"jpg","2880":"jpg","2886":"jpg","2888":"jpg","2894":"jpg","2933":"jpg","2934":"jpg","2996":"jpg","2997":"jpg","3047":"jpg","3172":"jpg","3173":"jpg","3174":"jpg","3182":"jpg","3220":"jpg","3239":"jpg","3240":"jpg","3241":"jpg","3355":"jpg","3356":"jpg","3357":"jpg","3358":"jpg","3369":"jpg","3371":"jpg","3372":"jpg","3382":"jpg","3383":"jpg","3385":"jpg","3388":"jpg","3389":"jpg","3391":"jpg","3466":"jpg","3469":"jpg","3470":"jpg","3472":"jpg","3473":"jpg","3475":"jpg","3478":"jpg","3480":"jpg","3482":"jpg","3483":"jpg","3486":"jpg","3487":"jpg","3488":"jpg","3489":"jpg","3530":"jpg","3531":"jpg","3575":"jpg","3576":"jpg","3577":"jpg","3663":"jpg","3664":"jpg","3665":"jpg","3666":"jpg","3667":"jpg","3681":"jpg","3682":"jpg","3685":"jpg","3712":"jpg","3713":"jpg","3726":"jpg","3728":"jpg","3729":"jpg","3730":"jpg","3731":"jpg","3736":"jpg","3737":"jpg","3758":"jpg","3818":"jpg","3819":"jpg","3820":"jpg","3821":"jpg","3823":"jpg","3824":"jpg","3825":"jpg","3826":"jpg","3827":"jpg","3829":"jpg","3835":"jpg","3840":"jpg","3842":"jpg","3849":"jpg","3857":"jpg","3858":"jpg","3859":"jpg","3860":"jpg","3870":"jpg","3928":"jpg","4120":"jpg","4231":"jpg","4234":"jpg","4237":"jpg","4238":"jpg","4239":"jpg","4240":"jpg","4245":"jpg","4289":"jpg","4291":"jpg","4304":"jpg","4305":"jpg","4306":"jpg","4312":"jpg","4313":"jpg","4314":"jpg","4318":"jpg","4320":"jpg","4321":"jpg","4325":"jpg","4336":"jpg","4337":"jpg","4338":"jpg","4339":"jpg","4340":"jpg","4344":"jpg","4352":"jpg","4402":"jpg","4470":"jpg","4509":"jpg","4536":"jpg","4549":"jpg","4592":"jpg","4593":"jpg","4594":"jpg","4603":"jpg","4625":"jpg","4655":"jpg","5095":"jpg","5465":"jpg","5466":"jpg","5468":"jpg","5469":"jpg","5471":"jpg","5472":"jpg","5473":"jpg","5476":"jpg","5477":"jpg","5480":"jpg","5482":"jpg","5483":"jpg","5486":"jpg","5500":"jpg","5503":"jpg","5504":"jpg","5525":"jpg","5527":"jpg","5631":"jpg","5633":"jpg","5634":"jpg","5635":"jpg","5637":"jpg","5762":"jpg","5763":"jpg","5764":"jpg","5765":"jpg","5766":"jpg","5774":"jpg","5775":"jpg","5957":"jpg","5996":"jpg","5997":"jpg","6037":"jpg","6038":"jpg","6043":"jpg","6045":"jpg","6048":"jpg","6049":"jpg","6050":"jpg","6051":"jpg","6052":"jpg","6055":"jpg","6056":"jpg","6057":"jpg","6149":"jpg","6214":"jpg","6217":"jpg","6260":"jpg","6263":"jpg","6289":"jpg","6290":"jpg","6291":"jpg","6303":"jpg","6308":"jpg","6325":"jpg","6326":"jpg","6328":"jpg","6338":"jpg","6349":"jpg","6350":"jpg","6358":"jpg","6359":"jpg","6361":"jpg","6362":"jpg","6368":"jpg","6369":"jpg","6370":"jpg","6371":"jpg","6372":"jpg","6373":"jpg","6377":"jpg","6384":"jpg","6450":"jpg","6451":"jpg","6452":"jpg","6453":"jpg","6454":"jpg","647":"jpg","6731":"jpg","6735":"jpg","6887":"jpg","6888":"jpg","6889":"jpg","7053":"jpg","7055":"jpg","7057":"jpg","7058":"jpg","7060":"jpg","7062":"jpg","7070":"jpg","7071":"jpg","7072":"jpg","7085":"jpg","7089":"jpg","7166":"jpg","723":"jpg","724":"jpg","7276":"jpg","7277":"jpg","7278":"jpg","7279":"jpg","729":"jpg","730":"jpg","731":"jpg","733":"jpg","7424":"jpg","7476":"jpg","7478":"jpg","765":"jpg","769":"jpg","7721":"jpg","774":"jpg","7746":"jpg","783":"jpg","785":"jpg","787":"jpg","7955":"jpg","7956":"jpg","7958":"jpg","7972":"jpg","7974":"jpg","8153":"jpg","8170":"jpg","818":"jpg","8195":"jpg","8343":"jpg","8364":"jpg","8365":"jpg","8544":"jpg","8545":"jpg","858":"jpg","871":"jpg","8831":"jpg","8836":"jpg","8838":"jpg","8845":"jpg","8846":"jpg","8925":"jpg","8949":"jpg","8951":"jpg","8956":"jpg","9061":"jpg","9144":"jpg","9154":"jpg","9172":"jpg","9224":"jpg","9260":"jpg","929":"jpg","9295":"jpg","9300":"jpg","9304":"jpg","9305":"jpg","9409":"jpg","943":"jpg"};
+const AZ_ICON_EXT={"10003":"jpg","10020":"jpg","10029":"jpg","10045":"jpg","10047":"jpg","10051":"jpg","10148":"jpg","1015":"jpg","1017":"jpg","10247":"jpg","10252":"jpg","10256":"jpg","10329":"jpg","10333":"jpg","10418":"jpg","10421":"jpg","10423":"jpg","10424":"jpg","10592":"jpg","10659":"jpg","10728":"jpg","10779":"jpg","1080":"jpg","1081":"jpg","1082":"jpg","10841":"jpg","10938":"jpg","10939":"jpg","10940":"jpg","10978":"jpg","10998":"jpg","11083":"jpg","11084":"jpg","11101":"jpg","11118":"jpg","11128":"jpg","11150":"jpg","11152":"jpg","11262":"jpg","11287":"jpg","11288":"jpg","11302":"jpg","11604":"jpg","11623":"jpg","11626":"jpg","11662":"jpg","11684":"jpg","11726":"jpg","1179":"jpg","118":"jpg","11821":"jpg","11822":"jpg","11841":"jpg","12037":"jpg","12040":"jpg","1205":"jpg","12082":"jpg","1210":"jpg","12103":"jpg","12162":"jpg","12184":"jpg","12190":"jpg","12202":"jpg","12203":"jpg","12205":"jpg","12206":"jpg","12208":"jpg","12210":"jpg","12212":"jpg","12213":"jpg","12223":"jpg","12224":"jpg","12226":"jpg","12228":"jpg","12229":"jpg","12231":"jpg","12232":"jpg","12359":"jpg","12360":"jpg","12363":"jpg","12425":"jpg","1251":"jpg","12543":"jpg","12551":"jpg","12553":"jpg","12557":"jpg","12587":"jpg","12590":"jpg","12602":"jpg","12619":"jpg","12620":"jpg","12625":"jpg","12640":"jpg","12651":"jpg","12774":"jpg","1282":"jpg","1288":"jpg","12895":"jpg","12927":"jpg","12930":"jpg","12936":"jpg","12958":"jpg","12966":"jpg","13070":"jpg","13077":"jpg","13102":"jpg","13129":"jpg","13141":"jpg","13142":"jpg","13170":"jpg","13178":"jpg","13211":"jpg","13213":"jpg","13252":"jpg","13253":"jpg","13258":"jpg","13259":"jpg","13282":"jpg","13314":"jpg","13340":"jpg","13346":"jpg","13373":"jpg","13378":"jpg","13396":"jpg","13397":"jpg","13400":"jpg","13404":"jpg","13409":"jpg","13464":"jpg","13498":"jpg","13502":"jpg","13754":"jpg","13758":"jpg","13851":"jpg","13856":"jpg","13860":"jpg","13927":"jpg","13930":"jpg","13937":"jpg","13938":"jpg","13939":"jpg","13940":"jpg","13941":"jpg","13951":"jpg","13956":"jpg","13958":"jpg","13963":"jpg","13965":"jpg","13967":"jpg","13968":"jpg","14047":"jpg","14048":"jpg","14100":"jpg","14101":"jpg","14103":"jpg","14106":"jpg","14111":"jpg","14136":"jpg","14137":"jpg","14139":"jpg","14140":"jpg","14146":"jpg","14154":"jpg","1422":"jpg","14341":"jpg","1443":"jpg","14503":"jpg","14525":"jpg","14529":"jpg","14539":"jpg","14557":"jpg","14616":"jpg","14634":"jpg","14640":"jpg","14641":"jpg","1468":"jpg","1475":"jpg","15062":"jpg","15063":"jpg","15065":"jpg","15083":"jpg","15084":"jpg","15104":"jpg","15411":"jpg","15855":"jpg","15869":"jpg","15870":"jpg","159":"jpg","16058":"jpg","16112":"jpg","16113":"jpg","16481":"jpg","16482":"jpg","16690":"jpg","16691":"jpg","16692":"jpg","16693":"jpg","16694":"jpg","16695":"jpg","16696":"jpg","16697":"jpg","16706":"jpg","16711":"jpg","16714":"jpg","16715":"jpg","16716":"jpg","16717":"jpg","16718":"jpg","16719":"jpg","16720":"jpg","16721":"jpg","16730":"jpg","16731":"jpg","16732":"jpg","16733":"jpg","16734":"jpg","16735":"jpg","16736":"jpg","16737":"jpg","16766":"jpg","16767":"jpg","16811":"jpg","16812":"jpg","16813":"jpg","16814":"jpg","16815":"jpg","16816":"jpg","16817":"jpg","16819":"jpg","16828":"jpg","16829":"jpg","16830":"jpg","16831":"jpg","16833":"jpg","16834":"jpg","16835":"jpg","16836":"jpg","16861":"jpg","16862":"jpg","16863":"jpg","16864":"jpg","16865":"jpg","16866":"jpg","16867":"jpg","16868":"jpg","16897":"jpg","16898":"jpg","16899":"jpg","16900":"jpg","16901":"jpg","16902":"jpg","16903":"jpg","16904":"jpg","16919":"jpg","16920":"jpg","16921":"jpg","16922":"jpg","16923":"jpg","16924":"jpg","16925":"jpg","16926":"jpg","16959":"jpg","16960":"jpg","16961":"jpg","16962":"jpg","16963":"jpg","16964":"jpg","16965":"jpg","16966":"jpg","16996":"jpg","16998":"jpg","17034":"jpg","1705":"jpg","17062":"jpg","1710":"jpg","17194":"jpg","17197":"jpg","17200":"jpg","17222":"jpg","17705":"jpg","17711":"jpg","17713":"jpg","17774":"jpg","17779":"jpg","18045":"jpg","18046":"jpg","18294":"jpg","18322":"jpg","18323":"jpg","18327":"jpg","18349":"jpg","18376":"jpg","18385":"jpg","18386":"jpg","18389":"jpg","18404":"jpg","18405":"jpg","18407":"jpg","18409":"jpg","18413":"jpg","18466":"jpg","18469":"jpg","18496":"jpg","18497":"jpg","18500":"jpg","18507":"jpg","18510":"jpg","18531":"jpg","18537":"jpg","18538":"jpg","18681":"jpg","18689":"jpg","18691":"jpg","18696":"jpg","18700":"jpg","18717":"jpg","18720":"jpg","18723":"jpg","18727":"jpg","18736":"jpg","18738":"jpg","18879":"jpg","19044":"jpg","19047":"jpg","19049":"jpg","19050":"jpg","19107":"jpg","19321":"jpg","19323":"jpg","19325":"jpg","19426":"jpg","19491":"jpg","19508":"jpg","19509":"jpg","19514":"jpg","19527":"jpg","19562":"jpg","19587":"jpg","19589":"jpg","19595":"jpg","19596":"jpg","20047":"jpg","20057":"jpg","20059":"jpg","20069":"jpg","20071":"jpg","20073":"jpg","20074":"jpg","20075":"jpg","20082":"jpg","20521":"jpg","20717":"jpg","20744":"jpg","20745":"jpg","20752":"jpg","21071":"jpg","21072":"jpg","21117":"jpg","21153":"jpg","21217":"jpg","21278":"jpg","21563":"jpg","220606":"jpg","22149":"jpg","22150":"jpg","22231":"jpg","22232":"jpg","22234":"jpg","22241":"jpg","22254":"jpg","22267":"jpg","22321":"jpg","22335":"jpg","22339":"jpg","22340":"jpg","22342":"jpg","22384":"jpg","22385":"jpg","22397":"jpg","22398":"jpg","22403":"jpg","22406":"jpg","22408":"jpg","22409":"jpg","22411":"jpg","22433":"jpg","2251":"jpg","22672":"jpg","226772":"jpg","226773":"jpg","226774":"jpg","226775":"jpg","226776":"jpg","226777":"jpg","226778":"jpg","226779":"jpg","226780":"jpg","226781":"jpg","226782":"jpg","226783":"jpg","226784":"jpg","226785":"jpg","226786":"jpg","226787":"jpg","226788":"jpg","226789":"jpg","226790":"jpg","226791":"jpg","226792":"jpg","226793":"jpg","226794":"jpg","226795":"jpg","226796":"jpg","226797":"jpg","226798":"jpg","226799":"jpg","226801":"jpg","226802":"jpg","226803":"jpg","226804":"jpg","226857":"jpg","226858":"jpg","226859":"jpg","226860":"jpg","226861":"jpg","226862":"jpg","226863":"jpg","226864":"jpg","226865":"jpg","226866":"jpg","226867":"jpg","226868":"jpg","226869":"jpg","226870":"jpg","226871":"jpg","226872":"jpg","226945":"jpg","226946":"jpg","226947":"jpg","226948":"jpg","226949":"jpg","226950":"jpg","226951":"jpg","226952":"jpg","226953":"jpg","226954":"jpg","226955":"jpg","226956":"jpg","226957":"jpg","226958":"jpg","226959":"jpg","226960":"jpg","22748":"jpg","22749":"jpg","22750":"jpg","22752":"jpg","2302":"jpg","2303":"jpg","2304":"jpg","2318":"jpg","2319":"jpg","23198":"jpg","2320":"jpg","2321":"jpg","2325":"jpg","2447":"jpg","2449":"jpg","2450":"jpg","2452":"jpg","2453":"jpg","2454":"jpg","2455":"jpg","2456":"jpg","2458":"jpg","247754":"jpg","247755":"jpg","247786":"jpg","247789":"jpg","249274":"jpg","249385":"jpg","249391":"jpg","249399":"jpg","249409":"jpg","249410":"jpg","249424":"jpg","249430":"jpg","249431":"jpg","249454":"jpg","249469":"jpg","249865":"jpg","249867":"jpg","250065":"jpg","250079":"jpg","250080":"jpg","250173":"jpg","250329":"jpg","250365":"jpg","250599":"jpg","250619":"jpg","252467":"jpg","252483":"jpg","252484":"jpg","252486":"jpg","253664":"jpg","253667":"jpg","254061":"jpg","254079":"jpg","254080":"jpg","254081":"jpg","254095":"jpg","254107":"jpg","255645":"jpg","255715":"jpg","255716":"jpg","255717":"jpg","255718":"jpg","255720":"jpg","255721":"jpg","255723":"jpg","255724":"jpg","255725":"jpg","255726":"jpg","255727":"jpg","255728":"jpg","2570":"jpg","2572":"jpg","257943":"jpg","2580":"jpg","2581":"jpg","2584":"jpg","2589":"jpg","2592":"jpg","2596":"jpg","260211":"jpg","260212":"jpg","260216":"jpg","2604":"jpg","2605":"jpg","263411":"jpg","263424":"jpg","263509":"jpg","263512":"jpg","264908":"jpg","2672":"jpg","2673":"jpg","2674":"jpg","2675":"jpg","2677":"jpg","2678":"jpg","2679":"jpg","2680":"jpg","2681":"jpg","2682":"jpg","2683":"jpg","2684":"jpg","2685":"jpg","2686":"jpg","2687":"jpg","2692":"jpg","2697":"jpg","270053":"jpg","270066":"jpg","270123":"jpg","270124":"jpg","270275":"jpg","270276":"jpg","271948":"jpg","271949":"jpg","271955":"jpg","2723":"jpg","272396":"jpg","272403":"jpg","272406":"jpg","272408":"jpg","272409":"jpg","272411":"jpg","272413":"jpg","272414":"jpg","272415":"jpg","272430":"jpg","272437":"jpg","272438":"jpg","272439":"jpg","272693":"jpg","272754":"jpg","272756":"jpg","272757":"jpg","272760":"jpg","272761":"jpg","272768":"jpg","272786":"jpg","272787":"jpg","272791":"jpg","272792":"jpg","272838":"jpg","272840":"jpg","272841":"jpg","272848":"jpg","272857":"jpg","273031":"jpg","273423":"jpg","273877":"jpg","273885":"jpg","273887":"jpg","273891":"jpg","273896":"jpg","273897":"jpg","273898":"jpg","273899":"jpg","273920":"jpg","273922":"jpg","273923":"jpg","273924":"jpg","273925":"jpg","273926":"jpg","273945":"jpg","273946":"jpg","273947":"jpg","273949":"jpg","273950":"jpg","273951":"jpg","274160":"jpg","274612":"jpg","274613":"jpg","274615":"jpg","274971":"jpg","274972":"jpg","274976":"jpg","274977":"jpg","275000":"jpg","275002":"jpg","275005":"jpg","275006":"jpg","275009":"jpg","275010":"jpg","275021":"jpg","275609":"jpg","275736":"jpg","275737":"jpg","275738":"jpg","275740":"jpg","275864":"jpg","275975":"jpg","275976":"jpg","275980":"jpg","275981":"jpg","275982":"jpg","275983":"jpg","275984":"jpg","276737":"jpg","276740":"jpg","276742":"jpg","276746":"jpg","2770":"jpg","2771":"jpg","2772":"jpg","277202":"jpg","277256":"jpg","2775":"jpg","277559":"jpg","2776":"jpg","277715":"jpg","277716":"jpg","279246":"jpg","279250":"jpg","279251":"jpg","279253":"jpg","279259":"jpg","279261":"jpg","279264":"jpg","279269":"jpg","279850":"jpg","279853":"jpg","279854":"jpg","279878":"jpg","279879":"jpg","279883":"jpg","279910":"jpg","279944":"jpg","279956":"jpg","279960":"jpg","279962":"jpg","279967":"jpg","279968":"jpg","279973":"jpg","279976":"jpg","279981":"jpg","279988":"jpg","280010":"jpg","280020":"jpg","280022":"jpg","280023":"jpg","280057":"jpg","280059":"jpg","280061":"jpg","280065":"jpg","280082":"jpg","280505":"jpg","280766":"jpg","281305":"jpg","281313":"jpg","281319":"jpg","281321":"jpg","2835":"jpg","2836":"jpg","2838":"jpg","2840":"jpg","284086":"jpg","284097":"jpg","2841":"jpg","2842":"jpg","2844":"jpg","2845":"jpg","2847":"jpg","2848":"jpg","284866":"jpg","2849":"jpg","2850":"jpg","2851":"jpg","2852":"jpg","2853":"jpg","2854":"jpg","2857":"jpg","2862":"jpg","2863":"jpg","286428":"jpg","2865":"jpg","2866":"jpg","2868":"jpg","2870":"jpg","287012":"jpg","287018":"jpg","287019":"jpg","287022":"jpg","287033":"jpg","287040":"jpg","2871":"jpg","2880":"jpg","2886":"jpg","2888":"jpg","2894":"jpg","2933":"jpg","2934":"jpg","2996":"jpg","2997":"jpg","3047":"jpg","3172":"jpg","3173":"jpg","3174":"jpg","3182":"jpg","3220":"jpg","3239":"jpg","3240":"jpg","3241":"jpg","3355":"jpg","3356":"jpg","3357":"jpg","3358":"jpg","3369":"jpg","3371":"jpg","3372":"jpg","3382":"jpg","3383":"jpg","3385":"jpg","3388":"jpg","3389":"jpg","3391":"jpg","3466":"jpg","3469":"jpg","3470":"jpg","3472":"jpg","3473":"jpg","3475":"jpg","3478":"jpg","3480":"jpg","3482":"jpg","3483":"jpg","3486":"jpg","3487":"jpg","3488":"jpg","3489":"jpg","3530":"jpg","3531":"jpg","3575":"jpg","3576":"jpg","3577":"jpg","3663":"jpg","3664":"jpg","3665":"jpg","3666":"jpg","3667":"jpg","3681":"jpg","3682":"jpg","3685":"jpg","3712":"jpg","3713":"jpg","3726":"jpg","3728":"jpg","3729":"jpg","3730":"jpg","3731":"jpg","3736":"jpg","3737":"jpg","3758":"jpg","3818":"jpg","3819":"jpg","3820":"jpg","3821":"jpg","3823":"jpg","3824":"jpg","3825":"jpg","3826":"jpg","3827":"jpg","3829":"jpg","3835":"jpg","3840":"jpg","3842":"jpg","3849":"jpg","3857":"jpg","3858":"jpg","3859":"jpg","3860":"jpg","3870":"jpg","3928":"jpg","4120":"jpg","4231":"jpg","4234":"jpg","4237":"jpg","4238":"jpg","4239":"jpg","4240":"jpg","4245":"jpg","4289":"jpg","4291":"jpg","4304":"jpg","4305":"jpg","4306":"jpg","4312":"jpg","4313":"jpg","4314":"jpg","4318":"jpg","4320":"jpg","4321":"jpg","4325":"jpg","4336":"jpg","4337":"jpg","4338":"jpg","4339":"jpg","4340":"jpg","4344":"jpg","4352":"jpg","4402":"jpg","4470":"jpg","4509":"jpg","4536":"jpg","4549":"jpg","4592":"jpg","4593":"jpg","4594":"jpg","4603":"jpg","4625":"jpg","4655":"jpg","5095":"jpg","5465":"jpg","5466":"jpg","5468":"jpg","5469":"jpg","5471":"jpg","5472":"jpg","5473":"jpg","5476":"jpg","5477":"jpg","5480":"jpg","5482":"jpg","5483":"jpg","5486":"jpg","5500":"jpg","5503":"jpg","5504":"jpg","5525":"jpg","5527":"jpg","5631":"jpg","5633":"jpg","5634":"jpg","5635":"jpg","5637":"jpg","5762":"jpg","5763":"jpg","5764":"jpg","5765":"jpg","5766":"jpg","5774":"jpg","5775":"jpg","5957":"jpg","5996":"jpg","5997":"jpg","6037":"jpg","6038":"jpg","6039":"jpg","6048":"jpg","6049":"jpg","6050":"jpg","6051":"jpg","6052":"jpg","6055":"jpg","6056":"jpg","6057":"jpg","6149":"jpg","6214":"jpg","6217":"jpg","6260":"jpg","6263":"jpg","6289":"jpg","6290":"jpg","6291":"jpg","6303":"jpg","6308":"jpg","6325":"jpg","6326":"jpg","6328":"jpg","6338":"jpg","6349":"jpg","6350":"jpg","6358":"jpg","6359":"jpg","6361":"jpg","6362":"jpg","6368":"jpg","6369":"jpg","6370":"jpg","6371":"jpg","6372":"jpg","6373":"jpg","6377":"jpg","6384":"jpg","6450":"jpg","6451":"jpg","6452":"jpg","6453":"jpg","6454":"jpg","647":"jpg","6731":"jpg","6735":"jpg","6887":"jpg","6888":"jpg","6889":"jpg","7053":"jpg","7055":"jpg","7056":"jpg","7057":"jpg","7058":"jpg","7060":"jpg","7062":"jpg","7070":"jpg","7071":"jpg","7072":"jpg","7085":"jpg","7087":"jpg","7089":"jpg","7166":"jpg","723":"jpg","724":"jpg","7276":"jpg","7277":"jpg","7278":"jpg","7279":"jpg","729":"jpg","730":"jpg","731":"jpg","733":"jpg","7424":"jpg","7476":"jpg","7478":"jpg","765":"jpg","769":"jpg","7721":"jpg","774":"jpg","7746":"jpg","783":"jpg","785":"jpg","787":"jpg","7955":"jpg","7956":"jpg","7958":"jpg","7972":"jpg","7974":"jpg","8153":"jpg","8170":"jpg","818":"jpg","8195":"jpg","8343":"jpg","8364":"jpg","8365":"jpg","8544":"jpg","8545":"jpg","858":"jpg","871":"jpg","8831":"jpg","8836":"jpg","8838":"jpg","8845":"jpg","8925":"jpg","8949":"jpg","8951":"jpg","8956":"jpg","9061":"jpg","9144":"jpg","9154":"jpg","9172":"jpg","9260":"jpg","9264":"jpg","929":"jpg","9294":"jpg","9295":"jpg","9301":"jpg","9304":"jpg","9305":"jpg","9409":"jpg","943":"jpg"};
 const AZ_PROF_EXT={"129":"jpg","164":"jpg","165":"jpg","171":"jpg","182":"jpg","185":"jpg","186":"jpg","197":"jpg","333":"jpg","356":"jpg","393":"jpg"};
 const AZ_SPELL_EXT={"10060":"jpg","12163":"jpg","1223081":"jpg","1223082":"jpg","1223083":"jpg","1223242":"jpg","1223246":"jpg","1225132":"jpg","1225139":"jpg","12282":"jpg","12285":"jpg","12286":"jpg","12287":"jpg","12289":"jpg","12290":"jpg","12292":"jpg","12294":"jpg","12295":"jpg","12296":"jpg","12297":"jpg","12298":"jpg","12301":"jpg","12308":"jpg","12311":"jpg","12312":"jpg","12313":"jpg","12317":"jpg","12319":"jpg","12320":"jpg","12321":"jpg","12322":"jpg","12323":"jpg","12328":"jpg","1238122":"jpg","12792":"jpg","12797":"jpg","12809":"jpg","12834":"jpg","12862":"jpg","1289682":"jpg","1290261":"jpg","12962":"jpg","12975":"jpg","1309631":"jpg","1309950":"jpg","1309957":"jpg","1309969":"jpg","1310076":"jpg","1310222":"jpg","1310315":"jpg","1310316":"jpg","1310317":"jpg","1317006":"jpg","1322605":"jpg","1323963":"jpg","1323964":"jpg","1323967":"jpg","1326159":"jpg","1328569":"jpg","1328613":"jpg","1328617":"jpg","1328621":"jpg","1329555":"jpg","14520":"jpg","14521":"jpg","14523":"jpg","14524":"jpg","14531":"jpg","14747":"jpg","14748":"jpg","14750":"jpg","14751":"jpg","14889":"jpg","14892":"jpg","14898":"jpg","14901":"jpg","14908":"jpg","14909":"jpg","14912":"jpg","14913":"jpg","15237":"jpg","15257":"jpg","15259":"jpg","15260":"jpg","15270":"jpg","15273":"jpg","15275":"jpg","15286":"jpg","15326":"jpg","15392":"jpg","15407":"jpg","15473":"jpg","15487":"jpg","16462":"jpg","16487":"jpg","16493":"jpg","16538":"jpg","16814":"jpg","16819":"jpg","16821":"jpg","16833":"jpg","16845":"jpg","16850":"jpg","16880":"jpg","16909":"jpg","16918":"jpg","16929":"jpg","16934":"jpg","16940":"jpg","16942":"jpg","16947":"jpg","16958":"jpg","16966":"jpg","16972":"jpg","16998":"jpg","17002":"jpg","17003":"jpg","17007":"jpg","17056":"jpg","17063":"jpg","17069":"jpg","17074":"jpg","17104":"jpg","17106":"jpg","17111":"jpg","17116":"jpg","17118":"jpg","17123":"jpg","17245":"jpg","17322":"jpg","18530":"jpg","18551":"jpg","18562":"jpg","20500":"jpg","20502":"jpg","20504":"jpg","20711":"jpg","23584":"jpg","23881":"jpg","23922":"jpg","24858":"jpg","24968":"jpg","27789":"jpg","27811":"jpg","27900":"jpg","29787":"jpg","401859":"jpg","402000":"jpg","402174":"jpg","407995":"jpg","408120":"jpg","408248":"jpg","408258":"jpg","417051":"jpg","425280":"jpg","431622":"jpg","5570":"jpg"};
 const AZ_ICON_FALLBACK='jpg';
@@ -76,6 +76,14 @@ const AZ_SPELL_FALLBACK='jpg';
     skillupIncludeUnlearned: true,
     skillupTargetDelta: 25,
     skillupLoading: false,
+    writsData: null,
+    writsLoading: false,
+    writsTier: '',
+    writsProf: '',
+    writsOnlyFrontier: false,
+    writsOnlyKnown: false,
+    writsOnlySkillup: false,
+    writsSearch: '',
     trendsData: null,
     ledgerData: null,
     sfxEnabled: false,
@@ -507,6 +515,107 @@ const AZ_SPELL_FALLBACK='jpg';
       indexTiersTooltips();
     }
     indexSkillupItems();
+    indexWritsItems();
+  }
+
+  function indexWritsItems() {
+    const wd = state.writsData;
+    if (!wd) return;
+    for (const w of wd.writs || []) {
+      if (w.writ_item_id) {
+        const coordStr = w.x != null && w.y != null ? ` (${w.x}, ${w.y})` : '';
+        const npcLine = [w.customer_npc, w.zone_ko ? `${w.zone_ko}${coordStr}` : null].filter(Boolean).join(' · ');
+        upsertItemMeta({
+          item_id: w.writ_item_id,
+          name_ko: w.writ_name_ko,
+          quality: 'UNCOMMON',
+          icon_url: w.writ_icon_url || `api/icon/${w.writ_item_id}.${AZ_ICON_EXT[w.writ_item_id]||AZ_ICON_FALLBACK}`,
+          group: `${w.tier_ko || '장인'} 계약서 (+${w.rep_gain || 0} 평판)`,
+          buyout_c: w.writ_price_c ?? null,
+          source_hint: npcLine || null,
+        });
+      }
+      if (w.required_item_id) {
+        upsertItemMeta({
+          item_id: w.required_item_id,
+          name_ko: w.item_name_ko,
+          quality: w.item_quality || 'COMMON',
+          icon_url: w.item_icon_url || `api/icon/${w.required_item_id}.${AZ_ICON_EXT[w.required_item_id]||AZ_ICON_FALLBACK}`,
+          group: `${w.prof_ko || '제작'} 계약서 납품 완제품`,
+          buyout_c: w.crafted_p10_c ?? null,
+          unit_cost_c: w.craft_cost_c ?? null,
+          source_hint: w.source_npc || w.supply_moat_ko || null,
+        });
+      }
+      for (const rg of w.reagents || []) {
+        if (!rg.item_id) continue;
+        upsertItemMeta({
+          item_id: rg.item_id,
+          name_ko: rg.name_ko,
+          quality: rg.quality || 'COMMON',
+          icon_url: rg.icon_url || `api/icon/${rg.item_id}.${AZ_ICON_EXT[rg.item_id]||AZ_ICON_FALLBACK}`,
+          unit_cost_c: rg.unit_cost_c ?? null,
+          source_hint: rg.party_supply_tag || rg.source || null,
+          protected: Boolean(rg.protected_warning),
+          protection_note: rg.protected_warning || null,
+        });
+      }
+    }
+    for (const br of wd.bottleneck_reagents || []) {
+      if (!br.item_id) continue;
+      upsertItemMeta({
+        item_id: br.item_id,
+        name_ko: br.name_ko,
+        quality: br.quality || 'COMMON',
+        icon_url: br.icon_url || `api/icon/${br.item_id}.${AZ_ICON_EXT[br.item_id]||AZ_ICON_FALLBACK}`,
+        cur_price_c: br.cur_buy20_c ?? null,
+        group: `계약서 병목 원자재 (효율 상위 ${br.frontier_writ_count || 0}건 / 전체 ${br.total_writ_count || 0}건)`,
+        source_hint: br.party_supply_tag || br.regime_reason_ko || null,
+        protected: Boolean(br.protected_warning),
+        protection_note: br.protected_warning || null,
+      });
+    }
+    for (const m of wd.moat_opportunities || []) {
+      if (m.required_item_id) {
+        upsertItemMeta({
+          item_id: m.required_item_id,
+          name_ko: m.item_name_ko,
+          quality: m.item_quality || 'COMMON',
+          icon_url: m.item_icon_url || `api/icon/${m.required_item_id}.${AZ_ICON_EXT[m.required_item_id]||AZ_ICON_FALLBACK}`,
+          unit_cost_c: m.craft_cost_c ?? null,
+          source_hint: m.source_npc || m.supply_moat_ko || null,
+        });
+      }
+    }
+    const radar = wd.crowding_radar || {};
+    for (const a of [...(radar.crowding_alerts || []), ...(radar.ignition_alerts || [])]) {
+      if (!a.item_id) continue;
+      upsertItemMeta({
+        item_id: a.item_id,
+        name_ko: a.name_ko,
+        icon_url: a.icon_url || `api/icon/${a.item_id}.${AZ_ICON_EXT[a.item_id]||AZ_ICON_FALLBACK}`,
+        group: `${a.tier_ko || ''} ${a.kind_ko || '계약서'}`.trim(),
+        source_hint: a.reason_ko || null,
+      });
+    }
+    const selfRep = wd.party_self_rep || {};
+    for (const d of selfRep.daily_plan || []) {
+      if (d.writ_item_id) {
+        upsertItemMeta({
+          item_id: d.writ_item_id,
+          name_ko: d.writ_name_ko,
+          quality: 'UNCOMMON',
+          icon_url: d.writ_icon_url || `api/icon/${d.writ_item_id}.${AZ_ICON_EXT[d.writ_item_id]||AZ_ICON_FALLBACK}`,
+        });
+      }
+      if (d.required_item_id) {
+        upsertItemMeta({
+          item_id: d.required_item_id,
+          name_ko: d.item_name_ko,
+          icon_url: d.item_icon_url || `api/icon/${d.required_item_id}.${AZ_ICON_EXT[d.required_item_id]||AZ_ICON_FALLBACK}`,
+        });
+      }
+    }
   }
 
   function indexSkillupItems() {
@@ -3010,6 +3119,16 @@ const AZ_SPELL_FALLBACK='jpg';
       } else {
         metaEl.textContent = '숙련 올리기 불러오는 중…';
       }
+    } else if (state.wsView === 'writs') {
+      const wd = state.writsData;
+      if (wd && wd.catalog_ready) {
+        const s = wd.summary || {};
+        metaEl.textContent = `계약서 ${s.writs_total || 0}종 · 시세 반영 ${s.writs_priced || 0}종 · 효율 상위 ${s.frontier_count || 0}종`;
+      } else if (wd) {
+        metaEl.textContent = '계약서 DB 미동기화 · 계약서 DB 갱신 필요';
+      } else {
+        metaEl.textContent = '장인의 계약서 불러오는 중…';
+      }
     } else if (state.workshopData) {
       const recs = state.workshopData.recommendations || [];
       metaEl.textContent = `검증 도안 ${recs.length}건 · 배치 상한 ${state.workshopData.filters?.batch_size || state.batchSize}개`;
@@ -3017,21 +3136,29 @@ const AZ_SPELL_FALLBACK='jpg';
   }
 
   function switchWorkshopSubview(view, silent = false) {
-    const nextView = view === 'skillup' ? 'skillup' : 'profit';
+    const nextView = view === 'skillup' ? 'skillup' : view === 'writs' ? 'writs' : 'profit';
     state.wsView = nextView;
     const btnProfit = $('#btn-ws-view-profit');
     const btnSkillup = $('#btn-ws-view-skillup');
+    const btnWrits = $('#btn-ws-view-writs');
     const paneProfit = $('#ws-view-profit');
     const paneSkillup = $('#ws-view-skillup');
+    const paneWrits = $('#ws-view-writs');
     const hint = $('#ws-subview-hint');
     if (btnProfit) btnProfit.setAttribute('aria-pressed', String(nextView === 'profit'));
     if (btnSkillup) btnSkillup.setAttribute('aria-pressed', String(nextView === 'skillup'));
+    if (btnWrits) btnWrits.setAttribute('aria-pressed', String(nextView === 'writs'));
     if (paneProfit) paneProfit.hidden = nextView !== 'profit';
     if (paneSkillup) paneSkillup.hidden = nextView !== 'skillup';
+    if (paneWrits) paneWrits.hidden = nextView !== 'writs';
     if (hint) {
-      hint.textContent = nextView === 'skillup'
-        ? '5캐릭 전문기술 숙련 구간 경로 · 경매장 buyN 재료비 · 회수가 차감 순비용'
-        : '3인 보유 도안 호가창·협업 DAG 순이익 계산';
+      if (nextView === 'skillup') {
+        hint.textContent = '5캐릭 전문기술 숙련 구간 경로 · 경매장 buyN 재료비 · 회수가 차감 순비용';
+      } else if (nextView === 'writs') {
+        hint.textContent = '장인의 계약서 150종 · BOM 병목 원자재 선점 · 공급 해자 · 평판당 순비용';
+      } else {
+        hint.textContent = '3인 보유 도안 호가창·협업 DAG 순이익 계산';
+      }
     }
     updateWorkshopMetaForView();
     hideTooltip();
@@ -3041,6 +3168,12 @@ const AZ_SPELL_FALLBACK='jpg';
         renderSkillup();
       } else {
         loadSkillup();
+      }
+    } else if (nextView === 'writs') {
+      if (state.writsData) {
+        renderWrits();
+      } else {
+        loadWrits();
       }
     }
   }
@@ -4311,6 +4444,581 @@ const AZ_SPELL_FALLBACK='jpg';
     }
   }
 
+  // ── Craftsman's Writs (장인의 계약서 150종) Subview ──
+  function writActionClass(tag) {
+    if (tag === '선점 추천') return 'is-buy';
+    if (tag === '자급 우선') return 'is-self';
+    if (tag === '과열 주의') return 'is-warn';
+    if (tag === '마부 보호') return 'is-prot';
+    return 'is-watch';
+  }
+
+  function writMoatClass(moat) {
+    if (moat === '높음') return 'moat-high';
+    if (moat === '중간') return 'moat-mid';
+    return 'moat-low';
+  }
+
+  function writRegimeClass(status) {
+    if (status === '쏠림 주의') return 'reg-crowd';
+    if (status === '수요 점화') return 'reg-ignite';
+    return 'reg-accum';
+  }
+
+  function formatWritPctVs14d(pct) {
+    if (pct == null || Number.isNaN(Number(pct))) return '<span class="muted">14일 표본 부족</span>';
+    const num = Number(pct);
+    const sign = num > 0 ? '+' : '';
+    const cls = num <= -8 ? 'pos' : num >= 20 ? 'neg' : 'muted';
+    return `<span class="${cls}">${sign}${num.toFixed(1)}% vs 14일</span>`;
+  }
+
+  function formatWritKnownLabels(knownBy) {
+    if (!Array.isArray(knownBy) || !knownBy.length) return '';
+    return knownBy
+      .map((k) => {
+        const who = k.is_alt ? `${k.name}(부캐)` : k.owner;
+        return `${who}·${k.prof_ko || '보유'}`;
+      })
+      .join(', ');
+  }
+
+  function renderWritSkillupOverlapHtml(overlaps) {
+    if (!Array.isArray(overlaps) || !overlaps.length) return '';
+    const lines = overlaps.map((o) => {
+      const cCls = o.color === 'orange' ? 'su-orange' : 'su-yellow';
+      const who = o.owner && o.owner !== o.name ? `${o.owner}(${o.name})` : (o.name || o.owner || '');
+      const knownTxt = o.known ? '보유' : '미습득';
+      return `<span class="writs-overlap-item">
+        <span class="su-color-badge ${cCls}"><i class="su-color-dot" aria-hidden="true"></i>${esc(who)} ${esc(o.prof_ko)} ${o.skill} (${o.prob_pct}% · ${knownTxt})</span>
+      </span>`;
+    });
+    return `<div class="writs-overlap-row">
+      <strong class="writs-overlap-lead">숙련+계약서 일석이조</strong>
+      ${lines.join('')}
+    </div>`;
+  }
+
+  function renderWrits() {
+    const data = state.writsData;
+    const telEl = $('#writs-telemetry');
+    const bnEl = $('#writs-bottlenecks');
+    const moatEl = $('#writs-moat');
+    const radarEl = $('#writs-radar');
+    const srSumEl = $('#writs-selfrep-summary');
+    const srBodyEl = $('#writs-selfrep-body');
+    if (!data || !telEl) return;
+
+    updateWorkshopMetaForView();
+
+    if (!data.catalog_ready) {
+      const msg = esc(data.notice_ko || '장인의 계약서 150종 카탈로그가 아직 동기화되지 않았습니다.');
+      telEl.innerHTML = `<div class="wow-notice">${msg}</div>`;
+      if (bnEl) bnEl.innerHTML = '<div class="empty-state">상단의 [계약서 DB 갱신] 버튼을 눌러 150종 DB와 공식 도안을 동기화하세요.</div>';
+      if (moatEl) moatEl.innerHTML = '<div class="empty-state">동기화 대기 중</div>';
+      if (radarEl) radarEl.innerHTML = '<div class="empty-state">동기화 대기 중</div>';
+      if (srSumEl) srSumEl.textContent = '미동기화';
+      if (srBodyEl) srBodyEl.innerHTML = '<div class="empty-state">동기화 대기 중</div>';
+      renderWritsTable();
+      return;
+    }
+
+    const summary = data.summary || {};
+    const tierOrder = ['Journeyman', 'Expert', 'Artisan'];
+    const corrMap = summary.tier_correlations || {};
+    const corrItems = tierOrder
+      .map((t) => corrMap[t])
+      .filter(Boolean)
+      .map((tc) => {
+        const rhoTxt = tc.rho != null ? tc.rho.toFixed(2) : '—';
+        const rhoCls = tc.rho != null && tc.rho <= -0.4 ? 'pos' : 'muted';
+        return `<div class="writs-rho-item" title="${esc(tc.interpretation_ko || '')}">
+          <span class="writs-rho-tier">${esc(tc.tier_ko)}</span>
+          <strong class="writs-rho-val ${rhoCls}">ρ ${esc(rhoTxt)}</strong>
+          <span class="muted">n=${tc.n || 0}</span>
+        </div>`;
+      })
+      .join('');
+
+    const syncedMeta = [
+      data.wowf_build ? `wowf ${data.wowf_build}` : null,
+      data.snapshot_kst ? `시세 ${data.snapshot_kst}` : null,
+    ]
+      .filter(Boolean)
+      .join(' · ');
+
+    telEl.innerHTML = `
+      <div class="writs-kpi-strip">
+        <div class="writs-kpi">
+          <span class="writs-kpi-label">계약서 전체 · 시세 반영</span>
+          <strong class="writs-kpi-val">${summary.writs_total || 0}종 <span class="muted">(${summary.writs_priced || 0}종 시세)</span></strong>
+        </div>
+        <div class="writs-kpi">
+          <span class="writs-kpi-label">최저 평판당 순비용</span>
+          <strong class="writs-kpi-val">${summary.cheapest_cost_per_rep_c != null ? renderCoins(summary.cheapest_cost_per_rep_c) : esc(summary.cheapest_cost_per_rep_fmt || '—')} <span class="muted">/평판</span></strong>
+        </div>
+        <div class="writs-kpi">
+          <span class="writs-kpi-label">도안 · 좌표 정합</span>
+          <strong class="writs-kpi-val">${summary.recipes_matched || 0}/${summary.writs_total || 0} <span class="muted">· 좌표 ${summary.coords_matched || 0}</span></strong>
+        </div>
+        <div class="writs-kpi writs-kpi-rho">
+          <span class="writs-kpi-label">등급별 Spearman ρ (계약서 ↔ 제작품 역상관)</span>
+          <div class="writs-rho-row">${corrItems || '<span class="muted">표본 집계 중</span>'}</div>
+        </div>
+      </div>
+      <div class="writs-disclaimer">
+        <span>${esc(data.pouch_note_ko || '보상 동전 주머니(Coin Pouch) 금액은 추측하지 않고 0으로 처리했습니다.')}</span>
+        ${syncedMeta ? `<span class="muted">${esc(syncedMeta)}</span>` : ''}
+      </div>
+    `;
+
+    // 1. Bottleneck Raw Materials Table
+    const bottlenecks = data.bottleneck_reagents || [];
+    const bnMeta = $('#writs-bottlenecks-meta');
+    if (bnMeta) bnMeta.textContent = `상위 ${bottlenecks.length}종 원자재 · 효율 상위 계약서 역전개`;
+    if (bnEl) {
+      if (!bottlenecks.length) {
+        bnEl.innerHTML = '<div class="empty-state">계산된 공통 병목 원자재가 없습니다.</div>';
+      } else {
+        const rowsHtml = bottlenecks
+          .map((br) => {
+            const q = br.quality || 'COMMON';
+            const tiersTxt = (br.tiers_hit || []).join('·');
+            const profsTxt = (br.profs_hit || []).join('·');
+            const sampleHtml = (br.sample_writs || [])
+              .slice(0, 3)
+              .map((sw) => `<span class="writs-sample-item">${esc(sw.item_name_ko)} <span class="muted">(${esc(sw.tier_ko)}·${esc(sw.cost_per_rep_fmt)})</span></span>`)
+              .join('');
+            const supplyLines = [];
+            if (br.party_supply_tag) {
+              supplyLines.push(`<span class="su-supply-tag">${esc(br.party_supply_tag)}</span>`);
+            }
+            if (br.protected_warning) {
+              supplyLines.push(`<span class="su-note-prot">${esc(br.protected_warning)}</span>`);
+            }
+            if (!supplyLines.length) {
+              supplyLines.push('<span class="muted">경매장 조달</span>');
+            }
+            const regimeNote = br.regime_status && br.regime_status !== '축적기'
+              ? `<div class="writs-cell-sub"><span class="writs-regime-tag ${writRegimeClass(br.regime_status)}">${esc(br.regime_status)}</span></div>`
+              : '';
+            return `<tr>
+              <td>
+                <div class="writs-item-cell">
+                  ${renderIconButton(br.item_id, q, 32, br.name_ko, '', br.icon_url)}
+                  <div class="writs-item-info">
+                    <strong class="q-text-${q}">${esc(br.name_ko)}</strong>
+                    <span class="writs-cell-sub muted">${esc([tiersTxt, profsTxt].filter(Boolean).join(' · '))}</span>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <div class="writs-hit-count">
+                  <strong>효율 상위 ${br.frontier_writ_count || 0}건</strong>
+                  <span class="muted">/ 전체 ${br.total_writ_count || 0}건</span>
+                </div>
+                ${sampleHtml ? `<div class="writs-sample-list">${sampleHtml}</div>` : ''}
+              </td>
+              <td>
+                <div class="writs-price-stack">
+                  <div>${br.cur_buy20_c != null ? renderCoins(br.cur_buy20_c) : '<span class="muted">매물 없음</span>'}</div>
+                  <div class="writs-cell-sub muted">14일 ${esc(br.median_14d_fmt || '—')} · ${formatWritPctVs14d(br.pct_vs_14d)}</div>
+                </div>
+              </td>
+              <td>
+                <div class="writs-price-stack">
+                  <strong>${Number(br.listings || 0).toLocaleString()}건 · ${Number(br.cur_qty || 0).toLocaleString()}개</strong>
+                  <span class="writs-cell-sub muted">24h 소화 ${Number(br.vel_24h || 0).toFixed(1)}</span>
+                </div>
+              </td>
+              <td>
+                <div class="su-flag-stack">${supplyLines.join('')}</div>
+              </td>
+              <td>
+                <span class="writs-action-tag ${writActionClass(br.action_tag)}">${esc(br.action_tag || '관망')}</span>
+                ${regimeNote}
+              </td>
+            </tr>`;
+          })
+          .join('');
+        bnEl.innerHTML = `<div tabindex="0" role="region" aria-label="공통 병목 원자재 선점표" class="table-wrapper">
+          <table class="wow-table writs-bn-table">
+            <thead>
+              <tr>
+                <th>원자재 · 등급 · 전문기술</th>
+                <th>효율 상위 · 주요 사용 계약서</th>
+                <th>현재 buy20 · 14일 중앙가</th>
+                <th>매물 · 재고</th>
+                <th>5캐릭 자급 · 보호</th>
+                <th>선점 판정</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>`;
+      }
+    }
+
+    // 2. Supply Moat & Skill-Up Overlap
+    const moats = data.moat_opportunities || [];
+    const moatMeta = $('#writs-moat-meta');
+    if (moatMeta) moatMeta.textContent = `상위 ${moats.length}건`;
+    if (moatEl) {
+      if (!moats.length) {
+        moatEl.innerHTML = '<div class="empty-state">현재 조건에 해당하는 공급 해자 · 숙련 겸용 제작 기회가 없습니다.</div>';
+      } else {
+        moatEl.innerHTML = moats
+          .map((m) => {
+            const q = m.item_quality || 'COMMON';
+            const knownTxt = formatWritKnownLabels(m.known_by);
+            const marginCls = m.craft_margin_c == null ? 'muted' : m.craft_margin_c >= 0 ? 'pos' : 'neg';
+            const roiTxt = m.craft_roi_pct != null ? ` (${m.craft_roi_pct > 0 ? '+' : ''}${m.craft_roi_pct}%)` : '';
+            const frontierTxt = m.is_frontier
+              ? `<span class="writs-frontier-mark">효율 #${m.frontier_rank_in_tier}</span>`
+              : '';
+            return `<div class="writs-moat-row">
+              <div class="writs-moat-left">
+                <div class="writs-icon-pair">
+                  ${renderIconButton(m.required_item_id, q, 36, m.item_name_ko, '', m.item_icon_url)}
+                  ${renderIconButton(m.writ_item_id, 'UNCOMMON', 22, `${m.item_name_ko} 계약서`, 'writs-sub-icon', m.writ_icon_url)}
+                </div>
+                <div class="writs-moat-main">
+                  <div class="writs-moat-title-line">
+                    <strong class="q-text-${q}">${esc(m.item_name_ko)}</strong>
+                    ${frontierTxt}
+                    <span class="writs-moat-badge ${writMoatClass(m.supply_moat)}">해자 ${esc(m.supply_moat)}</span>
+                  </div>
+                  <div class="writs-cell-sub muted">
+                    ${esc(m.tier_ko)} · ${esc(m.prof_ko || '제작')} · ${esc(m.supply_moat_ko || '')}${m.source_npc ? ` (${esc(m.source_npc)})` : ''}
+                  </div>
+                  ${knownTxt ? `<div class="writs-known-line"><strong>보유 도안:</strong> ${esc(knownTxt)}</div>` : ''}
+                  ${renderWritSkillupOverlapHtml(m.skillup_overlap)}
+                </div>
+              </div>
+              <div class="writs-moat-right">
+                <div class="writs-margin-line ${marginCls}">
+                  순이익 ${m.craft_margin_c != null ? renderCoins(m.craft_margin_c, marginCls) : esc(m.craft_margin_fmt || '—')}${esc(roiTxt)}
+                </div>
+                <div class="writs-cell-sub muted">원가 ${esc(m.craft_cost_fmt || '—')} · 경매장 ${esc(m.crafted_ah_price_fmt || '—')}</div>
+                <div class="writs-cell-sub muted">매물 ${Number(m.crafted_listings || 0)} · 24h 소화 ${Number(m.crafted_vel_24h || 0).toFixed(1)}</div>
+              </div>
+            </div>`;
+          })
+          .join('');
+      }
+    }
+
+    // 3. Crowding & Ignition Radar
+    const radar = data.crowding_radar || {};
+    const counts = radar.counts || {};
+    const ignitions = radar.ignition_alerts || [];
+    const crowdings = radar.crowding_alerts || [];
+    const radarMeta = $('#writs-radar-meta');
+    if (radarMeta) {
+      radarMeta.textContent = `점화 ${ignitions.length} · 쏠림 ${crowdings.length}`;
+    }
+    if (radarEl) {
+      const renderAlertRow = (a) => {
+        const regCls = writRegimeClass(a.regime_status);
+        const medTxt = a.listings_14d_med != null ? ` (14일 중위 ${a.listings_14d_med})` : '';
+        return `<div class="writs-radar-row">
+          <div class="writs-radar-left">
+            ${renderIconButton(a.item_id, a.kind === 'writ' ? 'UNCOMMON' : 'COMMON', 30, a.name_ko, '', a.icon_url)}
+            <div class="writs-item-info">
+              <div class="writs-moat-title-line">
+                <strong>${esc(a.name_ko)}</strong>
+                <span class="muted">${esc(a.kind_ko)} · ${esc(a.tier_ko)}</span>
+              </div>
+              <span class="writs-cell-sub muted">${esc(a.reason_ko || '')}</span>
+            </div>
+          </div>
+          <div class="writs-radar-right">
+            <span class="writs-regime-tag ${regCls}">${esc(a.regime_status)}</span>
+            <span class="writs-cell-sub">${esc(a.price_fmt || '—')} · 매물 ${Number(a.listings || 0)}${esc(medTxt)}</span>
+            <span class="writs-cell-sub muted">24h 소화 ${Number(a.vel_24h || 0).toFixed(1)}</span>
+          </div>
+        </div>`;
+      };
+
+      radarEl.innerHTML = `
+        <div class="writs-regime-strip" aria-label="150종 계약서 시장 체제 분포">
+          <div class="writs-regime-stat">
+            <span class="writs-regime-tag reg-accum">축적기</span>
+            <strong>${Number(counts['축적기'] || 0)}종</strong>
+          </div>
+          <div class="writs-regime-stat">
+            <span class="writs-regime-tag reg-ignite">수요 점화</span>
+            <strong>${Number(counts['수요 점화'] || 0)}종</strong>
+          </div>
+          <div class="writs-regime-stat">
+            <span class="writs-regime-tag reg-crowd">쏠림 주의</span>
+            <strong>${Number(counts['쏠림 주의'] || 0)}종</strong>
+          </div>
+        </div>
+
+        <div class="writs-radar-group">
+          <h4 class="writs-radar-subhead">수요 점화 (소화 급등)</h4>
+          ${ignitions.length ? ignitions.map(renderAlertRow).join('') : '<div class="writs-empty-line muted">현재 수요 점화 경보 품목이 없습니다.</div>'}
+        </div>
+
+        <div class="writs-radar-group">
+          <h4 class="writs-radar-subhead">쏠림 주의 (매물 과밀)</h4>
+          ${crowdings.length ? crowdings.map(renderAlertRow).join('') : '<div class="writs-empty-line muted">현재 쏠림 주의 품목이 없습니다 — 매물 밀집도 안정 구간.</div>'}
+        </div>
+      `;
+    }
+
+    // 4. Collapsed Party Self-Rep Daily Plan
+    const sr = data.party_self_rep || {};
+    const plan = sr.daily_plan || [];
+    if (srSumEl) {
+      srSumEl.textContent = plan.length
+        ? `Top ${plan.length}건 · 총 +${Number(sr.total_rep || 0).toLocaleString()} 평판 · ${sr.total_cost_fmt || '—'} (평판당 ${sr.avg_cost_per_rep_fmt || '—'})`
+        : '시세 반영 계약서 부족';
+    }
+    if (srBodyEl) {
+      if (!plan.length) {
+        srBodyEl.innerHTML = '<div class="empty-state">계산 가능한 최저비용 일일 동선 데이터가 없습니다.</div>';
+      } else {
+        const continents = Object.values(sr.by_continent || {});
+        const contHtml = continents
+          .map((c) => `<div class="writs-cont-item">
+            <strong>${esc(c.continent_ko)}</strong>
+            <span>${c.count}건 · +${Number(c.total_rep || 0).toLocaleString()} 평판 · ${esc(c.total_cost_fmt || '—')}</span>
+            <span class="muted">${esc((c.zones || []).join(', '))}</span>
+          </div>`)
+          .join('');
+        const planRows = plan
+          .map((d, idx) => {
+            const knownTxt = formatWritKnownLabels(d.known_by);
+            const selfTag = knownTxt
+              ? `<span class="su-supply-tag">자체 제작 (${esc(knownTxt)})</span>`
+              : d.item_acquire_method === '제작'
+              ? '<span class="writs-cell-sub muted">제작 원가 우위</span>'
+              : '<span class="writs-cell-sub muted">경매장 직구 우위</span>';
+            const coord = d.x != null && d.y != null ? ` (${d.x}, ${d.y})` : '';
+            return `<tr>
+              <td class="muted">${idx + 1}</td>
+              <td>
+                <div class="writs-item-cell">
+                  ${renderIconButton(d.writ_item_id, 'UNCOMMON', 26, d.writ_name_ko, '', d.writ_icon_url)}
+                  ${renderIconButton(d.required_item_id, 'COMMON', 30, d.item_name_ko, '', d.item_icon_url)}
+                  <div class="writs-item-info">
+                    <strong>${esc(d.item_name_ko)} ×${d.required_qty}</strong>
+                    <span class="writs-cell-sub muted">${esc(d.writ_name_ko)}</span>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <strong>${esc(d.tier_ko)}</strong>
+                <div class="writs-cell-sub muted">+${d.rep_gain} · ${esc(d.prof_ko || '제작')}</div>
+              </td>
+              <td>${selfTag}</td>
+              <td>
+                <div>${renderCoins(d.cost_per_rep_c)} <span class="muted">/평판</span></div>
+                <div class="writs-cell-sub muted">총 ${esc(d.total_turnin_cost_fmt || '—')}</div>
+              </td>
+              <td>
+                <strong>${esc(d.customer_npc || '—')}</strong>
+                <div class="writs-cell-sub muted">${esc(d.zone_ko || '')}${esc(coord)} · ${esc(d.continent_ko || '')}</div>
+              </td>
+            </tr>`;
+          })
+          .join('');
+
+        srBodyEl.innerHTML = `
+          ${contHtml ? `<div class="writs-continent-strip">${contHtml}</div>` : ''}
+          <div tabindex="0" role="region" aria-label="3인 파티 최소비용 일일 납품 동선" class="table-wrapper">
+            <table class="wow-table writs-selfrep-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>계약서 · 요구 완제품</th>
+                  <th>등급 · 평판</th>
+                  <th>조달 · 보유 도안</th>
+                  <th>평판당 · 총 납품가</th>
+                  <th>납품 NPC · 지역 · 좌표</th>
+                </tr>
+              </thead>
+              <tbody>${planRows}</tbody>
+            </table>
+          </div>
+        `;
+      }
+    }
+
+    renderWritsTable();
+  }
+
+  function renderWritsTable() {
+    const tbody = $('#writs-db-tbody');
+    const countEl = $('#writs-db-count');
+    if (!tbody) return;
+    const data = state.writsData;
+    const allWrits = (data && Array.isArray(data.writs)) ? data.writs : [];
+
+    if (!allWrits.length) {
+      if (countEl) countEl.textContent = '0종';
+      tbody.innerHTML = '<tr><td colspan="6" class="empty-cell">표시할 장인의 계약서 데이터가 없습니다.</td></tr>';
+      return;
+    }
+
+    const tierFilter = state.writsTier;
+    const profFilter = state.writsProf;
+    const q = (state.writsSearch || '').trim().toLowerCase();
+
+    const filtered = allWrits.filter((w) => {
+      if (tierFilter && w.tier !== tierFilter) return false;
+      if (profFilter && String(w.prof_id || '') !== profFilter) return false;
+      if (state.writsOnlyFrontier && !w.is_frontier) return false;
+      if (state.writsOnlyKnown && !(Array.isArray(w.known_by) && w.known_by.length > 0)) return false;
+      if (state.writsOnlySkillup && !(Array.isArray(w.skillup_overlap) && w.skillup_overlap.length > 0)) return false;
+      if (q) {
+        const reagText = (w.reagents || []).map((r) => r.name_ko || '').join(' ');
+        const hay = [
+          w.writ_name_ko,
+          w.item_name_ko,
+          w.item_name_en,
+          w.prof_ko,
+          w.tier_ko,
+          w.zone_ko,
+          w.continent_ko,
+          w.customer_npc,
+          w.supply_moat_ko,
+          reagText,
+        ]
+          .filter(Boolean)
+          .join(' ')
+          .toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (countEl) {
+      countEl.textContent = `${filtered.length} / ${allWrits.length}종 표시`;
+    }
+
+    if (!filtered.length) {
+      tbody.innerHTML = '<tr><td colspan="6" class="empty-cell">필터 조건에 일치하는 계약서가 없습니다.</td></tr>';
+      return;
+    }
+
+    tbody.innerHTML = filtered
+      .map((w) => {
+        const iq = w.item_quality || 'COMMON';
+        const frontierHtml = w.is_frontier
+          ? `<span class="writs-frontier-mark">효율 #${w.frontier_rank_in_tier}</span>`
+          : '';
+        const knownTxt = formatWritKnownLabels(w.known_by);
+        const knownHtml = knownTxt ? `<div class="writs-known-line"><strong>보유:</strong> ${esc(knownTxt)}</div>` : '';
+        const overlapHtml = renderWritSkillupOverlapHtml(w.skillup_overlap);
+
+        const profIcon = w.prof_icon_url
+          ? `<img class="writs-prof-mini" src="${esc(w.prof_icon_url)}" alt="" loading="lazy" />`
+          : '';
+
+        const wPct = w.writ_share_pct != null ? Math.max(0, Math.min(100, Number(w.writ_share_pct))) : null;
+        const iPct = w.item_share_pct != null ? Math.max(0, Math.min(100, Number(w.item_share_pct))) : null;
+        const splitBarHtml = wPct != null && iPct != null
+          ? `<div class="writs-split-bar" title="계약서 ${wPct.toFixed(0)}% / 완제품 ${iPct.toFixed(0)}%" aria-label="계약서 ${wPct.toFixed(0)}%, 완제품 ${iPct.toFixed(0)}%">
+              <span class="writs-split-writ" style="width:${wPct}%"></span>
+              <span class="writs-split-item" style="width:${iPct}%"></span>
+            </div>
+            <div class="writs-cell-sub muted">계약서 ${wPct.toFixed(0)}% · 완제품 ${iPct.toFixed(0)}%</div>`
+          : '<div class="writs-cell-sub muted">시세 비중 미산출</div>';
+
+        const marginHtml = w.craft_margin_c != null
+          ? `<div class="writs-cell-sub ${w.craft_margin_c >= 0 ? 'pos' : 'neg'}">제작판매 ${esc(w.craft_margin_fmt)}</div>`
+          : '';
+
+        const coordStr = w.x != null && w.y != null ? ` (${w.x}, ${w.y})` : '';
+        const craftedRegimeHtml = w.crafted_regime_status && w.crafted_regime_status !== '축적기'
+          ? `<div class="writs-cell-sub"><span class="writs-regime-tag ${writRegimeClass(w.crafted_regime_status)}">완제품 ${esc(w.crafted_regime_status)}</span></div>`
+          : '';
+
+        return `<tr class="${w.is_frontier ? 'is-frontier-row' : ''}">
+          <td>
+            <div class="writs-item-cell">
+              <div class="writs-icon-pair">
+                ${renderIconButton(w.required_item_id, iq, 32, w.item_name_ko, '', w.item_icon_url)}
+                ${renderIconButton(w.writ_item_id, 'UNCOMMON', 22, w.writ_name_ko, 'writs-sub-icon', w.writ_icon_url)}
+              </div>
+              <div class="writs-item-info">
+                <div class="writs-moat-title-line">
+                  <strong class="q-text-${iq}">${esc(w.item_name_ko)}</strong>
+                  <span class="writs-qty-x">×${w.required_qty}</span>
+                  ${frontierHtml}
+                </div>
+                <span class="writs-cell-sub muted">${esc(w.writ_name_ko)}</span>
+                ${knownHtml}
+                ${overlapHtml}
+              </div>
+            </div>
+          </td>
+          <td>
+            <div class="writs-tier-cell">
+              <strong>${esc(w.tier_ko)} <span class="muted">+${w.rep_gain}</span></strong>
+              <span class="writs-prof-line">${profIcon}${esc(w.prof_ko || '미분류')}</span>
+              <span class="writs-moat-badge ${writMoatClass(w.supply_moat)}">해자 ${esc(w.supply_moat)}</span>
+            </div>
+          </td>
+          <td>
+            <div class="writs-price-stack">
+              <div class="writs-cell-sub">계약서 <strong>${esc(w.writ_price_fmt || '—')}</strong> · 완제품 <strong>${esc(w.effective_item_cost_fmt || '—')}</strong> <span class="muted">(${esc(w.item_acquire_method)})</span></div>
+              ${splitBarHtml}
+            </div>
+          </td>
+          <td>
+            <div class="writs-price-stack">
+              <div class="writs-cpr-val">${w.cost_per_rep_c != null ? renderCoins(w.cost_per_rep_c) : '<span class="muted">—</span>'} <span class="muted">/평판</span></div>
+              <div class="writs-cell-sub muted">총 ${esc(w.total_turnin_cost_fmt || '—')}</div>
+              ${marginHtml}
+            </div>
+          </td>
+          <td>
+            <div class="writs-price-stack">
+              <strong>${esc(w.customer_npc || '—')}</strong>
+              <span class="writs-cell-sub muted">${esc(w.zone_ko || '')}${esc(coordStr)}</span>
+              <span class="writs-cell-sub muted">${esc(w.continent_ko || '')}</span>
+            </div>
+          </td>
+          <td>
+            <div class="writs-price-stack">
+              <span class="writs-regime-tag ${writRegimeClass(w.regime_status)}">${esc(w.regime_status || '축적기')}</span>
+              <span class="writs-cell-sub muted">매물 ${Number(w.writ_listings || 0)} · 소화 ${Number(w.writ_vel_24h || 0).toFixed(1)}/일</span>
+              ${craftedRegimeHtml}
+            </div>
+          </td>
+        </tr>`;
+      })
+      .join('');
+  }
+
+  async function loadWrits(force = false) {
+    if (state.writsLoading && !force) return;
+    state.writsLoading = true;
+    const telEl = $('#writs-telemetry');
+    if (!state.writsData && telEl) {
+      telEl.innerHTML = '<div class="empty-state">장인의 계약서 150종 경제 데이터를 계산하는 중…</div>';
+    }
+    try {
+      const res = await fetch('/api/writs');
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+      state.writsData = await res.json();
+      indexWritsItems();
+      renderWrits();
+    } catch (err) {
+      if (telEl) {
+        telEl.innerHTML = `<div class="empty-state">장인의 계약서 데이터를 불러오지 못했습니다 (${esc(err.message)}).</div>`;
+      }
+    } finally {
+      state.writsLoading = false;
+    }
+  }
+
   async function loadTrends() {
     const days = $('#t-days').value || '14';
     const res = await fetch(`/api/trends?lookback_days=${days}`);
@@ -4462,6 +5170,7 @@ const AZ_SPELL_FALLBACK='jpg';
         showToast(`3인 아머리 동기화 완료 (${data.synced_chars || 0}명 · 장비 ${data.equipped_items_seen || 0}점)`);
         const tasks = [loadWarroom(), loadBis(), loadTiers(), loadOverview(), loadWorkshop()];
         if (state.skillupData) tasks.push(loadSkillup(true));
+        if (state.writsData) tasks.push(loadWrits(true));
         await Promise.all(tasks);
       }
     } catch (err) {
@@ -4514,6 +5223,87 @@ const AZ_SPELL_FALLBACK='jpg';
       } finally {
         suSyncBtn.disabled = false;
         suSyncBtn.textContent = '도감 갱신';
+      }
+    });
+  }
+
+  $$('#writs-tier-filters [data-writ-tier]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const next = btn.dataset.writTier ?? '';
+      if (state.writsTier === next) return;
+      state.writsTier = next;
+      $$('#writs-tier-filters [data-writ-tier]').forEach((b) => {
+        b.setAttribute('aria-pressed', String((b.dataset.writTier ?? '') === next));
+      });
+      playSfx('click');
+      renderWritsTable();
+    });
+  });
+
+  const writsProfSel = $('#writs-prof-filter');
+  if (writsProfSel) {
+    writsProfSel.addEventListener('change', (e) => {
+      state.writsProf = e.target.value || '';
+      playSfx('click');
+      renderWritsTable();
+    });
+  }
+
+  const writsFrontierChk = $('#writs-only-frontier');
+  if (writsFrontierChk) {
+    writsFrontierChk.addEventListener('change', (e) => {
+      state.writsOnlyFrontier = Boolean(e.target.checked);
+      playSfx('click');
+      renderWritsTable();
+    });
+  }
+
+  const writsKnownChk = $('#writs-only-known');
+  if (writsKnownChk) {
+    writsKnownChk.addEventListener('change', (e) => {
+      state.writsOnlyKnown = Boolean(e.target.checked);
+      playSfx('click');
+      renderWritsTable();
+    });
+  }
+
+  const writsSkillupChk = $('#writs-only-skillup');
+  if (writsSkillupChk) {
+    writsSkillupChk.addEventListener('change', (e) => {
+      state.writsOnlySkillup = Boolean(e.target.checked);
+      playSfx('click');
+      renderWritsTable();
+    });
+  }
+
+  const writsSearchInp = $('#writs-search');
+  if (writsSearchInp) {
+    writsSearchInp.addEventListener('input', (e) => {
+      state.writsSearch = e.target.value || '';
+      renderWritsTable();
+    });
+  }
+
+  const writsSyncBtn = $('#btn-writs-sync');
+  if (writsSyncBtn) {
+    writsSyncBtn.addEventListener('click', async () => {
+      writsSyncBtn.disabled = true;
+      writsSyncBtn.textContent = '계약서 DB 동기화 중…';
+      try {
+        const res = await fetch('/api/writs/sync', { method: 'POST' });
+        const data = await res.json();
+        if (!res.ok) {
+          showToast(data.detail || '읽기 전용 스냅샷입니다.');
+        } else {
+          playSfx('coin');
+          showToast(`장인의 계약서 DB 갱신 완료 (${data.writs_total || 0}종 · 도안 ${data.recipes_matched || 0}건 · 좌표 ${data.coords_matched || 0}건)`);
+          await loadWrits(true);
+        }
+      } catch (err) {
+        showToast(`계약서 DB 갱신 실패: ${err.message}`);
+      } finally {
+        writsSyncBtn.disabled = false;
+        writsSyncBtn.textContent = '계약서 DB 갱신';
       }
     });
   }
@@ -4597,6 +5387,7 @@ const AZ_SPELL_FALLBACK='jpg';
         showToast('경매장 #110 및 3인 아머리 시세가 갱신되었습니다.');
         const tasks = [loadWarroom(), loadBis(), loadTiers(), loadOverview(), loadWorkshop(), loadTrends()];
         if (state.skillupData) tasks.push(loadSkillup(true));
+        if (state.writsData) tasks.push(loadWrits(true));
         await Promise.all(tasks);
       }
     } finally {
