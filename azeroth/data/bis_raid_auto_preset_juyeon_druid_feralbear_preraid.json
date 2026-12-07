@@ -483,8 +483,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":229999,
-"ah_listings":11,
+"ah_buyout_c":239999,
+"ah_listings":1,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -518,7 +518,7 @@
 },
 {
 "ah_buyout_c":7200000,
-"ah_listings":2,
+"ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -1130,7 +1130,7 @@
 }
 },
 {
-"ah_buyout_c":240000,
+"ah_buyout_c":235000,
 "ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
@@ -1155,13 +1155,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (24골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (23골 50실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 50실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 24골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 23골 50실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1171,9 +1171,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 50실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 24골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 23골 50실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1196,9 +1196,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 50실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 24골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 23골 50실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -4115,8 +4115,8 @@
 ]
 },
 {
-"ah_buyout_c":229999,
-"ah_listings":11,
+"ah_buyout_c":239999,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6619,8 +6619,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":950000,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6644,28 +6644,28 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (95골 0실 0코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (95골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 95골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (95골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 95골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 }
 ],
 "stats_vec":{
@@ -6681,14 +6681,14 @@
 "ep_delta":null,
 "item_id":11302,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (95골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 95골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 },
 "required_level":47,
 "set_bonuses_ko":[],
@@ -6976,8 +6976,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":950000,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7001,28 +7001,28 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (95골 0실 0코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (95골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 95골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (95골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 95골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 }
 ],
 "stats_vec":{
@@ -7038,14 +7038,14 @@
 "ep_delta":null,
 "item_id":11302,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (95골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 95골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 },
 "required_level":47,
 "set_bonuses_ko":[],
@@ -8719,8 +8719,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":473998,
+"ah_listings":2,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -8744,28 +8744,28 @@
 "name_en":"Defias Enforcer's Mask",
 "name_ko":"Defias Enforcer's Mask",
 "owned":false,
-"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (47골 39실 98코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (47골 39실 98코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 47골 39실 98코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (47골 39실 98코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 47골 39실 98코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 }
 ],
 "stats_vec":{
@@ -8780,14 +8780,14 @@
 "ep_delta":22.9,
 "item_id":287019,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (47골 39실 98코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 47골 39실 98코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "required_level":48,
 "set_bonuses_ko":[],
@@ -9644,7 +9644,7 @@
 }
 },
 {
-"ah_buyout_c":498000,
+"ah_buyout_c":200000,
 "ah_listings":1,
 "alt_role_ko":"인던·퀘스트",
 "coupled_swap":{
@@ -10718,8 +10718,8 @@
 }
 },
 {
-"ah_buyout_c":40000,
-"ah_listings":8,
+"ah_buyout_c":44000,
+"ah_listings":6,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -14975,7 +14975,7 @@
 },
 {
 "ah_buyout_c":220000,
-"ah_listings":6,
+"ah_listings":8,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -15955,7 +15955,7 @@
 "slots":[
 {
 "ah_buyout_c":7200000,
-"ah_listings":2,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
