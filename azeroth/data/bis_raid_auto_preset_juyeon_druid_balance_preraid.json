@@ -444,7 +444,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":36900,
-"ah_listings":8,
+"ah_listings":6,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10256.jpg",
@@ -478,7 +478,7 @@
 },
 {
 "ah_buyout_c":1205532,
-"ah_listings":5,
+"ah_listings":3,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252486.jpg",
@@ -494,7 +494,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":7200000,
+"ah_buyout_c":7100000,
 "ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -1090,8 +1090,8 @@
 }
 },
 {
-"ah_buyout_c":330000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1115,28 +1115,28 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
+"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 33골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 33골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 }
 ],
 "stats_vec":{
@@ -1154,14 +1154,14 @@
 "ep_delta":25.3,
 "item_id":13102,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 33골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "required_level":42,
 "set_bonuses_ko":[],
@@ -1420,8 +1420,8 @@
 }
 },
 {
-"ah_buyout_c":990000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1445,28 +1445,28 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "quality":"EPIC",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 }
 ],
 "stats_vec":{
@@ -1482,14 +1482,14 @@
 "ep_delta":18.3,
 "item_id":1443,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "required_level":55,
 "set_bonuses_ko":[],
@@ -2251,7 +2251,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2400000,
-"ah_listings":4,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10114,7 +10114,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2400000,
-"ah_listings":4,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11034,7 +11034,7 @@
 },
 {
 "ah_buyout_c":36900,
-"ah_listings":8,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -11755,8 +11755,8 @@
 }
 },
 {
-"ah_buyout_c":990000,
-"ah_listings":2,
+"ah_buyout_c":999999,
+"ah_listings":1,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":{
@@ -11793,13 +11793,13 @@
 "name_en":"Compound Gloves",
 "name_ko":"Compound Gloves",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (99골 99실 99코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 99실 99코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 99골 99실 99코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -11809,9 +11809,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 99실 99코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 99골 99실 99코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -11832,9 +11832,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 99실 99코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 99골 99실 99코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -12565,7 +12565,7 @@
 },
 {
 "ah_buyout_c":1205532,
-"ah_listings":5,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16509,7 +16509,7 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7200000,
+"ah_buyout_c":7100000,
 "ah_listings":1,
 "alternatives":[
 {

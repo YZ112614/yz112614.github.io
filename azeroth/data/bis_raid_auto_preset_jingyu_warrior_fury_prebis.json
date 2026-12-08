@@ -353,8 +353,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":90000,
-"ah_listings":16,
+"ah_buyout_c":80000,
+"ah_listings":14,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -370,8 +370,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":150000,
-"ah_listings":30,
+"ah_buyout_c":147500,
+"ah_listings":29,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15063.jpg",
@@ -404,8 +404,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":645000,
-"ah_listings":9,
+"ah_buyout_c":644800,
+"ah_listings":10,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15062.jpg",
@@ -438,41 +438,7 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (215골 0실 0코)"
 },
 {
-"ah_buyout_c":2580000,
-"ah_listings":2,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/252484.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":252484,
-"name_ko":"나무구렁 튜닉",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"가슴",
-"slug":"돌아온-여니누",
-"source_ko":"[전문기술 제작] 가죽세공 제작"
-},
-{
-"ah_buyout_c":2580000,
-"ah_listings":2,
-"class_color":"#C69B6D",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/252484.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":252484,
-"name_ko":"나무구렁 튜닉",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"가슴",
-"slug":"용-구리",
-"source_ko":"[전문기술 제작] 가죽세공 제작"
-},
-{
-"ah_buyout_c":7200000,
+"ah_buyout_c":7100000,
 "ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -689,6 +655,40 @@
 "path_kind":"crafted",
 "quality":"RARE",
 "slot_ko":"어깨",
+"slug":"한뼘-곁",
+"source_ko":"[전문기술 제작] 재봉술 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/19527.jpg",
+"ilvl":53,
+"ilvl_gain":null,
+"item_id":19527,
+"name_ko":"전투치유사의 망토",
+"owner":"유집",
+"path_kind":"vendor",
+"quality":"RARE",
+"slot_ko":"등",
+"slug":"한뼘-곁",
+"source_ko":"[전쟁노래 협곡 평판] 전장 평판(우호) → 잿빛 골짜기 병참장교 (얼라 동급: 관리인의 망토)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/254095.jpg",
+"ilvl":55,
+"ilvl_gain":null,
+"item_id":254095,
+"name_ko":"금박 장갑",
+"owner":"유집",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"손",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 재봉술 제작"
 }
@@ -1000,8 +1000,8 @@
 }
 },
 {
-"ah_buyout_c":330000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1025,28 +1025,28 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
+"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 33골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 33골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 }
 ],
 "stats_vec":{
@@ -1064,14 +1064,14 @@
 "ep_delta":25.3,
 "item_id":13102,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 33골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "required_level":42,
 "set_bonuses_ko":[],
@@ -1330,8 +1330,8 @@
 }
 },
 {
-"ah_buyout_c":990000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1355,28 +1355,28 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "quality":"EPIC",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 }
 ],
 "stats_vec":{
@@ -1392,14 +1392,14 @@
 "ep_delta":18.3,
 "item_id":1443,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "required_level":55,
 "set_bonuses_ko":[],
@@ -2161,7 +2161,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2400000,
-"ah_listings":4,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10369,12 +10369,12 @@
 ]
 },
 {
-"ah_buyout_c":2580000,
-"ah_listings":2,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":3709999,
-"ah_listings":10,
+"ah_listings":7,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -10733,7 +10733,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":null,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -12136,8 +12136,8 @@
 ]
 },
 {
-"ah_buyout_c":90000,
-"ah_listings":16,
+"ah_buyout_c":80000,
+"ah_listings":14,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -15895,7 +15895,7 @@
 "selected_spec_ko":"분노 쌍수 딜러",
 "slots":[
 {
-"ah_buyout_c":7200000,
+"ah_buyout_c":7100000,
 "ah_listings":1,
 "alternatives":[
 {
@@ -17925,12 +17925,12 @@
 ]
 },
 {
-"ah_buyout_c":2580000,
-"ah_listings":2,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":3709999,
-"ah_listings":10,
+"ah_listings":7,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -18425,7 +18425,7 @@
 "quality":"RARE"
 },
 "ep_delta":112.8,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -18957,8 +18957,8 @@
 ]
 },
 {
-"ah_buyout_c":150000,
-"ah_listings":30,
+"ah_buyout_c":147500,
+"ah_listings":29,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -19932,8 +19932,8 @@
 ]
 },
 {
-"ah_buyout_c":645000,
-"ah_listings":9,
+"ah_buyout_c":644800,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
