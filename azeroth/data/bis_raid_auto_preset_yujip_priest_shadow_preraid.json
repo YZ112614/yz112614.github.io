@@ -559,25 +559,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":81200,
-"ah_listings":4,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/10247.jpg",
-"ilvl":63,
-"ilvl_gain":24,
-"item_id":10247,
-"name_ko":"지배자 장화",
-"owner":"유집",
-"path_kind":"ah",
-"quality":"UNCOMMON",
-"slot_ko":"발",
-"slug":"한뼘-곁",
-"source_ko":"[경매장 · 착귀] 경매장 #110 (8골 12실 0코)"
-},
-{
-"ah_buyout_c":90000,
-"ah_listings":15,
+"ah_buyout_c":80000,
+"ah_listings":12,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -591,6 +574,23 @@
 "slot_ko":"다리",
 "slug":"돌아온-여니누",
 "source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":81200,
+"ah_listings":6,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/10247.jpg",
+"ilvl":63,
+"ilvl_gain":24,
+"item_id":10247,
+"name_ko":"지배자 장화",
+"owner":"유집",
+"path_kind":"ah",
+"quality":"UNCOMMON",
+"slot_ko":"발",
+"slug":"한뼘-곁",
+"source_ko":"[경매장 · 착귀] 경매장 #110 (8골 12실 0코)"
 },
 {
 "ah_buyout_c":419444,
@@ -1252,8 +1252,8 @@
 }
 },
 {
-"ah_buyout_c":45000,
-"ah_listings":33,
+"ah_buyout_c":44900,
+"ah_listings":35,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2827,7 +2827,7 @@
 },
 {
 "ah_buyout_c":2500000,
-"ah_listings":4,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3342,8 +3342,8 @@
 }
 },
 {
-"ah_buyout_c":79000,
-"ah_listings":2,
+"ah_buyout_c":75000,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -5529,7 +5529,7 @@
 },
 {
 "ah_buyout_c":81200,
-"ah_listings":4,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -10863,7 +10863,7 @@
 "alternatives":[
 {
 "ah_buyout_c":3709999,
-"ah_listings":5,
+"ah_listings":6,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -12625,8 +12625,8 @@
 ]
 },
 {
-"ah_buyout_c":90000,
-"ah_listings":15,
+"ah_buyout_c":80000,
+"ah_listings":12,
 "alternatives":[
 {
 "ah_buyout_c":null,
