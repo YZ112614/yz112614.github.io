@@ -576,8 +576,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (8골 0실 0코)"
 },
 {
-"ah_buyout_c":100000,
-"ah_listings":7,
+"ah_buyout_c":98000,
+"ah_listings":9,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -610,25 +610,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":2400100,
+"ah_buyout_c":6950000,
 "ah_listings":2,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/252484.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":252484,
-"name_ko":"나무구렁 튜닉",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"가슴",
-"slug":"돌아온-여니누",
-"source_ko":"[전문기술 제작] 가죽세공 제작"
-},
-{
-"ah_buyout_c":7100000,
-"ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -846,6 +829,23 @@
 "slot_ko":"목",
 "slug":"돌아온-여니누",
 "source_ko":"[다크문 축제] 다크문의 아뮬렛 (상품권 1200장)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/252484.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":252484,
+"name_ko":"나무구렁 튜닉",
+"owner":"주연",
+"path_kind":"crafted",
+"quality":"EPIC",
+"slot_ko":"가슴",
+"slug":"돌아온-여니누",
+"source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
 "ah_buyout_c":null,
@@ -1253,7 +1253,7 @@
 },
 {
 "ah_buyout_c":44490,
-"ah_listings":16,
+"ah_listings":14,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2827,7 +2827,7 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":2,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3343,7 +3343,7 @@
 },
 {
 "ah_buyout_c":75000,
-"ah_listings":4,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4058,8 +4058,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":645555,
-"ah_listings":6,
+"ah_buyout_c":555554,
+"ah_listings":13,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10858,12 +10858,12 @@
 ]
 },
 {
-"ah_buyout_c":2400100,
-"ah_listings":2,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":3709999,
-"ah_listings":9,
+"ah_listings":8,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11222,7 +11222,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":null,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -12625,8 +12625,8 @@
 ]
 },
 {
-"ah_buyout_c":100000,
-"ah_listings":7,
+"ah_buyout_c":98000,
+"ah_listings":9,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16397,8 +16397,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7100000,
-"ah_listings":1,
+"ah_buyout_c":6950000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,

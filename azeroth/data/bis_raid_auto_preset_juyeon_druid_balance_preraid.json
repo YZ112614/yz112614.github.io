@@ -444,7 +444,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":39999,
-"ah_listings":7,
+"ah_listings":9,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10256.jpg",
@@ -460,8 +460,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (3골 99실 99코)"
 },
 {
-"ah_buyout_c":225555,
-"ah_listings":15,
+"ah_buyout_c":223333,
+"ah_listings":16,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -477,8 +477,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":1205532,
-"ah_listings":4,
+"ah_buyout_c":1185532,
+"ah_listings":6,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252486.jpg",
@@ -494,8 +494,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":7100000,
-"ah_listings":1,
+"ah_buyout_c":6950000,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -1090,8 +1090,8 @@
 }
 },
 {
-"ah_buyout_c":399999,
-"ah_listings":2,
+"ah_buyout_c":359999,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1115,13 +1115,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (39골 99실 99코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (35골 99실 99코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 99실 99코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (35골 99실 99코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 39골 99실 99코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 35골 99실 99코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1131,9 +1131,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 99실 99코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (35골 99실 99코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 39골 99실 99코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 35골 99실 99코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1156,9 +1156,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 99실 99코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (35골 99실 99코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 39골 99실 99코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 35골 99실 99코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -2251,7 +2251,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2400000,
-"ah_listings":2,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4204,8 +4204,8 @@
 ]
 },
 {
-"ah_buyout_c":225555,
-"ah_listings":15,
+"ah_buyout_c":223333,
+"ah_listings":16,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -10114,7 +10114,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2400000,
-"ah_listings":2,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11034,7 +11034,7 @@
 },
 {
 "ah_buyout_c":39999,
-"ah_listings":7,
+"ah_listings":9,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12564,8 +12564,8 @@
 ]
 },
 {
-"ah_buyout_c":1205532,
-"ah_listings":4,
+"ah_buyout_c":1185532,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16509,8 +16509,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7100000,
-"ah_listings":1,
+"ah_buyout_c":6950000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
