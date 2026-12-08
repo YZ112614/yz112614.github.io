@@ -144,12 +144,12 @@
 "class_color":"#C69B6D",
 "icon_url":"api/icon/18466.jpg",
 "ilvl":62,
-"ilvl_gain":29,
+"ilvl_gain":null,
 "item_id":18466,
 "name_ko":"엘드레탈라스 옥새",
 "owner":"진규",
 "quality":"RARE",
-"score":35.8,
+"score":27.3,
 "slot":"TRINKET_2",
 "slot_ko":"장신구 2",
 "slug":"용-구리",
@@ -204,7 +204,7 @@
 "slug":"용-구리"
 }
 ],
-"party_score":87.9,
+"party_score":77.2,
 "zone_id":2557,
 "zone_kind":"dungeon",
 "zone_ko":"혈투의 전장"
@@ -429,8 +429,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":135500,
-"ah_listings":19,
+"ah_buyout_c":135000,
+"ah_listings":25,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -1406,8 +1406,8 @@
 }
 },
 {
-"ah_buyout_c":1020000,
-"ah_listings":11,
+"ah_buyout_c":800000,
+"ah_listings":12,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1431,13 +1431,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (102골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (102골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 102골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 80골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1447,9 +1447,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (102골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 102골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 80골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1470,9 +1470,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (102골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 102골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 80골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -10439,7 +10439,7 @@
 "alternatives":[
 {
 "ah_buyout_c":3600000,
-"ah_listings":8,
+"ah_listings":7,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -12201,8 +12201,8 @@
 ]
 },
 {
-"ah_buyout_c":135500,
-"ah_listings":19,
+"ah_buyout_c":135000,
+"ah_listings":25,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -19542,7 +19542,7 @@
 "cap_warning":null,
 "cur_ep":33.3,
 "current":{
-"enchant":null,
+"enchant":"마법부여: 채광 +5",
 "icon_url":"api/icon/287012.jpg",
 "item_id":287012,
 "item_level":0,
@@ -21073,7 +21073,7 @@
 "cap_warning":null,
 "cur_ep":46.2,
 "current":{
-"enchant":null,
+"enchant":"마법부여: 미스릴 박차",
 "icon_url":"api/icon/250547.jpg",
 "item_id":250547,
 "item_level":45,
@@ -22807,16 +22807,16 @@
 "cur_ep":null,
 "current":{
 "enchant":null,
-"icon_url":"api/icon/280766.jpg",
-"item_id":280766,
-"item_level":33,
-"name_ko":"물약 가방",
+"icon_url":"api/icon/11122.jpg",
+"item_id":11122,
+"item_level":0,
+"name_ko":"당근 달린 지팡이",
 "quality":"UNCOMMON"
 },
 "ep_delta":null,
 "expensive_boe_warn":false,
 "forever_verified":true,
-"ilvl_gain":29,
+"ilvl_gain":null,
 "owned":false,
 "primary_source_ko":"[5인 인던 퀘스트] 혈투의 전장 · 방어의 고서",
 "provenance":{
@@ -23809,7 +23809,7 @@
 "ep":15.5,
 "ep_pct_of_bis":203.9,
 "ep_vs_bis":7.9,
-"ep_vs_cur":10.2,
+"ep_vs_cur":5.4,
 "forever_verified":true,
 "icon_url":"api/icon/272841.jpg",
 "ilvl":65,
@@ -23849,7 +23849,7 @@
 "armor_ko":null,
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":10.2,
+"ep_delta":5.4,
 "item_id":272841,
 "provenance":{
 "content_tag":"PvP 명예 14계급",
@@ -23866,28 +23866,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":-4.0,
-"delta_str":"-4",
-"stat_ko":"힘"
-},
-{
-"delta":6.0,
-"delta_str":"+6",
-"stat_ko":"체력"
-},
-{
-"delta":32.0,
-"delta_str":"+32",
+"delta":20.0,
+"delta_str":"+20",
 "stat_ko":"전투력"
 },
 {
-"delta":-40.0,
-"delta_str":"-40",
-"stat_ko":"추가 방어도"
-},
-{
-"delta":32.0,
-"delta_str":"+32",
+"delta":20.0,
+"delta_str":"+20",
 "stat_ko":"원거리 전투력"
 }
 ],
@@ -23930,7 +23915,7 @@
 "ep":13.3,
 "ep_pct_of_bis":175.0,
 "ep_vs_bis":5.7,
-"ep_vs_cur":8.0,
+"ep_vs_cur":3.2,
 "forever_verified":true,
 "icon_url":"api/icon/16996.jpg",
 "ilvl":62,
@@ -23977,7 +23962,7 @@
 "armor_ko":null,
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":8.0,
+"ep_delta":3.2,
 "item_id":16996,
 "provenance":{
 "already_completed":false,
@@ -23997,8 +23982,8 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":-2.0,
-"delta_str":"-2",
+"delta":2.0,
+"delta_str":"+2",
 "stat_ko":"힘"
 },
 {
@@ -24007,14 +23992,19 @@
 "stat_ko":"민첩성"
 },
 {
-"delta":9.0,
-"delta_str":"+9",
+"delta":3.0,
+"delta_str":"+3",
 "stat_ko":"체력"
 },
 {
-"delta":-40.0,
-"delta_str":"-40",
-"stat_ko":"추가 방어도"
+"delta":-12.0,
+"delta_str":"-12",
+"stat_ko":"전투력"
+},
+{
+"delta":-12.0,
+"delta_str":"-12",
+"stat_ko":"원거리 전투력"
 }
 ],
 "stats_ko":[
@@ -24057,7 +24047,7 @@
 "ep":12.8,
 "ep_pct_of_bis":168.4,
 "ep_vs_bis":5.2,
-"ep_vs_cur":7.5,
+"ep_vs_cur":2.7,
 "forever_verified":false,
 "icon_url":"api/icon/280020.jpg",
 "ilvl":63,
@@ -24104,7 +24094,7 @@
 "armor_ko":null,
 "binding_ko":null,
 "effects_ko":[],
-"ep_delta":7.5,
+"ep_delta":2.7,
 "item_id":280020,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -24129,28 +24119,18 @@
 "stat_ko":"적중도"
 },
 {
-"delta":-4.0,
-"delta_str":"-4",
-"stat_ko":"힘"
-},
-{
-"delta":5.0,
-"delta_str":"+5",
+"delta":-1.0,
+"delta_str":"-1",
 "stat_ko":"체력"
 },
 {
-"delta":14.0,
-"delta_str":"+14",
+"delta":2.0,
+"delta_str":"+2",
 "stat_ko":"전투력"
 },
 {
-"delta":-40.0,
-"delta_str":"-40",
-"stat_ko":"추가 방어도"
-},
-{
-"delta":14.0,
-"delta_str":"+14",
+"delta":2.0,
+"delta_str":"+2",
 "stat_ko":"원거리 전투력"
 }
 ],
@@ -24183,7 +24163,7 @@
 "effects_ko":[
 "착용 효과: 무기의 적중률이 1%만큼 증가합니다."
 ],
-"ep_delta":2.3,
+"ep_delta":-2.5,
 "item_id":18323,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -24208,23 +24188,18 @@
 "stat_ko":"적중도"
 },
 {
-"delta":-4.0,
-"delta_str":"-4",
-"stat_ko":"힘"
+"delta":-6.0,
+"delta_str":"-6",
+"stat_ko":"체력"
 },
 {
-"delta":4.0,
-"delta_str":"+4",
+"delta":-8.0,
+"delta_str":"-8",
 "stat_ko":"전투력"
 },
 {
-"delta":-40.0,
-"delta_str":"-40",
-"stat_ko":"추가 방어도"
-},
-{
-"delta":4.0,
-"delta_str":"+4",
+"delta":-8.0,
+"delta_str":"-8",
 "stat_ko":"원거리 전투력"
 }
 ],
@@ -24235,16 +24210,16 @@
 "weapon_line_ko":"공격력 50 - 93 · 속도 2.40 · (초당 공격력 29.8)"
 },
 "cap_warning":null,
-"cur_ep":5.3,
+"cur_ep":10.1,
 "current":{
 "enchant":null,
-"icon_url":"api/icon/274160.jpg",
-"item_id":274160,
+"icon_url":"api/icon/274643.jpg",
+"item_id":274643,
 "item_level":0,
-"name_ko":"가시분노 투척용 도끼",
+"name_ko":"내장절단 손도끼",
 "quality":"RARE"
 },
-"ep_delta":2.3,
+"ep_delta":-2.5,
 "expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
@@ -24455,16 +24430,17 @@
 "equipped_stat_totals":{
 "agility":11.0,
 "armor":4382.0,
-"attack_power":8.0,
+"attack_power":20.0,
 "block_rating":5.0,
 "block_value":40.0,
-"bonus_armor":212.0,
+"bonus_armor":172.0,
 "defense_rating":27.0,
 "hit_rating":5.0,
 "parry_rating":15.0,
+"ranged_attack_power":12.0,
 "spirit":19.0,
-"stamina":124.0,
-"strength":78.0
+"stamina":130.0,
+"strength":74.0
 },
 "fight_mode":"short",
 "fight_mode_ko":"3분 단기전",
