@@ -1114,8 +1114,8 @@
 }
 },
 {
-"ah_buyout_c":130000,
-"ah_listings":6,
+"ah_buyout_c":150000,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1139,13 +1139,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (13골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (15골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (13골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (15골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 13골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 15골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1155,9 +1155,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (13골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (15골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 13골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 15골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1180,9 +1180,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (13골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (15골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 13골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 15골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1444,7 +1444,7 @@
 }
 },
 {
-"ah_buyout_c":1000000,
+"ah_buyout_c":990000,
 "ah_listings":2,
 "alt_role_ko":"차선",
 "coupled_swap":{
@@ -1469,13 +1469,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 100골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1485,9 +1485,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 100골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1508,9 +1508,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (100골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (99골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 100골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 99골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -2274,8 +2274,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2500000,
-"ah_listings":3,
+"ah_buyout_c":2450000,
+"ah_listings":5,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -6732,8 +6732,8 @@
 }
 },
 {
-"ah_buyout_c":938000,
-"ah_listings":8,
+"ah_buyout_c":937000,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6757,13 +6757,13 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (93골 80실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (93골 70실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 80실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 70실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 93골 80실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 93골 70실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -6773,9 +6773,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 80실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 70실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 93골 80실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 93골 70실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -6796,9 +6796,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 80실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 70실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 93골 80실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 93골 70실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7089,8 +7089,8 @@
 }
 },
 {
-"ah_buyout_c":938000,
-"ah_listings":8,
+"ah_buyout_c":937000,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7114,13 +7114,13 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (93골 80실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (93골 70실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 80실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 70실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 93골 80실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 93골 70실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7130,9 +7130,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 80실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 70실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 93골 80실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 93골 70실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7153,9 +7153,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 80실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (93골 70실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 93골 80실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 93골 70실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -10753,7 +10753,7 @@
 },
 {
 "ah_buyout_c":3709999,
-"ah_listings":6,
+"ah_listings":8,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":{
