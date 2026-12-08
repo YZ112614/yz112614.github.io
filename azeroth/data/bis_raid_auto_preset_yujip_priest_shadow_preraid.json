@@ -560,7 +560,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":80000,
-"ah_listings":6,
+"ah_listings":5,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -576,8 +576,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (8골 0실 0코)"
 },
 {
-"ah_buyout_c":183400,
-"ah_listings":1,
+"ah_buyout_c":154000,
+"ah_listings":8,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -593,8 +593,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":399997,
-"ah_listings":7,
+"ah_buyout_c":389997,
+"ah_listings":6,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -610,8 +610,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":2600100,
-"ah_listings":1,
+"ah_buyout_c":2580100,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -625,6 +625,23 @@
 "slot_ko":"가슴",
 "slug":"돌아온-여니누",
 "source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":6000000,
+"ah_listings":1,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/287033.jpg",
+"ilvl":58,
+"ilvl_gain":13,
+"item_id":287033,
+"name_ko":"Furbolg Berserker's Boots",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"발",
+"slug":"용-구리",
+"source_ko":"아즈샤라 · 필드 몬스터 드랍"
 },
 {
 "ah_buyout_c":7100000,
@@ -727,23 +744,6 @@
 "slot_ko":"손가락 2",
 "slug":"돌아온-여니누",
 "source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#C69B6D",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/287033.jpg",
-"ilvl":58,
-"ilvl_gain":13,
-"item_id":287033,
-"name_ko":"Furbolg Berserker's Boots",
-"owner":"진규",
-"path_kind":"drop",
-"quality":"RARE",
-"slot_ko":"발",
-"slug":"용-구리",
-"source_ko":"아즈샤라 · 필드 몬스터 드랍"
 },
 {
 "ah_buyout_c":null,
@@ -1252,8 +1252,8 @@
 }
 },
 {
-"ah_buyout_c":44000,
-"ah_listings":16,
+"ah_buyout_c":44500,
+"ah_listings":6,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3072,8 +3072,8 @@
 ]
 },
 {
-"ah_buyout_c":399997,
-"ah_listings":7,
+"ah_buyout_c":389997,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -3343,7 +3343,7 @@
 },
 {
 "ah_buyout_c":75000,
-"ah_listings":3,
+"ah_listings":1,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -5529,7 +5529,7 @@
 },
 {
 "ah_buyout_c":80000,
-"ah_listings":6,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -10858,12 +10858,12 @@
 ]
 },
 {
-"ah_buyout_c":2600100,
-"ah_listings":1,
+"ah_buyout_c":2580100,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":3650000,
-"ah_listings":8,
+"ah_listings":7,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -12625,8 +12625,8 @@
 ]
 },
 {
-"ah_buyout_c":183400,
-"ah_listings":1,
+"ah_buyout_c":154000,
+"ah_listings":8,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -21047,8 +21047,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":6000000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -21505,7 +21505,7 @@
 "quality":"RARE"
 },
 "ep_delta":14.9,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":false,
 "ilvl_gain":13,
 "owned":false,
