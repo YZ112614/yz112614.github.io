@@ -414,8 +414,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":200000,
-"ah_listings":15,
+"ah_buyout_c":150000,
+"ah_listings":30,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15063.jpg",
@@ -431,8 +431,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":259999,
-"ah_listings":3,
+"ah_buyout_c":219999,
+"ah_listings":17,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -448,7 +448,7 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":650000,
+"ah_buyout_c":645000,
 "ah_listings":9,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
@@ -466,7 +466,7 @@
 },
 {
 "ah_buyout_c":1880000,
-"ah_listings":9,
+"ah_listings":6,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/647.jpg",
@@ -483,7 +483,7 @@
 },
 {
 "ah_buyout_c":2580000,
-"ah_listings":3,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -500,7 +500,7 @@
 },
 {
 "ah_buyout_c":2580000,
-"ah_listings":3,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -516,8 +516,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":7100000,
-"ah_listings":2,
+"ah_buyout_c":7200000,
+"ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -1044,8 +1044,8 @@
 }
 },
 {
-"ah_buyout_c":230000,
-"ah_listings":3,
+"ah_buyout_c":330000,
+"ah_listings":1,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1069,13 +1069,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (23골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 23골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 33골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1085,9 +1085,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 23골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 33골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1110,9 +1110,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (23골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (33골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 23골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 33골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -4158,8 +4158,8 @@
 ]
 },
 {
-"ah_buyout_c":259999,
-"ah_listings":3,
+"ah_buyout_c":219999,
+"ah_listings":17,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6662,8 +6662,8 @@
 }
 },
 {
-"ah_buyout_c":927000,
-"ah_listings":10,
+"ah_buyout_c":920000,
+"ah_listings":12,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6687,13 +6687,13 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (92골 70실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (92골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 70실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 92골 70실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 92골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -6703,9 +6703,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 70실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 92골 70실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 92골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -6726,9 +6726,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 70실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 92골 70실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 92골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7019,8 +7019,8 @@
 }
 },
 {
-"ah_buyout_c":927000,
-"ah_listings":10,
+"ah_buyout_c":920000,
+"ah_listings":12,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7044,13 +7044,13 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (92골 70실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (92골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 70실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 92골 70실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 92골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7060,9 +7060,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 70실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 92골 70실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 92골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7083,9 +7083,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 70실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (92골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 92골 70실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 92골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -10414,11 +10414,11 @@
 },
 {
 "ah_buyout_c":2580000,
-"ah_listings":3,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":3709999,
-"ah_listings":9,
+"ah_listings":10,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -15939,8 +15939,8 @@
 "selected_spec_ko":"무기 양손 딜러",
 "slots":[
 {
-"ah_buyout_c":7100000,
-"ah_listings":2,
+"ah_buyout_c":7200000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -17952,11 +17952,11 @@
 },
 {
 "ah_buyout_c":2580000,
-"ah_listings":3,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":3709999,
-"ah_listings":9,
+"ah_listings":10,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -19003,8 +19003,8 @@
 ]
 },
 {
-"ah_buyout_c":200000,
-"ah_listings":15,
+"ah_buyout_c":150000,
+"ah_listings":30,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -19988,7 +19988,7 @@
 ]
 },
 {
-"ah_buyout_c":650000,
+"ah_buyout_c":645000,
 "ah_listings":9,
 "alternatives":[
 {
@@ -22728,7 +22728,7 @@
 },
 {
 "ah_buyout_c":1880000,
-"ah_listings":9,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,

@@ -593,8 +593,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":419443,
-"ah_listings":7,
+"ah_buyout_c":419441,
+"ah_listings":6,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -611,7 +611,7 @@
 },
 {
 "ah_buyout_c":2580000,
-"ah_listings":3,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -627,8 +627,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":7100000,
-"ah_listings":2,
+"ah_buyout_c":7200000,
+"ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -3072,8 +3072,8 @@
 ]
 },
 {
-"ah_buyout_c":419443,
-"ah_listings":7,
+"ah_buyout_c":419441,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4059,7 +4059,7 @@
 "alternatives":[
 {
 "ah_buyout_c":646666,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10859,11 +10859,11 @@
 },
 {
 "ah_buyout_c":2580000,
-"ah_listings":3,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":3709999,
-"ah_listings":9,
+"ah_listings":10,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -16397,8 +16397,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7100000,
-"ah_listings":2,
+"ah_buyout_c":7200000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
