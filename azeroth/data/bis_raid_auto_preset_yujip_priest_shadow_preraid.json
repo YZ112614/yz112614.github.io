@@ -559,8 +559,25 @@
 },
 "non_dungeon_paths":[
 {
+"ah_buyout_c":31500,
+"ah_listings":1,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/10252.jpg",
+"ilvl":64,
+"ilvl_gain":null,
+"item_id":10252,
+"name_ko":"지배자 다리보호구",
+"owner":"유집",
+"path_kind":"ah",
+"quality":"UNCOMMON",
+"slot_ko":"다리",
+"slug":"한뼘-곁",
+"source_ko":"[경매장 · 착귀] 경매장 #110 (3골 15실 0코)"
+},
+{
 "ah_buyout_c":70000,
-"ah_listings":5,
+"ah_listings":6,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -576,8 +593,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (7골 0실 0코)"
 },
 {
-"ah_buyout_c":140000,
-"ah_listings":23,
+"ah_buyout_c":135500,
+"ah_listings":19,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -593,8 +610,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":389997,
-"ah_listings":2,
+"ah_buyout_c":399998,
+"ah_listings":1,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -795,23 +812,6 @@
 "slot_ko":"허리",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 재봉술 제작"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/10252.jpg",
-"ilvl":64,
-"ilvl_gain":null,
-"item_id":10252,
-"name_ko":"지배자 다리보호구",
-"owner":"유집",
-"path_kind":"world_drop",
-"quality":"UNCOMMON",
-"slot_ko":"다리",
-"slug":"한뼘-곁",
-"source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매"
 },
 {
 "ah_buyout_c":null,
@@ -1252,8 +1252,8 @@
 }
 },
 {
-"ah_buyout_c":44500,
-"ah_listings":6,
+"ah_buyout_c":43500,
+"ah_listings":15,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3072,8 +3072,8 @@
 ]
 },
 {
-"ah_buyout_c":389997,
-"ah_listings":2,
+"ah_buyout_c":399998,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -3342,8 +3342,8 @@
 }
 },
 {
-"ah_buyout_c":57100,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4289,7 +4289,7 @@
 }
 },
 {
-"ah_buyout_c":895000,
+"ah_buyout_c":522000,
 "ah_listings":2,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
@@ -4327,13 +4327,13 @@
 "name_en":"Compound Gloves",
 "name_ko":"Compound Gloves",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (89골 50실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (52골 20실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (89골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (52골 20실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 89골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 52골 20실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -4343,9 +4343,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (89골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (52골 20실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 89골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 52골 20실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -4366,9 +4366,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (89골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (52골 20실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 89골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 52골 20실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -5062,8 +5062,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":31500,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -5448,14 +5448,14 @@
 "ep_delta":-11.0,
 "item_id":10252,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (3골 15실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 3골 15실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 },
 "required_level":59,
 "set_bonuses_ko":[],
@@ -5501,35 +5501,35 @@
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
-"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (3골 15실 0코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (3골 15실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 3골 15실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 },
 "slot":"LEGS",
 "slot_ko":"다리",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (3골 15실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 3골 15실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 }
 ]
 },
 {
 "ah_buyout_c":70000,
-"ah_listings":5,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12625,8 +12625,8 @@
 ]
 },
 {
-"ah_buyout_c":140000,
-"ah_listings":23,
+"ah_buyout_c":135500,
+"ah_listings":19,
 "alternatives":[
 {
 "ah_buyout_c":null,
