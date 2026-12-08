@@ -1252,7 +1252,7 @@
 "ilvl_gain":18,
 "item_id":13860,
 "item_level":53,
-"listings":18,
+"listings":17,
 "name_ko":"룬매듭 망토",
 "owner":"주연",
 "quality":"UNCOMMON",
@@ -1277,7 +1277,7 @@
 "ilvl_gain":13,
 "item_id":252467,
 "item_level":52,
-"listings":34,
+"listings":28,
 "name_ko":"푸른 고급가죽 신발",
 "owner":"주연",
 "quality":"UNCOMMON",
@@ -1315,8 +1315,8 @@
 "subclass_ko":"천"
 },
 {
-"buyout_c":10990,
-"buyout_fmt":"1골 9실 90코",
+"buyout_c":10989,
+"buyout_fmt":"1골 9실 89코",
 "char_name":"돌아온 여니누",
 "class_color":"#FF7C0A",
 "current_item_id":4509,
@@ -1327,7 +1327,7 @@
 "ilvl_gain":12,
 "item_id":15083,
 "item_level":52,
-"listings":175,
+"listings":191,
 "name_ko":"악의의 가죽 건틀릿",
 "owner":"주연",
 "quality":"UNCOMMON",
@@ -1367,8 +1367,33 @@
 ],
 "용-구리":[
 {
-"buyout_c":11150,
-"buyout_fmt":"1골 11실 50코",
+"buyout_c":20000,
+"buyout_fmt":"2골 0실 0코",
+"char_name":"용 구리",
+"class_color":"#C69B6D",
+"current_item_id":10329,
+"current_item_level":32,
+"current_item_name":"붉은십자군 허리띠",
+"current_quality":"RARE",
+"icon_url":"api/icon/16736.jpg",
+"ilvl_gain":26,
+"item_id":16736,
+"item_level":58,
+"listings":29,
+"name_ko":"용맹의 허리띠",
+"owner":"진규",
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":53,
+"score":18.85,
+"slot":"WAIST",
+"slot_ko":"허리",
+"slug":"용-구리",
+"subclass_ko":"판금"
+},
+{
+"buyout_c":12550,
+"buyout_fmt":"1골 25실 50코",
 "char_name":"용 구리",
 "class_color":"#C69B6D",
 "current_item_id":281319,
@@ -1379,13 +1404,13 @@
 "ilvl_gain":23,
 "item_id":14103,
 "item_level":55,
-"listings":94,
+"listings":126,
 "name_ko":"빛매듭 망토",
 "owner":"진규",
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "required_level":50,
-"score":20.63,
+"score":18.33,
 "slot":"BACK",
 "slot_ko":"등",
 "slug":"용-구리",
@@ -1404,7 +1429,7 @@
 "ilvl_gain":21,
 "item_id":13860,
 "item_level":53,
-"listings":18,
+"listings":17,
 "name_ko":"룬매듭 망토",
 "owner":"진규",
 "quality":"UNCOMMON",
@@ -1415,31 +1440,6 @@
 "slot_ko":"등",
 "slug":"용-구리",
 "subclass_ko":"천"
-},
-{
-"buyout_c":21800,
-"buyout_fmt":"2골 18실 0코",
-"char_name":"용 구리",
-"class_color":"#C69B6D",
-"current_item_id":10329,
-"current_item_level":32,
-"current_item_name":"붉은십자군 허리띠",
-"current_quality":"RARE",
-"icon_url":"api/icon/16736.jpg",
-"ilvl_gain":26,
-"item_id":16736,
-"item_level":58,
-"listings":23,
-"name_ko":"용맹의 허리띠",
-"owner":"진규",
-"quality":"RARE",
-"quality_color":"#0070dd",
-"required_level":53,
-"score":17.29,
-"slot":"WAIST",
-"slot_ko":"허리",
-"slug":"용-구리",
-"subclass_ko":"판금"
 },
 {
 "buyout_c":22059,
@@ -1454,7 +1454,7 @@
 "ilvl_gain":25,
 "item_id":13077,
 "item_level":57,
-"listings":15,
+"listings":16,
 "name_ko":"우서의 벨트",
 "owner":"진규",
 "quality":"RARE",
@@ -1494,31 +1494,6 @@
 ],
 "한뼘-곁":[
 {
-"buyout_c":9999,
-"buyout_fmt":"99실 99코",
-"char_name":"한뼘 곁",
-"class_color":"#FFFFFF",
-"current_item_id":7476,
-"current_item_level":35,
-"current_item_name":"지능의 제왕 장식띠",
-"current_quality":"UNCOMMON",
-"icon_url":"api/icon/13856.jpg",
-"ilvl_gain":16,
-"item_id":13856,
-"item_level":51,
-"listings":257,
-"name_ko":"룬매듭 허리띠",
-"owner":"유집",
-"quality":"UNCOMMON",
-"quality_color":"#1eff00",
-"required_level":46,
-"score":16.0,
-"slot":"WAIST",
-"slot_ko":"허리",
-"slug":"한뼘-곁",
-"subclass_ko":"천"
-},
-{
 "buyout_c":11500,
 "buyout_fmt":"1골 15실 0코",
 "char_name":"한뼘 곁",
@@ -1531,7 +1506,7 @@
 "ilvl_gain":18,
 "item_id":13860,
 "item_level":53,
-"listings":18,
+"listings":17,
 "name_ko":"룬매듭 망토",
 "owner":"유집",
 "quality":"UNCOMMON",
@@ -1540,6 +1515,31 @@
 "score":15.65,
 "slot":"BACK",
 "slot_ko":"등",
+"slug":"한뼘-곁",
+"subclass_ko":"천"
+},
+{
+"buyout_c":10800,
+"buyout_fmt":"1골 8실 0코",
+"char_name":"한뼘 곁",
+"class_color":"#FFFFFF",
+"current_item_id":7476,
+"current_item_level":35,
+"current_item_name":"지능의 제왕 장식띠",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/13856.jpg",
+"ilvl_gain":16,
+"item_id":13856,
+"item_level":51,
+"listings":219,
+"name_ko":"룬매듭 허리띠",
+"owner":"유집",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":46,
+"score":14.81,
+"slot":"WAIST",
+"slot_ko":"허리",
 "slug":"한뼘-곁",
 "subclass_ko":"천"
 },
@@ -1556,7 +1556,7 @@
 "ilvl_gain":11,
 "item_id":13868,
 "item_level":51,
-"listings":18,
+"listings":14,
 "name_ko":"서리매듭 로브",
 "owner":"유집",
 "quality":"UNCOMMON",
@@ -1620,13 +1620,38 @@
 }
 ]
 },
-"cached_boe_evaluated":315,
-"live_auctions_scanned":4092,
-"snapshot_kst":"2026-12-09T03:44:08+09:00",
+"cached_boe_evaluated":312,
+"live_auctions_scanned":4025,
+"snapshot_kst":"2026-12-09T04:44:10+09:00",
 "top_snipes":[
 {
-"buyout_c":11150,
-"buyout_fmt":"1골 11실 50코",
+"buyout_c":20000,
+"buyout_fmt":"2골 0실 0코",
+"char_name":"용 구리",
+"class_color":"#C69B6D",
+"current_item_id":10329,
+"current_item_level":32,
+"current_item_name":"붉은십자군 허리띠",
+"current_quality":"RARE",
+"icon_url":"api/icon/16736.jpg",
+"ilvl_gain":26,
+"item_id":16736,
+"item_level":58,
+"listings":29,
+"name_ko":"용맹의 허리띠",
+"owner":"진규",
+"quality":"RARE",
+"quality_color":"#0070dd",
+"required_level":53,
+"score":18.85,
+"slot":"WAIST",
+"slot_ko":"허리",
+"slug":"용-구리",
+"subclass_ko":"판금"
+},
+{
+"buyout_c":12550,
+"buyout_fmt":"1골 25실 50코",
 "char_name":"용 구리",
 "class_color":"#C69B6D",
 "current_item_id":281319,
@@ -1637,13 +1662,13 @@
 "ilvl_gain":23,
 "item_id":14103,
 "item_level":55,
-"listings":94,
+"listings":126,
 "name_ko":"빛매듭 망토",
 "owner":"진규",
 "quality":"UNCOMMON",
 "quality_color":"#1eff00",
 "required_level":50,
-"score":20.63,
+"score":18.33,
 "slot":"BACK",
 "slot_ko":"등",
 "slug":"용-구리",
@@ -1662,7 +1687,7 @@
 "ilvl_gain":21,
 "item_id":13860,
 "item_level":53,
-"listings":18,
+"listings":17,
 "name_ko":"룬매듭 망토",
 "owner":"진규",
 "quality":"UNCOMMON",
@@ -1673,31 +1698,6 @@
 "slot_ko":"등",
 "slug":"용-구리",
 "subclass_ko":"천"
-},
-{
-"buyout_c":21800,
-"buyout_fmt":"2골 18실 0코",
-"char_name":"용 구리",
-"class_color":"#C69B6D",
-"current_item_id":10329,
-"current_item_level":32,
-"current_item_name":"붉은십자군 허리띠",
-"current_quality":"RARE",
-"icon_url":"api/icon/16736.jpg",
-"ilvl_gain":26,
-"item_id":16736,
-"item_level":58,
-"listings":23,
-"name_ko":"용맹의 허리띠",
-"owner":"진규",
-"quality":"RARE",
-"quality_color":"#0070dd",
-"required_level":53,
-"score":17.29,
-"slot":"WAIST",
-"slot_ko":"허리",
-"slug":"용-구리",
-"subclass_ko":"판금"
 },
 {
 "buyout_c":22059,
@@ -1712,7 +1712,7 @@
 "ilvl_gain":25,
 "item_id":13077,
 "item_level":57,
-"listings":15,
+"listings":16,
 "name_ko":"우서의 벨트",
 "owner":"진규",
 "quality":"RARE",
@@ -1723,31 +1723,6 @@
 "slot_ko":"허리",
 "slug":"용-구리",
 "subclass_ko":"판금"
-},
-{
-"buyout_c":9999,
-"buyout_fmt":"99실 99코",
-"char_name":"한뼘 곁",
-"class_color":"#FFFFFF",
-"current_item_id":7476,
-"current_item_level":35,
-"current_item_name":"지능의 제왕 장식띠",
-"current_quality":"UNCOMMON",
-"icon_url":"api/icon/13856.jpg",
-"ilvl_gain":16,
-"item_id":13856,
-"item_level":51,
-"listings":257,
-"name_ko":"룬매듭 허리띠",
-"owner":"유집",
-"quality":"UNCOMMON",
-"quality_color":"#1eff00",
-"required_level":46,
-"score":16.0,
-"slot":"WAIST",
-"slot_ko":"허리",
-"slug":"한뼘-곁",
-"subclass_ko":"천"
 },
 {
 "buyout_c":11500,
@@ -1762,7 +1737,7 @@
 "ilvl_gain":18,
 "item_id":13860,
 "item_level":53,
-"listings":18,
+"listings":17,
 "name_ko":"룬매듭 망토",
 "owner":"유집",
 "quality":"UNCOMMON",
@@ -1787,7 +1762,7 @@
 "ilvl_gain":18,
 "item_id":13860,
 "item_level":53,
-"listings":18,
+"listings":17,
 "name_ko":"룬매듭 망토",
 "owner":"주연",
 "quality":"UNCOMMON",
@@ -1797,6 +1772,31 @@
 "slot":"BACK",
 "slot_ko":"등",
 "slug":"돌아온-여니누",
+"subclass_ko":"천"
+},
+{
+"buyout_c":10800,
+"buyout_fmt":"1골 8실 0코",
+"char_name":"한뼘 곁",
+"class_color":"#FFFFFF",
+"current_item_id":7476,
+"current_item_level":35,
+"current_item_name":"지능의 제왕 장식띠",
+"current_quality":"UNCOMMON",
+"icon_url":"api/icon/13856.jpg",
+"ilvl_gain":16,
+"item_id":13856,
+"item_level":51,
+"listings":219,
+"name_ko":"룬매듭 허리띠",
+"owner":"유집",
+"quality":"UNCOMMON",
+"quality_color":"#1eff00",
+"required_level":46,
+"score":14.81,
+"slot":"WAIST",
+"slot_ko":"허리",
+"slug":"한뼘-곁",
 "subclass_ko":"천"
 },
 {
@@ -1837,7 +1837,7 @@
 "ilvl_gain":13,
 "item_id":252467,
 "item_level":52,
-"listings":34,
+"listings":28,
 "name_ko":"푸른 고급가죽 신발",
 "owner":"주연",
 "quality":"UNCOMMON",
@@ -1875,8 +1875,8 @@
 "subclass_ko":"천"
 },
 {
-"buyout_c":10990,
-"buyout_fmt":"1골 9실 90코",
+"buyout_c":10989,
+"buyout_fmt":"1골 9실 89코",
 "char_name":"돌아온 여니누",
 "class_color":"#FF7C0A",
 "current_item_id":4509,
@@ -1887,7 +1887,7 @@
 "ilvl_gain":12,
 "item_id":15083,
 "item_level":52,
-"listings":175,
+"listings":191,
 "name_ko":"악의의 가죽 건틀릿",
 "owner":"주연",
 "quality":"UNCOMMON",
@@ -1937,7 +1937,7 @@
 "ilvl_gain":11,
 "item_id":13868,
 "item_level":51,
-"listings":18,
+"listings":14,
 "name_ko":"서리매듭 로브",
 "owner":"유집",
 "quality":"UNCOMMON",
@@ -2007,8 +2007,8 @@
 "golden_rod_synergy":{
 "ah_buyout_c":4000,
 "ah_buyout_fmt":"40실 0코",
-"craft_cost_c":2970,
-"craft_cost_fmt":"29실 70코",
+"craft_cost_c":2980,
+"craft_cost_fmt":"29실 80코",
 "helper_owner":"진규",
 "helper_slug":"용-구리",
 "item_id":11128,
@@ -2020,8 +2020,8 @@
 "name_ko":"금괴",
 "qty":1,
 "source":"경매장 #110",
-"total_c":2220,
-"unit_price_c":2220
+"total_c":2240,
+"unit_price_c":2240
 },
 {
 "icon_url":"api/icon/3478.jpg",
@@ -2029,8 +2029,8 @@
 "name_ko":"일반 연마석",
 "qty":2,
 "source":"경매장 #110",
-"total_c":750,
-"unit_price_c":375
+"total_c":740,
+"unit_price_c":370
 }
 ],
 "recipe_id":7836
@@ -2969,13 +2969,13 @@
 "protected":true,
 "qty":4,
 "source":"경매장 #110",
-"total_c":1324,
-"unit_price_c":331
+"total_c":1300,
+"unit_price_c":325
 }
 ],
 "recipe_id":4369,
-"total_cost_c":1324,
-"total_cost_fmt":"13실 24코",
+"total_cost_c":1300,
+"total_cost_fmt":"13실 0코",
 "uses_protected_mats":true
 },
 {
@@ -2992,8 +2992,8 @@
 "protected":true,
 "qty":1,
 "source":"경매장 #110",
-"total_c":169,
-"unit_price_c":169
+"total_c":165,
+"unit_price_c":165
 },
 {
 "icon_url":"api/icon/10978.jpg",
@@ -3002,13 +3002,13 @@
 "protected":false,
 "qty":1,
 "source":"경매장 #110",
-"total_c":800,
-"unit_price_c":800
+"total_c":785,
+"unit_price_c":785
 }
 ],
 "recipe_id":4368,
-"total_cost_c":969,
-"total_cost_fmt":"9실 69코",
+"total_cost_c":950,
+"total_cost_fmt":"9실 50코",
 "uses_protected_mats":true
 }
 ],
@@ -3040,13 +3040,13 @@
 "protected":true,
 "qty":2,
 "source":"경매장 #110",
-"total_c":338,
-"unit_price_c":169
+"total_c":330,
+"unit_price_c":165
 }
 ],
 "recipe_id":4362,
-"total_cost_c":338,
-"total_cost_fmt":"3실 38코",
+"total_cost_c":330,
+"total_cost_fmt":"3실 30코",
 "uses_protected_mats":true
 },
 {
@@ -3063,8 +3063,8 @@
 "protected":true,
 "qty":3,
 "source":"경매장 #110",
-"total_c":507,
-"unit_price_c":169
+"total_c":495,
+"unit_price_c":165
 },
 {
 "icon_url":"api/icon/10978.jpg",
@@ -3073,13 +3073,13 @@
 "protected":false,
 "qty":1,
 "source":"경매장 #110",
-"total_c":800,
-"unit_price_c":800
+"total_c":785,
+"unit_price_c":785
 }
 ],
 "recipe_id":7377,
-"total_cost_c":1307,
-"total_cost_fmt":"13실 7코",
+"total_cost_c":1280,
+"total_cost_fmt":"12실 80코",
 "uses_protected_mats":true
 }
 ],
@@ -3112,8 +3112,8 @@
 "protected":true,
 "qty":2,
 "source":"경매장 #110",
-"total_c":338,
-"unit_price_c":169
+"total_c":330,
+"unit_price_c":165
 },
 {
 "icon_url":"api/icon/10998.jpg",
@@ -3127,8 +3127,8 @@
 }
 ],
 "recipe_id":4399,
-"total_cost_c":1447,
-"total_cost_fmt":"14실 47코",
+"total_cost_c":1439,
+"total_cost_fmt":"14실 39코",
 "uses_protected_mats":true
 },
 {
@@ -3146,8 +3146,8 @@
 "protected":true,
 "qty":1,
 "source":"경매장 #110",
-"total_c":169,
-"unit_price_c":169
+"total_c":165,
+"unit_price_c":165
 },
 {
 "icon_url":"api/icon/10938.jpg",
@@ -3156,13 +3156,13 @@
 "protected":true,
 "qty":1,
 "source":"경매장 #110",
-"total_c":331,
-"unit_price_c":331
+"total_c":325,
+"unit_price_c":325
 }
 ],
 "recipe_id":4352,
-"total_cost_c":500,
-"total_cost_fmt":"5실 0코",
+"total_cost_c":490,
+"total_cost_fmt":"4실 90코",
 "uses_protected_mats":true
 }
 ],
@@ -3194,13 +3194,13 @@
 "protected":true,
 "qty":2,
 "source":"경매장 #110",
-"total_c":338,
-"unit_price_c":169
+"total_c":330,
+"unit_price_c":165
 }
 ],
 "recipe_id":4301,
-"total_cost_c":338,
-"total_cost_fmt":"3실 38코",
+"total_cost_c":330,
+"total_cost_fmt":"3실 30코",
 "uses_protected_mats":true
 },
 {
@@ -3217,13 +3217,13 @@
 "protected":true,
 "qty":1,
 "source":"경매장 #110",
-"total_c":583,
-"unit_price_c":583
+"total_c":594,
+"unit_price_c":594
 }
 ],
 "recipe_id":7425,
-"total_cost_c":583,
-"total_cost_fmt":"5실 83코",
+"total_cost_c":594,
+"total_cost_fmt":"5실 94코",
 "uses_protected_mats":true
 }
 ],
@@ -3255,8 +3255,8 @@
 "protected":true,
 "qty":1,
 "source":"경매장 #110",
-"total_c":583,
-"unit_price_c":583
+"total_c":594,
+"unit_price_c":594
 },
 {
 "icon_url":"api/icon/2772.jpg",
@@ -3265,13 +3265,13 @@
 "protected":false,
 "qty":1,
 "source":"경매장 #110",
-"total_c":443,
-"unit_price_c":443
+"total_c":422,
+"unit_price_c":422
 }
 ],
 "recipe_id":7497,
-"total_cost_c":1026,
-"total_cost_fmt":"10실 26코",
+"total_cost_c":1016,
+"total_cost_fmt":"10실 16코",
 "uses_protected_mats":true
 }
 ],
@@ -3303,13 +3303,13 @@
 "protected":true,
 "qty":4,
 "source":"경매장 #110",
-"total_c":676,
-"unit_price_c":169
+"total_c":660,
+"unit_price_c":165
 }
 ],
 "recipe_id":4402,
-"total_cost_c":676,
-"total_cost_fmt":"6실 76코",
+"total_cost_c":660,
+"total_cost_fmt":"6실 60코",
 "uses_protected_mats":true
 },
 {
@@ -3327,8 +3327,8 @@
 "protected":true,
 "qty":3,
 "source":"경매장 #110",
-"total_c":507,
-"unit_price_c":169
+"total_c":495,
+"unit_price_c":165
 },
 {
 "icon_url":"api/icon/10998.jpg",
@@ -3342,8 +3342,8 @@
 }
 ],
 "recipe_id":4404,
-"total_cost_c":1616,
-"total_cost_fmt":"16실 16코",
+"total_cost_c":1604,
+"total_cost_fmt":"16실 4코",
 "uses_protected_mats":true
 }
 ],
@@ -3376,8 +3376,8 @@
 "protected":true,
 "qty":1,
 "source":"경매장 #110",
-"total_c":169,
-"unit_price_c":169
+"total_c":165,
+"unit_price_c":165
 },
 {
 "icon_url":"api/icon/10938.jpg",
@@ -3386,8 +3386,8 @@
 "protected":true,
 "qty":1,
 "source":"경매장 #110",
-"total_c":331,
-"unit_price_c":331
+"total_c":325,
+"unit_price_c":325
 },
 {
 "icon_url":"api/icon/10978.jpg",
@@ -3396,13 +3396,13 @@
 "protected":false,
 "qty":1,
 "source":"경매장 #110",
-"total_c":800,
-"unit_price_c":800
+"total_c":785,
+"unit_price_c":785
 }
 ],
 "recipe_id":4367,
-"total_cost_c":1300,
-"total_cost_fmt":"13실 0코",
+"total_cost_c":1275,
+"total_cost_fmt":"12실 75코",
 "uses_protected_mats":true
 },
 {
@@ -3419,8 +3419,8 @@
 "protected":true,
 "qty":1,
 "source":"경매장 #110",
-"total_c":583,
-"unit_price_c":583
+"total_c":594,
+"unit_price_c":594
 },
 {
 "icon_url":"api/icon/11084.jpg",
@@ -3429,13 +3429,13 @@
 "protected":false,
 "qty":1,
 "source":"경매장 #110",
-"total_c":9780,
-"unit_price_c":9780
+"total_c":9754,
+"unit_price_c":9754
 }
 ],
 "recipe_id":7426,
-"total_cost_c":10363,
-"total_cost_fmt":"1골 3실 63코",
+"total_cost_c":10348,
+"total_cost_fmt":"1골 3실 48코",
 "uses_protected_mats":true
 }
 ],
@@ -3478,13 +3478,13 @@
 "protected":true,
 "qty":1,
 "source":"경매장 #110",
-"total_c":169,
-"unit_price_c":169
+"total_c":165,
+"unit_price_c":165
 }
 ],
 "recipe_id":7356,
-"total_cost_c":1278,
-"total_cost_fmt":"12실 78코",
+"total_cost_c":1274,
+"total_cost_fmt":"12실 74코",
 "uses_protected_mats":true
 }
 ],

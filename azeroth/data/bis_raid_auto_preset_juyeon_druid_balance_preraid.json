@@ -444,7 +444,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":39099,
-"ah_listings":11,
+"ah_listings":12,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10256.jpg",
@@ -478,7 +478,7 @@
 },
 {
 "ah_buyout_c":1185532,
-"ah_listings":4,
+"ah_listings":3,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252486.jpg",
@@ -1421,7 +1421,7 @@
 },
 {
 "ah_buyout_c":1020000,
-"ah_listings":9,
+"ah_listings":10,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6709,7 +6709,7 @@
 },
 {
 "ah_buyout_c":805000,
-"ah_listings":17,
+"ah_listings":16,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7066,7 +7066,7 @@
 },
 {
 "ah_buyout_c":805000,
-"ah_listings":17,
+"ah_listings":16,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -9508,8 +9508,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":3998200,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11034,7 +11034,7 @@
 },
 {
 "ah_buyout_c":39099,
-"ah_listings":11,
+"ah_listings":12,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12033,8 +12033,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":7990000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -12565,7 +12565,7 @@
 },
 {
 "ah_buyout_c":1185532,
-"ah_listings":4,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
