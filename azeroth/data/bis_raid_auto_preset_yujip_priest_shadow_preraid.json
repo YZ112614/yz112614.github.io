@@ -576,8 +576,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (7골 0실 0코)"
 },
 {
-"ah_buyout_c":130000,
-"ah_listings":20,
+"ah_buyout_c":120000,
+"ah_listings":24,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -593,8 +593,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":585288,
-"ah_listings":12,
+"ah_buyout_c":585414,
+"ah_listings":9,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -608,6 +608,23 @@
 "slot_ko":"가슴",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 재봉술 제작"
+},
+{
+"ah_buyout_c":1503400,
+"ah_listings":1,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/19049.jpg",
+"ilvl":61,
+"ilvl_gain":21,
+"item_id":19049,
+"name_ko":"나무구렁일족 장갑",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"손",
+"slug":"돌아온-여니누",
+"source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
 "ah_buyout_c":2900000,
@@ -710,23 +727,6 @@
 "slot_ko":"장신구 1",
 "slug":"한뼘-곁",
 "source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/19049.jpg",
-"ilvl":61,
-"ilvl_gain":21,
-"item_id":19049,
-"name_ko":"나무구렁일족 장갑",
-"owner":"주연",
-"path_kind":"crafted",
-"quality":"RARE",
-"slot_ko":"손",
-"slug":"돌아온-여니누",
-"source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
 "ah_buyout_c":null,
@@ -3072,8 +3072,8 @@
 ]
 },
 {
-"ah_buyout_c":585288,
-"ah_listings":12,
+"ah_buyout_c":585414,
+"ah_listings":9,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4058,8 +4058,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":530000,
-"ah_listings":8,
+"ah_buyout_c":540000,
+"ah_listings":5,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10863,7 +10863,7 @@
 "alternatives":[
 {
 "ah_buyout_c":3650000,
-"ah_listings":2,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11722,8 +11722,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":1503400,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12111,7 +12111,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":13.5,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":21,
 "owned":false,
@@ -12625,8 +12625,8 @@
 ]
 },
 {
-"ah_buyout_c":130000,
-"ah_listings":20,
+"ah_buyout_c":120000,
+"ah_listings":24,
 "alternatives":[
 {
 "ah_buyout_c":null,
