@@ -577,7 +577,7 @@
 },
 {
 "ah_buyout_c":109000,
-"ah_listings":26,
+"ah_listings":20,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -593,8 +593,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":585066,
-"ah_listings":11,
+"ah_buyout_c":585054,
+"ah_listings":12,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -642,23 +642,6 @@
 "slot_ko":"발",
 "slug":"용-구리",
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
-},
-{
-"ah_buyout_c":7100000,
-"ah_listings":1,
-"class_color":"#C69B6D",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/12640.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":12640,
-"name_ko":"사자심장 투구",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"머리",
-"slug":"용-구리",
-"source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -897,6 +880,23 @@
 "slot_ko":"주장비",
 "slug":"돌아온-여니누",
 "source_ko":"[알터랙 계곡 평판] 전장 평판(우호~확고) → 스톰파이크 병참장교"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#C69B6D",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/12640.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":12640,
+"name_ko":"사자심장 투구",
+"owner":"진규",
+"path_kind":"crafted",
+"quality":"EPIC",
+"slot_ko":"머리",
+"slug":"용-구리",
+"source_ko":"[전문기술 제작] 대장기술 제작"
 }
 ],
 "party_bis":[
@@ -1252,8 +1252,8 @@
 }
 },
 {
-"ah_buyout_c":38000,
-"ah_listings":26,
+"ah_buyout_c":37000,
+"ah_listings":27,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3072,8 +3072,8 @@
 ]
 },
 {
-"ah_buyout_c":585066,
-"ah_listings":11,
+"ah_buyout_c":585054,
+"ah_listings":12,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -3343,7 +3343,7 @@
 },
 {
 "ah_buyout_c":100000,
-"ah_listings":2,
+"ah_listings":1,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4058,8 +4058,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":529999,
-"ah_listings":7,
+"ah_buyout_c":500000,
+"ah_listings":9,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10863,7 +10863,7 @@
 "alternatives":[
 {
 "ah_buyout_c":3650000,
-"ah_listings":5,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -12626,7 +12626,7 @@
 },
 {
 "ah_buyout_c":109000,
-"ah_listings":26,
+"ah_listings":20,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12744,8 +12744,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":6000000,
+"ah_listings":1,
 "alt_role_ko":"인던·퀘스트",
 "coupled_swap":{
 "companion":{
@@ -16397,8 +16397,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7100000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16901,7 +16901,7 @@
 "quality":"RARE"
 },
 "ep_delta":24.6,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
