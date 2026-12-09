@@ -448,7 +448,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":134000,
-"ah_listings":9,
+"ah_listings":16,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -464,8 +464,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":239998,
-"ah_listings":21,
+"ah_buyout_c":249999,
+"ah_listings":19,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -481,25 +481,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":391500,
-"ah_listings":1,
-"class_color":"#C69B6D",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/287022.jpg",
-"ilvl":52,
-"ilvl_gain":null,
-"item_id":287022,
-"name_ko":"Spaulders of Containment",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"RARE",
-"slot_ko":"어깨",
-"slug":"용-구리",
-"source_ko":"[경매장 · 착귀] 경매장 #110 (39골 15실 0코)"
-},
-{
 "ah_buyout_c":2780000,
-"ah_listings":4,
+"ah_listings":6,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -530,23 +513,6 @@
 "slot_ko":"발",
 "slug":"용-구리",
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
-},
-{
-"ah_buyout_c":7050000,
-"ah_listings":1,
-"class_color":"#C69B6D",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/12640.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":12640,
-"name_ko":"사자심장 투구",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"머리",
-"slug":"용-구리",
-"source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -785,6 +751,40 @@
 "slot_ko":"다리",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 재봉술 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/275740.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":275740,
+"name_ko":"자연의 순환 반지",
+"owner":"유집",
+"path_kind":"quest",
+"quality":"RARE",
+"slot_ko":"손가락 1",
+"slug":"한뼘-곁",
+"source_ko":"[필드 퀘스트] 하이잘 산 · 하이잘 산 마무리 임무"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/275738.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":275738,
+"name_ko":"제레만의 장신구",
+"owner":"유집",
+"path_kind":"quest",
+"quality":"RARE",
+"slot_ko":"손가락 2",
+"slug":"한뼘-곁",
+"source_ko":"[필드 퀘스트] 하이잘 산 · 제레만에게 보고"
 }
 ],
 "party_bis":[
@@ -1095,7 +1095,7 @@
 },
 {
 "ah_buyout_c":350000,
-"ah_listings":7,
+"ah_listings":6,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1425,7 +1425,7 @@
 },
 {
 "ah_buyout_c":990000,
-"ah_listings":3,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2255,7 +2255,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2701400,
-"ah_listings":5,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4208,8 +4208,8 @@
 ]
 },
 {
-"ah_buyout_c":239998,
-"ah_listings":21,
+"ah_buyout_c":249999,
+"ah_listings":19,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6713,7 +6713,7 @@
 },
 {
 "ah_buyout_c":650000,
-"ah_listings":10,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7070,7 +7070,7 @@
 },
 {
 "ah_buyout_c":650000,
-"ah_listings":10,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -10464,7 +10464,7 @@
 },
 {
 "ah_buyout_c":2780000,
-"ah_listings":4,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":3600000,
@@ -12231,7 +12231,7 @@
 },
 {
 "ah_buyout_c":134000,
-"ah_listings":9,
+"ah_listings":16,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16002,8 +16002,8 @@
 "selected_spec_ko":"방어 탱커 (공격/어글)",
 "slots":[
 {
-"ah_buyout_c":7050000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16506,7 +16506,7 @@
 "quality":"RARE"
 },
 "ep_delta":33.2,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -17014,8 +17014,8 @@
 ]
 },
 {
-"ah_buyout_c":391500,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -17404,14 +17404,14 @@
 "ep_delta":33.7,
 "item_id":287022,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 15실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 39골 15실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "required_level":47,
 "set_bonuses_ko":[],
@@ -17466,29 +17466,29 @@
 "forever_verified":false,
 "ilvl_gain":null,
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (39골 15실 0코)",
+"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 15실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 39골 15실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "slot":"SHOULDER",
 "slot_ko":"어깨",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 15실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 39골 15실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 }
 ]
 },
