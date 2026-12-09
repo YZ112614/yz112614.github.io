@@ -430,7 +430,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":122500,
-"ah_listings":8,
+"ah_listings":5,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -447,7 +447,7 @@
 },
 {
 "ah_buyout_c":249999,
-"ah_listings":23,
+"ah_listings":14,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -480,8 +480,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2780000,
-"ah_listings":6,
+"ah_buyout_c":2770000,
+"ah_listings":5,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -497,8 +497,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":4900000,
-"ah_listings":2,
+"ah_buyout_c":4009995,
+"ah_listings":4,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -1077,7 +1077,7 @@
 },
 {
 "ah_buyout_c":320000,
-"ah_listings":8,
+"ah_listings":10,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1407,7 +1407,7 @@
 },
 {
 "ah_buyout_c":990000,
-"ah_listings":4,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2237,7 +2237,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2701400,
-"ah_listings":2,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4191,7 +4191,7 @@
 },
 {
 "ah_buyout_c":249999,
-"ah_listings":23,
+"ah_listings":14,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -10445,8 +10445,8 @@
 ]
 },
 {
-"ah_buyout_c":2780000,
-"ah_listings":6,
+"ah_buyout_c":2770000,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":3800000,
@@ -12213,7 +12213,7 @@
 },
 {
 "ah_buyout_c":122500,
-"ah_listings":8,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -20623,8 +20623,8 @@
 ]
 },
 {
-"ah_buyout_c":4900000,
-"ah_listings":2,
+"ah_buyout_c":4009995,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":null,
