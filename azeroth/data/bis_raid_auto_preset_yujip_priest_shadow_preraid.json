@@ -560,7 +560,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":45000,
-"ah_listings":13,
+"ah_listings":12,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -577,7 +577,7 @@
 },
 {
 "ah_buyout_c":109890,
-"ah_listings":18,
+"ah_listings":17,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -593,8 +593,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":459977,
-"ah_listings":7,
+"ah_buyout_c":449977,
+"ah_listings":10,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -610,8 +610,25 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
+"ah_buyout_c":1603400,
+"ah_listings":1,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/19049.jpg",
+"ilvl":61,
+"ilvl_gain":21,
+"item_id":19049,
+"name_ko":"나무구렁일족 장갑",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"손",
+"slug":"돌아온-여니누",
+"source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
 "ah_buyout_c":2790000,
-"ah_listings":6,
+"ah_listings":4,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -642,6 +659,23 @@
 "slot_ko":"발",
 "slug":"용-구리",
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
+},
+{
+"ah_buyout_c":7100000,
+"ah_listings":1,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/12640.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":12640,
+"name_ko":"사자심장 투구",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"머리",
+"slug":"용-구리",
+"source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
 "ah_buyout_c":7999999,
@@ -710,23 +744,6 @@
 "slot_ko":"장신구 1",
 "slug":"한뼘-곁",
 "source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/19049.jpg",
-"ilvl":61,
-"ilvl_gain":21,
-"item_id":19049,
-"name_ko":"나무구렁일족 장갑",
-"owner":"주연",
-"path_kind":"crafted",
-"quality":"RARE",
-"slot_ko":"손",
-"slug":"돌아온-여니누",
-"source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
 "ah_buyout_c":null,
@@ -880,23 +897,6 @@
 "slot_ko":"주장비",
 "slug":"돌아온-여니누",
 "source_ko":"[알터랙 계곡 평판] 전장 평판(우호~확고) → 스톰파이크 병참장교"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#C69B6D",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/12640.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":12640,
-"name_ko":"사자심장 투구",
-"owner":"진규",
-"path_kind":"crafted",
-"quality":"EPIC",
-"slot_ko":"머리",
-"slug":"용-구리",
-"source_ko":"[전문기술 제작] 대장기술 제작"
 }
 ],
 "party_bis":[
@@ -1253,7 +1253,7 @@
 },
 {
 "ah_buyout_c":37000,
-"ah_listings":22,
+"ah_listings":20,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2827,7 +2827,7 @@
 },
 {
 "ah_buyout_c":3001400,
-"ah_listings":3,
+"ah_listings":1,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3072,8 +3072,8 @@
 ]
 },
 {
-"ah_buyout_c":459977,
-"ah_listings":7,
+"ah_buyout_c":449977,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4058,8 +4058,8 @@
 "ah_listings":1,
 "alternatives":[
 {
-"ah_buyout_c":499994,
-"ah_listings":9,
+"ah_buyout_c":499992,
+"ah_listings":7,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -5529,7 +5529,7 @@
 },
 {
 "ah_buyout_c":45000,
-"ah_listings":13,
+"ah_listings":12,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -10614,8 +10614,8 @@
 }
 },
 {
-"ah_buyout_c":51700,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -10859,7 +10859,7 @@
 },
 {
 "ah_buyout_c":2790000,
-"ah_listings":6,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":3600000,
@@ -11722,8 +11722,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":1603400,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12111,7 +12111,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":13.5,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":21,
 "owned":false,
@@ -12626,7 +12626,7 @@
 },
 {
 "ah_buyout_c":109890,
-"ah_listings":18,
+"ah_listings":17,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16397,8 +16397,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":7100000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16901,7 +16901,7 @@
 "quality":"RARE"
 },
 "ep_delta":24.6,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
