@@ -576,8 +576,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (4골 50실 0코)"
 },
 {
-"ah_buyout_c":120000,
-"ah_listings":14,
+"ah_buyout_c":109890,
+"ah_listings":18,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -593,8 +593,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":439988,
-"ah_listings":8,
+"ah_buyout_c":459977,
+"ah_listings":7,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -610,25 +610,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":1613400,
-"ah_listings":1,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/19049.jpg",
-"ilvl":61,
-"ilvl_gain":21,
-"item_id":19049,
-"name_ko":"나무구렁일족 장갑",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"RARE",
-"slot_ko":"손",
-"slug":"돌아온-여니누",
-"source_ko":"[전문기술 제작] 가죽세공 제작"
-},
-{
 "ah_buyout_c":2790000,
-"ah_listings":5,
+"ah_listings":6,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -727,6 +710,23 @@
 "slot_ko":"장신구 1",
 "slug":"한뼘-곁",
 "source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/19049.jpg",
+"ilvl":61,
+"ilvl_gain":21,
+"item_id":19049,
+"name_ko":"나무구렁일족 장갑",
+"owner":"주연",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"손",
+"slug":"돌아온-여니누",
+"source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
 "ah_buyout_c":null,
@@ -1253,7 +1253,7 @@
 },
 {
 "ah_buyout_c":37000,
-"ah_listings":26,
+"ah_listings":22,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2826,8 +2826,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":3001400,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3072,8 +3072,8 @@
 ]
 },
 {
-"ah_buyout_c":439988,
-"ah_listings":8,
+"ah_buyout_c":459977,
+"ah_listings":7,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4058,8 +4058,8 @@
 "ah_listings":1,
 "alternatives":[
 {
-"ah_buyout_c":529994,
-"ah_listings":8,
+"ah_buyout_c":499994,
+"ah_listings":9,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4289,8 +4289,8 @@
 }
 },
 {
-"ah_buyout_c":900000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":{
@@ -4327,28 +4327,28 @@
 "name_en":"Compound Gloves",
 "name_ko":"Compound Gloves",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (90골 0실 0코)",
+"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (90골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 90골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (90골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 90골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 }
 ],
 "stats_vec":{
@@ -4364,14 +4364,14 @@
 "ep_delta":7.5,
 "item_id":287018,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (90골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 90골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "required_level":47,
 "set_bonuses_ko":[],
@@ -10859,11 +10859,11 @@
 },
 {
 "ah_buyout_c":2790000,
-"ah_listings":5,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":3600000,
-"ah_listings":4,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11722,8 +11722,8 @@
 ]
 },
 {
-"ah_buyout_c":1613400,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12111,7 +12111,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":13.5,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":21,
 "owned":false,
@@ -12625,8 +12625,8 @@
 ]
 },
 {
-"ah_buyout_c":120000,
-"ah_listings":14,
+"ah_buyout_c":109890,
+"ah_listings":18,
 "alternatives":[
 {
 "ah_buyout_c":null,
