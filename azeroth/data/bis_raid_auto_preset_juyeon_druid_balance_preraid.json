@@ -444,7 +444,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":39099,
-"ah_listings":11,
+"ah_listings":10,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10256.jpg",
@@ -460,7 +460,7 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (3골 90실 99코)"
 },
 {
-"ah_buyout_c":229799,
+"ah_buyout_c":229798,
 "ah_listings":11,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
@@ -478,7 +478,7 @@
 },
 {
 "ah_buyout_c":1155532,
-"ah_listings":2,
+"ah_listings":3,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252486.jpg",
@@ -1421,7 +1421,7 @@
 },
 {
 "ah_buyout_c":990000,
-"ah_listings":7,
+"ah_listings":8,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4204,7 +4204,7 @@
 ]
 },
 {
-"ah_buyout_c":229799,
+"ah_buyout_c":229798,
 "ah_listings":11,
 "alternatives":[
 {
@@ -11034,7 +11034,7 @@
 },
 {
 "ah_buyout_c":39099,
-"ah_listings":11,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12565,7 +12565,7 @@
 },
 {
 "ah_buyout_c":1155532,
-"ah_listings":2,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
