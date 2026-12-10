@@ -559,8 +559,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":40000,
-"ah_listings":4,
+"ah_buyout_c":39900,
+"ah_listings":5,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -573,7 +573,7 @@
 "quality":"UNCOMMON",
 "slot_ko":"발",
 "slug":"한뼘-곁",
-"source_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)"
+"source_ko":"[경매장 · 착귀] 경매장 #110 (3골 99실 0코)"
 },
 {
 "ah_buyout_c":123400,
@@ -594,7 +594,7 @@
 },
 {
 "ah_buyout_c":409999,
-"ah_listings":12,
+"ah_listings":7,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -611,7 +611,7 @@
 },
 {
 "ah_buyout_c":2399500,
-"ah_listings":3,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -627,24 +627,7 @@
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
 },
 {
-"ah_buyout_c":2640100,
-"ah_listings":2,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/252484.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":252484,
-"name_ko":"나무구렁 튜닉",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"가슴",
-"slug":"돌아온-여니누",
-"source_ko":"[전문기술 제작] 가죽세공 제작"
-},
-{
-"ah_buyout_c":6550000,
+"ah_buyout_c":6500000,
 "ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -829,6 +812,23 @@
 "slot_ko":"목",
 "slug":"돌아온-여니누",
 "source_ko":"[다크문 축제] 다크문의 아뮬렛 (상품권 1200장)"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/252484.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":252484,
+"name_ko":"나무구렁 튜닉",
+"owner":"주연",
+"path_kind":"crafted",
+"quality":"EPIC",
+"slot_ko":"가슴",
+"slug":"돌아온-여니누",
+"source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
 "ah_buyout_c":null,
@@ -1253,7 +1253,7 @@
 },
 {
 "ah_buyout_c":39500,
-"ah_listings":21,
+"ah_listings":8,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2827,7 +2827,7 @@
 },
 {
 "ah_buyout_c":2301400,
-"ah_listings":4,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3073,7 +3073,7 @@
 },
 {
 "ah_buyout_c":409999,
-"ah_listings":12,
+"ah_listings":7,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4059,7 +4059,7 @@
 "alternatives":[
 {
 "ah_buyout_c":577777,
-"ah_listings":4,
+"ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -5528,8 +5528,8 @@
 ]
 },
 {
-"ah_buyout_c":40000,
-"ah_listings":4,
+"ah_buyout_c":39900,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -5841,9 +5841,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (3골 99실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 4골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 3골 99실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -5871,13 +5871,13 @@
 "forever_verified":true,
 "ilvl_gain":24,
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (3골 99실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (3골 99실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 4골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 3골 99실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -5888,9 +5888,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (3골 99실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 4골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 3골 99실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -10833,12 +10833,12 @@
 ]
 },
 {
-"ah_buyout_c":2640100,
-"ah_listings":2,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":3790000,
-"ah_listings":3,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11197,7 +11197,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":null,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -16377,7 +16377,7 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":6550000,
+"ah_buyout_c":6500000,
 "ah_listings":1,
 "alternatives":[
 {
@@ -21028,7 +21028,7 @@
 },
 {
 "ah_buyout_c":2399500,
-"ah_listings":3,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
