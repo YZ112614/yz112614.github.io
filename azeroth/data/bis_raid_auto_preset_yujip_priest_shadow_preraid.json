@@ -576,8 +576,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)"
 },
 {
-"ah_buyout_c":70000,
-"ah_listings":6,
+"ah_buyout_c":79098,
+"ah_listings":5,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -593,8 +593,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":569787,
-"ah_listings":8,
+"ah_buyout_c":469766,
+"ah_listings":10,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -627,24 +627,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2640000,
-"ah_listings":1,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/252484.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":252484,
-"name_ko":"나무구렁 튜닉",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"가슴",
-"slug":"돌아온-여니누",
-"source_ko":"[전문기술 제작] 가죽세공 제작"
-},
-{
-"ah_buyout_c":2990000,
+"ah_buyout_c":2800000,
 "ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -659,6 +642,23 @@
 "slot_ko":"발",
 "slug":"용-구리",
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
+},
+{
+"ah_buyout_c":6950000,
+"ah_listings":1,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/12640.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":12640,
+"name_ko":"사자심장 투구",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"머리",
+"slug":"용-구리",
+"source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
 "ah_buyout_c":6999999,
@@ -835,6 +835,23 @@
 "ah_listings":0,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
+"icon_url":"api/icon/252484.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":252484,
+"name_ko":"나무구렁 튜닉",
+"owner":"주연",
+"path_kind":"crafted",
+"quality":"EPIC",
+"slot_ko":"가슴",
+"slug":"돌아온-여니누",
+"source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
 "icon_url":"api/icon/272396.jpg",
 "ilvl":60,
 "ilvl_gain":null,
@@ -880,23 +897,6 @@
 "slot_ko":"주장비",
 "slug":"돌아온-여니누",
 "source_ko":"[알터랙 계곡 평판] 전장 평판(우호~확고) → 스톰파이크 병참장교"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#C69B6D",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/12640.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":12640,
-"name_ko":"사자심장 투구",
-"owner":"진규",
-"path_kind":"crafted",
-"quality":"EPIC",
-"slot_ko":"머리",
-"slug":"용-구리",
-"source_ko":"[전문기술 제작] 대장기술 제작"
 }
 ],
 "party_bis":[
@@ -1252,8 +1252,8 @@
 }
 },
 {
-"ah_buyout_c":30000,
-"ah_listings":3,
+"ah_buyout_c":40000,
+"ah_listings":10,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3072,8 +3072,8 @@
 ]
 },
 {
-"ah_buyout_c":569787,
-"ah_listings":8,
+"ah_buyout_c":469766,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4058,8 +4058,8 @@
 "ah_listings":1,
 "alternatives":[
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":579999,
+"ah_listings":2,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10858,12 +10858,12 @@
 ]
 },
 {
-"ah_buyout_c":2640000,
-"ah_listings":1,
-"alternatives":[
-{
 "ah_buyout_c":null,
 "ah_listings":0,
+"alternatives":[
+{
+"ah_buyout_c":3899999,
+"ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11222,7 +11222,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":null,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -12625,8 +12625,8 @@
 ]
 },
 {
-"ah_buyout_c":70000,
-"ah_listings":6,
+"ah_buyout_c":79098,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16397,8 +16397,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":6950000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16901,7 +16901,7 @@
 "quality":"RARE"
 },
 "ep_delta":24.6,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -21047,7 +21047,7 @@
 ]
 },
 {
-"ah_buyout_c":2990000,
+"ah_buyout_c":2800000,
 "ah_listings":2,
 "alternatives":[
 {
