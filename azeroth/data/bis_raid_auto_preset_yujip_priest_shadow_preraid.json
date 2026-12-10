@@ -227,6 +227,22 @@
 "source_kind":"drop"
 },
 {
+"class_color":"#FFFFFF",
+"icon_url":"api/icon/13396.jpg",
+"ilvl":57,
+"ilvl_gain":null,
+"item_id":13396,
+"name_ko":"스컬의 오싹한 손길",
+"owner":"유집",
+"quality":"RARE",
+"score":14.2,
+"slot":"RANGED",
+"slot_ko":"원거리",
+"slug":"한뼘-곁",
+"source_detail_ko":"스컬",
+"source_kind":"drop"
+},
+{
 "class_color":"#FF7C0A",
 "icon_url":"api/icon/13340.jpg",
 "ilvl":63,
@@ -240,22 +256,6 @@
 "slot_ko":"등",
 "slug":"돌아온-여니누",
 "source_detail_ko":"남작 리븐데어",
-"source_kind":"drop"
-},
-{
-"class_color":"#FFFFFF",
-"icon_url":"api/icon/13396.jpg",
-"ilvl":57,
-"ilvl_gain":12,
-"item_id":13396,
-"name_ko":"스컬의 오싹한 손길",
-"owner":"유집",
-"quality":"RARE",
-"score":13.3,
-"slot":"RANGED",
-"slot_ko":"원거리",
-"slug":"한뼘-곁",
-"source_detail_ko":"스컬",
 "source_kind":"drop"
 },
 {
@@ -296,7 +296,7 @@
 "slug":"용-구리"
 }
 ],
-"party_score":105.4,
+"party_score":106.8,
 "zone_id":2017,
 "zone_kind":"dungeon",
 "zone_ko":"스트라솔름"
@@ -560,7 +560,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":40000,
-"ah_listings":7,
+"ah_listings":6,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -576,8 +576,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (4골 0실 0코)"
 },
 {
-"ah_buyout_c":80000,
-"ah_listings":1,
+"ah_buyout_c":124900,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -593,7 +593,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":567963,
+"ah_buyout_c":567962,
 "ah_listings":7,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
@@ -616,7 +616,7 @@
 "expensive_boe_warn":true,
 "icon_url":"api/icon/19049.jpg",
 "ilvl":61,
-"ilvl_gain":21,
+"ilvl_gain":null,
 "item_id":19049,
 "name_ko":"나무구렁일족 장갑",
 "owner":"주연",
@@ -644,8 +644,8 @@
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
 },
 {
-"ah_buyout_c":2640100,
-"ah_listings":2,
+"ah_buyout_c":2650100,
+"ah_listings":1,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -661,7 +661,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":6950000,
+"ah_buyout_c":6550000,
 "ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -1253,7 +1253,7 @@
 },
 {
 "ah_buyout_c":40000,
-"ah_listings":26,
+"ah_listings":24,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2827,7 +2827,7 @@
 },
 {
 "ah_buyout_c":2701400,
-"ah_listings":1,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3072,7 +3072,7 @@
 ]
 },
 {
-"ah_buyout_c":567963,
+"ah_buyout_c":567962,
 "ah_listings":7,
 "alternatives":[
 {
@@ -3343,7 +3343,7 @@
 },
 {
 "ah_buyout_c":85000,
-"ah_listings":3,
+"ah_listings":2,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4058,8 +4058,8 @@
 "ah_listings":1,
 "alternatives":[
 {
-"ah_buyout_c":497777,
-"ah_listings":7,
+"ah_buyout_c":547777,
+"ah_listings":6,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -5529,7 +5529,7 @@
 },
 {
 "ah_buyout_c":40000,
-"ah_listings":7,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -5919,7 +5919,7 @@
 "ep":30.9,
 "ep_pct_of_bis":124.6,
 "ep_vs_bis":6.1,
-"ep_vs_cur":26.1,
+"ep_vs_cur":22.8,
 "forever_verified":true,
 "icon_url":"api/icon/275982.jpg",
 "ilvl":65,
@@ -5959,7 +5959,7 @@
 "armor_ko":null,
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":26.1,
+"ep_delta":22.8,
 "item_id":275982,
 "provenance":{
 "content_tag":"Forever 평판",
@@ -5975,13 +5975,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":8.0,
-"delta_str":"+8",
+"delta":12.0,
+"delta_str":"+12",
 "stat_ko":"치유량"
 },
 {
-"delta":14.0,
-"delta_str":"+14",
+"delta":12.0,
+"delta_str":"+12",
 "stat_ko":"주문력"
 },
 {
@@ -5995,14 +5995,9 @@
 "stat_ko":"체력"
 },
 {
-"delta":-6.0,
-"delta_str":"-6",
+"delta":-12.0,
+"delta_str":"-12",
 "stat_ko":"지능"
-},
-{
-"delta":-6.0,
-"delta_str":"-6",
-"stat_ko":"정신력"
 }
 ],
 "stats_ko":[
@@ -6045,7 +6040,7 @@
 "ep":25.0,
 "ep_pct_of_bis":100.8,
 "ep_vs_bis":0.2,
-"ep_vs_cur":20.2,
+"ep_vs_cur":16.9,
 "forever_verified":true,
 "icon_url":"api/icon/22339.jpg",
 "ilvl":63,
@@ -6096,7 +6091,7 @@
 "착용 효과: 주문의 적중률이 1%만큼 증가합니다.",
 "착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 16만큼 증가합니다."
 ],
-"ep_delta":20.2,
+"ep_delta":16.9,
 "item_id":22339,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -6121,13 +6116,13 @@
 "stat_ko":"적중도"
 },
 {
-"delta":4.0,
-"delta_str":"+4",
+"delta":8.0,
+"delta_str":"+8",
 "stat_ko":"치유량"
 },
 {
-"delta":10.0,
-"delta_str":"+10",
+"delta":8.0,
+"delta_str":"+8",
 "stat_ko":"주문력"
 },
 {
@@ -6136,14 +6131,9 @@
 "stat_ko":"체력"
 },
 {
-"delta":-6.0,
-"delta_str":"-6",
+"delta":-12.0,
+"delta_str":"-12",
 "stat_ko":"지능"
-},
-{
-"delta":-6.0,
-"delta_str":"-6",
-"stat_ko":"정신력"
 }
 ],
 "stats_ko":[
@@ -6184,7 +6174,7 @@
 "ep":25.9,
 "ep_pct_of_bis":104.4,
 "ep_vs_bis":1.1,
-"ep_vs_cur":21.1,
+"ep_vs_cur":17.8,
 "forever_verified":true,
 "icon_url":"api/icon/19325.jpg",
 "ilvl":60,
@@ -6228,7 +6218,7 @@
 "armor_ko":null,
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":21.1,
+"ep_delta":17.8,
 "item_id":19325,
 "provenance":{
 "content_tag":"전장 평판",
@@ -6251,13 +6241,13 @@
 "stat_ko":"적중도"
 },
 {
-"delta":-9.0,
-"delta_str":"-9",
+"delta":-5.0,
+"delta_str":"-5",
 "stat_ko":"치유량"
 },
 {
-"delta":-3.0,
-"delta_str":"-3",
+"delta":-5.0,
+"delta_str":"-5",
 "stat_ko":"주문력"
 },
 {
@@ -6271,8 +6261,8 @@
 "stat_ko":"체력"
 },
 {
-"delta":-6.0,
-"delta_str":"-6",
+"delta":-12.0,
+"delta_str":"-12",
 "stat_ko":"지능"
 }
 ],
@@ -6306,7 +6296,7 @@
 "effects_ko":[
 "착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 18만큼 증가합니다."
 ],
-"ep_delta":20.0,
+"ep_delta":16.7,
 "item_id":12543,
 "provenance":{
 "already_completed":false,
@@ -6326,13 +6316,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":9.0,
-"delta_str":"+9",
+"delta":13.0,
+"delta_str":"+13",
 "stat_ko":"치유량"
 },
 {
-"delta":15.0,
-"delta_str":"+15",
+"delta":13.0,
+"delta_str":"+13",
 "stat_ko":"주문력"
 },
 {
@@ -6341,14 +6331,9 @@
 "stat_ko":"주문 관통"
 },
 {
-"delta":1.0,
-"delta_str":"+1",
+"delta":-5.0,
+"delta_str":"-5",
 "stat_ko":"지능"
-},
-{
-"delta":-6.0,
-"delta_str":"-6",
-"stat_ko":"정신력"
 }
 ],
 "stats_ko":[
@@ -6359,16 +6344,16 @@
 "weapon_line_ko":null
 },
 "cap_warning":null,
-"cur_ep":4.8,
+"cur_ep":8.1,
 "current":{
 "enchant":null,
-"icon_url":"api/icon/273031.jpg",
-"item_id":273031,
+"icon_url":"api/icon/270081.jpg",
+"item_id":270081,
 "item_level":0,
-"name_ko":"룬치유사의 인장",
+"name_ko":"정화된 반지",
 "quality":"RARE"
 },
-"ep_delta":20.0,
+"ep_delta":16.7,
 "expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
@@ -8199,7 +8184,7 @@
 "ep":12.3,
 "ep_pct_of_bis":87.9,
 "ep_vs_bis":-1.7,
-"ep_vs_cur":10.9,
+"ep_vs_cur":6.3,
 "forever_verified":true,
 "icon_url":"api/icon/13938.jpg",
 "ilvl":62,
@@ -8248,7 +8233,7 @@
 "effects_ko":[
 "착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 11만큼 증가합니다."
 ],
-"ep_delta":10.9,
+"ep_delta":6.3,
 "item_id":13938,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -8268,19 +8253,19 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":11.0,
-"delta_str":"+11",
+"delta":5.0,
+"delta_str":"+5",
 "stat_ko":"치유량"
 },
 {
-"delta":11.0,
-"delta_str":"+11",
+"delta":5.0,
+"delta_str":"+5",
 "stat_ko":"주문력"
 },
 {
-"delta":-1.0,
-"delta_str":"-1",
-"stat_ko":"5초당 마나(MP5)"
+"delta":5.0,
+"delta_str":"+5",
+"stat_ko":"지능"
 }
 ],
 "stats_ko":[
@@ -8308,7 +8293,7 @@
 "ep":11.0,
 "ep_pct_of_bis":78.6,
 "ep_vs_bis":-3.0,
-"ep_vs_cur":9.6,
+"ep_vs_cur":5.0,
 "forever_verified":true,
 "icon_url":"api/icon/22408.jpg",
 "ilvl":63,
@@ -8357,7 +8342,7 @@
 "effects_ko":[
 "착용 효과: 모든 주문 및 효과에 의한 피해와 치유량이 최대 11만큼 증가합니다."
 ],
-"ep_delta":9.6,
+"ep_delta":5.0,
 "item_id":22408,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -8377,29 +8362,19 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":11.0,
-"delta_str":"+11",
+"delta":5.0,
+"delta_str":"+5",
 "stat_ko":"치유량"
 },
 {
-"delta":11.0,
-"delta_str":"+11",
+"delta":5.0,
+"delta_str":"+5",
 "stat_ko":"주문력"
-},
-{
-"delta":-1.0,
-"delta_str":"-1",
-"stat_ko":"5초당 마나(MP5)"
 },
 {
 "delta":5.0,
 "delta_str":"+5",
 "stat_ko":"체력"
-},
-{
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"지능"
 }
 ],
 "stats_ko":[
@@ -8427,7 +8402,7 @@
 "ep":11.0,
 "ep_pct_of_bis":78.6,
 "ep_vs_bis":-3.0,
-"ep_vs_cur":9.6,
+"ep_vs_cur":5.0,
 "forever_verified":true,
 "icon_url":"api/icon/20082.jpg",
 "ilvl":52,
@@ -8475,7 +8450,7 @@
 "effects_ko":[
 "착용 효과: 암흑 계열의 주문과 효과의 공격력이 최대 11만큼 증가합니다."
 ],
-"ep_delta":9.6,
+"ep_delta":5.0,
 "item_id":20082,
 "provenance":{
 "already_completed":false,
@@ -8495,24 +8470,24 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
+"delta":-6.0,
+"delta_str":"-6",
+"stat_ko":"치유량"
+},
+{
+"delta":-6.0,
+"delta_str":"-6",
+"stat_ko":"주문력"
+},
+{
 "delta":11.0,
 "delta_str":"+11",
 "stat_ko":"암흑 주문력"
 },
 {
-"delta":-1.0,
-"delta_str":"-1",
-"stat_ko":"5초당 마나(MP5)"
-},
-{
 "delta":3.0,
 "delta_str":"+3",
 "stat_ko":"체력"
-},
-{
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"지능"
 }
 ],
 "stats_ko":[
@@ -8540,7 +8515,7 @@
 "effects_ko":[
 "착용 효과: 암흑 계열의 주문과 효과의 공격력이 최대 14만큼 증가합니다."
 ],
-"ep_delta":12.6,
+"ep_delta":8.0,
 "item_id":13396,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -8560,19 +8535,19 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
+"delta":-6.0,
+"delta_str":"-6",
+"stat_ko":"치유량"
+},
+{
+"delta":-6.0,
+"delta_str":"-6",
+"stat_ko":"주문력"
+},
+{
 "delta":14.0,
 "delta_str":"+14",
 "stat_ko":"암흑 주문력"
-},
-{
-"delta":-1.0,
-"delta_str":"-1",
-"stat_ko":"5초당 마나(MP5)"
-},
-{
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"지능"
 }
 ],
 "stats_ko":[
@@ -8582,19 +8557,19 @@
 "weapon_line_ko":"암흑계 공격력 70 - 131 · 속도 1.80 · (초당 공격력 55.8)"
 },
 "cap_warning":null,
-"cur_ep":1.4,
+"cur_ep":6.0,
 "current":{
 "enchant":null,
-"icon_url":"api/icon/277256.jpg",
-"item_id":277256,
-"item_level":45,
-"name_ko":"더드가 2번째로 아끼는 마법봉",
-"quality":"UNCOMMON"
+"icon_url":"api/icon/10766.jpg",
+"item_id":10766,
+"item_level":0,
+"name_ko":"전염병 가지",
+"quality":"RARE"
 },
-"ep_delta":12.6,
+"ep_delta":8.0,
 "expensive_boe_warn":false,
 "forever_verified":true,
-"ilvl_gain":12,
+"ilvl_gain":null,
 "owned":false,
 "primary_source_ko":"스트라솔름 · 스컬",
 "provenance":{
@@ -8731,11 +8706,11 @@
 },
 "equipped_stat_totals":{
 "armor":328.0,
-"healing_power":200.0,
-"intellect":90.0,
-"mp5":5.0,
-"spell_damage":105.0,
-"spirit":103.0,
+"healing_power":202.0,
+"intellect":91.0,
+"mp5":4.0,
+"spell_damage":113.0,
+"spirit":97.0,
 "stamina":21.0
 },
 "fight_mode":"short",
@@ -10858,12 +10833,12 @@
 ]
 },
 {
-"ah_buyout_c":2640100,
-"ah_listings":2,
+"ah_buyout_c":2650100,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":3800000,
-"ah_listings":2,
+"ah_listings":6,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11743,7 +11718,7 @@
 "ep":25.0,
 "ep_pct_of_bis":113.1,
 "ep_vs_bis":2.9,
-"ep_vs_cur":16.4,
+"ep_vs_cur":25.0,
 "forever_verified":false,
 "icon_url":"api/icon/271948.jpg",
 "ilvl":65,
@@ -11782,7 +11757,7 @@
 "armor_ko":"방어도 123",
 "binding_ko":null,
 "effects_ko":[],
-"ep_delta":16.4,
+"ep_delta":25.0,
 "item_id":271948,
 "provenance":{
 "content_tag":"Forever 평판",
@@ -11798,8 +11773,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":24.0,
-"delta_str":"+24",
+"delta":11.0,
+"delta_str":"+11",
+"stat_ko":"힘"
+},
+{
+"delta":27.0,
+"delta_str":"+27",
 "stat_ko":"민첩성"
 },
 {
@@ -11808,8 +11788,8 @@
 "stat_ko":"체력"
 },
 {
-"delta":54.0,
-"delta_str":"+54",
+"delta":44.0,
+"delta_str":"+44",
 "stat_ko":"방어도"
 }
 ],
@@ -11840,7 +11820,7 @@
 "ep":16.6,
 "ep_pct_of_bis":75.1,
 "ep_vs_bis":-5.5,
-"ep_vs_cur":8.0,
+"ep_vs_cur":16.6,
 "forever_verified":true,
 "icon_url":"api/icon/260211.jpg",
 "ilvl":56,
@@ -11887,7 +11867,7 @@
 "armor_ko":"방어도 100",
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":8.0,
+"ep_delta":16.6,
 "item_id":260211,
 "provenance":{
 "already_completed":false,
@@ -11907,13 +11887,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":2.0,
-"delta_str":"+2",
+"delta":13.0,
+"delta_str":"+13",
 "stat_ko":"힘"
 },
 {
-"delta":10.0,
-"delta_str":"+10",
+"delta":13.0,
+"delta_str":"+13",
 "stat_ko":"민첩성"
 },
 {
@@ -11922,8 +11902,8 @@
 "stat_ko":"체력"
 },
 {
-"delta":31.0,
-"delta_str":"+31",
+"delta":21.0,
+"delta_str":"+21",
 "stat_ko":"방어도"
 }
 ],
@@ -11954,7 +11934,7 @@
 "ep":21.6,
 "ep_pct_of_bis":97.7,
 "ep_vs_bis":-0.5,
-"ep_vs_cur":13.0,
+"ep_vs_cur":21.6,
 "forever_verified":false,
 "icon_url":"api/icon/271949.jpg",
 "ilvl":55,
@@ -11993,7 +11973,7 @@
 "armor_ko":"방어도 108",
 "binding_ko":null,
 "effects_ko":[],
-"ep_delta":13.0,
+"ep_delta":21.6,
 "item_id":271949,
 "provenance":{
 "content_tag":"Forever 평판",
@@ -12009,13 +11989,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":-1.0,
-"delta_str":"-1",
+"delta":10.0,
+"delta_str":"+10",
 "stat_ko":"힘"
 },
 {
-"delta":20.0,
-"delta_str":"+20",
+"delta":23.0,
+"delta_str":"+23",
 "stat_ko":"민첩성"
 },
 {
@@ -12024,8 +12004,8 @@
 "stat_ko":"체력"
 },
 {
-"delta":39.0,
-"delta_str":"+39",
+"delta":29.0,
+"delta_str":"+29",
 "stat_ko":"방어도"
 }
 ],
@@ -12056,7 +12036,7 @@
 "armor_ko":"방어도 107",
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":13.5,
+"ep_delta":22.1,
 "item_id":19049,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -12072,13 +12052,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":10.0,
-"delta_str":"+10",
+"delta":21.0,
+"delta_str":"+21",
 "stat_ko":"힘"
 },
 {
-"delta":11.0,
-"delta_str":"+11",
+"delta":14.0,
+"delta_str":"+14",
 "stat_ko":"민첩성"
 },
 {
@@ -12087,8 +12067,8 @@
 "stat_ko":"체력"
 },
 {
-"delta":38.0,
-"delta_str":"+38",
+"delta":28.0,
+"delta_str":"+28",
 "stat_ko":"방어도"
 }
 ],
@@ -12101,19 +12081,19 @@
 "weapon_line_ko":null
 },
 "cap_warning":null,
-"cur_ep":8.6,
+"cur_ep":0.0,
 "current":{
 "enchant":"마법부여: 체력 +4 / 방어도 +32",
-"icon_url":"api/icon/4509.jpg",
-"item_id":4509,
-"item_level":40,
-"name_ko":"해적 장갑",
-"quality":"UNCOMMON"
+"icon_url":"api/icon/10777.jpg",
+"item_id":10777,
+"item_level":0,
+"name_ko":"민첩성의 비단거미 장갑",
+"quality":"RARE"
 },
-"ep_delta":13.5,
+"ep_delta":22.1,
 "expensive_boe_warn":true,
 "forever_verified":true,
-"ilvl_gain":21,
+"ilvl_gain":null,
 "owned":false,
 "primary_source_ko":"[전문기술 제작] 가죽세공 제작",
 "provenance":{
@@ -12625,8 +12605,8 @@
 ]
 },
 {
-"ah_buyout_c":80000,
-"ah_listings":1,
+"ah_buyout_c":124900,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12744,8 +12724,8 @@
 }
 },
 {
-"ah_buyout_c":3500000,
-"ah_listings":1,
+"ah_buyout_c":3400000,
+"ah_listings":2,
 "alt_role_ko":"인던·퀘스트",
 "coupled_swap":{
 "companion":{
@@ -16148,8 +16128,8 @@
 "strength":0.6
 },
 "equipped_stat_totals":{
-"agility":57.0,
-"armor":525.0,
+"agility":68.0,
+"armor":535.0,
 "attack_power":48.0,
 "crit_rating":7.0,
 "defense_rating":4.0,
@@ -16160,7 +16140,7 @@
 "spell_damage":40.0,
 "spirit":30.0,
 "stamina":84.0,
-"strength":47.0
+"strength":36.0
 },
 "fight_mode":"short",
 "fight_mode_ko":"3분 단기전",
@@ -16296,7 +16276,7 @@
 "total_slots":16
 },
 {
-"auto_match_reason":"특성(무기 5 / 분노 5 / 방어 32) 기준 방어 탱커 자동 매칭",
+"auto_match_reason":"특성(무기 6 / 분노 5 / 방어 32) 기준 방어 탱커 자동 매칭",
 "available_presets":[
 {
 "label_ko":"방어 탱커 · 균형 (프리레이드 BiS)",
@@ -16397,7 +16377,7 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":6950000,
+"ah_buyout_c":6550000,
 "ah_listings":1,
 "alternatives":[
 {
@@ -24752,7 +24732,7 @@
 "tree_split_ko":"무기 3 / 분노 16 / 방어 32"
 }
 ],
-"armory_talent_summary":"무기 5 / 분노 5 / 방어 32",
+"armory_talent_summary":"무기 6 / 분노 5 / 방어 32",
 "cap_gauges":[
 {
 "bis_preset_pct":0.72,
