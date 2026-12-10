@@ -577,7 +577,7 @@
 },
 {
 "ah_buyout_c":70000,
-"ah_listings":12,
+"ah_listings":10,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -593,8 +593,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":459985,
-"ah_listings":10,
+"ah_buyout_c":459766,
+"ah_listings":9,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -627,25 +627,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2000000,
-"ah_listings":3,
-"class_color":"#C69B6D",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/287033.jpg",
-"ilvl":58,
-"ilvl_gain":13,
-"item_id":287033,
-"name_ko":"Furbolg Berserker's Boots",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"RARE",
-"slot_ko":"발",
-"slug":"용-구리",
-"source_ko":"아즈샤라 · 필드 몬스터 드랍"
-},
-{
 "ah_buyout_c":2640000,
-"ah_listings":5,
+"ah_listings":4,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -659,6 +642,23 @@
 "slot_ko":"가슴",
 "slug":"돌아온-여니누",
 "source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":3000000,
+"ah_listings":2,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/287033.jpg",
+"ilvl":58,
+"ilvl_gain":13,
+"item_id":287033,
+"name_ko":"Furbolg Berserker's Boots",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"발",
+"slug":"용-구리",
+"source_ko":"아즈샤라 · 필드 몬스터 드랍"
 },
 {
 "ah_buyout_c":6950000,
@@ -3072,8 +3072,8 @@
 ]
 },
 {
-"ah_buyout_c":459985,
-"ah_listings":10,
+"ah_buyout_c":459766,
+"ah_listings":9,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -3343,7 +3343,7 @@
 },
 {
 "ah_buyout_c":90000,
-"ah_listings":5,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4058,8 +4058,8 @@
 "ah_listings":1,
 "alternatives":[
 {
-"ah_buyout_c":449999,
-"ah_listings":6,
+"ah_buyout_c":409996,
+"ah_listings":9,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10859,11 +10859,11 @@
 },
 {
 "ah_buyout_c":2640000,
-"ah_listings":5,
+"ah_listings":4,
 "alternatives":[
 {
-"ah_buyout_c":3700000,
-"ah_listings":3,
+"ah_buyout_c":3800000,
+"ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -12626,7 +12626,7 @@
 },
 {
 "ah_buyout_c":70000,
-"ah_listings":12,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -21047,8 +21047,8 @@
 ]
 },
 {
-"ah_buyout_c":2000000,
-"ah_listings":3,
+"ah_buyout_c":3000000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,

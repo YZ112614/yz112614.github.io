@@ -398,7 +398,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":70000,
-"ah_listings":12,
+"ah_listings":10,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -449,7 +449,7 @@
 },
 {
 "ah_buyout_c":650000,
-"ah_listings":8,
+"ah_listings":9,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15062.jpg",
@@ -482,8 +482,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":1979900,
-"ah_listings":2,
+"ah_buyout_c":2010202,
+"ah_listings":1,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/647.jpg",
@@ -500,7 +500,7 @@
 },
 {
 "ah_buyout_c":2640000,
-"ah_listings":5,
+"ah_listings":4,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -517,7 +517,7 @@
 },
 {
 "ah_buyout_c":2640000,
-"ah_listings":5,
+"ah_listings":4,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -1045,7 +1045,7 @@
 },
 {
 "ah_buyout_c":285000,
-"ah_listings":8,
+"ah_listings":6,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6663,7 +6663,7 @@
 },
 {
 "ah_buyout_c":545000,
-"ah_listings":8,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7020,7 +7020,7 @@
 },
 {
 "ah_buyout_c":545000,
-"ah_listings":8,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -10414,11 +10414,11 @@
 },
 {
 "ah_buyout_c":2640000,
-"ah_listings":5,
+"ah_listings":4,
 "alternatives":[
 {
-"ah_buyout_c":3700000,
-"ah_listings":3,
+"ah_buyout_c":3800000,
+"ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -12181,7 +12181,7 @@
 },
 {
 "ah_buyout_c":70000,
-"ah_listings":12,
+"ah_listings":10,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -17952,11 +17952,11 @@
 },
 {
 "ah_buyout_c":2640000,
-"ah_listings":5,
+"ah_listings":4,
 "alternatives":[
 {
-"ah_buyout_c":3700000,
-"ah_listings":3,
+"ah_buyout_c":3800000,
+"ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -19989,7 +19989,7 @@
 },
 {
 "ah_buyout_c":650000,
-"ah_listings":8,
+"ah_listings":9,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -22727,8 +22727,8 @@
 ]
 },
 {
-"ah_buyout_c":1979900,
-"ah_listings":2,
+"ah_buyout_c":2010202,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,

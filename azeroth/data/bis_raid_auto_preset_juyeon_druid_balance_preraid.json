@@ -444,7 +444,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":39099,
-"ah_listings":3,
+"ah_listings":5,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10256.jpg",
@@ -478,7 +478,7 @@
 },
 {
 "ah_buyout_c":1150032,
-"ah_listings":6,
+"ah_listings":4,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252486.jpg",
@@ -494,8 +494,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2000000,
-"ah_listings":3,
+"ah_buyout_c":3000000,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -1091,7 +1091,7 @@
 },
 {
 "ah_buyout_c":285000,
-"ah_listings":8,
+"ah_listings":6,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6709,7 +6709,7 @@
 },
 {
 "ah_buyout_c":545000,
-"ah_listings":8,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7066,7 +7066,7 @@
 },
 {
 "ah_buyout_c":545000,
-"ah_listings":8,
+"ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -11034,7 +11034,7 @@
 },
 {
 "ah_buyout_c":39099,
-"ah_listings":3,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12565,7 +12565,7 @@
 },
 {
 "ah_buyout_c":1150032,
-"ah_listings":6,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -21159,8 +21159,8 @@
 ]
 },
 {
-"ah_buyout_c":2000000,
-"ah_listings":3,
+"ah_buyout_c":3000000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
