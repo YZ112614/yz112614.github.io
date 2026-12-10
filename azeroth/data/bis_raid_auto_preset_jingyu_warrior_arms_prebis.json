@@ -398,7 +398,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":123400,
-"ah_listings":7,
+"ah_listings":4,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -415,7 +415,7 @@
 },
 {
 "ah_buyout_c":129900,
-"ah_listings":33,
+"ah_listings":32,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15063.jpg",
@@ -432,7 +432,7 @@
 },
 {
 "ah_buyout_c":219800,
-"ah_listings":5,
+"ah_listings":6,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -449,7 +449,7 @@
 },
 {
 "ah_buyout_c":628500,
-"ah_listings":18,
+"ah_listings":21,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15062.jpg",
@@ -497,6 +497,23 @@
 "slot_ko":"가슴",
 "slug":"용-구리",
 "source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":3405100,
+"ah_listings":1,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/647.jpg",
+"ilvl":57,
+"ilvl_gain":null,
+"item_id":647,
+"name_ko":"명운검",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"주장비",
+"slug":"용-구리",
+"source_ko":"스트라솔름 · 하스싱어 포레스턴"
 },
 {
 "ah_buyout_c":6550000,
@@ -718,23 +735,6 @@
 "slot_ko":"다리",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 재봉술 제작"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/275740.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":275740,
-"name_ko":"자연의 순환 반지",
-"owner":"유집",
-"path_kind":"quest",
-"quality":"RARE",
-"slot_ko":"손가락 1",
-"slug":"한뼘-곁",
-"source_ko":"[필드 퀘스트] 하이잘 산 · 하이잘 산 마무리 임무"
 }
 ],
 "party_bis":[
@@ -1045,7 +1045,7 @@
 },
 {
 "ah_buyout_c":245098,
-"ah_listings":12,
+"ah_listings":11,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2204,8 +2204,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2701400,
-"ah_listings":4,
+"ah_buyout_c":2301400,
+"ah_listings":6,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4159,7 +4159,7 @@
 },
 {
 "ah_buyout_c":219800,
-"ah_listings":5,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12161,7 +12161,7 @@
 },
 {
 "ah_buyout_c":123400,
-"ah_listings":7,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -18984,7 +18984,7 @@
 },
 {
 "ah_buyout_c":129900,
-"ah_listings":33,
+"ah_listings":32,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -19969,7 +19969,7 @@
 },
 {
 "ah_buyout_c":628500,
-"ah_listings":18,
+"ah_listings":21,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -22707,8 +22707,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":3405100,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -23119,7 +23119,7 @@
 "quality":"RARE"
 },
 "ep_delta":333.9,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,

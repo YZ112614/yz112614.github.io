@@ -468,7 +468,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":219800,
-"ah_listings":5,
+"ah_listings":6,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -1115,7 +1115,7 @@
 },
 {
 "ah_buyout_c":245098,
-"ah_listings":12,
+"ah_listings":11,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2274,8 +2274,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2701400,
-"ah_listings":4,
+"ah_buyout_c":2301400,
+"ah_listings":6,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4229,7 +4229,7 @@
 },
 {
 "ah_buyout_c":219800,
-"ah_listings":5,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
