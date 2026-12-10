@@ -398,7 +398,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":120000,
-"ah_listings":12,
+"ah_listings":7,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -415,7 +415,7 @@
 },
 {
 "ah_buyout_c":136600,
-"ah_listings":38,
+"ah_listings":32,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15063.jpg",
@@ -431,8 +431,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":249998,
-"ah_listings":16,
+"ah_buyout_c":249999,
+"ah_listings":15,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -449,7 +449,7 @@
 },
 {
 "ah_buyout_c":627000,
-"ah_listings":10,
+"ah_listings":9,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15062.jpg",
@@ -463,6 +463,23 @@
 "slot_ko":"다리",
 "slug":"용-구리",
 "source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":1650000,
+"ah_listings":10,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/647.jpg",
+"ilvl":57,
+"ilvl_gain":null,
+"item_id":647,
+"name_ko":"명운검",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"주장비",
+"slug":"용-구리",
+"source_ko":"스트라솔름 · 하스싱어 포레스턴"
 },
 {
 "ah_buyout_c":1653400,
@@ -482,24 +499,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":1780000,
-"ah_listings":10,
-"class_color":"#C69B6D",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/647.jpg",
-"ilvl":57,
-"ilvl_gain":null,
-"item_id":647,
-"name_ko":"명운검",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"주장비",
-"slug":"용-구리",
-"source_ko":"스트라솔름 · 하스싱어 포레스턴"
-},
-{
-"ah_buyout_c":2770000,
+"ah_buyout_c":2750000,
 "ah_listings":6,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
@@ -516,7 +516,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2770000,
+"ah_buyout_c":2750000,
 "ah_listings":6,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -1045,7 +1045,7 @@
 },
 {
 "ah_buyout_c":320000,
-"ah_listings":6,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1375,7 +1375,7 @@
 },
 {
 "ah_buyout_c":990000,
-"ah_listings":3,
+"ah_listings":2,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4158,8 +4158,8 @@
 ]
 },
 {
-"ah_buyout_c":249998,
-"ah_listings":16,
+"ah_buyout_c":249999,
+"ah_listings":15,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6663,7 +6663,7 @@
 },
 {
 "ah_buyout_c":639900,
-"ah_listings":9,
+"ah_listings":7,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7020,7 +7020,7 @@
 },
 {
 "ah_buyout_c":639900,
-"ah_listings":9,
+"ah_listings":7,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -10413,7 +10413,7 @@
 ]
 },
 {
-"ah_buyout_c":2770000,
+"ah_buyout_c":2750000,
 "ah_listings":6,
 "alternatives":[
 {
@@ -12181,7 +12181,7 @@
 },
 {
 "ah_buyout_c":120000,
-"ah_listings":12,
+"ah_listings":7,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -17951,7 +17951,7 @@
 ]
 },
 {
-"ah_buyout_c":2770000,
+"ah_buyout_c":2750000,
 "ah_listings":6,
 "alternatives":[
 {
@@ -19004,7 +19004,7 @@
 },
 {
 "ah_buyout_c":136600,
-"ah_listings":38,
+"ah_listings":32,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -19989,7 +19989,7 @@
 },
 {
 "ah_buyout_c":627000,
-"ah_listings":10,
+"ah_listings":9,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -22727,7 +22727,7 @@
 ]
 },
 {
-"ah_buyout_c":1780000,
+"ah_buyout_c":1650000,
 "ah_listings":10,
 "alternatives":[
 {
