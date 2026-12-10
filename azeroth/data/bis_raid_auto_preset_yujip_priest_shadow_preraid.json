@@ -559,8 +559,25 @@
 },
 "non_dungeon_paths":[
 {
+"ah_buyout_c":31500,
+"ah_listings":1,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/10252.jpg",
+"ilvl":64,
+"ilvl_gain":null,
+"item_id":10252,
+"name_ko":"지배자 다리보호구",
+"owner":"유집",
+"path_kind":"ah",
+"quality":"UNCOMMON",
+"slot_ko":"다리",
+"slug":"한뼘-곁",
+"source_ko":"[경매장 · 착귀] 경매장 #110 (3골 15실 0코)"
+},
+{
 "ah_buyout_c":45000,
-"ah_listings":5,
+"ah_listings":4,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -577,7 +594,7 @@
 },
 {
 "ah_buyout_c":120000,
-"ah_listings":10,
+"ah_listings":5,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -627,8 +644,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2720000,
-"ah_listings":9,
+"ah_buyout_c":2700000,
+"ah_listings":8,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -644,7 +661,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":3500000,
+"ah_buyout_c":3490000,
 "ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -659,23 +676,6 @@
 "slot_ko":"발",
 "slug":"용-구리",
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
-},
-{
-"ah_buyout_c":7050000,
-"ah_listings":1,
-"class_color":"#C69B6D",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/12640.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":12640,
-"name_ko":"사자심장 투구",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"머리",
-"slug":"용-구리",
-"source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -801,23 +801,6 @@
 "ah_listings":0,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
-"icon_url":"api/icon/10252.jpg",
-"ilvl":64,
-"ilvl_gain":null,
-"item_id":10252,
-"name_ko":"지배자 다리보호구",
-"owner":"유집",
-"path_kind":"world_drop",
-"quality":"UNCOMMON",
-"slot_ko":"다리",
-"slug":"한뼘-곁",
-"source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
 "icon_url":"api/icon/21563.jpg",
 "ilvl":60,
 "ilvl_gain":null,
@@ -897,6 +880,23 @@
 "slot_ko":"주장비",
 "slug":"돌아온-여니누",
 "source_ko":"[알터랙 계곡 평판] 전장 평판(우호~확고) → 스톰파이크 병참장교"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#C69B6D",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/12640.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":12640,
+"name_ko":"사자심장 투구",
+"owner":"진규",
+"path_kind":"crafted",
+"quality":"EPIC",
+"slot_ko":"머리",
+"slug":"용-구리",
+"source_ko":"[전문기술 제작] 대장기술 제작"
 }
 ],
 "party_bis":[
@@ -2827,7 +2827,7 @@
 },
 {
 "ah_buyout_c":2701400,
-"ah_listings":3,
+"ah_listings":2,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3343,7 +3343,7 @@
 },
 {
 "ah_buyout_c":50000,
-"ah_listings":6,
+"ah_listings":8,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4058,8 +4058,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":479998,
-"ah_listings":8,
+"ah_buyout_c":459997,
+"ah_listings":9,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4289,8 +4289,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":550000,
+"ah_listings":1,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":{
@@ -4327,28 +4327,28 @@
 "name_en":"Compound Gloves",
 "name_ko":"Compound Gloves",
 "owned":false,
-"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 55골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 55골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 }
 ],
 "stats_vec":{
@@ -4364,14 +4364,14 @@
 "ep_delta":7.5,
 "item_id":287018,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (55골 0실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 55골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "required_level":47,
 "set_bonuses_ko":[],
@@ -5062,8 +5062,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":31500,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -5448,14 +5448,14 @@
 "ep_delta":-11.0,
 "item_id":10252,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (3골 15실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 3골 15실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 },
 "required_level":59,
 "set_bonuses_ko":[],
@@ -5501,35 +5501,35 @@
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
-"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (3골 15실 0코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (3골 15실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 3골 15실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 },
 "slot":"LEGS",
 "slot_ko":"다리",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (3골 15실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 3골 15실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 }
 ]
 },
 {
 "ah_buyout_c":45000,
-"ah_listings":5,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -10858,8 +10858,8 @@
 ]
 },
 {
-"ah_buyout_c":2720000,
-"ah_listings":9,
+"ah_buyout_c":2700000,
+"ah_listings":8,
 "alternatives":[
 {
 "ah_buyout_c":3700000,
@@ -12626,7 +12626,7 @@
 },
 {
 "ah_buyout_c":120000,
-"ah_listings":10,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16397,8 +16397,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7050000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16901,7 +16901,7 @@
 "quality":"RARE"
 },
 "ep_delta":24.6,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -21047,7 +21047,7 @@
 ]
 },
 {
-"ah_buyout_c":3500000,
+"ah_buyout_c":3490000,
 "ah_listings":2,
 "alternatives":[
 {
