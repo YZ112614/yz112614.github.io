@@ -461,7 +461,7 @@
 },
 {
 "ah_buyout_c":219800,
-"ah_listings":9,
+"ah_listings":7,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -478,7 +478,7 @@
 },
 {
 "ah_buyout_c":1150032,
-"ah_listings":6,
+"ah_listings":5,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252486.jpg",
@@ -2251,7 +2251,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2701400,
-"ah_listings":4,
+"ah_listings":2,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4205,7 +4205,7 @@
 },
 {
 "ah_buyout_c":219800,
-"ah_listings":9,
+"ah_listings":7,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6703,8 +6703,8 @@
 }
 },
 {
-"ah_buyout_c":454950,
-"ah_listings":5,
+"ah_buyout_c":544550,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6728,13 +6728,13 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (45골 49실 50코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (54골 45실 50코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (45골 49실 50코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (54골 45실 50코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 45골 49실 50코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 54골 45실 50코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -6744,9 +6744,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (45골 49실 50코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (54골 45실 50코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 45골 49실 50코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 54골 45실 50코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -6767,9 +6767,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (45골 49실 50코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (54골 45실 50코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 45골 49실 50코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 54골 45실 50코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7060,8 +7060,8 @@
 }
 },
 {
-"ah_buyout_c":454950,
-"ah_listings":5,
+"ah_buyout_c":544550,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7085,13 +7085,13 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (45골 49실 50코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (54골 45실 50코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (45골 49실 50코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (54골 45실 50코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 45골 49실 50코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 54골 45실 50코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7101,9 +7101,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (45골 49실 50코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (54골 45실 50코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 45골 49실 50코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 54골 45실 50코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7124,9 +7124,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (45골 49실 50코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (54골 45실 50코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 45골 49실 50코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 54골 45실 50코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -10089,7 +10089,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2701400,
-"ah_listings":4,
+"ah_listings":2,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -12525,7 +12525,7 @@
 },
 {
 "ah_buyout_c":1150032,
-"ah_listings":6,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
