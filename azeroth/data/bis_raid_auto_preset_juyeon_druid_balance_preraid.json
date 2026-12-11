@@ -444,7 +444,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":36959,
-"ah_listings":6,
+"ah_listings":7,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10256.jpg",
@@ -461,7 +461,7 @@
 },
 {
 "ah_buyout_c":219800,
-"ah_listings":2,
+"ah_listings":1,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -477,7 +477,7 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":1199999,
+"ah_buyout_c":1199998,
 "ah_listings":8,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
@@ -1090,8 +1090,8 @@
 }
 },
 {
-"ah_buyout_c":249998,
-"ah_listings":5,
+"ah_buyout_c":249990,
+"ah_listings":8,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1115,13 +1115,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (24골 99실 98코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (24골 99실 90코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 99실 98코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 99실 90코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 24골 99실 98코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 24골 99실 90코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1131,9 +1131,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 99실 98코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 99실 90코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 24골 99실 98코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 24골 99실 90코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1156,9 +1156,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 99실 98코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 99실 90코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 24골 99실 98코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 24골 99실 90코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -4205,7 +4205,7 @@
 },
 {
 "ah_buyout_c":219800,
-"ah_listings":2,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -11009,7 +11009,7 @@
 },
 {
 "ah_buyout_c":36959,
-"ah_listings":6,
+"ah_listings":7,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12524,7 +12524,7 @@
 ]
 },
 {
-"ah_buyout_c":1199999,
+"ah_buyout_c":1199998,
 "ah_listings":8,
 "alternatives":[
 {
