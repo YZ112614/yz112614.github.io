@@ -560,7 +560,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":39700,
-"ah_listings":7,
+"ah_listings":8,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10247.jpg",
@@ -577,7 +577,7 @@
 },
 {
 "ah_buyout_c":41100,
-"ah_listings":4,
+"ah_listings":5,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10252.jpg",
@@ -594,7 +594,7 @@
 },
 {
 "ah_buyout_c":100000,
-"ah_listings":12,
+"ah_listings":7,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -610,8 +610,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":379796,
-"ah_listings":7,
+"ah_buyout_c":390000,
+"ah_listings":3,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/14136.jpg",
@@ -644,7 +644,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2500000,
+"ah_buyout_c":2490000,
 "ah_listings":7,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -661,8 +661,8 @@
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
 },
 {
-"ah_buyout_c":2560000,
-"ah_listings":2,
+"ah_buyout_c":2550000,
+"ah_listings":3,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -1252,8 +1252,8 @@
 }
 },
 {
-"ah_buyout_c":29999,
-"ah_listings":17,
+"ah_buyout_c":29898,
+"ah_listings":21,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -2827,7 +2827,7 @@
 },
 {
 "ah_buyout_c":2181400,
-"ah_listings":5,
+"ah_listings":3,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":{
@@ -3072,8 +3072,8 @@
 ]
 },
 {
-"ah_buyout_c":379796,
-"ah_listings":7,
+"ah_buyout_c":390000,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -4058,8 +4058,8 @@
 "ah_listings":1,
 "alternatives":[
 {
-"ah_buyout_c":537776,
-"ah_listings":3,
+"ah_buyout_c":677777,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -5063,7 +5063,7 @@
 },
 {
 "ah_buyout_c":41100,
-"ah_listings":4,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -5529,7 +5529,7 @@
 },
 {
 "ah_buyout_c":39700,
-"ah_listings":7,
+"ah_listings":8,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -8842,7 +8842,7 @@
 "total_slots":16
 },
 {
-"auto_match_reason":"특성(조화 6 / 야성 24 / 회복 8) 기준 야성 표범 딜러 자동 매칭",
+"auto_match_reason":"특성(조화 7 / 야성 24 / 회복 8) 기준 야성 표범 딜러 자동 매칭",
 "available_presets":[
 {
 "label_ko":"야성 표범 딜러 (프리레이드 BiS)",
@@ -8906,7 +8906,7 @@
 "class_en":"DRUID",
 "class_ko":"드루이드",
 "completion_pct":0.0,
-"level":47,
+"level":48,
 "name":"돌아온 여니누",
 "owned_count":0,
 "owner":"주연",
@@ -10833,11 +10833,11 @@
 ]
 },
 {
-"ah_buyout_c":2560000,
-"ah_listings":2,
+"ah_buyout_c":2550000,
+"ah_listings":3,
 "alternatives":[
 {
-"ah_buyout_c":3699999,
+"ah_buyout_c":3599998,
 "ah_listings":12,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
@@ -12606,7 +12606,7 @@
 },
 {
 "ah_buyout_c":100000,
-"ah_listings":12,
+"ah_listings":7,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12725,7 +12725,7 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":5,
+"ah_listings":4,
 "alt_role_ko":"인던·퀘스트",
 "coupled_swap":{
 "companion":{
@@ -16056,7 +16056,7 @@
 "tree_split_ko":"조화 8 / 야성 33 / 회복 10"
 }
 ],
-"armory_talent_summary":"조화 6 / 야성 24 / 회복 8",
+"armory_talent_summary":"조화 7 / 야성 24 / 회복 8",
 "cap_gauges":[
 {
 "bis_preset_pct":2.0,
@@ -21027,7 +21027,7 @@
 ]
 },
 {
-"ah_buyout_c":2500000,
+"ah_buyout_c":2490000,
 "ah_listings":7,
 "alternatives":[
 {
