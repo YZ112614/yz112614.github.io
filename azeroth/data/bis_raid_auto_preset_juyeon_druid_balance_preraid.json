@@ -460,8 +460,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (3골 69실 59코)"
 },
 {
-"ah_buyout_c":219800,
-"ah_listings":2,
+"ah_buyout_c":250000,
+"ah_listings":4,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -477,8 +477,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":1177777,
-"ah_listings":10,
+"ah_buyout_c":1157777,
+"ah_listings":9,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252486.jpg",
@@ -494,8 +494,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2950000,
-"ah_listings":3,
+"ah_buyout_c":2900000,
+"ah_listings":4,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -509,6 +509,23 @@
 "slot_ko":"발",
 "slug":"용-구리",
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
+},
+{
+"ah_buyout_c":6500000,
+"ah_listings":1,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/12640.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":12640,
+"name_ko":"사자심장 투구",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"머리",
+"slug":"용-구리",
+"source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -764,23 +781,6 @@
 "slot_ko":"장신구 2",
 "slug":"한뼘-곁",
 "source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/249454.jpg",
-"ilvl":50,
-"ilvl_gain":null,
-"item_id":249454,
-"name_ko":"꿈지팡이",
-"owner":"유집",
-"path_kind":"crafted",
-"quality":"RARE",
-"slot_ko":"주장비",
-"slug":"한뼘-곁",
-"source_ko":"[전문기술 제작] 마법부여 제작"
 }
 ],
 "party_bis":[
@@ -1090,8 +1090,8 @@
 }
 },
 {
-"ah_buyout_c":249000,
-"ah_listings":13,
+"ah_buyout_c":247700,
+"ah_listings":14,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1115,13 +1115,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (24골 90실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (24골 77실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 90실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 77실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 24골 90실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 24골 77실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1131,9 +1131,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 90실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 77실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 24골 90실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 24골 77실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1156,9 +1156,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 90실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (24골 77실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 24골 90실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 24골 77실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1421,7 +1421,7 @@
 },
 {
 "ah_buyout_c":975900,
-"ah_listings":5,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2250,8 +2250,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2301400,
-"ah_listings":5,
+"ah_buyout_c":2351400,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4204,8 +4204,8 @@
 ]
 },
 {
-"ah_buyout_c":219800,
-"ah_listings":2,
+"ah_buyout_c":250000,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6704,7 +6704,7 @@
 },
 {
 "ah_buyout_c":539999,
-"ah_listings":5,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7061,7 +7061,7 @@
 },
 {
 "ah_buyout_c":539999,
-"ah_listings":5,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -10088,8 +10088,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2301400,
-"ah_listings":5,
+"ah_buyout_c":2351400,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11720,8 +11720,8 @@
 }
 },
 {
-"ah_buyout_c":3000000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":{
@@ -11758,28 +11758,28 @@
 "name_en":"Compound Gloves",
 "name_ko":"Compound Gloves",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (300골 0실 0코)",
+"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (300골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 300골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (300골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 300골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 }
 ],
 "stats_vec":{
@@ -11795,14 +11795,14 @@
 "ep_delta":22.5,
 "item_id":287018,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (300골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 300골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "required_level":47,
 "set_bonuses_ko":[],
@@ -12524,8 +12524,8 @@
 ]
 },
 {
-"ah_buyout_c":1177777,
-"ah_listings":10,
+"ah_buyout_c":1157777,
+"ah_listings":9,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16469,8 +16469,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":6500000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16973,7 +16973,7 @@
 "quality":"RARE"
 },
 "ep_delta":24.6,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -21119,8 +21119,8 @@
 ]
 },
 {
-"ah_buyout_c":2950000,
-"ah_listings":3,
+"ah_buyout_c":2900000,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":null,
