@@ -483,8 +483,8 @@
 },
 "non_dungeon_paths":[
 {
-"ah_buyout_c":219800,
-"ah_listings":1,
+"ah_buyout_c":219799,
+"ah_listings":3,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -1131,7 +1131,7 @@
 },
 {
 "ah_buyout_c":249990,
-"ah_listings":8,
+"ah_listings":10,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1460,8 +1460,8 @@
 }
 },
 {
-"ah_buyout_c":976000,
-"ah_listings":4,
+"ah_buyout_c":796000,
+"ah_listings":6,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1485,13 +1485,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (97골 60실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (79골 60실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (97골 60실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (79골 60실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 97골 60실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 79골 60실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1501,9 +1501,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (97골 60실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (79골 60실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 97골 60실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 79골 60실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1524,9 +1524,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (97골 60실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (79골 60실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 97골 60실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 79골 60실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -4244,8 +4244,8 @@
 ]
 },
 {
-"ah_buyout_c":219800,
-"ah_listings":1,
+"ah_buyout_c":219799,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6744,7 +6744,7 @@
 },
 {
 "ah_buyout_c":539999,
-"ah_listings":7,
+"ah_listings":6,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7101,7 +7101,7 @@
 },
 {
 "ah_buyout_c":539999,
-"ah_listings":7,
+"ah_listings":6,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -10808,7 +10808,7 @@
 },
 {
 "ah_buyout_c":32800,
-"ah_listings":4,
+"ah_listings":3,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -15028,8 +15028,8 @@
 }
 },
 {
-"ah_buyout_c":310000,
-"ah_listings":4,
+"ah_buyout_c":280000,
+"ah_listings":8,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -15053,13 +15053,13 @@
 "name_en":"Warden Staff",
 "name_ko":"교도관 지팡이",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (31골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (28골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (31골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (28골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 31골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 28골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -15069,9 +15069,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (31골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (28골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 31골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 28골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -15094,9 +15094,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (31골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (28골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 31골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 28골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
