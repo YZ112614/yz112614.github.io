@@ -448,7 +448,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":123400,
-"ah_listings":7,
+"ah_listings":6,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -460,6 +460,40 @@
 "path_kind":"ah",
 "quality":"RARE",
 "slot_ko":"다리",
+"slug":"돌아온-여니누",
+"source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":219800,
+"ah_listings":3,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/19047.jpg",
+"ilvl":58,
+"ilvl_gain":null,
+"item_id":19047,
+"name_ko":"나무구렁의 지혜",
+"owner":"유집",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"허리",
+"slug":"한뼘-곁",
+"source_ko":"[전문기술 제작] 재봉술 제작"
+},
+{
+"ah_buyout_c":1553400,
+"ah_listings":1,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/19049.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":19049,
+"name_ko":"나무구렁일족 장갑",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"손",
 "slug":"돌아온-여니누",
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
@@ -481,8 +515,8 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (180골 15실 0코)"
 },
 {
-"ah_buyout_c":2690000,
-"ah_listings":4,
+"ah_buyout_c":2680000,
+"ah_listings":3,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -706,23 +740,6 @@
 "ah_listings":0,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
-"icon_url":"api/icon/19047.jpg",
-"ilvl":58,
-"ilvl_gain":null,
-"item_id":19047,
-"name_ko":"나무구렁의 지혜",
-"owner":"유집",
-"path_kind":"crafted",
-"quality":"RARE",
-"slot_ko":"허리",
-"slug":"한뼘-곁",
-"source_ko":"[전문기술 제작] 재봉술 제작"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
 "icon_url":"api/icon/14137.jpg",
 "ilvl":58,
 "ilvl_gain":null,
@@ -768,23 +785,6 @@
 "slot_ko":"손가락 2",
 "slug":"한뼘-곁",
 "source_ko":"[필드 퀘스트] 하이잘 산 · 제레만에게 보고"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/272439.jpg",
-"ilvl":65,
-"ilvl_gain":null,
-"item_id":272439,
-"name_ko":"평온의 지대",
-"owner":"유집",
-"path_kind":"vendor",
-"quality":"RARE",
-"slot_ko":"장신구 2",
-"slug":"한뼘-곁",
-"source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환"
 }
 ],
 "party_bis":[
@@ -1095,7 +1095,7 @@
 },
 {
 "ah_buyout_c":249998,
-"ah_listings":6,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2254,8 +2254,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":2801400,
+"ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4208,8 +4208,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":219800,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6707,7 +6707,7 @@
 }
 },
 {
-"ah_buyout_c":539999,
+"ah_buyout_c":534040,
 "ah_listings":8,
 "alt_role_ko":"차선",
 "coupled_swap":{
@@ -6732,13 +6732,13 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (53골 99실 99코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (53골 40실 40코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 99실 99코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 40실 40코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 53골 99실 99코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 53골 40실 40코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -6748,9 +6748,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 99실 99코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 40실 40코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 53골 99실 99코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 53골 40실 40코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -6771,9 +6771,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 99실 99코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 40실 40코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 53골 99실 99코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 53골 40실 40코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7064,7 +7064,7 @@
 }
 },
 {
-"ah_buyout_c":539999,
+"ah_buyout_c":534040,
 "ah_listings":8,
 "alt_role_ko":"차선",
 "coupled_swap":{
@@ -7089,13 +7089,13 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (53골 99실 99코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (53골 40실 40코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 99실 99코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 40실 40코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 53골 99실 99코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 53골 40실 40코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7105,9 +7105,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 99실 99코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 40실 40코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 53골 99실 99코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 53골 40실 40코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7128,9 +7128,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 99실 99코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (53골 40실 40코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 53골 99실 99코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 53골 40실 40코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -10438,8 +10438,8 @@
 ]
 },
 {
-"ah_buyout_c":2690000,
-"ah_listings":4,
+"ah_buyout_c":2680000,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":3790000,
@@ -11302,8 +11302,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":1553400,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -11696,7 +11696,7 @@
 "quality":"RARE"
 },
 "ep_delta":22.1,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -12211,7 +12211,7 @@
 },
 {
 "ah_buyout_c":123400,
-"ah_listings":7,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":null,
