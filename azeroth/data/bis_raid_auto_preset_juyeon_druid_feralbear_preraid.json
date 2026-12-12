@@ -484,7 +484,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":250000,
-"ah_listings":7,
+"ah_listings":4,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -518,7 +518,7 @@
 },
 {
 "ah_buyout_c":2255000,
-"ah_listings":6,
+"ah_listings":5,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -551,7 +551,24 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":6100000,
+"ah_buyout_c":6000000,
+"ah_listings":3,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/14557.jpg",
+"ilvl":63,
+"ilvl_gain":null,
+"item_id":14557,
+"name_ko":"스톰윈드의 사자 뿔피리",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"장신구 2",
+"slug":"돌아온-여니누",
+"source_ko":"[월드 드랍] 월드 드랍 (착용 시 귀속)"
+},
+{
+"ah_buyout_c":6000000,
 "ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
@@ -566,23 +583,6 @@
 "slot_ko":"머리",
 "slug":"용-구리",
 "source_ko":"[전문기술 제작] 대장기술 제작"
-},
-{
-"ah_buyout_c":6800000,
-"ah_listings":2,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/14557.jpg",
-"ilvl":63,
-"ilvl_gain":null,
-"item_id":14557,
-"name_ko":"스톰윈드의 사자 뿔피리",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"장신구 2",
-"slug":"돌아온-여니누",
-"source_ko":"[월드 드랍] 월드 드랍 (착용 시 귀속)"
 },
 {
 "ah_buyout_c":null,
@@ -1130,8 +1130,8 @@
 }
 },
 {
-"ah_buyout_c":185000,
-"ah_listings":9,
+"ah_buyout_c":183000,
+"ah_listings":10,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1155,13 +1155,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (18골 50실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (18골 30실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 30실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 18골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 18골 30실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1171,9 +1171,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 30실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 18골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 18골 30실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1196,9 +1196,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 50실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 30실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 18골 50실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 18골 30실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1460,8 +1460,8 @@
 }
 },
 {
-"ah_buyout_c":905900,
-"ah_listings":1,
+"ah_buyout_c":850000,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1485,13 +1485,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (90골 59실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (85골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (90골 59실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (85골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 90골 59실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 85골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1501,9 +1501,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (90골 59실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (85골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 90골 59실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 85골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1524,9 +1524,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (90골 59실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (85골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 90골 59실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 85골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -2291,7 +2291,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2001400,
-"ah_listings":7,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4245,7 +4245,7 @@
 },
 {
 "ah_buyout_c":250000,
-"ah_listings":7,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6744,7 +6744,7 @@
 },
 {
 "ah_buyout_c":600000,
-"ah_listings":14,
+"ah_listings":12,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7101,7 +7101,7 @@
 },
 {
 "ah_buyout_c":600000,
-"ah_listings":14,
+"ah_listings":12,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -8824,8 +8824,8 @@
 }
 },
 {
-"ah_buyout_c":350000,
-"ah_listings":2,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -8849,28 +8849,28 @@
 "name_en":"Defias Enforcer's Mask",
 "name_ko":"Defias Enforcer's Mask",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (35골 0실 0코)",
+"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (35골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 35골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (35골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 35골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 }
 ],
 "stats_vec":{
@@ -8885,14 +8885,14 @@
 "ep_delta":22.9,
 "item_id":287019,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (35골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 35골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "required_level":48,
 "set_bonuses_ko":[],
@@ -9749,8 +9749,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":341000,
+"ah_listings":1,
 "alt_role_ko":"인던·퀘스트",
 "coupled_swap":{
 "companion":{
@@ -10809,7 +10809,7 @@
 },
 {
 "ah_buyout_c":97100,
-"ah_listings":3,
+"ah_listings":2,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -14297,8 +14297,8 @@
 ]
 },
 {
-"ah_buyout_c":6800000,
-"ah_listings":2,
+"ah_buyout_c":6000000,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -15029,7 +15029,7 @@
 }
 },
 {
-"ah_buyout_c":409900,
+"ah_buyout_c":409800,
 "ah_listings":7,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
@@ -15054,13 +15054,13 @@
 "name_en":"Warden Staff",
 "name_ko":"교도관 지팡이",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (40골 99실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (40골 98실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 99실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 98실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 40골 99실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 40골 98실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -15070,9 +15070,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 99실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 98실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 40골 99실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 40골 98실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -15095,9 +15095,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 99실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 98실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 40골 99실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 40골 98실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -16009,7 +16009,7 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":6100000,
+"ah_buyout_c":6000000,
 "ah_listings":2,
 "alternatives":[
 {
@@ -20660,7 +20660,7 @@
 },
 {
 "ah_buyout_c":2255000,
-"ah_listings":6,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
