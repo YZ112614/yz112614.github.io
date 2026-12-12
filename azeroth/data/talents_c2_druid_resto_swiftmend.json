@@ -67,21 +67,21 @@
 "class_color":"#FF7C0A",
 "class_en":"DRUID",
 "class_ko":"드루이드",
-"level":48,
-"max_talent_points_at_level":39,
+"level":49,
+"max_talent_points_at_level":40,
 "name":"돌아온 여니누",
 "owner":"주연",
 "slug":"돌아온-여니누"
 },
 "decoded":{
 "class_en":"DRUID",
-"current_split_ko":"조화 7 / 야성 24 / 회복 8",
-"extra_points":29,
+"current_split_ko":"조화 7 / 야성 25 / 회복 8",
+"extra_points":30,
 "matched_points":10,
 "need_points":41,
 "talents_string":"05302--5553035123113031",
 "target_split_ko":"조화 10 / 야성 0 / 회복 41",
-"total_current_points":39,
+"total_current_points":40,
 "total_target_points":51,
 "trees":[
 {
@@ -508,9 +508,9 @@
 "tree_index":0
 },
 {
-"armory_spent_points":24,
+"armory_spent_points":25,
 "background_url":"https://wow.zamimg.com/images/wow/talents/backgrounds/tbc/281.jpg",
-"current_points":24,
+"current_points":25,
 "max_row":6,
 "name_en":"Feral Combat",
 "name_ko":"야성",
@@ -675,8 +675,8 @@
 },
 {
 "col":0,
-"current_desc_ko":"칼날 발톱에 소비되는 기력이 6만큼, 가르기에 소비되는 분노가 1만큼 감소합니다.",
-"current_rank":1,
+"current_desc_ko":"칼날 발톱에 소비되는 기력이 12만큼, 가르기에 소비되는 분노가 2만큼 감소합니다.",
+"current_rank":2,
 "definition_id":134406,
 "diff_status":"extra",
 "field_name":"shreddingAttacks",
@@ -686,7 +686,7 @@
 "max_points":3,
 "name_en":"Shredding Attacks",
 "name_ko":"죽음의 발톱",
-"next_desc_ko":"칼날 발톱에 소비되는 기력이 12만큼, 가르기에 소비되는 분노가 2만큼 감소합니다.",
+"next_desc_ko":"칼날 발톱에 소비되는 기력이 18만큼, 가르기에 소비되는 분노가 3만큼 감소합니다.",
 "prereq_col":null,
 "prereq_row":null,
 "rank_descriptions":{

@@ -500,25 +500,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":600000,
-"ah_listings":1,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/287040.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":287040,
-"name_ko":"Dinosaur Hide Belt",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"RARE",
-"slot_ko":"허리",
-"slug":"돌아온-여니누",
-"source_ko":"[경매장 · 착귀] 경매장 #110 (60골 0실 0코)"
-},
-{
-"ah_buyout_c":2225000,
-"ah_listings":5,
+"ah_buyout_c":2205000,
+"ah_listings":3,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -568,8 +551,8 @@
 "source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
-"ah_buyout_c":6800000,
-"ah_listings":2,
+"ah_buyout_c":7000000,
+"ah_listings":1,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/14557.jpg",
@@ -621,23 +604,6 @@
 {
 "ah_buyout_c":null,
 "ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/275609.jpg",
-"ilvl":58,
-"ilvl_gain":19,
-"item_id":275609,
-"name_ko":"무리지기의 발보호구",
-"owner":"유집",
-"path_kind":"crafted",
-"quality":"RARE",
-"slot_ko":"발",
-"slug":"한뼘-곁",
-"source_ko":"[전문기술 제작] 재봉술 제작"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/10418.jpg",
@@ -651,6 +617,40 @@
 "slot_ko":"장신구 1",
 "slug":"돌아온-여니누",
 "source_ko":"[전문기술 퀘스트] 대장기술 직업 퀘스트 · 잃어버린 물건"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/15855.jpg",
+"ilvl":60,
+"ilvl_gain":15,
+"item_id":15855,
+"name_ko":"보호의 반지",
+"owner":"주연",
+"path_kind":"quest",
+"quality":"RARE",
+"slot_ko":"손가락 1",
+"slug":"돌아온-여니누",
+"source_ko":"[필드 퀘스트] 동부 역병지대 · 숨겨진 보물"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/275609.jpg",
+"ilvl":58,
+"ilvl_gain":13,
+"item_id":275609,
+"name_ko":"무리지기의 발보호구",
+"owner":"유집",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"발",
+"slug":"한뼘-곁",
+"source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -825,7 +825,7 @@
 ],
 "party_bis":[
 {
-"auto_match_reason":"특성(수양 21 / 신성 18) 기준 신성·수양 힐러 자동 매칭",
+"auto_match_reason":"특성(수양 22 / 신성 18) 기준 신성·수양 힐러 자동 매칭",
 "available_presets":[
 {
 "label_ko":"신성·수양 힐러 (프리레이드 BiS)",
@@ -848,7 +848,7 @@
 "class_en":"PRIEST",
 "class_ko":"사제",
 "completion_pct":0.0,
-"level":48,
+"level":49,
 "name":"한뼘 곁",
 "owned_count":0,
 "owner":"유집",
@@ -1130,7 +1130,7 @@
 }
 },
 {
-"ah_buyout_c":180000,
+"ah_buyout_c":170000,
 "ah_listings":9,
 "alt_role_ko":"차선",
 "coupled_swap":{
@@ -1155,13 +1155,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (18골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (17골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (17골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 18골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 17골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1171,9 +1171,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (17골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 18골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 17골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1196,9 +1196,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (17골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 18골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 17골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -2290,8 +2290,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2151400,
-"ah_listings":2,
+"ah_buyout_c":2001400,
+"ah_listings":10,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -3230,7 +3230,7 @@
 "cap_warning":null,
 "cur_ep":37.1,
 "current":{
-"enchant":null,
+"enchant":"마법부여: 지능 +4",
 "icon_url":"api/icon/9415.jpg",
 "item_id":9415,
 "item_level":0,
@@ -3786,7 +3786,7 @@
 "ep":55.5,
 "ep_pct_of_bis":149.2,
 "ep_vs_bis":18.3,
-"ep_vs_cur":36.3,
+"ep_vs_cur":55.5,
 "forever_verified":true,
 "icon_url":"api/icon/20717.jpg",
 "ilvl":63,
@@ -3835,7 +3835,7 @@
 "armor_ko":"방어도 56",
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":36.3,
+"ep_delta":55.5,
 "item_id":20717,
 "provenance":{
 "already_completed":false,
@@ -3855,13 +3855,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":36.0,
-"delta_str":"+36",
+"delta":51.0,
+"delta_str":"+51",
 "stat_ko":"치유량"
 },
 {
-"delta":2.0,
-"delta_str":"+2",
+"delta":17.0,
+"delta_str":"+17",
 "stat_ko":"주문력"
 },
 {
@@ -3875,13 +3875,13 @@
 "stat_ko":"지능"
 },
 {
-"delta":-7.0,
-"delta_str":"-7",
+"delta":5.0,
+"delta_str":"+5",
 "stat_ko":"정신력"
 },
 {
-"delta":16.0,
-"delta_str":"+16",
+"delta":18.0,
+"delta_str":"+18",
 "stat_ko":"방어도"
 }
 ],
@@ -3914,7 +3914,7 @@
 "ep":41.3,
 "ep_pct_of_bis":111.0,
 "ep_vs_bis":4.1,
-"ep_vs_cur":22.1,
+"ep_vs_cur":41.3,
 "forever_verified":true,
 "icon_url":"api/icon/18409.jpg",
 "ilvl":62,
@@ -3954,7 +3954,7 @@
 "armor_ko":"방어도 55",
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":22.1,
+"ep_delta":41.3,
 "item_id":18409,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -3970,13 +3970,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":18.0,
-"delta_str":"+18",
+"delta":33.0,
+"delta_str":"+33",
 "stat_ko":"치유량"
 },
 {
-"delta":-4.0,
-"delta_str":"-4",
+"delta":11.0,
+"delta_str":"+11",
 "stat_ko":"주문력"
 },
 {
@@ -3990,13 +3990,8 @@
 "stat_ko":"지능"
 },
 {
-"delta":-12.0,
-"delta_str":"-12",
-"stat_ko":"정신력"
-},
-{
-"delta":15.0,
-"delta_str":"+15",
+"delta":17.0,
+"delta_str":"+17",
 "stat_ko":"방어도"
 }
 ],
@@ -4028,7 +4023,7 @@
 "ep":34.8,
 "ep_pct_of_bis":93.5,
 "ep_vs_bis":-2.4,
-"ep_vs_cur":15.6,
+"ep_vs_cur":34.8,
 "forever_verified":false,
 "icon_url":"api/icon/273925.jpg",
 "ilvl":60,
@@ -4070,7 +4065,7 @@
 "armor_ko":"방어도 58",
 "binding_ko":null,
 "effects_ko":[],
-"ep_delta":15.6,
+"ep_delta":34.8,
 "item_id":273925,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -4086,13 +4081,13 @@
 "set_name_ko":"Vestments of Conviction",
 "stat_deltas_ko":[
 {
-"delta":5.0,
-"delta_str":"+5",
+"delta":20.0,
+"delta_str":"+20",
 "stat_ko":"치유량"
 },
 {
-"delta":-9.0,
-"delta_str":"-9",
+"delta":6.0,
+"delta_str":"+6",
 "stat_ko":"주문력"
 },
 {
@@ -4111,8 +4106,8 @@
 "stat_ko":"지능"
 },
 {
-"delta":-1.0,
-"delta_str":"-1",
+"delta":11.0,
+"delta_str":"+11",
 "stat_ko":"정신력"
 }
 ],
@@ -4148,7 +4143,7 @@
 "armor_ko":"방어도 49",
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":18.0,
+"ep_delta":37.2,
 "item_id":254095,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -4164,13 +4159,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":14.0,
-"delta_str":"+14",
+"delta":29.0,
+"delta_str":"+29",
 "stat_ko":"치유량"
 },
 {
-"delta":-5.0,
-"delta_str":"-5",
+"delta":10.0,
+"delta_str":"+10",
 "stat_ko":"주문력"
 },
 {
@@ -4184,13 +4179,13 @@
 "stat_ko":"지능"
 },
 {
-"delta":-4.0,
-"delta_str":"-4",
+"delta":8.0,
+"delta_str":"+8",
 "stat_ko":"정신력"
 },
 {
-"delta":9.0,
-"delta_str":"+9",
+"delta":11.0,
+"delta_str":"+11",
 "stat_ko":"방어도"
 }
 ],
@@ -4205,16 +4200,16 @@
 "weapon_line_ko":null
 },
 "cap_warning":null,
-"cur_ep":19.2,
+"cur_ep":0.0,
 "current":{
-"enchant":"마법부여: 주문력 +4 / 방어도 +24",
-"icon_url":"api/icon/275021.jpg",
-"item_id":275021,
+"enchant":null,
+"icon_url":"api/icon/14272.jpg",
+"item_id":14272,
 "item_level":0,
-"name_ko":"수감자의 손등싸개",
-"quality":"RARE"
+"name_ko":"장로의 가이아 장갑",
+"quality":"UNCOMMON"
 },
-"ep_delta":18.0,
+"ep_delta":37.2,
 "expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
@@ -5254,7 +5249,7 @@
 "ep":36.7,
 "ep_pct_of_bis":83.8,
 "ep_vs_bis":-7.1,
-"ep_vs_cur":null,
+"ep_vs_cur":23.5,
 "forever_verified":true,
 "icon_url":"api/icon/13282.jpg",
 "ilvl":59,
@@ -5302,7 +5297,7 @@
 "armor_ko":"방어도 58",
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":null,
+"ep_delta":23.5,
 "item_id":13282,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -5320,7 +5315,33 @@
 "required_level":54,
 "set_bonuses_ko":[],
 "set_name_ko":null,
-"stat_deltas_ko":[],
+"stat_deltas_ko":[
+{
+"delta":18.0,
+"delta_str":"+18",
+"stat_ko":"치유량"
+},
+{
+"delta":1.0,
+"delta_str":"+1",
+"stat_ko":"주문력"
+},
+{
+"delta":2.0,
+"delta_str":"+2",
+"stat_ko":"지능"
+},
+{
+"delta":13.0,
+"delta_str":"+13",
+"stat_ko":"정신력"
+},
+{
+"delta":17.0,
+"delta_str":"+17",
+"stat_ko":"방어도"
+}
+],
 "stats_ko":[
 "체력 +13",
 "지능 +13",
@@ -5348,7 +5369,7 @@
 "ep":36.5,
 "ep_pct_of_bis":83.3,
 "ep_vs_bis":-7.3,
-"ep_vs_cur":null,
+"ep_vs_cur":23.3,
 "forever_verified":true,
 "icon_url":"api/icon/18507.jpg",
 "ilvl":62,
@@ -5399,7 +5420,7 @@
 "effects_ko":[
 "착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 26만큼 증가합니다."
 ],
-"ep_delta":null,
+"ep_delta":23.3,
 "item_id":18507,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -5417,7 +5438,38 @@
 "required_level":57,
 "set_bonuses_ko":[],
 "set_name_ko":null,
-"stat_deltas_ko":[],
+"stat_deltas_ko":[
+{
+"delta":18.0,
+"delta_str":"+18",
+"stat_ko":"치유량"
+},
+{
+"delta":1.0,
+"delta_str":"+1",
+"stat_ko":"주문력"
+},
+{
+"delta":12.0,
+"delta_str":"+12",
+"stat_ko":"체력"
+},
+{
+"delta":1.0,
+"delta_str":"+1",
+"stat_ko":"지능"
+},
+{
+"delta":11.0,
+"delta_str":"+11",
+"stat_ko":"정신력"
+},
+{
+"delta":19.0,
+"delta_str":"+19",
+"stat_ko":"방어도"
+}
+],
 "stats_ko":[
 "체력 +12",
 "지능 +12",
@@ -5445,7 +5497,7 @@
 "ep":35.7,
 "ep_pct_of_bis":81.5,
 "ep_vs_bis":-8.1,
-"ep_vs_cur":null,
+"ep_vs_cur":22.5,
 "forever_verified":true,
 "icon_url":"api/icon/226952.jpg",
 "ilvl":60,
@@ -5506,7 +5558,7 @@
 "착용 효과: 모든 주문 및 효과에 의한 치유량이 최대 29만큼 증가합니다.",
 "착용 효과: 매 5초마다 4의 마나가 회복됩니다."
 ],
-"ep_delta":null,
+"ep_delta":22.5,
 "item_id":226952,
 "provenance":{
 "content_tag":"0.5티어 · 3단계",
@@ -5533,7 +5585,38 @@
 "(8) 세트 효과: 방어도 +200"
 ],
 "set_name_ko":"고결의 의복",
-"stat_deltas_ko":[],
+"stat_deltas_ko":[
+{
+"delta":12.0,
+"delta_str":"+12",
+"stat_ko":"치유량"
+},
+{
+"delta":-1.0,
+"delta_str":"-1",
+"stat_ko":"주문력"
+},
+{
+"delta":2.0,
+"delta_str":"+2",
+"stat_ko":"5초당 마나(MP5)"
+},
+{
+"delta":11.0,
+"delta_str":"+11",
+"stat_ko":"체력"
+},
+{
+"delta":2.0,
+"delta_str":"+2",
+"stat_ko":"지능"
+},
+{
+"delta":20.0,
+"delta_str":"+20",
+"stat_ko":"정신력"
+}
+],
 "stats_ko":[
 "체력 +12",
 "지능 +13",
@@ -5561,7 +5644,7 @@
 "armor_ko":"방어도 57",
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":null,
+"ep_delta":30.6,
 "item_id":275609,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -5575,7 +5658,33 @@
 "required_level":53,
 "set_bonuses_ko":[],
 "set_name_ko":null,
-"stat_deltas_ko":[],
+"stat_deltas_ko":[
+{
+"delta":35.0,
+"delta_str":"+35",
+"stat_ko":"치유량"
+},
+{
+"delta":6.0,
+"delta_str":"+6",
+"stat_ko":"주문력"
+},
+{
+"delta":10.0,
+"delta_str":"+10",
+"stat_ko":"체력"
+},
+{
+"delta":-11.0,
+"delta_str":"-11",
+"stat_ko":"지능"
+},
+{
+"delta":16.0,
+"delta_str":"+16",
+"stat_ko":"방어도"
+}
+],
 "stats_ko":[
 "체력 +10",
 "주문 공격력 +14",
@@ -5586,19 +5695,19 @@
 "weapon_line_ko":null
 },
 "cap_warning":null,
-"cur_ep":null,
+"cur_ep":13.2,
 "current":{
 "enchant":"마법부여: 체력 +3",
-"icon_url":"api/icon/15104.jpg",
-"item_id":15104,
-"item_level":39,
-"name_ko":"깃털날개 장화",
+"icon_url":"api/icon/20641.jpg",
+"item_id":20641,
+"item_level":45,
+"name_ko":"남쪽바다 모조 장화",
 "quality":"UNCOMMON"
 },
-"ep_delta":null,
+"ep_delta":30.6,
 "expensive_boe_warn":false,
 "forever_verified":true,
-"ilvl_gain":19,
+"ilvl_gain":13,
 "owned":false,
 "primary_source_ko":"[전문기술 제작] 재봉술 제작",
 "provenance":{
@@ -6744,7 +6853,7 @@
 },
 {
 "ah_buyout_c":855000,
-"ah_listings":16,
+"ah_listings":17,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7101,7 +7210,7 @@
 },
 {
 "ah_buyout_c":855000,
-"ah_listings":16,
+"ah_listings":17,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7717,7 +7826,7 @@
 "cap_warning":null,
 "cur_ep":97.4,
 "current":{
-"enchant":null,
+"enchant":"마법부여: 마법부여: 이글거리는 불꽃",
 "icon_url":"api/icon/7721.jpg",
 "item_id":7721,
 "item_level":0,
@@ -8241,27 +8350,27 @@
 "tree_split_ko":"수양 31 / 신성 20 / 암흑 0"
 }
 ],
-"armory_talent_summary":"수양 21 / 신성 18",
+"armory_talent_summary":"수양 22 / 신성 18",
 "cap_gauges":[
 {
 "bis_preset_pct":505.0,
 "bis_preset_rating":505,
-"current_pct":221.0,
-"diff_pct":-284.0,
-"fill_pct":44,
+"current_pct":210.0,
+"diff_pct":-295.0,
+"fill_pct":42,
 "gauge_kind":"seesaw_progress",
-"gear_pct":221.0,
-"gear_rating":221,
+"gear_pct":210.0,
+"gear_rating":210,
 "key":"healing_power",
 "label_ko":"핵심 치유량 (+Healing · 거거익선)",
-"needed_rating":284,
+"needed_rating":295,
 "post_cap_ep":1.0,
 "pre_cap_ep":1.0,
 "source":"ui/specs/priest/healer/presets.ts:45-91",
 "source_tag_ko":"서버 실측",
 "stat_key":"healing_power",
 "status":"progress",
-"status_ko":"Pre-BiS 합산 +505 대비 44% (상한 없음 · 거거익선)",
+"status_ko":"Pre-BiS 합산 +505 대비 42% (상한 없음 · 거거익선)",
 "talent_note_ko":"상한 없음 · 높을수록 유리 (선택된 공식 Pre-BiS 17부위 치유량 합산 +505 기준 · 적중 캡 불필요)",
 "talent_pct":0.0,
 "target_pct":505.0,
@@ -8272,53 +8381,53 @@
 {
 "bis_preset_pct":99.1,
 "bis_preset_rating":99,
-"current_pct":82.0,
-"diff_pct":-17.1,
-"fill_pct":83,
+"current_pct":77.0,
+"diff_pct":-22.1,
+"fill_pct":78,
 "gauge_kind":"seesaw_progress",
 "gear_pct":4.0,
-"gear_rating":82,
+"gear_rating":77,
 "key":"combat_mana_regen",
 "label_ko":"전투 중 마나 회복 (MP5 · 명상 50%)",
-"needed_rating":17,
-"out_of_combat_mp5":160.0,
+"needed_rating":22,
+"out_of_combat_mp5":151.0,
 "post_cap_ep":0.84,
 "pre_cap_ep":0.84,
 "source":"sim/core/mana.go:15-18, static-forever-kr talent #135370",
 "source_tag_ko":"서버 실측",
 "stat_key":"mp5",
 "status":"progress",
-"status_ko":"Pre-BiS Lv.60 추정 99.1 MP5 대비 83%",
-"talent_note_ko":"비전투 160.0 → 전투 중 82.0 MP5 · WoW Forever 명상 3/3 = 전투 중 정신력 회복 50% 유지 (Lv.60 Pre-BiS 추정 정신력 248 + 장비 MP5 6 기준)",
-"talent_pct":78.0,
+"status_ko":"Pre-BiS Lv.60 추정 99.1 MP5 대비 78%",
+"talent_note_ko":"비전투 151.0 → 전투 중 77.0 MP5 · WoW Forever 명상 3/3 = 전투 중 정신력 회복 50% 유지 (Lv.60 Pre-BiS 추정 정신력 248 + 장비 MP5 6 기준)",
+"talent_pct":73.0,
 "target_pct":99.1,
 "target_rating":99,
 "target_tag_ko":"Pre-BiS 추정",
 "unit":" MP5"
 },
 {
-"base_value":98,
+"base_value":100,
 "bis_preset_pct":248.0,
 "bis_preset_rating":248,
-"current_pct":200.0,
-"diff_pct":-48.0,
-"fill_pct":81,
+"current_pct":186.0,
+"diff_pct":-62.0,
+"fill_pct":75,
 "gauge_kind":"seesaw_progress",
-"gear_pct":102.0,
-"gear_rating":200,
-"gear_value":102,
+"gear_pct":86.0,
+"gear_rating":186,
+"gear_value":86,
 "key":"total_spirit",
 "label_ko":"총 정신력 (기본 + 장비 · 시소 스탯)",
-"needed_rating":48,
+"needed_rating":62,
 "post_cap_ep":0.35,
 "pre_cap_ep":0.35,
 "source":"sim/core/mana.go:15-18, ui/specs/priest/healer/presets.ts:45-91",
 "source_tag_ko":"서버 실측",
 "stat_key":"spirit",
 "status":"progress",
-"status_ko":"기본 98 + 장비 102 · Pre-BiS 추정 248 대비 81%",
+"status_ko":"기본 100 + 장비 86 · Pre-BiS 추정 248 대비 75%",
 "talent_note_ko":"정신력은 빼는 스탯이 아닙니다. 50 초과 이후 일정 비율(전투 중 0.31 MP5 + 신성 영혼의 인도 치유량)로 계속 작동하며 아래 시소 교환비로 MP5·지능과 저울질합니다.",
-"talent_pct":98.0,
+"talent_pct":100.0,
 "target_pct":248.0,
 "target_rating":248,
 "target_tag_ko":"Pre-BiS 추정",
@@ -8336,13 +8445,13 @@
 "stamina":0.08
 },
 "equipped_stat_totals":{
-"armor":343.0,
+"armor":382.0,
 "bonus_armor":50.0,
-"healing_power":217.0,
-"intellect":86.0,
+"healing_power":210.0,
+"intellect":108.0,
 "mp5":4.0,
-"spell_damage":119.0,
-"spirit":102.0,
+"spell_damage":112.0,
+"spirit":86.0,
 "stamina":25.0
 },
 "fight_mode":"long",
@@ -8484,7 +8593,7 @@
 "total_slots":16
 },
 {
-"auto_match_reason":"특성(조화 7 / 야성 24 / 회복 8) 기준 야성 표범 딜러 자동 매칭",
+"auto_match_reason":"특성(조화 7 / 야성 25 / 회복 8) 기준 야성 표범 딜러 자동 매칭",
 "available_presets":[
 {
 "label_ko":"야성 표범 딜러 (프리레이드 BiS)",
@@ -8561,7 +8670,7 @@
 "class_en":"DRUID",
 "class_ko":"드루이드",
 "completion_pct":0.0,
-"level":48,
+"level":49,
 "name":"돌아온 여니누",
 "owned_count":0,
 "owner":"주연",
@@ -8824,8 +8933,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":400000,
+"ah_listings":1,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -8849,28 +8958,28 @@
 "name_en":"Defias Enforcer's Mask",
 "name_ko":"Defias Enforcer's Mask",
 "owned":false,
-"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (40골 0실 0코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 0실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 40골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 0실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 40골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 }
 ],
 "stats_vec":{
@@ -8885,14 +8994,14 @@
 "ep_delta":22.9,
 "item_id":287019,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 0실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 40골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "required_level":48,
 "set_bonuses_ko":[],
@@ -11576,8 +11685,8 @@
 ]
 },
 {
-"ah_buyout_c":600000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -11978,14 +12087,14 @@
 "ep_delta":44.1,
 "item_id":287040,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (60골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 60골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "required_level":56,
 "set_bonuses_ko":[],
@@ -12040,29 +12149,29 @@
 "forever_verified":false,
 "ilvl_gain":null,
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (60골 0실 0코)",
+"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (60골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 60골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "slot":"WAIST",
 "slot_ko":"허리",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (60골 0실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 60골 0실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 }
 ]
 },
@@ -13045,7 +13154,7 @@
 "ep":36.9,
 "ep_pct_of_bis":94.1,
 "ep_vs_bis":-2.3,
-"ep_vs_cur":30.8,
+"ep_vs_cur":34.2,
 "forever_verified":true,
 "icon_url":"api/icon/275984.jpg",
 "ilvl":65,
@@ -13084,7 +13193,7 @@
 "armor_ko":null,
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":30.8,
+"ep_delta":34.2,
 "item_id":275984,
 "provenance":{
 "content_tag":"Forever 평판",
@@ -13110,18 +13219,13 @@
 "stat_ko":"방어 숙련도"
 },
 {
-"delta":-22.0,
-"delta_str":"-22",
-"stat_ko":"치유량"
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"민첩성"
 },
 {
-"delta":-7.0,
-"delta_str":"-7",
-"stat_ko":"주문력"
-},
-{
-"delta":12.0,
-"delta_str":"+12",
+"delta":18.0,
+"delta_str":"+18",
 "stat_ko":"체력"
 },
 {
@@ -13157,7 +13261,7 @@
 "ep":27.9,
 "ep_pct_of_bis":71.2,
 "ep_vs_bis":-11.3,
-"ep_vs_cur":21.8,
+"ep_vs_cur":25.2,
 "forever_verified":true,
 "icon_url":"api/icon/13373.jpg",
 "ilvl":60,
@@ -13205,7 +13309,7 @@
 "armor_ko":null,
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":21.8,
+"ep_delta":25.2,
 "item_id":13373,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -13225,34 +13329,29 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":-22.0,
-"delta_str":"-22",
-"stat_ko":"치유량"
-},
-{
-"delta":-7.0,
-"delta_str":"-7",
-"stat_ko":"주문력"
-},
-{
 "delta":6.0,
 "delta_str":"+6",
 "stat_ko":"힘"
 },
 {
-"delta":3.0,
-"delta_str":"+3",
+"delta":-5.0,
+"delta_str":"-5",
 "stat_ko":"민첩성"
 },
 {
-"delta":10.0,
-"delta_str":"+10",
+"delta":16.0,
+"delta_str":"+16",
 "stat_ko":"체력"
 },
 {
 "delta":-5.0,
 "delta_str":"-5",
 "stat_ko":"정신력"
+},
+{
+"delta":40.0,
+"delta_str":"+40",
+"stat_ko":"추가 방어도"
 }
 ],
 "stats_ko":[
@@ -13282,7 +13381,7 @@
 "ep":34.8,
 "ep_pct_of_bis":88.8,
 "ep_vs_bis":-4.4,
-"ep_vs_cur":28.7,
+"ep_vs_cur":32.1,
 "forever_verified":true,
 "icon_url":"api/icon/275980.jpg",
 "ilvl":60,
@@ -13321,7 +13420,7 @@
 "armor_ko":null,
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":28.7,
+"ep_delta":32.1,
 "item_id":275980,
 "provenance":{
 "content_tag":"Forever 평판",
@@ -13347,18 +13446,13 @@
 "stat_ko":"방어 숙련도"
 },
 {
-"delta":-22.0,
-"delta_str":"-22",
-"stat_ko":"치유량"
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"민첩성"
 },
 {
-"delta":-7.0,
-"delta_str":"-7",
-"stat_ko":"주문력"
-},
-{
-"delta":10.0,
-"delta_str":"+10",
+"delta":16.0,
+"delta_str":"+16",
 "stat_ko":"체력"
 },
 {
@@ -13393,7 +13487,7 @@
 "armor_ko":null,
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":33.1,
+"ep_delta":36.5,
 "item_id":15855,
 "provenance":{
 "already_completed":false,
@@ -13413,18 +13507,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":-22.0,
-"delta_str":"-22",
-"stat_ko":"치유량"
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"민첩성"
 },
 {
-"delta":-7.0,
-"delta_str":"-7",
-"stat_ko":"주문력"
-},
-{
-"delta":3.0,
-"delta_str":"+3",
+"delta":9.0,
+"delta_str":"+9",
 "stat_ko":"체력"
 },
 {
@@ -13446,19 +13535,19 @@
 "weapon_line_ko":null
 },
 "cap_warning":null,
-"cur_ep":6.1,
+"cur_ep":2.7,
 "current":{
 "enchant":null,
-"icon_url":"api/icon/286428.jpg",
-"item_id":286428,
-"item_level":0,
-"name_ko":"두목의 고리",
-"quality":"RARE"
+"icon_url":"api/icon/276202.jpg",
+"item_id":276202,
+"item_level":45,
+"name_ko":"파혼 반지",
+"quality":"UNCOMMON"
 },
-"ep_delta":33.1,
+"ep_delta":36.5,
 "expensive_boe_warn":false,
 "forever_verified":true,
-"ilvl_gain":null,
+"ilvl_gain":15,
 "owned":false,
 "primary_source_ko":"[필드 퀘스트] 동부 역병지대 · 숨겨진 보물",
 "provenance":{
@@ -14297,8 +14386,8 @@
 ]
 },
 {
-"ah_buyout_c":6800000,
-"ah_listings":2,
+"ah_buyout_c":7000000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -15029,8 +15118,8 @@
 }
 },
 {
-"ah_buyout_c":409700,
-"ah_listings":8,
+"ah_buyout_c":399700,
+"ah_listings":9,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -15054,13 +15143,13 @@
 "name_en":"Warden Staff",
 "name_ko":"교도관 지팡이",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (40골 97실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (39골 97실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 97실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 97실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 40골 97실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 39골 97실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -15070,9 +15159,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 97실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 97실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 40골 97실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 39골 97실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -15095,9 +15184,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (40골 97실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 97실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 40골 97실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 39골 97실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -15665,7 +15754,7 @@
 "tree_split_ko":"조화 8 / 야성 33 / 회복 10"
 }
 ],
-"armory_talent_summary":"조화 7 / 야성 24 / 회복 8",
+"armory_talent_summary":"조화 7 / 야성 25 / 회복 8",
 "cap_gauges":[
 {
 "bis_preset_pct":1.92,
@@ -15765,18 +15854,18 @@
 "strength":0.42
 },
 "equipped_stat_totals":{
-"agility":68.0,
+"agility":76.0,
 "armor":535.0,
 "attack_power":48.0,
 "crit_rating":7.0,
 "defense_rating":4.0,
-"healing_power":123.0,
+"healing_power":101.0,
 "hp5":22.0,
 "intellect":10.0,
 "ranged_attack_power":26.0,
-"spell_damage":40.0,
+"spell_damage":33.0,
 "spirit":30.0,
-"stamina":84.0,
+"stamina":78.0,
 "strength":36.0
 },
 "fight_mode":"short",
@@ -20659,8 +20748,8 @@
 ]
 },
 {
-"ah_buyout_c":2225000,
-"ah_listings":5,
+"ah_buyout_c":2205000,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
