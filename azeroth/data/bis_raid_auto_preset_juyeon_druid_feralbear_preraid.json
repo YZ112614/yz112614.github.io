@@ -500,8 +500,25 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":2090000,
-"ah_listings":2,
+"ah_buyout_c":800000,
+"ah_listings":1,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/287040.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":287040,
+"name_ko":"Dinosaur Hide Belt",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"허리",
+"slug":"돌아온-여니누",
+"source_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)"
+},
+{
+"ah_buyout_c":2490000,
+"ah_listings":3,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -517,25 +534,8 @@
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
 },
 {
-"ah_buyout_c":4500000,
+"ah_buyout_c":6200000,
 "ah_listings":1,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/14139.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":14139,
-"name_ko":"달빛매듭 어깨보호구",
-"owner":"유집",
-"path_kind":"ah",
-"quality":"RARE",
-"slot_ko":"어깨",
-"slug":"한뼘-곁",
-"source_ko":"[전문기술 제작] 재봉술 제작"
-},
-{
-"ah_buyout_c":6000000,
-"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -551,8 +551,8 @@
 "source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
-"ah_buyout_c":7000000,
-"ah_listings":1,
+"ah_buyout_c":6800000,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/14557.jpg",
@@ -666,6 +666,23 @@
 "path_kind":"crafted",
 "quality":"RARE",
 "slot_ko":"머리",
+"slug":"한뼘-곁",
+"source_ko":"[전문기술 제작] 재봉술 제작"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/14139.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":14139,
+"name_ko":"달빛매듭 어깨보호구",
+"owner":"유집",
+"path_kind":"crafted",
+"quality":"RARE",
+"slot_ko":"어깨",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
@@ -802,23 +819,6 @@
 "path_kind":"crafted",
 "quality":"RARE",
 "slot_ko":"주장비",
-"slug":"한뼘-곁",
-"source_ko":"[전문기술 제작] 마법부여 제작"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/249385.jpg",
-"ilvl":60,
-"ilvl_gain":null,
-"item_id":249385,
-"name_ko":"영롱한 마법봉",
-"owner":"유집",
-"path_kind":"crafted",
-"quality":"RARE",
-"slot_ko":"원거리",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 마법부여 제작"
 }
@@ -1130,7 +1130,7 @@
 }
 },
 {
-"ah_buyout_c":199700,
+"ah_buyout_c":180000,
 "ah_listings":7,
 "alt_role_ko":"차선",
 "coupled_swap":{
@@ -1155,13 +1155,13 @@
 "name_en":"Cassandra's Grace",
 "name_ko":"카산드라의 은혜",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (19골 97실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (18골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (19골 97실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 19골 97실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 18골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1171,9 +1171,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (19골 97실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 19골 97실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 18골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1196,9 +1196,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (19골 97실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (18골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 19골 97실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 18골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1461,7 +1461,7 @@
 },
 {
 "ah_buyout_c":830000,
-"ah_listings":5,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1807,8 +1807,8 @@
 ]
 },
 {
-"ah_buyout_c":4500000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -2257,7 +2257,7 @@
 "quality":"UNCOMMON"
 },
 "ep_delta":34.7,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -2291,7 +2291,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2201400,
-"ah_listings":3,
+"ah_listings":4,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -8824,8 +8824,8 @@
 }
 },
 {
-"ah_buyout_c":396800,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -8849,28 +8849,28 @@
 "name_en":"Defias Enforcer's Mask",
 "name_ko":"Defias Enforcer's Mask",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (39골 68실 0코)",
+"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 68실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 39골 68실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 68실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 39골 68실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 }
 ],
 "stats_vec":{
@@ -8885,14 +8885,14 @@
 "ep_delta":22.9,
 "item_id":287019,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (39골 68실 0코)",
-"npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 39골 68실 0코",
+"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"npc_ko":"필드·던전 몬스터 드랍",
+"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"Forever 필드 · 던전"
 },
 "required_level":48,
 "set_bonuses_ko":[],
@@ -11576,8 +11576,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":800000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -11978,14 +11978,14 @@
 "ep_delta":44.1,
 "item_id":287040,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 80골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "required_level":56,
 "set_bonuses_ko":[],
@@ -12040,29 +12040,29 @@
 "forever_verified":false,
 "ilvl_gain":null,
 "owned":false,
-"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 80골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "slot":"WAIST",
 "slot_ko":"허리",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 80골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 }
 ]
 },
@@ -14297,8 +14297,8 @@
 ]
 },
 {
-"ah_buyout_c":7000000,
-"ah_listings":1,
+"ah_buyout_c":6800000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -15029,8 +15029,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":800000,
+"ah_listings":2,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -15054,28 +15054,28 @@
 "name_en":"Warden Staff",
 "name_ko":"교도관 지팡이",
 "owned":false,
-"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 80골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 },
 "quality":"EPIC",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 80골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 }
 ],
 "stats_vec":{
@@ -15093,14 +15093,14 @@
 "ep_delta":106.5,
 "item_id":943,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 80골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"필드 · 월드 드랍"
+"zone_ko":"경매장 #110"
 },
 "required_level":43,
 "set_bonuses_ko":[],
@@ -16009,8 +16009,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":6000000,
-"ah_listings":2,
+"ah_buyout_c":6200000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -20659,8 +20659,8 @@
 ]
 },
 {
-"ah_buyout_c":2090000,
-"ah_listings":2,
+"ah_buyout_c":2490000,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
