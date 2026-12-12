@@ -448,7 +448,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":90000,
-"ah_listings":8,
+"ah_listings":5,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -498,7 +498,7 @@
 "source_ko":"[경매장 · 착귀] 경매장 #110 (149골 15실 0코)"
 },
 {
-"ah_buyout_c":1550000,
+"ah_buyout_c":1503000,
 "ah_listings":1,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
@@ -516,7 +516,7 @@
 },
 {
 "ah_buyout_c":1890000,
-"ah_listings":5,
+"ah_listings":3,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -532,8 +532,8 @@
 "source_ko":"아즈샤라 · 필드 몬스터 드랍"
 },
 {
-"ah_buyout_c":2540000,
-"ah_listings":2,
+"ah_buyout_c":2400000,
+"ah_listings":3,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -564,6 +564,23 @@
 "slot_ko":"어깨",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 재봉술 제작"
+},
+{
+"ah_buyout_c":7999999,
+"ah_listings":1,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/12640.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":12640,
+"name_ko":"사자심장 투구",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"머리",
+"slug":"용-구리",
+"source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -768,23 +785,6 @@
 "slot_ko":"손가락 1",
 "slug":"한뼘-곁",
 "source_ko":"[필드 퀘스트] 하이잘 산 · 하이잘 산 마무리 임무"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/275738.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":275738,
-"name_ko":"제레만의 장신구",
-"owner":"유집",
-"path_kind":"quest",
-"quality":"RARE",
-"slot_ko":"손가락 2",
-"slug":"한뼘-곁",
-"source_ko":"[필드 퀘스트] 하이잘 산 · 제레만에게 보고"
 }
 ],
 "party_bis":[
@@ -1424,8 +1424,8 @@
 }
 },
 {
-"ah_buyout_c":750000,
-"ah_listings":6,
+"ah_buyout_c":830000,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1449,13 +1449,13 @@
 "name_en":"Jeweled Amulet of Cainwyn",
 "name_ko":"케인윈의 보석 아뮬렛",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (83골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (83골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 83골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1465,9 +1465,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (83골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 83골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -1488,9 +1488,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (75골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (83골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 75골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 83골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -2255,7 +2255,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2001400,
-"ah_listings":6,
+"ah_listings":1,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10439,11 +10439,11 @@
 ]
 },
 {
-"ah_buyout_c":2540000,
-"ah_listings":2,
+"ah_buyout_c":2400000,
+"ah_listings":3,
 "alternatives":[
 {
-"ah_buyout_c":3399993,
+"ah_buyout_c":3399992,
 "ah_listings":12,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
@@ -11303,7 +11303,7 @@
 ]
 },
 {
-"ah_buyout_c":1550000,
+"ah_buyout_c":1503000,
 "ah_listings":1,
 "alternatives":[
 {
@@ -12212,7 +12212,7 @@
 },
 {
 "ah_buyout_c":90000,
-"ah_listings":8,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -15983,8 +15983,8 @@
 "selected_spec_ko":"방어 탱커 (공격/어글)",
 "slots":[
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":7999999,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16487,7 +16487,7 @@
 "quality":"RARE"
 },
 "ep_delta":33.2,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -20563,7 +20563,7 @@
 },
 {
 "ah_buyout_c":1890000,
-"ah_listings":5,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
