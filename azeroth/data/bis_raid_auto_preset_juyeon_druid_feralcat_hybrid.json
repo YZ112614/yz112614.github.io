@@ -518,8 +518,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":7999999,
-"ah_listings":1,
+"ah_buyout_c":6000000,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -1115,7 +1115,7 @@
 },
 {
 "ah_buyout_c":199700,
-"ah_listings":9,
+"ah_listings":7,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1445,7 +1445,7 @@
 },
 {
 "ah_buyout_c":830000,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2274,8 +2274,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2001400,
-"ah_listings":2,
+"ah_buyout_c":2201400,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10728,7 +10728,7 @@
 }
 },
 {
-"ah_buyout_c":3390000,
+"ah_buyout_c":3300000,
 "ah_listings":11,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
@@ -12480,8 +12480,8 @@
 }
 },
 {
-"ah_buyout_c":2460000,
-"ah_listings":2,
+"ah_buyout_c":2000000,
+"ah_listings":3,
 "alt_role_ko":"인던·퀘스트",
 "coupled_swap":{
 "companion":{
@@ -16333,8 +16333,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7999999,
-"ah_listings":1,
+"ah_buyout_c":6000000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,

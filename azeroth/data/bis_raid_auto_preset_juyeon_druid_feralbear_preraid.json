@@ -534,6 +534,23 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
+"ah_buyout_c":6000000,
+"ah_listings":2,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/12640.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":12640,
+"name_ko":"사자심장 투구",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"머리",
+"slug":"용-구리",
+"source_ko":"[전문기술 제작] 대장기술 제작"
+},
+{
 "ah_buyout_c":7000000,
 "ah_listings":1,
 "class_color":"#FF7C0A",
@@ -549,23 +566,6 @@
 "slot_ko":"장신구 2",
 "slug":"돌아온-여니누",
 "source_ko":"[월드 드랍] 월드 드랍 (착용 시 귀속)"
-},
-{
-"ah_buyout_c":7999999,
-"ah_listings":1,
-"class_color":"#C69B6D",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/12640.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":12640,
-"name_ko":"사자심장 투구",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"머리",
-"slug":"용-구리",
-"source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -1131,7 +1131,7 @@
 },
 {
 "ah_buyout_c":199700,
-"ah_listings":9,
+"ah_listings":7,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1461,7 +1461,7 @@
 },
 {
 "ah_buyout_c":830000,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2290,8 +2290,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2001400,
-"ah_listings":2,
+"ah_buyout_c":2201400,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10809,7 +10809,7 @@
 },
 {
 "ah_buyout_c":97100,
-"ah_listings":3,
+"ah_listings":2,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -15029,8 +15029,8 @@
 }
 },
 {
-"ah_buyout_c":280000,
-"ah_listings":2,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -15054,28 +15054,28 @@
 "name_en":"Warden Staff",
 "name_ko":"교도관 지팡이",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (28골 0실 0코)",
+"primary_source_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (28골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 28골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "quality":"EPIC",
 "sources":[
 {
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (28골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 28골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 }
 ],
 "stats_vec":{
@@ -15093,14 +15093,14 @@
 "ep_delta":106.5,
 "item_id":943,
 "provenance":{
-"content_tag":"경매장 · 착귀",
+"content_tag":"월드 드랍",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (28골 0실 0코)",
+"label_ko":"[월드 드랍] 착용 시 귀속 · 필드 드랍 / 경매장 구매",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 28골 0실 0코",
+"origin_detail_ko":"필드·던전 전역 드랍 (착용 시 귀속 · 경매장 구매 가능)",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"경매장 #110"
+"zone_ko":"필드 · 월드 드랍"
 },
 "required_level":43,
 "set_bonuses_ko":[],
@@ -16009,8 +16009,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":7999999,
-"ah_listings":1,
+"ah_buyout_c":6000000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,

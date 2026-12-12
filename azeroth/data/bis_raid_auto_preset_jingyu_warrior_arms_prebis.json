@@ -414,8 +414,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":137695,
-"ah_listings":47,
+"ah_buyout_c":137090,
+"ah_listings":41,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15063.jpg",
@@ -448,8 +448,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":548697,
-"ah_listings":25,
+"ah_buyout_c":548698,
+"ah_listings":19,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15062.jpg",
@@ -482,8 +482,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":2100000,
-"ah_listings":11,
+"ah_buyout_c":2070000,
+"ah_listings":12,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/647.jpg",
@@ -500,7 +500,7 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":1,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -517,7 +517,7 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":1,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -550,8 +550,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":7999999,
-"ah_listings":1,
+"ah_buyout_c":6000000,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -1045,7 +1045,7 @@
 },
 {
 "ah_buyout_c":199700,
-"ah_listings":9,
+"ah_listings":7,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1375,7 +1375,7 @@
 },
 {
 "ah_buyout_c":830000,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2204,8 +2204,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2001400,
-"ah_listings":2,
+"ah_buyout_c":2201400,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10390,10 +10390,10 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":1,
+"ah_listings":2,
 "alternatives":[
 {
-"ah_buyout_c":3390000,
+"ah_buyout_c":3300000,
 "ah_listings":11,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
@@ -12280,8 +12280,8 @@
 }
 },
 {
-"ah_buyout_c":2460000,
-"ah_listings":2,
+"ah_buyout_c":2000000,
+"ah_listings":3,
 "alt_role_ko":"인던·퀘스트",
 "coupled_swap":{
 "companion":{
@@ -15920,8 +15920,8 @@
 "selected_spec_ko":"무기 양손 딜러",
 "slots":[
 {
-"ah_buyout_c":7999999,
-"ah_listings":1,
+"ah_buyout_c":6000000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -17933,10 +17933,10 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":1,
+"ah_listings":2,
 "alternatives":[
 {
-"ah_buyout_c":3390000,
+"ah_buyout_c":3300000,
 "ah_listings":11,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
@@ -18984,8 +18984,8 @@
 ]
 },
 {
-"ah_buyout_c":137695,
-"ah_listings":47,
+"ah_buyout_c":137090,
+"ah_listings":41,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -19969,8 +19969,8 @@
 ]
 },
 {
-"ah_buyout_c":548697,
-"ah_listings":25,
+"ah_buyout_c":548698,
+"ah_listings":19,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -22708,8 +22708,8 @@
 ]
 },
 {
-"ah_buyout_c":2100000,
-"ah_listings":11,
+"ah_buyout_c":2070000,
+"ah_listings":12,
 "alternatives":[
 {
 "ah_buyout_c":null,

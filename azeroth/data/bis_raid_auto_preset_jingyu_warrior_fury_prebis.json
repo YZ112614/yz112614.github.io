@@ -370,8 +370,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":137695,
-"ah_listings":47,
+"ah_buyout_c":137090,
+"ah_listings":41,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15063.jpg",
@@ -404,8 +404,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":548697,
-"ah_listings":25,
+"ah_buyout_c":548698,
+"ah_listings":19,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15062.jpg",
@@ -456,7 +456,7 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":1,
+"ah_listings":2,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -473,7 +473,7 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":1,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -489,8 +489,8 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":3900000,
-"ah_listings":4,
+"ah_buyout_c":3800000,
+"ah_listings":5,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/871.jpg",
@@ -503,7 +503,7 @@
 "quality":"EPIC",
 "slot_ko":"보조장비",
 "slug":"용-구리",
-"source_ko":"[경매장 · 착귀] 경매장 #110 (390골 0실 0코)"
+"source_ko":"[경매장 · 착귀] 경매장 #110 (380골 0실 0코)"
 },
 {
 "ah_buyout_c":4500000,
@@ -523,8 +523,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":7999999,
-"ah_listings":1,
+"ah_buyout_c":6000000,
+"ah_listings":2,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/12640.jpg",
@@ -536,6 +536,23 @@
 "path_kind":"ah",
 "quality":"EPIC",
 "slot_ko":"머리",
+"slug":"용-구리",
+"source_ko":"[전문기술 제작] 대장기술 제작"
+},
+{
+"ah_buyout_c":9990000,
+"ah_listings":1,
+"class_color":"#C69B6D",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/22384.jpg",
+"ilvl":63,
+"ilvl_gain":null,
+"item_id":22384,
+"name_ko":"강권의 망치",
+"owner":"진규",
+"path_kind":"ah",
+"quality":"EPIC",
+"slot_ko":"주장비",
 "slug":"용-구리",
 "source_ko":"[전문기술 제작] 대장기술 제작"
 },
@@ -674,23 +691,6 @@
 "slot_ko":"등",
 "slug":"한뼘-곁",
 "source_ko":"[전쟁노래 협곡 평판] 전장 평판(우호) → 잿빛 골짜기 병참장교 (얼라 동급: 관리인의 망토)"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#FFFFFF",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/10020.jpg",
-"ilvl":45,
-"ilvl_gain":null,
-"item_id":10020,
-"name_ko":"폭풍매듭 조끼",
-"owner":"유집",
-"path_kind":"crafted",
-"quality":"UNCOMMON",
-"slot_ko":"가슴",
-"slug":"한뼘-곁",
-"source_ko":"[전문기술 제작] 재봉술 제작"
 }
 ],
 "party_bis":[
@@ -1001,7 +1001,7 @@
 },
 {
 "ah_buyout_c":199700,
-"ah_listings":9,
+"ah_listings":7,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1331,7 +1331,7 @@
 },
 {
 "ah_buyout_c":830000,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2160,8 +2160,8 @@
 "ah_listings":0,
 "alternatives":[
 {
-"ah_buyout_c":2001400,
-"ah_listings":2,
+"ah_buyout_c":2201400,
+"ah_listings":3,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -10346,10 +10346,10 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":1,
+"ah_listings":2,
 "alternatives":[
 {
-"ah_buyout_c":3390000,
+"ah_buyout_c":3300000,
 "ah_listings":11,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
@@ -12236,8 +12236,8 @@
 }
 },
 {
-"ah_buyout_c":2460000,
-"ah_listings":2,
+"ah_buyout_c":2000000,
+"ah_listings":3,
 "alt_role_ko":"인던·퀘스트",
 "coupled_swap":{
 "companion":{
@@ -15876,8 +15876,8 @@
 "selected_spec_ko":"분노 쌍수 딜러",
 "slots":[
 {
-"ah_buyout_c":7999999,
-"ah_listings":1,
+"ah_buyout_c":6000000,
+"ah_listings":2,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -17907,10 +17907,10 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":1,
+"ah_listings":2,
 "alternatives":[
 {
-"ah_buyout_c":3390000,
+"ah_buyout_c":3300000,
 "ah_listings":11,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
@@ -18938,8 +18938,8 @@
 ]
 },
 {
-"ah_buyout_c":137695,
-"ah_listings":47,
+"ah_buyout_c":137090,
+"ah_listings":41,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -19913,8 +19913,8 @@
 ]
 },
 {
-"ah_buyout_c":548697,
-"ah_listings":25,
+"ah_buyout_c":548698,
+"ah_listings":19,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -22677,8 +22677,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":9990000,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -23061,7 +23061,7 @@
 "quality":"RARE"
 },
 "ep_delta":205.8,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -23090,8 +23090,8 @@
 ]
 },
 {
-"ah_buyout_c":3900000,
-"ah_listings":4,
+"ah_buyout_c":3800000,
+"ah_listings":5,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -23483,9 +23483,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (390골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (380골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 390골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 380골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -23539,13 +23539,13 @@
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (390골 0실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (380골 0실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (390골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (380골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 390골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 380골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -23556,9 +23556,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (390골 0실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (380골 0실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 390골 0실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 380골 0실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
