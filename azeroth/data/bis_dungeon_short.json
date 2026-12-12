@@ -430,7 +430,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":100000,
-"ah_listings":9,
+"ah_listings":13,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -463,23 +463,6 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":1450000,
-"ah_listings":1,
-"class_color":"#FF7C0A",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/19049.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":19049,
-"name_ko":"나무구렁일족 장갑",
-"owner":"주연",
-"path_kind":"ah",
-"quality":"RARE",
-"slot_ko":"손",
-"slug":"돌아온-여니누",
-"source_ko":"[전문기술 제작] 가죽세공 제작"
-},
-{
 "ah_buyout_c":2205000,
 "ah_listings":2,
 "class_color":"#C69B6D",
@@ -498,7 +481,7 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":5,
+"ah_listings":6,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -514,7 +497,7 @@
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
-"ah_buyout_c":4500000,
+"ah_buyout_c":4003800,
 "ah_listings":1,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":true,
@@ -529,23 +512,6 @@
 "slot_ko":"어깨",
 "slug":"한뼘-곁",
 "source_ko":"[전문기술 제작] 재봉술 제작"
-},
-{
-"ah_buyout_c":6200000,
-"ah_listings":1,
-"class_color":"#C69B6D",
-"expensive_boe_warn":true,
-"icon_url":"api/icon/12640.jpg",
-"ilvl":61,
-"ilvl_gain":null,
-"item_id":12640,
-"name_ko":"사자심장 투구",
-"owner":"진규",
-"path_kind":"ah",
-"quality":"EPIC",
-"slot_ko":"머리",
-"slug":"용-구리",
-"source_ko":"[전문기술 제작] 대장기술 제작"
 },
 {
 "ah_buyout_c":null,
@@ -767,6 +733,40 @@
 "slot_ko":"손가락 1",
 "slug":"한뼘-곁",
 "source_ko":"[필드 퀘스트] 하이잘 산 · 하이잘 산 마무리 임무"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/275738.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":275738,
+"name_ko":"제레만의 장신구",
+"owner":"유집",
+"path_kind":"quest",
+"quality":"RARE",
+"slot_ko":"손가락 2",
+"slug":"한뼘-곁",
+"source_ko":"[필드 퀘스트] 하이잘 산 · 제레만에게 보고"
+},
+{
+"ah_buyout_c":null,
+"ah_listings":0,
+"class_color":"#FFFFFF",
+"expensive_boe_warn":false,
+"icon_url":"api/icon/272439.jpg",
+"ilvl":65,
+"ilvl_gain":null,
+"item_id":272439,
+"name_ko":"평온의 지대",
+"owner":"유집",
+"path_kind":"vendor",
+"quality":"RARE",
+"slot_ko":"장신구 2",
+"slug":"한뼘-곁",
+"source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환"
 }
 ],
 "party_bis":[
@@ -1077,7 +1077,7 @@
 },
 {
 "ah_buyout_c":180000,
-"ah_listings":6,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1753,7 +1753,7 @@
 ]
 },
 {
-"ah_buyout_c":4500000,
+"ah_buyout_c":4003800,
 "ah_listings":1,
 "alternatives":[
 {
@@ -2237,7 +2237,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2001400,
-"ah_listings":13,
+"ah_listings":14,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -6787,8 +6787,8 @@
 }
 },
 {
-"ah_buyout_c":803000,
-"ah_listings":17,
+"ah_buyout_c":853000,
+"ah_listings":16,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -6812,13 +6812,13 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (80골 30실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (85골 30실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 30실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (85골 30실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 80골 30실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 85골 30실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -6828,9 +6828,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 30실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (85골 30실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 80골 30실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 85골 30실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -6851,9 +6851,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 30실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (85골 30실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 80골 30실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 85골 30실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7144,8 +7144,8 @@
 }
 },
 {
-"ah_buyout_c":803000,
-"ah_listings":17,
+"ah_buyout_c":853000,
+"ah_listings":16,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7169,13 +7169,13 @@
 "name_en":"Uther's Strength",
 "name_ko":"우서의 힘",
 "owned":false,
-"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (80골 30실 0코)",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (85골 30실 0코)",
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 30실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (85골 30실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 80골 30실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 85골 30실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7185,9 +7185,9 @@
 {
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 30실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (85골 30실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 80골 30실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 85골 30실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -7208,9 +7208,9 @@
 "provenance":{
 "content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[경매장 · 착귀] 경매장 #110 (80골 30실 0코)",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (85골 30실 0코)",
 "npc_ko":"월드 드랍 (착용 시 귀속)",
-"origin_detail_ko":"경매장 #110 즉시 구매가 80골 30실 0코",
+"origin_detail_ko":"경매장 #110 즉시 구매가 85골 30실 0코",
 "zone_id":null,
 "zone_kind":"world",
 "zone_ko":"경매장 #110"
@@ -10520,11 +10520,11 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":5,
+"ah_listings":6,
 "alternatives":[
 {
 "ah_buyout_c":2909975,
-"ah_listings":7,
+"ah_listings":8,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":{
@@ -11383,8 +11383,8 @@
 ]
 },
 {
-"ah_buyout_c":1450000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -11777,7 +11777,7 @@
 "quality":"RARE"
 },
 "ep_delta":22.1,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -12292,7 +12292,7 @@
 },
 {
 "ah_buyout_c":100000,
-"ah_listings":9,
+"ah_listings":13,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16038,8 +16038,8 @@
 "selected_spec_ko":"방어 탱커 (균형)",
 "slots":[
 {
-"ah_buyout_c":6200000,
-"ah_listings":1,
+"ah_buyout_c":null,
+"ah_listings":0,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -16542,7 +16542,7 @@
 "quality":"RARE"
 },
 "ep_delta":24.6,
-"expensive_boe_warn":true,
+"expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
