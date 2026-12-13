@@ -354,7 +354,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":100000,
-"ah_listings":12,
+"ah_listings":8,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15065.jpg",
@@ -388,7 +388,7 @@
 },
 {
 "ah_buyout_c":242236,
-"ah_listings":18,
+"ah_listings":17,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -404,8 +404,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":548681,
-"ah_listings":21,
+"ah_buyout_c":548000,
+"ah_listings":18,
 "class_color":"#C69B6D",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/15062.jpg",
@@ -418,6 +418,23 @@
 "quality":"RARE",
 "slot_ko":"다리",
 "slug":"용-구리",
+"source_ko":"[전문기술 제작] 가죽세공 제작"
+},
+{
+"ah_buyout_c":1403400,
+"ah_listings":1,
+"class_color":"#FF7C0A",
+"expensive_boe_warn":true,
+"icon_url":"api/icon/19049.jpg",
+"ilvl":61,
+"ilvl_gain":null,
+"item_id":19049,
+"name_ko":"나무구렁일족 장갑",
+"owner":"주연",
+"path_kind":"ah",
+"quality":"RARE",
+"slot_ko":"손",
+"slug":"돌아온-여니누",
 "source_ko":"[전문기술 제작] 가죽세공 제작"
 },
 {
@@ -439,7 +456,7 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":6,
+"ah_listings":3,
 "class_color":"#FF7C0A",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -456,7 +473,7 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":6,
+"ah_listings":3,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/252484.jpg",
@@ -473,7 +490,7 @@
 },
 {
 "ah_buyout_c":3200000,
-"ah_listings":5,
+"ah_listings":4,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/871.jpg",
@@ -521,23 +538,6 @@
 "slot_ko":"원거리",
 "slug":"돌아온-여니누",
 "source_ko":"[전문기술 제작] 마법부여 제작"
-},
-{
-"ah_buyout_c":null,
-"ah_listings":0,
-"class_color":"#C69B6D",
-"expensive_boe_warn":false,
-"icon_url":"api/icon/272414.jpg",
-"ilvl":65,
-"ilvl_gain":33,
-"item_id":272414,
-"name_ko":"Howler's Furs",
-"owner":"진규",
-"path_kind":"vendor",
-"quality":"RARE",
-"slot_ko":"등",
-"slug":"용-구리",
-"source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환"
 },
 {
 "ah_buyout_c":null,
@@ -1001,7 +1001,7 @@
 },
 {
 "ah_buyout_c":180000,
-"ah_listings":4,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1331,7 +1331,7 @@
 },
 {
 "ah_buyout_c":830000,
-"ah_listings":6,
+"ah_listings":5,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -2161,7 +2161,7 @@
 "alternatives":[
 {
 "ah_buyout_c":2001400,
-"ah_listings":13,
+"ah_listings":12,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
 "companion":null,
@@ -4110,7 +4110,7 @@
 },
 {
 "ah_buyout_c":242236,
-"ah_listings":18,
+"ah_listings":17,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6723,7 +6723,7 @@
 },
 {
 "ah_buyout_c":843000,
-"ah_listings":17,
+"ah_listings":16,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7080,7 +7080,7 @@
 },
 {
 "ah_buyout_c":843000,
-"ah_listings":17,
+"ah_listings":16,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -10455,10 +10455,10 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":6,
+"ah_listings":3,
 "alternatives":[
 {
-"ah_buyout_c":2909975,
+"ah_buyout_c":2909986,
 "ah_listings":7,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
@@ -11318,8 +11318,8 @@
 ]
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":1403400,
+"ah_listings":1,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -11712,7 +11712,7 @@
 "quality":"RARE"
 },
 "ep_delta":22.1,
-"expensive_boe_warn":false,
+"expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
 "owned":false,
@@ -12227,7 +12227,7 @@
 },
 {
 "ah_buyout_c":100000,
-"ah_listings":12,
+"ah_listings":8,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -12346,7 +12346,7 @@
 },
 {
 "ah_buyout_c":1900000,
-"ah_listings":3,
+"ah_listings":2,
 "alt_role_ko":"인던·퀘스트",
 "coupled_swap":{
 "companion":{
@@ -15872,7 +15872,7 @@
 "total_slots":16
 },
 {
-"auto_match_reason":"특성(무기 6 / 분노 5 / 방어 32) 기준 방어 탱커 자동 매칭",
+"auto_match_reason":"특성(무기 7 / 분노 5 / 방어 32) 기준 방어 탱커 자동 매칭",
 "available_presets":[
 {
 "label_ko":"방어 탱커 · 균형 (프리레이드 BiS)",
@@ -15950,7 +15950,7 @@
 "class_en":"WARRIOR",
 "class_ko":"전사",
 "completion_pct":0.0,
-"level":52,
+"level":53,
 "name":"용 구리",
 "owned_count":0,
 "owner":"진규",
@@ -17013,7 +17013,7 @@
 "ep":87.0,
 "ep_pct_of_bis":163.8,
 "ep_vs_bis":33.9,
-"ep_vs_cur":87.0,
+"ep_vs_cur":76.0,
 "forever_verified":true,
 "icon_url":"api/icon/12927.jpg",
 "ilvl":61,
@@ -17063,7 +17063,7 @@
 "착용 효과: 무기의 적중률이 2%만큼 증가합니다.",
 "착용 효과: 전투력 +24"
 ],
-"ep_delta":87.0,
+"ep_delta":76.0,
 "item_id":12927,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -17088,9 +17088,14 @@
 "stat_ko":"적중도"
 },
 {
-"delta":-3.0,
-"delta_str":"-3",
-"stat_ko":"체력"
+"delta":-5.0,
+"delta_str":"-5",
+"stat_ko":"힘"
+},
+{
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"지능"
 },
 {
 "delta":24.0,
@@ -17098,18 +17103,13 @@
 "stat_ko":"전투력"
 },
 {
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"방패 막기"
-},
-{
 "delta":24.0,
 "delta_str":"+24",
 "stat_ko":"원거리 전투력"
 },
 {
-"delta":-225.0,
-"delta_str":"-225",
+"delta":-218.0,
+"delta_str":"-218",
 "stat_ko":"방어도"
 }
 ],
@@ -17154,7 +17154,7 @@
 "ep":80.6,
 "ep_pct_of_bis":151.8,
 "ep_vs_bis":27.5,
-"ep_vs_cur":80.6,
+"ep_vs_cur":69.6,
 "forever_verified":true,
 "icon_url":"api/icon/275737.jpg",
 "ilvl":61,
@@ -17201,7 +17201,7 @@
 "armor_ko":"방어도 270",
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":80.6,
+"ep_delta":69.6,
 "item_id":275737,
 "provenance":{
 "already_completed":false,
@@ -17226,9 +17226,19 @@
 "stat_ko":"적중도"
 },
 {
-"delta":-13.0,
-"delta_str":"-13",
+"delta":-5.0,
+"delta_str":"-5",
+"stat_ko":"힘"
+},
+{
+"delta":-10.0,
+"delta_str":"-10",
 "stat_ko":"체력"
+},
+{
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"지능"
 },
 {
 "delta":13.0,
@@ -17239,16 +17249,6 @@
 "delta":26.0,
 "delta_str":"+26",
 "stat_ko":"전투력"
-},
-{
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"방패 막기"
-},
-{
-"delta":26.0,
-"delta_str":"+26",
-"stat_ko":"원거리 전투력"
 }
 ],
 "stats_ko":[
@@ -17278,7 +17278,7 @@
 "ep":77.3,
 "ep_pct_of_bis":145.6,
 "ep_vs_bis":24.2,
-"ep_vs_cur":77.3,
+"ep_vs_cur":66.3,
 "forever_verified":false,
 "icon_url":"api/icon/273946.jpg",
 "ilvl":60,
@@ -17318,7 +17318,7 @@
 "armor_ko":"방어도 513",
 "binding_ko":null,
 "effects_ko":[],
-"ep_delta":77.3,
+"ep_delta":66.3,
 "item_id":273946,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -17339,8 +17339,8 @@
 "stat_ko":"숙련도"
 },
 {
-"delta":17.0,
-"delta_str":"+17",
+"delta":12.0,
+"delta_str":"+12",
 "stat_ko":"힘"
 },
 {
@@ -17349,18 +17349,18 @@
 "stat_ko":"민첩성"
 },
 {
-"delta":4.0,
-"delta_str":"+4",
+"delta":7.0,
+"delta_str":"+7",
 "stat_ko":"체력"
 },
 {
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"방패 막기"
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"지능"
 },
 {
-"delta":159.0,
-"delta_str":"+159",
+"delta":166.0,
+"delta_str":"+166",
 "stat_ko":"방어도"
 }
 ],
@@ -17392,7 +17392,7 @@
 "armor_ko":"방어도 122",
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":53.1,
+"ep_delta":42.1,
 "item_id":22241,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -17412,8 +17412,8 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":11.0,
-"delta_str":"+11",
+"delta":6.0,
+"delta_str":"+6",
 "stat_ko":"힘"
 },
 {
@@ -17422,18 +17422,18 @@
 "stat_ko":"민첩성"
 },
 {
-"delta":-6.0,
-"delta_str":"-6",
+"delta":-3.0,
+"delta_str":"-3",
 "stat_ko":"체력"
 },
 {
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"방패 막기"
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"지능"
 },
 {
-"delta":-232.0,
-"delta_str":"-232",
+"delta":-225.0,
+"delta_str":"-225",
 "stat_ko":"방어도"
 }
 ],
@@ -17446,16 +17446,16 @@
 "weapon_line_ko":null
 },
 "cap_warning":null,
-"cur_ep":0.0,
+"cur_ep":11.0,
 "current":{
 "enchant":null,
-"icon_url":"api/icon/17779.jpg",
-"item_id":17779,
+"icon_url":"api/icon/9531.jpg",
+"item_id":9531,
 "item_level":0,
-"name_ko":"기암석 어깨갑옷",
+"name_ko":"혈암 어깨갑옷",
 "quality":"UNCOMMON"
 },
-"ep_delta":53.1,
+"ep_delta":42.1,
 "expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
@@ -17527,7 +17527,7 @@
 "ep":45.5,
 "ep_pct_of_bis":65.0,
 "ep_vs_bis":-24.5,
-"ep_vs_cur":32.3,
+"ep_vs_cur":24.5,
 "forever_verified":true,
 "icon_url":"api/icon/13340.jpg",
 "ilvl":63,
@@ -17575,7 +17575,7 @@
 "effects_ko":[
 "착용 효과: 전투력 +20"
 ],
-"ep_delta":32.3,
+"ep_delta":24.5,
 "item_id":13340,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -17595,9 +17595,9 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":-6.0,
-"delta_str":"-6",
-"stat_ko":"힘"
+"delta":-5.0,
+"delta_str":"-5",
+"stat_ko":"적중도"
 },
 {
 "delta":15.0,
@@ -17605,24 +17605,24 @@
 "stat_ko":"민첩성"
 },
 {
+"delta":-13.0,
+"delta_str":"-13",
+"stat_ko":"체력"
+},
+{
 "delta":20.0,
 "delta_str":"+20",
 "stat_ko":"전투력"
 },
 {
-"delta":-72.0,
-"delta_str":"-72",
+"delta":-60.0,
+"delta_str":"-60",
 "stat_ko":"추가 방어도"
 },
 {
 "delta":20.0,
 "delta_str":"+20",
 "stat_ko":"원거리 전투력"
-},
-{
-"delta":21.0,
-"delta_str":"+21",
-"stat_ko":"방어도"
 }
 ],
 "stats_ko":[
@@ -17663,7 +17663,7 @@
 "ep":42.5,
 "ep_pct_of_bis":60.7,
 "ep_vs_bis":-27.5,
-"ep_vs_cur":29.3,
+"ep_vs_cur":21.5,
 "forever_verified":true,
 "icon_url":"api/icon/20073.jpg",
 "ilvl":65,
@@ -17713,7 +17713,7 @@
 "armor_ko":"방어도 50",
 "binding_ko":"획득 시 귀속",
 "effects_ko":[],
-"ep_delta":29.3,
+"ep_delta":21.5,
 "item_id":20073,
 "provenance":{
 "content_tag":"평판 보상",
@@ -17729,9 +17729,9 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":-6.0,
-"delta_str":"-6",
-"stat_ko":"힘"
+"delta":-5.0,
+"delta_str":"-5",
+"stat_ko":"적중도"
 },
 {
 "delta":5.0,
@@ -17739,8 +17739,8 @@
 "stat_ko":"민첩성"
 },
 {
-"delta":11.0,
-"delta_str":"+11",
+"delta":-2.0,
+"delta_str":"-2",
 "stat_ko":"체력"
 },
 {
@@ -17749,8 +17749,8 @@
 "stat_ko":"전투력"
 },
 {
-"delta":-72.0,
-"delta_str":"-72",
+"delta":-60.0,
+"delta_str":"-60",
 "stat_ko":"추가 방어도"
 },
 {
@@ -17786,7 +17786,7 @@
 "ep":42.0,
 "ep_pct_of_bis":60.0,
 "ep_vs_bis":-28.0,
-"ep_vs_cur":28.8,
+"ep_vs_cur":21.0,
 "forever_verified":true,
 "icon_url":"api/icon/3475.jpg",
 "ilvl":65,
@@ -17827,7 +17827,7 @@
 "effects_ko":[
 "착용 효과: 근접 공격자에게 5의 화염 피해를 입힙니다."
 ],
-"ep_delta":28.8,
+"ep_delta":21.0,
 "item_id":3475,
 "provenance":{
 "content_tag":"월드 드랍",
@@ -17844,23 +17844,23 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":10.0,
-"delta_str":"+10",
+"delta":5.0,
+"delta_str":"+5",
 "stat_ko":"적중도"
 },
 {
-"delta":-6.0,
-"delta_str":"-6",
-"stat_ko":"힘"
+"delta":-13.0,
+"delta_str":"-13",
+"stat_ko":"체력"
 },
 {
-"delta":-72.0,
-"delta_str":"-72",
+"delta":-60.0,
+"delta_str":"-60",
 "stat_ko":"추가 방어도"
 },
 {
-"delta":26.0,
-"delta_str":"+26",
+"delta":13.0,
+"delta_str":"+13",
 "stat_ko":"방어도"
 }
 ],
@@ -17889,7 +17889,7 @@
 "armor_ko":"방어도 46",
 "binding_ko":null,
 "effects_ko":[],
-"ep_delta":56.8,
+"ep_delta":49.0,
 "item_id":272414,
 "provenance":{
 "content_tag":"5인 인던 주화",
@@ -17907,18 +17907,13 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":10.0,
-"delta_str":"+10",
+"delta":5.0,
+"delta_str":"+5",
 "stat_ko":"적중도"
 },
 {
-"delta":-6.0,
-"delta_str":"-6",
-"stat_ko":"힘"
-},
-{
-"delta":8.0,
-"delta_str":"+8",
+"delta":-5.0,
+"delta_str":"-5",
 "stat_ko":"체력"
 },
 {
@@ -17927,14 +17922,19 @@
 "stat_ko":"전투력"
 },
 {
-"delta":-72.0,
-"delta_str":"-72",
+"delta":-60.0,
+"delta_str":"-60",
 "stat_ko":"추가 방어도"
 },
 {
 "delta":28.0,
 "delta_str":"+28",
 "stat_ko":"원거리 전투력"
+},
+{
+"delta":9.0,
+"delta_str":"+9",
+"stat_ko":"방어도"
 }
 ],
 "stats_ko":[
@@ -17947,19 +17947,19 @@
 "weapon_line_ko":null
 },
 "cap_warning":null,
-"cur_ep":13.2,
+"cur_ep":21.0,
 "current":{
 "enchant":null,
-"icon_url":"api/icon/281319.jpg",
-"item_id":281319,
-"item_level":32,
-"name_ko":"골렘 전쟁 망토",
+"icon_url":"api/icon/276737.jpg",
+"item_id":276737,
+"item_level":0,
+"name_ko":"해일여제의 망토",
 "quality":"RARE"
 },
-"ep_delta":56.8,
+"ep_delta":49.0,
 "expensive_boe_warn":false,
 "forever_verified":false,
-"ilvl_gain":33,
+"ilvl_gain":null,
 "owned":false,
 "primary_source_ko":"[5인 인던 주화] 만렙 5인 인던 우두머리 처치(언더마인 주화) → 무법항 픽스 시직스 교환",
 "provenance":{
@@ -17991,10 +17991,10 @@
 },
 {
 "ah_buyout_c":2400000,
-"ah_listings":6,
+"ah_listings":3,
 "alternatives":[
 {
-"ah_buyout_c":2909975,
+"ah_buyout_c":2909986,
 "ah_listings":7,
 "alt_role_ko":"최고 근접",
 "coupled_swap":{
@@ -18024,7 +18024,7 @@
 "ep":136.5,
 "ep_pct_of_bis":101.3,
 "ep_vs_bis":1.7,
-"ep_vs_cur":114.5,
+"ep_vs_cur":62.5,
 "forever_verified":true,
 "icon_url":"api/icon/252483.jpg",
 "ilvl":61,
@@ -18063,7 +18063,7 @@
 "armor_ko":"방어도 187",
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":114.5,
+"ep_delta":62.5,
 "item_id":252483,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -18079,24 +18079,9 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":10.0,
-"delta_str":"+10",
-"stat_ko":"적중도"
-},
-{
-"delta":-13.0,
-"delta_str":"-13",
-"stat_ko":"방어 숙련도"
-},
-{
 "delta":14.0,
 "delta_str":"+14",
 "stat_ko":"치명타/극대화"
-},
-{
-"delta":-10.0,
-"delta_str":"-10",
-"stat_ko":"힘"
 },
 {
 "delta":37.0,
@@ -18104,9 +18089,24 @@
 "stat_ko":"민첩성"
 },
 {
-"delta":-10.0,
-"delta_str":"-10",
+"delta":-20.0,
+"delta_str":"-20",
 "stat_ko":"체력"
+},
+{
+"delta":-32.0,
+"delta_str":"-32",
+"stat_ko":"전투력"
+},
+{
+"delta":-32.0,
+"delta_str":"-32",
+"stat_ko":"원거리 전투력"
+},
+{
+"delta":-135.0,
+"delta_str":"-135",
+"stat_ko":"방어도"
 }
 ],
 "stats_ko":[
@@ -18136,7 +18136,7 @@
 "ep":106.5,
 "ep_pct_of_bis":79.0,
 "ep_vs_bis":-28.3,
-"ep_vs_cur":84.5,
+"ep_vs_cur":32.5,
 "forever_verified":true,
 "icon_url":"api/icon/11726.jpg",
 "ilvl":57,
@@ -18186,7 +18186,7 @@
 "effects_ko":[
 "착용 효과: 치명타를 적중시킬 확률이 2%만큼 증가합니다."
 ],
-"ep_delta":84.5,
+"ep_delta":32.5,
 "item_id":11726,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -18211,9 +18211,9 @@
 "set_name_ko":"검투사",
 "stat_deltas_ko":[
 {
-"delta":-13.0,
-"delta_str":"-13",
-"stat_ko":"방어 숙련도"
+"delta":-10.0,
+"delta_str":"-10",
+"stat_ko":"적중도"
 },
 {
 "delta":21.0,
@@ -18221,8 +18221,8 @@
 "stat_ko":"치명타/극대화"
 },
 {
-"delta":6.0,
-"delta_str":"+6",
+"delta":16.0,
+"delta_str":"+16",
 "stat_ko":"힘"
 },
 {
@@ -18231,14 +18231,14 @@
 "stat_ko":"민첩성"
 },
 {
-"delta":8.0,
-"delta_str":"+8",
+"delta":-2.0,
+"delta_str":"-2",
 "stat_ko":"체력"
 },
 {
-"delta":-121.0,
-"delta_str":"-121",
-"stat_ko":"방어도"
+"delta":-32.0,
+"delta_str":"-32",
+"stat_ko":"전투력"
 }
 ],
 "stats_ko":[
@@ -18281,7 +18281,7 @@
 "ep":110.3,
 "ep_pct_of_bis":81.8,
 "ep_vs_bis":-24.5,
-"ep_vs_cur":88.3,
+"ep_vs_cur":36.3,
 "forever_verified":true,
 "icon_url":"api/icon/226862.jpg",
 "ilvl":60,
@@ -18339,7 +18339,7 @@
 "effects_ko":[
 "착용 효과: 모든 주문과 공격의 적중률이 1%만큼 증가합니다."
 ],
-"ep_delta":88.3,
+"ep_delta":36.3,
 "item_id":226862,
 "provenance":{
 "content_tag":"0.5티어 · 4단계",
@@ -18368,18 +18368,8 @@
 "set_name_ko":"무용의 전투장비",
 "stat_deltas_ko":[
 {
-"delta":10.0,
-"delta_str":"+10",
-"stat_ko":"적중도"
-},
-{
-"delta":-13.0,
-"delta_str":"-13",
-"stat_ko":"방어 숙련도"
-},
-{
-"delta":11.0,
-"delta_str":"+11",
+"delta":21.0,
+"delta_str":"+21",
 "stat_ko":"힘"
 },
 {
@@ -18388,13 +18378,23 @@
 "stat_ko":"민첩성"
 },
 {
-"delta":16.0,
-"delta_str":"+16",
+"delta":6.0,
+"delta_str":"+6",
 "stat_ko":"체력"
 },
 {
-"delta":194.0,
-"delta_str":"+194",
+"delta":-32.0,
+"delta_str":"-32",
+"stat_ko":"전투력"
+},
+{
+"delta":-32.0,
+"delta_str":"-32",
+"stat_ko":"원거리 전투력"
+},
+{
+"delta":362.0,
+"delta_str":"+362",
 "stat_ko":"방어도"
 }
 ],
@@ -18425,7 +18425,7 @@
 "armor_ko":"방어도 187",
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":112.8,
+"ep_delta":60.8,
 "item_id":252484,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -18441,9 +18441,9 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":-13.0,
-"delta_str":"-13",
-"stat_ko":"방어 숙련도"
+"delta":-10.0,
+"delta_str":"-10",
+"stat_ko":"적중도"
 },
 {
 "delta":14.0,
@@ -18451,8 +18451,8 @@
 "stat_ko":"치명타/극대화"
 },
 {
-"delta":23.0,
-"delta_str":"+23",
+"delta":33.0,
+"delta_str":"+33",
 "stat_ko":"힘"
 },
 {
@@ -18461,14 +18461,14 @@
 "stat_ko":"민첩성"
 },
 {
-"delta":-10.0,
-"delta_str":"-10",
+"delta":-20.0,
+"delta_str":"-20",
 "stat_ko":"체력"
 },
 {
-"delta":-303.0,
-"delta_str":"-303",
-"stat_ko":"방어도"
+"delta":-32.0,
+"delta_str":"-32",
+"stat_ko":"전투력"
 }
 ],
 "stats_ko":[
@@ -18479,17 +18479,17 @@
 "subclass_ko":"가죽",
 "weapon_line_ko":null
 },
-"cap_warning":null,
-"cur_ep":22.0,
+"cap_warning":"물리 적중 (쌍수 소프트캡) -10 감소 (캡 이탈 주의)",
+"cur_ep":74.0,
 "current":{
 "enchant":null,
-"icon_url":"api/icon/275005.jpg",
-"item_id":275005,
+"icon_url":"api/icon/276739.jpg",
+"item_id":276739,
 "item_level":0,
-"name_ko":"크롤도크 전쟁판금 흉갑",
+"name_ko":"자객의 가슴보호대",
 "quality":"RARE"
 },
-"ep_delta":112.8,
+"ep_delta":60.8,
 "expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
@@ -19056,7 +19056,7 @@
 "ep":79.2,
 "ep_pct_of_bis":132.9,
 "ep_vs_bis":19.6,
-"ep_vs_cur":79.2,
+"ep_vs_cur":50.2,
 "forever_verified":false,
 "icon_url":"api/icon/273945.jpg",
 "ilvl":60,
@@ -19096,7 +19096,7 @@
 "armor_ko":"방어도 427",
 "binding_ko":null,
 "effects_ko":[],
-"ep_delta":79.2,
+"ep_delta":50.2,
 "item_id":273945,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -19117,8 +19117,13 @@
 "stat_ko":"숙련도"
 },
 {
-"delta":15.0,
-"delta_str":"+15",
+"delta":-7.0,
+"delta_str":"-7",
+"stat_ko":"치명타/극대화"
+},
+{
+"delta":9.0,
+"delta_str":"+9",
 "stat_ko":"힘"
 },
 {
@@ -19132,14 +19137,9 @@
 "stat_ko":"체력"
 },
 {
-"delta":-15.0,
-"delta_str":"-15",
-"stat_ko":"무기 막기"
-},
-{
-"delta":127.0,
-"delta_str":"+127",
-"stat_ko":"방어도"
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"지능"
 }
 ],
 "stats_ko":[
@@ -19183,7 +19183,7 @@
 "ep":78.3,
 "ep_pct_of_bis":131.4,
 "ep_vs_bis":18.7,
-"ep_vs_cur":78.3,
+"ep_vs_cur":49.3,
 "forever_verified":true,
 "icon_url":"api/icon/13963.jpg",
 "ilvl":60,
@@ -19232,7 +19232,7 @@
 "effects_ko":[
 "착용 효과: 무기의 적중률이 2%만큼 증가합니다."
 ],
-"ep_delta":78.3,
+"ep_delta":49.3,
 "item_id":13963,
 "provenance":{
 "already_completed":false,
@@ -19257,6 +19257,16 @@
 "stat_ko":"적중도"
 },
 {
+"delta":-7.0,
+"delta_str":"-7",
+"stat_ko":"치명타/극대화"
+},
+{
+"delta":-6.0,
+"delta_str":"-6",
+"stat_ko":"힘"
+},
+{
 "delta":9.0,
 "delta_str":"+9",
 "stat_ko":"민첩성"
@@ -19267,14 +19277,9 @@
 "stat_ko":"체력"
 },
 {
-"delta":-15.0,
-"delta_str":"-15",
-"stat_ko":"무기 막기"
-},
-{
-"delta":-79.0,
-"delta_str":"-79",
-"stat_ko":"방어도"
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"지능"
 }
 ],
 "stats_ko":[
@@ -19316,7 +19321,7 @@
 "ep":73.6,
 "ep_pct_of_bis":123.5,
 "ep_vs_bis":14.0,
-"ep_vs_cur":73.6,
+"ep_vs_cur":44.6,
 "forever_verified":true,
 "icon_url":"api/icon/21278.jpg",
 "ilvl":62,
@@ -19354,7 +19359,7 @@
 "armor_ko":"방어도 109",
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":73.6,
+"ep_delta":44.6,
 "item_id":21278,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -19379,9 +19384,14 @@
 "stat_ko":"적중도"
 },
 {
-"delta":14.0,
-"delta_str":"+14",
+"delta":7.0,
+"delta_str":"+7",
 "stat_ko":"치명타/극대화"
+},
+{
+"delta":-6.0,
+"delta_str":"-6",
+"stat_ko":"힘"
 },
 {
 "delta":-9.0,
@@ -19389,13 +19399,13 @@
 "stat_ko":"체력"
 },
 {
-"delta":-15.0,
-"delta_str":"-15",
-"stat_ko":"무기 막기"
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"지능"
 },
 {
-"delta":-191.0,
-"delta_str":"-191",
+"delta":-219.0,
+"delta_str":"-219",
 "stat_ko":"방어도"
 }
 ],
@@ -19425,7 +19435,7 @@
 "armor_ko":"방어도 103",
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":59.6,
+"ep_delta":30.6,
 "item_id":15063,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -19443,9 +19453,19 @@
 "set_name_ko":"데빌사우루스 갑옷",
 "stat_deltas_ko":[
 {
-"delta":14.0,
-"delta_str":"+14",
+"delta":7.0,
+"delta_str":"+7",
 "stat_ko":"치명타/극대화"
+},
+{
+"delta":-6.0,
+"delta_str":"-6",
+"stat_ko":"힘"
+},
+{
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"지능"
 },
 {
 "delta":28.0,
@@ -19453,18 +19473,13 @@
 "stat_ko":"전투력"
 },
 {
-"delta":-15.0,
-"delta_str":"-15",
-"stat_ko":"무기 막기"
-},
-{
 "delta":28.0,
 "delta_str":"+28",
 "stat_ko":"원거리 전투력"
 },
 {
-"delta":-197.0,
-"delta_str":"-197",
+"delta":-225.0,
+"delta_str":"-225",
 "stat_ko":"방어도"
 }
 ],
@@ -19477,16 +19492,16 @@
 "weapon_line_ko":null
 },
 "cap_warning":null,
-"cur_ep":0.0,
+"cur_ep":29.0,
 "current":{
-"enchant":"마법부여: 채광 +5",
-"icon_url":"api/icon/287012.jpg",
-"item_id":287012,
+"enchant":null,
+"icon_url":"api/icon/279825.jpg",
+"item_id":279825,
 "item_level":0,
-"name_ko":"크롤도크 전쟁판금 건틀릿",
-"quality":"RARE"
+"name_ko":"테라모어 수호병의 건틀릿",
+"quality":"UNCOMMON"
 },
-"ep_delta":59.6,
+"ep_delta":30.6,
 "expensive_boe_warn":false,
 "forever_verified":true,
 "ilvl_gain":null,
@@ -19997,8 +20012,8 @@
 ]
 },
 {
-"ah_buyout_c":548681,
-"ah_listings":21,
+"ah_buyout_c":548000,
+"ah_listings":18,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -23175,7 +23190,7 @@
 },
 {
 "ah_buyout_c":3200000,
-"ah_listings":5,
+"ah_listings":4,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -23208,7 +23223,7 @@
 "ep":655.6,
 "ep_pct_of_bis":147.6,
 "ep_vs_bis":211.4,
-"ep_vs_cur":655.6,
+"ep_vs_cur":629.5,
 "forever_verified":true,
 "icon_url":"api/icon/279259.jpg",
 "ilvl":65,
@@ -23248,7 +23263,7 @@
 "armor_ko":null,
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":655.6,
+"ep_delta":629.5,
 "item_id":279259,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -23269,29 +23284,29 @@
 "stat_ko":"적중도"
 },
 {
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"방어 숙련도"
-},
-{
 "delta":47.3,
 "delta_str":"+47.3",
 "stat_ko":"주무기 DPS"
 },
 {
-"delta":-29.0,
-"delta_str":"-29",
+"delta":-46.0,
+"delta_str":"-46",
 "stat_ko":"방패 피해 방어량"
 },
 {
-"delta":8.0,
-"delta_str":"+8",
-"stat_ko":"힘"
+"delta":-5.0,
+"delta_str":"-5",
+"stat_ko":"민첩성"
 },
 {
-"delta":2.0,
-"delta_str":"+2",
+"delta":3.0,
+"delta_str":"+3",
 "stat_ko":"체력"
+},
+{
+"delta":-1898.0,
+"delta_str":"-1898",
+"stat_ko":"방어도"
 }
 ],
 "stats_ko":[
@@ -23321,7 +23336,7 @@
 "ep":576.3,
 "ep_pct_of_bis":129.7,
 "ep_vs_bis":132.1,
-"ep_vs_cur":576.3,
+"ep_vs_cur":550.2,
 "forever_verified":true,
 "icon_url":"api/icon/12590.jpg",
 "ilvl":63,
@@ -23368,7 +23383,7 @@
 "effects_ko":[
 "발동 효과: 다음 3초 동안의 모든 공격은 치명타로 적중됩니다."
 ],
-"ep_delta":576.3,
+"ep_delta":550.2,
 "item_id":12590,
 "provenance":{
 "content_tag":"5인 인던 드랍",
@@ -23388,28 +23403,33 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"방어 숙련도"
-},
-{
 "delta":45.8,
 "delta_str":"+45.8",
 "stat_ko":"주무기 DPS"
 },
 {
-"delta":-29.0,
-"delta_str":"-29",
+"delta":-46.0,
+"delta_str":"-46",
 "stat_ko":"방패 피해 방어량"
 },
 {
-"delta":-10.0,
-"delta_str":"-10",
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"힘"
+},
+{
+"delta":-5.0,
+"delta_str":"-5",
+"stat_ko":"민첩성"
+},
+{
+"delta":-9.0,
+"delta_str":"-9",
 "stat_ko":"체력"
 },
 {
-"delta":-1739.0,
-"delta_str":"-1739",
+"delta":-1898.0,
+"delta_str":"-1898",
 "stat_ko":"방어도"
 }
 ],
@@ -23449,7 +23469,7 @@
 "ep":651.6,
 "ep_pct_of_bis":146.7,
 "ep_vs_bis":207.4,
-"ep_vs_cur":651.6,
+"ep_vs_cur":625.5,
 "forever_verified":true,
 "icon_url":"api/icon/279261.jpg",
 "ilvl":65,
@@ -23489,7 +23509,7 @@
 "armor_ko":null,
 "binding_ko":"착용 시 귀속",
 "effects_ko":[],
-"ep_delta":651.6,
+"ep_delta":625.5,
 "item_id":279261,
 "provenance":{
 "content_tag":"전문기술 제작",
@@ -23510,28 +23530,28 @@
 "stat_ko":"적중도"
 },
 {
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"방어 숙련도"
-},
-{
 "delta":47.3,
 "delta_str":"+47.3",
 "stat_ko":"주무기 DPS"
 },
 {
-"delta":-29.0,
-"delta_str":"-29",
+"delta":-46.0,
+"delta_str":"-46",
 "stat_ko":"방패 피해 방어량"
 },
 {
-"delta":8.0,
-"delta_str":"+8",
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"힘"
+},
+{
+"delta":3.0,
+"delta_str":"+3",
 "stat_ko":"민첩성"
 },
 {
-"delta":2.0,
-"delta_str":"+2",
+"delta":3.0,
+"delta_str":"+3",
 "stat_ko":"체력"
 }
 ],
@@ -23562,7 +23582,7 @@
 "effects_ko":[
 "발동 효과: 다음 근접 공격 시 1회의 추가 공격을 합니다."
 ],
-"ep_delta":444.2,
+"ep_delta":418.1,
 "item_id":871,
 "provenance":{
 "content_tag":"경매장 · 착귀",
@@ -23579,28 +23599,33 @@
 "set_name_ko":null,
 "stat_deltas_ko":[
 {
-"delta":-5.0,
-"delta_str":"-5",
-"stat_ko":"방어 숙련도"
-},
-{
 "delta":35.3,
 "delta_str":"+35.3",
 "stat_ko":"주무기 DPS"
 },
 {
-"delta":-29.0,
-"delta_str":"-29",
+"delta":-46.0,
+"delta_str":"-46",
 "stat_ko":"방패 피해 방어량"
 },
 {
-"delta":-10.0,
-"delta_str":"-10",
+"delta":-8.0,
+"delta_str":"-8",
+"stat_ko":"힘"
+},
+{
+"delta":-5.0,
+"delta_str":"-5",
+"stat_ko":"민첩성"
+},
+{
+"delta":-9.0,
+"delta_str":"-9",
 "stat_ko":"체력"
 },
 {
-"delta":-1739.0,
-"delta_str":"-1739",
+"delta":-1898.0,
+"delta_str":"-1898",
 "stat_ko":"방어도"
 }
 ],
@@ -23609,16 +23634,16 @@
 "weapon_line_ko":"공격력 37 - 69 · 속도 1.50 · (초당 공격력 35.3)"
 },
 "cap_warning":null,
-"cur_ep":0.0,
+"cur_ep":26.1,
 "current":{
 "enchant":null,
-"icon_url":"api/icon/275864.jpg",
-"item_id":275864,
+"icon_url":"api/icon/279831.jpg",
+"item_id":279831,
 "item_level":0,
-"name_ko":"타락의 장벽",
+"name_ko":"운명결속 버클러",
 "quality":"RARE"
 },
-"ep_delta":444.2,
+"ep_delta":418.1,
 "expensive_boe_warn":true,
 "forever_verified":true,
 "ilvl_gain":null,
@@ -24202,27 +24227,27 @@
 "tree_split_ko":"무기 32 / 분노 17 / 방어 2"
 }
 ],
-"armory_talent_summary":"무기 6 / 분노 5 / 방어 32",
+"armory_talent_summary":"무기 7 / 분노 5 / 방어 32",
 "cap_gauges":[
 {
 "bis_preset_pct":7.0,
 "bis_preset_rating":70,
-"current_pct":0.5,
-"diff_pct":-7.5,
-"fill_pct":6,
+"current_pct":2.0,
+"diff_pct":-6.0,
+"fill_pct":25,
 "gauge_kind":"hard_cap",
-"gear_pct":0.5,
-"gear_rating":5,
+"gear_pct":2.0,
+"gear_rating":20,
 "key":"melee_hit",
 "label_ko":"물리 적중 (쌍수 소프트캡)",
-"needed_rating":75,
+"needed_rating":60,
 "post_cap_ep":0.57,
 "pre_cap_ep":4.2,
 "source":"ui/specs/warrior/dps/spec.ts:68-71",
 "source_tag_ko":"서버 실측",
 "stat_key":"hit_rating",
 "status":"under",
-"status_ko":"부족 7.5% (평점 +75 필요)",
+"status_ko":"부족 6.0% (평점 +60 필요)",
 "talent_note_ko":"8.0% 기술 적중 캡 이후 평타 적중(0.57)으로 효율 급락, 27% 이후 0",
 "talent_pct":0.0,
 "target_pct":8.0,
@@ -24269,19 +24294,19 @@
 "strength":2.2
 },
 "equipped_stat_totals":{
-"agility":11.0,
-"armor":4382.0,
-"attack_power":20.0,
-"block_rating":5.0,
-"block_value":40.0,
-"bonus_armor":172.0,
-"defense_rating":27.0,
-"hit_rating":5.0,
-"parry_rating":15.0,
-"ranged_attack_power":12.0,
+"agility":16.0,
+"armor":4407.0,
+"attack_power":52.0,
+"block_value":57.0,
+"bonus_armor":160.0,
+"crit_rating":7.0,
+"defense_rating":9.0,
+"hit_rating":20.0,
+"intellect":16.0,
+"ranged_attack_power":44.0,
 "spirit":19.0,
-"stamina":130.0,
-"strength":74.0
+"stamina":149.0,
+"strength":77.0
 },
 "fight_mode":"short",
 "fight_mode_ko":"3분 단기전",
