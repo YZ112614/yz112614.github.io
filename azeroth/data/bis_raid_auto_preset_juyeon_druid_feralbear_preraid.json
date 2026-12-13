@@ -484,7 +484,7 @@
 "non_dungeon_paths":[
 {
 "ah_buyout_c":242236,
-"ah_listings":17,
+"ah_listings":16,
 "class_color":"#FFFFFF",
 "expensive_boe_warn":false,
 "icon_url":"api/icon/19047.jpg",
@@ -500,8 +500,8 @@
 "source_ko":"[전문기술 제작] 재봉술 제작"
 },
 {
-"ah_buyout_c":2205000,
-"ah_listings":2,
+"ah_buyout_c":2005000,
+"ah_listings":3,
 "class_color":"#C69B6D",
 "expensive_boe_warn":true,
 "icon_url":"api/icon/287033.jpg",
@@ -1131,7 +1131,7 @@
 },
 {
 "ah_buyout_c":180000,
-"ah_listings":5,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -1461,7 +1461,7 @@
 },
 {
 "ah_buyout_c":830000,
-"ah_listings":5,
+"ah_listings":4,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -4240,7 +4240,7 @@
 },
 {
 "ah_buyout_c":242236,
-"ah_listings":17,
+"ah_listings":16,
 "alternatives":[
 {
 "ah_buyout_c":null,
@@ -6853,7 +6853,7 @@
 },
 {
 "ah_buyout_c":843000,
-"ah_listings":16,
+"ah_listings":14,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -7210,7 +7210,7 @@
 },
 {
 "ah_buyout_c":843000,
-"ah_listings":16,
+"ah_listings":14,
 "alt_role_ko":"차선",
 "coupled_swap":{
 "companion":null,
@@ -8933,8 +8933,8 @@
 }
 },
 {
-"ah_buyout_c":null,
-"ah_listings":0,
+"ah_buyout_c":388800,
+"ah_listings":1,
 "alt_role_ko":"캡 보충",
 "coupled_swap":{
 "companion":null,
@@ -8958,28 +8958,28 @@
 "name_en":"Defias Enforcer's Mask",
 "name_ko":"Defias Enforcer's Mask",
 "owned":false,
-"primary_source_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
+"primary_source_ko":"[경매장 · 착귀] 경매장 #110 (38골 88실 0코)",
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (38골 88실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 38골 88실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "quality":"RARE",
 "sources":[
 {
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (38골 88실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 38골 88실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 }
 ],
 "stats_vec":{
@@ -8994,14 +8994,14 @@
 "ep_delta":22.9,
 "item_id":287019,
 "provenance":{
-"content_tag":"월드 드랍",
+"content_tag":"경매장 · 착귀",
 "kind":"world_drop",
-"label_ko":"[월드 드랍] Forever 필드·던전 몬스터 드랍",
-"npc_ko":"필드·던전 몬스터 드랍",
-"origin_detail_ko":"WoW Forever 신규 필드·던전 몬스터 드랍 보상",
+"label_ko":"[경매장 · 착귀] 경매장 #110 (38골 88실 0코)",
+"npc_ko":"월드 드랍 (착용 시 귀속)",
+"origin_detail_ko":"경매장 #110 즉시 구매가 38골 88실 0코",
 "zone_id":null,
 "zone_kind":"world",
-"zone_ko":"Forever 필드 · 던전"
+"zone_ko":"경매장 #110"
 },
 "required_level":48,
 "set_bonuses_ko":[],
@@ -20768,8 +20768,8 @@
 ]
 },
 {
-"ah_buyout_c":2205000,
-"ah_listings":2,
+"ah_buyout_c":2005000,
+"ah_listings":3,
 "alternatives":[
 {
 "ah_buyout_c":null,
